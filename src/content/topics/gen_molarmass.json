@@ -1,0 +1,213 @@
+{
+ "id": "gen_molarmass",
+ "subject": "chem",
+ "group": "stoich",
+ "title": "מסה מולרית ומסה אטומית",
+ "en": "C4.5 Molar Mass",
+ "summary": "\n<h3>מסה אטומית</h3>\n<ul>\n<li>פרוטון ונייטרון ≈ <b>1 amu</b> כל אחד; אלקטרון זניח. <b>amu</b> = 1/12 ממסת אטום ¹²C. בביולוגיה היחידה נקראת <b>Dalton (Da)</b>.</li>\n<li>המסה האטומית בטבלה היא <b>ממוצע משוקלל</b> של האיזוטופים הטבעיים. אף אטום בודד אינו בעל המסה הממוצעת (Cl: 35.45 = בערך 75% Cl-35 ו-25% Cl-37).</li>\n</ul>\n<div class=\"formula\">מסה אטומית = Σ (שבר האיזוטופ × מסתו)</div>\n<div class=\"tip\">Mg: 0.7870×23.98 + 0.1013×24.99 + 0.1117×25.98 = <b>24.31 amu</b></div>\n\n<h3>מסה מולרית (M או MW)</h3>\n<ul>\n<li>המסה של <b>מול אחד</b> של חומר, ביחידות <b>g/mol</b>. מספרית שווה למסה האטומית/מולקולרית ב-amu.</li>\n<li>מסה של אטום S אחד = 32.07 <b>amu</b>; מסה של מול S = 32.07 <b>g/mol</b>.</li>\n<li>מחשבים: סכום המסות האטומיות של כל האטומים בנוסחה. H₂O = 2×1 + 16 = 18. CO₂ = 12 + 32 = 44. NH₃ = 14 + 3 = 17. Al₂(SO₄)₃ = 2×27 + 3×(32 + 64) = 342.</li>\n</ul>\n<div class=\"formula\">n = m / M &nbsp;&nbsp;(מולים = מסה בגרם / מסה מולרית)</div>\n<div class=\"trap\"><b class=\"h\">מלכודות</b> ממוצע משוקלל, לא ממוצע רגיל. 1 amu = בערך 1.66×10⁻²⁴ g.</div>",
+ "summaryEn": "\n<h3>Atomic mass</h3>\n<ul>\n<li>A proton and a neutron are each ≈ <b>1 amu</b>; the electron is negligible. <b>amu</b> = 1/12 of the mass of a ¹²C atom. In biology the unit is called the <b>Dalton (Da)</b>.</li>\n<li>The atomic mass in the periodic table is a <b>weighted average</b> of the natural isotopes. No single atom has the average mass (Cl: 35.45 ≈ 75% Cl-35 and 25% Cl-37).</li>\n</ul>\n<div class=\"formula\">Atomic mass = Σ (isotope fraction × its mass)</div>\n<div class=\"tip\">Mg: 0.7870×23.98 + 0.1013×24.99 + 0.1117×25.98 = <b>24.31 amu</b></div>\n\n<h3>Molar mass (M or MW)</h3>\n<ul>\n<li>The mass of <b>one mole</b> of a substance, in <b>g/mol</b>. Numerically equal to the atomic/molecular mass in amu.</li>\n<li>One S atom has a mass of 32.07 <b>amu</b>; a mole of S has a mass of 32.07 <b>g/mol</b>.</li>\n<li>Calculate: sum of the atomic masses of all atoms in the formula. H₂O = 2×1 + 16 = 18. CO₂ = 12 + 32 = 44. NH₃ = 14 + 3 = 17. Al₂(SO₄)₃ = 2×27 + 3×(32 + 64) = 342.</li>\n</ul>\n<div class=\"formula\">n = m / M &nbsp;&nbsp;(moles = mass in grams / molar mass)</div>\n<div class=\"trap\"><b class=\"h\">Traps</b> It is a weighted average, not a simple average. 1 amu ≈ 1.66×10⁻²⁴ g.</div>",
+ "cards": [
+  [
+   "amu",
+   "Atomic mass unit = 1/12 of the mass of a C-12 atom; ≈ mass of a proton or neutron"
+  ],
+  [
+   "Dalton (Da)",
+   "The biologists’ name for amu"
+  ],
+  [
+   "Atomic mass on the periodic table",
+   "Weighted average of the natural isotopes"
+  ],
+  [
+   "Average atomic mass formula",
+   "Σ (fraction × isotope mass)"
+  ],
+  [
+   "Molar mass",
+   "Mass of one mole (g/mol); sum of atomic masses in the formula"
+  ],
+  [
+   "Mass of one S atom vs. one mole of S",
+   "32.07 amu vs. 32.07 g/mol"
+  ],
+  [
+   "Moles from mass",
+   "n = m / M"
+  ],
+  [
+   "Molar mass of CO₂ and H₂O",
+   "44 g/mol and 18 g/mol"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What is the average mass of one S atom?",
+   "o": [
+    "32.07 g",
+    "32.07 amu",
+    "1.93 × 10²⁵ g",
+    "32.07 g/mol"
+   ],
+   "a": 1,
+   "e": "מסה של אטום בודד נמדדת ב-amu. g/mol זו מסה של מול.",
+   "eEn": "The mass of a single atom is measured in amu. g/mol is for a mole."
+  },
+  {
+   "q": "The atomic mass of Cl is 35.45 amu because:",
+   "o": [
+    "Every Cl atom has that mass",
+    "It is the weighted average of Cl-35 and Cl-37",
+    "It is the sum of 35 and 37",
+    "Cl has 35.45 protons"
+   ],
+   "a": 1,
+   "e": "זהו ממוצע משוקלל לפי שכיחות האיזוטופים.",
+   "eEn": "It is the weighted average by isotope abundance."
+  },
+  {
+   "q": "A sample has 50% of an isotope with mass 10 and 50% with mass 11. The atomic mass is:",
+   "o": [
+    "11.0",
+    "10.0",
+    "21",
+    "10.5"
+   ],
+   "a": 3,
+   "e": "‏0.5×10 + 0.5×11 = 10.5.",
+   "eEn": "0.5×10 + 0.5×11 = 10.5."
+  },
+  {
+   "q": "What is the molar mass of NH₃? (N = 14, H = 1)",
+   "o": [
+    "17 g/mol",
+    "14 g/mol",
+    "15 g/mol",
+    "42 g/mol"
+   ],
+   "a": 0,
+   "e": "‏14 + 3×1 = 17.",
+   "eEn": "14 + 3×1 = 17."
+  },
+  {
+   "q": "How many moles are in 88 g of CO₂ (M = 44)?",
+   "o": [
+    "2",
+    "44",
+    "0.5",
+    "4"
+   ],
+   "a": 0,
+   "e": "‏n = 88/44 = 2 mol.",
+   "eEn": "n = 88/44 = 2 mol."
+  },
+  {
+   "q": "Which unit does the biologist use for atomic mass?",
+   "o": [
+    "Molar",
+    "Dalton",
+    "Kelvin",
+    "Torr"
+   ],
+   "a": 1,
+   "e": "‏Dalton הוא כינוי ל-amu.",
+   "eEn": "Dalton is another name for amu."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מהי המסה המולרית בקירוב (g/mol)?",
+    "bins": {
+     "17": "17",
+     "18": "18",
+     "44": "44",
+     "58": "58"
+    },
+    "items": [
+     [
+      "NH₃",
+      "17",
+      "14 + 3 = 17"
+     ],
+     [
+      "OH⁻",
+      "17"
+     ],
+     [
+      "H₂O",
+      "18",
+      "2 + 16 = 18"
+     ],
+     [
+      "NH₄⁺",
+      "18"
+     ],
+     [
+      "CO₂",
+      "44",
+      "12 + 32 = 44"
+     ],
+     [
+      "C₃H₈",
+      "44"
+     ],
+     [
+      "N₂O",
+      "44"
+     ],
+     [
+      "NaCl",
+      "58",
+      "23 + 35.5 ≈ 58"
+     ],
+     [
+      "C₄H₁₀",
+      "58"
+     ]
+    ]
+   },
+   {
+    "t": "amu או g/mol?",
+    "bins": {
+     "amu": "Atomic mass units (one atom)",
+     "gm": "Grams per mole (one mole)"
+    },
+    "items": [
+     [
+      "The mass of a single atom",
+      "amu"
+     ],
+     [
+      "The unit of atomic mass on the periodic table",
+      "amu"
+     ],
+     [
+      "A dalton (Da)",
+      "amu"
+     ],
+     [
+      "1/12 of a carbon-12 atom",
+      "amu"
+     ],
+     [
+      "The mass of 6.022 × 10²³ atoms",
+      "gm"
+     ],
+     [
+      "Molar mass",
+      "gm"
+     ],
+     [
+      "Used in n = m / M",
+      "gm"
+     ],
+     [
+      "Used for weighing a sample in the lab",
+      "gm"
+     ]
+    ]
+   }
+  ]
+ }
+}

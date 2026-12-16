@@ -1,0 +1,258 @@
+{
+ "id": "lifechar",
+ "subject": "bio",
+ "group": "basic",
+ "title": "מאפייני החיים",
+ "en": "1.1 Characteristics of Life",
+ "summary": "\n<h3>8 המאפיינים של יצור חי</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>#</th><th>מאפיין</th><th>מה חשוב לדעת</th></tr>\n<tr><td>1</td><td><b>בנוי מתאים</b></td><td>התא = <b>היחידה הקטנה ביותר של החיים</b></td></tr>\n<tr><td>2</td><td><b>רמות ארגון</b></td><td>גם יצור חד-תאי מורכב: atom ← molecule ← organelle. ברב-תאי עוד רמות: cells ← tissues ← organs ← organ systems</td></tr>\n<tr><td>3</td><td><b>Homeostasis</b></td><td>היכולת לשמור על <b>תנאים פנימיים קבועים</b> (טמפרטורה, pH)</td></tr>\n<tr><td>4</td><td><b>שימוש באנרגיה</b></td><td><b>Metabolism</b> = סך כל הפעילויות הכימיות: הפיכת מזון לאנרגיה ולאבני בניין, וסילוק פסולת</td></tr>\n<tr><td>5</td><td><b>גדילה והתפתחות</b></td><td>גדילה = <b>יותר תאים ו/או תאים גדולים יותר</b>. יש שגדלים כל החיים, ויש שעוצרים בגודל בוגר</td></tr>\n<tr><td>6</td><td><b>תגובה לגירויים</b></td><td>תגובה לשינויים פיזיקליים או כימיים בסביבה, למשל תנועה</td></tr>\n<tr><td>7</td><td><b>רבייה</b></td><td>יצורים נוצרים <b>רק מיצורים קיימים</b>. פשוטים – <b>אל-מינית</b>; רוב הצמחים ובעלי החיים – <b>מינית</b></td></tr>\n<tr><td>8</td><td><b>הסתגלות לסביבה</b></td><td><b>Adaptations</b> = תכונות <b>תורשתיות</b> שמשפרות הישרדות. יכולות להיות מבניות, פיזיולוגיות, ביוכימיות, התנהגותיות או שילוב</td></tr></table></div>\n<div class=\"tip\">טריק לזכירה: <b>C-O-H-E-G-R-R-A</b> – Cells, Organization, Homeostasis, Energy, Growth, Response, Reproduction, Adaptation.</div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>הסתגלות היא תכונה <b>תורשתית</b> – לא משהו שהפרט לומד במהלך חייו.</li>\n<li>Metabolism כולל גם בנייה, גם פירוק וגם סילוק פסולת.</li>\n<li>גדילה = יותר תאים <b>או</b> תאים גדולים יותר.</li>\n<li>Homeostasis = שמירה על סביבה <b>פנימית</b> קבועה, גם כשהחוץ משתנה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The 8 characteristics of living things</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>#</th><th>Characteristic</th><th>Key points</th></tr>\n<tr><td>1</td><td><b>Made of cells</b></td><td>The cell = <b>the smallest unit of life</b></td></tr>\n<tr><td>2</td><td><b>Levels of organization</b></td><td>Even a single-celled organism is complex: atom → molecule → organelle. Multicellular organisms add levels: cells → tissues → organs → organ systems</td></tr>\n<tr><td>3</td><td><b>Homeostasis</b></td><td>The ability to keep <b>constant internal conditions</b> (temperature, pH)</td></tr>\n<tr><td>4</td><td><b>Use energy</b></td><td><b>Metabolism</b> = the sum of all chemical activities: turning food into energy and building blocks, and removing waste</td></tr>\n<tr><td>5</td><td><b>Grow and develop</b></td><td>Growth = <b>more cells and/or larger cells</b>. Some grow throughout life, others stop at an adult size</td></tr>\n<tr><td>6</td><td><b>Respond to stimuli</b></td><td>Responding to physical or chemical changes in the environment, e.g. by moving</td></tr>\n<tr><td>7</td><td><b>Reproduce</b></td><td>Organisms arise <b>only from existing organisms</b>. Simple ones – <b>asexually</b>; most plants and animals – <b>sexually</b></td></tr>\n<tr><td>8</td><td><b>Adapt to the environment</b></td><td><b>Adaptations</b> = <b>inherited</b> traits that improve survival. Structural, physiological, biochemical, behavioral or a combination</td></tr></table></div>\n<div class=\"tip\">Memory trick: <b>C-O-H-E-G-R-R-A</b> – Cells, Organization, Homeostasis, Energy, Growth, Response, Reproduction, Adaptation.</div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>An adaptation is <b>inherited</b> – not something an individual learns during its life.</li>\n<li>Metabolism includes building, breaking down and removing waste.</li>\n<li>Growth = more cells <b>or</b> larger cells.</li>\n<li>Homeostasis = keeping a constant <b>internal</b> environment, even when the outside changes.</li>\n</ul></div>",
+ "cards": [
+  [
+   "The 8 characteristics of life",
+   "Cells, organization, homeostasis, energy use, growth, response to stimuli, reproduction, adaptation"
+  ],
+  [
+   "Smallest unit of life",
+   "The cell"
+  ],
+  [
+   "Levels of organization in a single cell",
+   "Atom → molecule → organelle"
+  ],
+  [
+   "Levels in multicellular organisms",
+   "Cells → tissues → organs → organ systems"
+  ],
+  [
+   "Homeostasis",
+   "The ability to maintain constant internal conditions (e.g. temperature, pH)"
+  ],
+  [
+   "Metabolism",
+   "The sum of all chemical activities of an organism"
+  ],
+  [
+   "What does metabolism include?",
+   "Converting food to energy and building blocks, and eliminating waste"
+  ],
+  [
+   "Biological growth",
+   "More cells and/or larger cells"
+  ],
+  [
+   "Stimulus",
+   "A physical or chemical change in the environment"
+  ],
+  [
+   "Asexual vs. sexual reproduction",
+   "Asexual: simple organisms\nSexual: most plants and animals"
+  ],
+  [
+   "Adaptation",
+   "An inherited characteristic that improves survival in a particular environment"
+  ],
+  [
+   "Types of adaptations",
+   "Structural, physiological, biochemical, behavioral"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The smallest unit of life is the:",
+   "o": [
+    "Cell",
+    "Atom",
+    "Organelle",
+    "Molecule"
+   ],
+   "a": 0,
+   "e": "התא הוא היחידה הקטנה ביותר שמקיימת את כל תהליכי החיים.",
+   "eEn": "The cell is the smallest unit that carries out all life processes."
+  },
+  {
+   "q": "The ability of an organism to maintain constant internal conditions is called:",
+   "o": [
+    "Adaptation",
+    "Metabolism",
+    "Growth",
+    "Homeostasis"
+   ],
+   "a": 3,
+   "e": "Homeostasis – למשל שמירה על טמפרטורה ו-pH קבועים.",
+   "eEn": "Homeostasis – e.g. keeping temperature and pH constant."
+  },
+  {
+   "q": "The sum of all chemical activities of an organism is its:",
+   "o": [
+    "Metabolism",
+    "Development",
+    "Homeostasis",
+    "Organization"
+   ],
+   "a": 0,
+   "e": "Metabolism כולל הפקת אנרגיה, בניית אבני בניין וסילוק פסולת.",
+   "eEn": "Metabolism includes energy production, building blocks and waste removal."
+  },
+  {
+   "q": "Which is NOT part of metabolism?",
+   "o": [
+    "Converting food into energy",
+    "Building cell components from food",
+    "Inheriting a long beak from parents",
+    "Eliminating cellular waste"
+   ],
+   "a": 2,
+   "e": "מקור תורשתי הוא הסתגלות/תורשה, לא מטבוליזם.",
+   "eEn": "An inherited trait is about heredity/adaptation, not metabolism."
+  },
+  {
+   "q": "Biological growth means:",
+   "o": [
+    "More cells and/or larger cells",
+    "Only more cells",
+    "Learning new behaviors",
+    "Only larger cells"
+   ],
+   "a": 0,
+   "e": "גדילה – יותר תאים או תאים גדולים יותר.",
+   "eEn": "Growth – more cells or larger cells."
+  },
+  {
+   "q": "A plant bending toward light is an example of:",
+   "o": [
+    "Homeostasis",
+    "Response to stimuli",
+    "Reproduction",
+    "Adaptation by learning"
+   ],
+   "a": 1,
+   "e": "האור הוא גירוי, והתנועה היא תגובה.",
+   "eEn": "Light is a stimulus, and the movement is a response."
+  },
+  {
+   "q": "According to the characteristics of life, organisms arise:",
+   "o": [
+    "Spontaneously from non-living matter",
+    "Only from previously existing organisms",
+    "Only by asexual reproduction",
+    "Only by sexual reproduction"
+   ],
+   "a": 1,
+   "e": "יצורים חיים נוצרים רק מיצורים קיימים.",
+   "eEn": "Living things arise only from existing organisms."
+  },
+  {
+   "q": "Most plants and animals reproduce by:",
+   "o": [
+    "Budding only",
+    "Sexual reproduction",
+    "Asexual reproduction",
+    "Binary fission only"
+   ],
+   "a": 1,
+   "e": "יצורים פשוטים – אל-מינית; רוב הצמחים ובעלי החיים – מינית.",
+   "eEn": "Simple organisms – asexually; most plants and animals – sexually."
+  },
+  {
+   "q": "An adaptation is:",
+   "o": [
+    "A behavior learned during life",
+    "A response to a single stimulus",
+    "An inherited characteristic that enhances survival in an environment",
+    "Any change in body temperature"
+   ],
+   "a": 2,
+   "e": "הסתגלות היא תכונה תורשתית.",
+   "eEn": "An adaptation is an inherited trait."
+  },
+  {
+   "q": "In multicellular organisms, the correct order of levels is:",
+   "o": [
+    "Cells → organs → tissues → organ systems",
+    "Tissues → cells → organ systems → organs",
+    "Organs → cells → tissues → organ systems",
+    "Cells → tissues → organs → organ systems"
+   ],
+   "a": 3,
+   "e": "תאים ← רקמות ← איברים ← מערכות.",
+   "eEn": "Cells → tissues → organs → organ systems."
+  },
+  {
+   "q": "Adaptations can be:",
+   "o": [
+    "Only behavioral",
+    "Only structural",
+    "Only biochemical",
+    "Structural, physiological, biochemical, behavioral, or a combination"
+   ],
+   "a": 3,
+   "e": "הסתגלויות יכולות להיות מכל הסוגים, או שילוב.",
+   "eEn": "Adaptations can be of any of these types, or a combination."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה מאפיין של החיים?",
+    "bins": {
+     "ho": "Homeostasis",
+     "me": "Energy use (metabolism)",
+     "gr": "Growth and development",
+     "re": "Response to stimuli",
+     "rp": "Reproduction",
+     "ad": "Adaptation"
+    },
+    "items": [
+     [
+      "Body temperature kept at 37 °C",
+      "ho"
+     ],
+     [
+      "Cells keep their pH constant",
+      "ho"
+     ],
+     [
+      "Breaking down food to release energy",
+      "me"
+     ],
+     [
+      "Eliminating cellular waste",
+      "me"
+     ],
+     [
+      "A seedling becomes a tree",
+      "gr"
+     ],
+     [
+      "Cells increase in number",
+      "gr"
+     ],
+     [
+      "A hand pulls away from a hot stove",
+      "re"
+     ],
+     [
+      "A plant bends toward light",
+      "re"
+     ],
+     [
+      "Bacteria divide in two",
+      "rp"
+     ],
+     [
+      "Most animals produce offspring sexually",
+      "rp"
+     ],
+     [
+      "Thick fur inherited by arctic foxes",
+      "ad"
+     ],
+     [
+      "Cactus spines reduce water loss",
+      "ad"
+     ]
+    ]
+   }
+  ]
+ }
+}

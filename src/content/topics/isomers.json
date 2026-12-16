@@ -1,0 +1,522 @@
+{
+ "id": "isomers",
+ "subject": "chem",
+ "group": "org",
+ "title": "איזומרים וסטריאוכימיה",
+ "en": "8.10 Isomers and Stereochemistry",
+ "summary": "\n<h3>מה זה איזומרים?</h3>\n<ul>\n<li>שתי מולקולות (או יותר) עם <b>אותה נוסחה מולקולרית</b> – אותו מספר אטומים מכל סוג.</li>\n<li>ל-CH₄, ‏C₂H₆ ו-C₃H₈ <b>אין</b> איזומרים. ל-butane (C₄H₁₀) יש <b>2</b>. ל-C₅H₁₂ – <b>3</b>. ל-dodecane (C₁₂H₂₆) – ‏<b>355</b>.</li>\n<li>לאיזומרים יכולות להיות תכונות שונות מאוד: נקודת רתיחה, נקודת התכה, ריאקטיביות.</li>\n<li>Butane ו-2-methylbutane הם <b>לא</b> איזומרים – ל-2-methylbutane יש 5 פחמנים.</li>\n</ul>\n\n<h3>מפת האיזומרים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>תת-סוג</th><th>מה שונה</th><th>דוגמה</th></tr>\n<tr><td rowspan=\"3\"><b>Structural / Constitutional</b><br>חיבוריות שונה</td><td>‎<b>Chain / Skeletal</b></td><td>שלד הפחמנים (אותן קבוצות)</td><td>‎butyl alcohol / isobutyl alcohol</td></tr>\n<tr><td>‎<b>Positional</b></td><td>מיקום הקבוצה על אותו שלד</td><td>‎1-propanol / 2-propanol</td></tr>\n<tr><td>‎<b>Functional</b></td><td>קבוצה פונקציונלית אחרת</td><td>‎acetone / propanal · diethyl ether / 1-butanol</td></tr>\n<tr><td rowspan=\"3\"><b>Stereoisomers</b><br>אותה חיבוריות, סידור מרחבי שונה</td><td>‎<b>Enantiomers</b> (optical)</td><td>תמונות ראי שאי אפשר להלביש זו על זו</td><td>CHFClBr ותמונת הראי שלו</td></tr>\n<tr><td>‎<b>Diastereomers</b>: cis–trans (geometric)</td><td>לא תמונות ראי; קשר כפול או טבעת</td><td>‎cis/trans-2-butene</td></tr>\n<tr><td>‎<b>Diastereomers</b>: conformers</td><td>מתחלפים בסיבוב סביב קשרים יחידים</td><td>chair / boat של cyclohexane</td></tr></table></div>\n\n<h3>איך מזהים? (תרשים הזרימה)</h3>\n<ol>\n<li>אותה נוסחה מולקולרית? <b>לא</b> ← לא איזומרים. <b>כן</b> ← איזומרים.</li>\n<li>האטומים מחוברים באותו סדר? <b>לא</b> ← constitutional. ‏<b>כן</b> ← stereoisomers.</li>\n<li>Constitutional: אותן קבוצות פונקציונליות? <b>לא</b> ← functional. ‏<b>כן</b> ← אותו שלד? כן ← <b>positional</b>; לא ← <b>skeletal</b>.</li>\n<li>Stereoisomers: תמונות ראי שלא ניתן להלביש? <b>כן</b> ← enantiomers. ‏<b>לא</b> ← diastereomers.</li>\n</ol>\n<div class=\"formula\">C₅H₁₂: pentane · 2-methylbutane · 2,2-dimethylpropane = 3   ·   C₂H₃Br₃: 1,1,1- and 1,1,2-tribromoethane = 2</div>\n\n<h3>פחמן כיראלי</h3>\n<ul>\n<li>מולקולה עם איזומריה אופטית נקראת <b>chiral</b>. היא כיראלית אם יש בה פחמן שקשור ל<b>ארבע קבוצות שונות</b> – <b>chiral center</b> / ‏<b>stereocenter</b> / ‏asymmetric center.</li>\n<li>H בודד נחשב קבוצה. פחמן עם <b>קשר כפול או משולש</b> – לא כיראלי.</li>\n<li>אם שתי קבוצות זהות – לא כיראלי. <b>CH₃ ו-CH₂ אף פעם לא כיראליים</b>.</li>\n<li>בטבעת: פחמן כיראלי אם יש עליו שני מתמירים שונים ו<b>שני \"חצאי\" הטבעת שונים</b> מנקודת המבט שלו.</li>\n<li>CHFClBr – כיראלי (H, F, Cl, Br). ‏CH₂Cl₂, ‏CHFCl₂, ‏CH₃F – לא.</li>\n</ul>\n\n<h3>כיראליות בביולוגיה</h3>\n<ul>\n<li>רוב המולקולות הביולוגיות כיראליות, ובדרך כלל רק <b>אננטיומר אחד פעיל</b>.</li>\n<li><b>גלוקוז</b>: רק אננטיומר אחד מתוק ומשמש כדלק לתא – כי רק הוא מתאים ל<b>אתר הפעיל של האנזים</b>.</li>\n<li>רצפטורים בתא קושרים בדרך כלל רק אננטיומר אחד. לאננטיומרים של תרופה יכולה להיות פעילות זהה – או שונה מאוד.</li>\n</ul>\n\n<h3>אננטיומרים ואור מקוטב</h3>\n<ul>\n<li>לאננטיומרים <b>כל התכונות הפיזיקליות זהות</b> (רתיחה, התכה, מסיסות) – <b>חוץ מ</b>האינטראקציה עם <b>אור מקוטב במישור</b>.</li>\n<li>אור רגיל מתנודד בכל הכיוונים; אור מקוטב – במישור אחד.</li>\n<li>מולקולות <b>אכיראליות</b> – מישור הקיטוב לא משתנה. <b>כיראליות</b> – מסובבות אותו. אננטיומר אחד עם כיוון השעון, תמונת הראי – נגד.</li>\n<li>עם כיוון השעון = <b>dextrorotatory</b>, ‏<b>(+)</b>. נגד כיוון השעון = <b>levorotatory</b>, ‏<b>(−)</b>.</li>\n<li>תערובת של כמויות שוות משני האננטיומרים = <b>racemic mixture</b> (racemate) – <b>לא פעילה אופטית</b>, ההשפעות מבטלות זו את זו.</li>\n</ul>\n\n<h3>Diastereomers</h3>\n<ul>\n<li>סטריאואיזומרים שאינם תמונות ראי. <b>תכונות פיזיקליות שונות</b>: התכה, רתיחה, צפיפות, ריאקטיביות.</li>\n<li><b>Cis–trans (geometric)</b>: נגרמים מ<b>קשר כפול</b> או מ<b>טבעת</b>. צריך שלכל פחמן בקשר הכפול יהיו <b>שתי קבוצות שונות</b>.</li>\n<li>CH₃CH=CHCH₂CH=C(CH₃)₂: רק הקשר הכפול השמאלי יכול להיות cis/trans (בימני – שני CH₃ על אותו פחמן) ← <b>2</b> איזומרים גאומטריים.</li>\n<li>בטבעת: שני מתמירים באותו צד של מישור הטבעת = cis, בצדדים מנוגדים = trans: ‏<b>trans-1-ethyl-3-methylcyclohexane</b> (ethyl מקבל 1 לפי אלף-בית).</li>\n<li><b>Conformers</b>: מתחלפים רק בסיבוב סביב קשרים יחידים. לעיתים יש להם שני מרכזים כיראליים ויותר. למשל ל-3-chloro-2-butanol ארבעה סטריאואיזומרים = <b>שני זוגות אננטיומרים</b>; כל זוג אחר – diastereomers.</li>\n</ul>\n\n<h3>הקונפורמרים של cyclohexane</h3>\n<ul>\n<li>טבעות של <b>6</b> נפוצות בטבע כי הן יכולות להיות ב-<b>chair conformer</b> – כמעט <b>בלי מתח</b>.</li>\n<li>הכיסא לא מישורי (מישור היה נותן 120°). כל הזוויות <b>111°</b> – קרוב מאוד ל-109.5° הטטרהדרלי.</li>\n<li><b>Ring flip</b>: מעבר מהיר בין שני כיסאות (סיבוב סביב קשרי C–C). מחסום אנרגיה <b>12.1 kcal/mol</b> ← כ-<b>10⁵</b> היפוכים בשנייה בטמפרטורת החדר – שיווי משקל דינמי.</li>\n<li><b>Boat conformer</b>: גם בלי מתח זווית, אבל <b>פחות יציב</b> מהכיסא. לכן ברוב הזמן רוב המולקולות בצורת כיסא.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>קודם בודקים נוסחה מולקולרית! butane ו-2-methylbutane – לא איזומרים.</li>\n<li>ether ו-alcohol באותה נוסחה (CH₃CH₂OCH₂CH₃ / CH₃CH₂CH₂CH₂OH) = ‏<b>functional</b> isomers, שהם סוג של structural.</li>\n<li>אננטיומרים: אותן תכונות פיזיקליות, חוץ מסיבוב אור. ‏diastereomers: תכונות שונות.</li>\n<li>Racemic mixture לא מסובבת אור.</li>\n<li>פחמן עם שני Cl, שני CH₃ או קשר כפול – לא כיראלי.</li>\n<li>propene, ‏1-butene, ‏1-pentene – אין cis/trans (שני H על פחמן אחד).</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What are isomers?</h3>\n<ul>\n<li>Two (or more) molecules with the <b>same molecular formula</b> – the same number of atoms of each kind.</li>\n<li>CH₄, C₂H₆ and C₃H₈ have <b>no</b> isomers. Butane (C₄H₁₀) has <b>2</b>. C₅H₁₂ – <b>3</b>. Dodecane (C₁₂H₂₆) – <b>355</b>.</li>\n<li>Isomers can have very different properties: boiling point, melting point, reactivity.</li>\n<li>Butane and 2-methylbutane are <b>not</b> isomers – 2-methylbutane has 5 carbons.</li>\n</ul>\n\n<h3>The isomer map</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Sub-type</th><th>What differs</th><th>Example</th></tr>\n<tr><td rowspan=\"3\"><b>Structural / Constitutional</b><br>different connectivity</td><td><b>Chain / Skeletal</b></td><td>The carbon skeleton (same groups)</td><td>butyl alcohol / isobutyl alcohol</td></tr>\n<tr><td><b>Positional</b></td><td>Position of the group on the same skeleton</td><td>1-propanol / 2-propanol</td></tr>\n<tr><td><b>Functional</b></td><td>A different functional group</td><td>acetone / propanal · diethyl ether / 1-butanol</td></tr>\n<tr><td rowspan=\"3\"><b>Stereoisomers</b><br>same connectivity, different 3D arrangement</td><td><b>Enantiomers</b> (optical)</td><td>Non-superimposable mirror images</td><td>CHFClBr and its mirror image</td></tr>\n<tr><td><b>Diastereomers</b>: cis–trans (geometric)</td><td>Not mirror images; a double bond or a ring</td><td>cis/trans-2-butene</td></tr>\n<tr><td><b>Diastereomers</b>: conformers</td><td>Interconvert by rotation around single bonds</td><td>chair / boat cyclohexane</td></tr></table></div>\n\n<h3>How to identify them (the flowchart)</h3>\n<ol>\n<li>Same molecular formula? <b>No</b> → not isomers. <b>Yes</b> → isomers.</li>\n<li>Atoms bonded in the same order? <b>No</b> → constitutional. <b>Yes</b> → stereoisomers.</li>\n<li>Constitutional: same functional groups? <b>No</b> → functional. <b>Yes</b> → same skeleton? Yes → <b>positional</b>; no → <b>skeletal</b>.</li>\n<li>Stereoisomers: non-superimposable mirror images? <b>Yes</b> → enantiomers. <b>No</b> → diastereomers.</li>\n</ol>\n<div class=\"formula\">C₅H₁₂: pentane · 2-methylbutane · 2,2-dimethylpropane = 3   ·   C₂H₃Br₃: 1,1,1- and 1,1,2-tribromoethane = 2</div>\n\n<h3>The chiral carbon</h3>\n<ul>\n<li>A molecule with optical isomerism is called <b>chiral</b>. It is chiral if it has a carbon bonded to <b>four different groups</b> – a <b>chiral center</b> / <b>stereocenter</b> / asymmetric center.</li>\n<li>A single H counts as a group. A carbon with a <b>double or triple bond</b> – not chiral.</li>\n<li>If two groups are the same – not chiral. <b>CH₃ and CH₂ are never chiral</b>.</li>\n<li>In a ring: a carbon is chiral if it carries two different substituents and the <b>two \"halves\" of the ring differ</b> from its point of view.</li>\n<li>CHFClBr – chiral (H, F, Cl, Br). CH₂Cl₂, CHFCl₂, CH₃F – not.</li>\n</ul>\n\n<h3>Chirality in biology</h3>\n<ul>\n<li>Most biological molecules are chiral, and usually only <b>one enantiomer is active</b>.</li>\n<li><b>Glucose</b>: only one enantiomer is sweet and fuels the cell – only it fits the <b>active site of the enzyme</b>.</li>\n<li>Cell receptors usually bind only one enantiomer. The enantiomers of a drug may have the same activity – or very different ones.</li>\n</ul>\n\n<h3>Enantiomers and polarized light</h3>\n<ul>\n<li>Enantiomers have <b>identical physical properties</b> (boiling, melting, solubility) – <b>except</b> how they interact with <b>plane-polarized light</b>.</li>\n<li>Normal light oscillates in all directions; polarized light – in one plane.</li>\n<li><b>Achiral</b> molecules – the plane is unchanged. <b>Chiral</b> ones rotate it. One enantiomer clockwise, its mirror image counterclockwise.</li>\n<li>Clockwise = <b>dextrorotatory</b>, <b>(+)</b>. Counterclockwise = <b>levorotatory</b>, <b>(−)</b>.</li>\n<li>A mixture of equal amounts of both enantiomers = a <b>racemic mixture</b> (racemate) – <b>optically inactive</b>, the effects cancel out.</li>\n</ul>\n\n<h3>Diastereomers</h3>\n<ul>\n<li>Stereoisomers that are not mirror images. <b>Different physical properties</b>: melting point, boiling point, density, reactivity.</li>\n<li><b>Cis–trans (geometric)</b>: caused by a <b>double bond</b> or a <b>ring</b>. Each double-bond carbon needs <b>two different groups</b>.</li>\n<li>CH₃CH=CHCH₂CH=C(CH₃)₂: only the left double bond can be cis/trans (the right one has two CH₃ on one carbon) → <b>2</b> geometric isomers.</li>\n<li>In a ring: two substituents on the same side of the ring plane = cis, opposite sides = trans: <b>trans-1-ethyl-3-methylcyclohexane</b> (ethyl gets 1 alphabetically).</li>\n<li><b>Conformers</b>: interconvert just by rotation around single bonds. Often with two or more chiral centers. For example 3-chloro-2-butanol has four stereoisomers = <b>two pairs of enantiomers</b>; every other pair – diastereomers.</li>\n</ul>\n\n<h3>Cyclohexane conformers</h3>\n<ul>\n<li><b>6</b>-membered rings are common in nature because they can take the <b>chair conformer</b> – almost <b>strain-free</b>.</li>\n<li>The chair is not planar (a plane would give 120°). All angles are <b>111°</b> – very close to the tetrahedral 109.5°.</li>\n<li><b>Ring flip</b>: fast switching between two chairs (rotation around C–C bonds). Energy barrier <b>12.1 kcal/mol</b> → about <b>10⁵</b> flips per second at room temperature – a dynamic equilibrium.</li>\n<li><b>Boat conformer</b>: also free of angle strain, but <b>less stable</b> than the chair. So at any moment most molecules are chairs.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Check the molecular formula first! Butane and 2-methylbutane – not isomers.</li>\n<li>An ether and an alcohol with the same formula (CH₃CH₂OCH₂CH₃ / CH₃CH₂CH₂CH₂OH) = <b>functional</b> isomers, a kind of structural isomer.</li>\n<li>Enantiomers: same physical properties except light rotation. Diastereomers: different properties.</li>\n<li>A racemic mixture does not rotate light.</li>\n<li>A carbon with two Cl, two CH₃ or a double bond – not chiral.</li>\n<li>Propene, 1-butene, 1-pentene – no cis/trans (two H on one carbon).</li>\n</ul></div>",
+ "cards": [
+  [
+   "Isomers",
+   "Molecules with the same molecular formula but different structures"
+  ],
+  [
+   "Isomers of CH₄, C₂H₆, C₃H₈",
+   "None"
+  ],
+  [
+   "Number of isomers: C₄H₁₀ / C₅H₁₂ / C₁₂H₂₆",
+   "2 / 3 / 355"
+  ],
+  [
+   "Structural (constitutional) isomers",
+   "Same formula, different connectivity"
+  ],
+  [
+   "Three kinds of structural isomers",
+   "Chain (skeletal), positional, functional"
+  ],
+  [
+   "Chain / skeletal isomers",
+   "Same functional groups, different carbon skeleton (butyl vs. isobutyl alcohol)"
+  ],
+  [
+   "Positional isomers",
+   "Same skeleton and groups, different position of the group (1-propanol vs. 2-propanol)"
+  ],
+  [
+   "Functional isomers",
+   "Different functional groups (acetone vs. propanal; an ether vs. an alcohol)"
+  ],
+  [
+   "Stereoisomers",
+   "Same connectivity, different spatial arrangement"
+  ],
+  [
+   "Enantiomers",
+   "Non-superimposable mirror images (optical isomers)"
+  ],
+  [
+   "Diastereomers",
+   "Stereoisomers that are not mirror images"
+  ],
+  [
+   "Chiral carbon (stereocenter)",
+   "A carbon bonded to four different groups"
+  ],
+  [
+   "Never chiral",
+   "CH₃, CH₂, or a carbon with a double or triple bond"
+  ],
+  [
+   "Chiral molecule: CHFClBr or CHFCl₂?",
+   "CHFClBr (four different groups)"
+  ],
+  [
+   "Chirality and glucose",
+   "Only one enantiomer is sweet and fuels the cell – it fits the enzyme active site"
+  ],
+  [
+   "Physical properties of enantiomers",
+   "Identical, except the direction they rotate plane-polarized light"
+  ],
+  [
+   "Dextrorotatory / levorotatory",
+   "(+) rotates light clockwise / (−) counterclockwise"
+  ],
+  [
+   "Racemic mixture",
+   "Equal amounts of two enantiomers; optically inactive"
+  ],
+  [
+   "Physical properties of diastereomers",
+   "Different (melting point, boiling point, density)"
+  ],
+  [
+   "Cis–trans (geometric) isomers",
+   "Diastereomers caused by a double bond or a ring"
+  ],
+  [
+   "Condition for cis–trans at a C=C",
+   "Each double-bond carbon carries two different groups"
+  ],
+  [
+   "Conformers",
+   "Isomers that interconvert just by rotation around single bonds"
+  ],
+  [
+   "3-chloro-2-butanol stereoisomers",
+   "Four: two pairs of enantiomers; the other pairs are diastereomers"
+  ],
+  [
+   "Chair conformer of cyclohexane",
+   "Almost strain-free; bond angles 111° (close to 109.5°)"
+  ],
+  [
+   "Ring flip",
+   "Fast chair–chair switching; barrier 12.1 kcal/mol, ~10⁵ flips per second at room temperature"
+  ],
+  [
+   "Boat conformer",
+   "Free of angle strain but less stable than the chair"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which compound is an isomer of CH₃CH₂CH₂CH₂OH?",
+   "o": [
+    "CH₃CH₂OCH₂CH₃",
+    "CH₃CH₂CH₂CH₂CH₂OH",
+    "CH₃OH",
+    "CH₃CH₂CH₂OH"
+   ],
+   "a": 0,
+   "e": "צריך אותה נוסחה: 4 C, ‏10 H, ‏1 O. ‏diethyl ether – C₄H₁₀O.",
+   "eEn": "The formula must match: 4 C, 10 H, 1 O. Diethyl ether – C₄H₁₀O."
+  },
+  {
+   "q": "How many structural isomers are possible for C₅H₁₂?",
+   "o": [
+    "1",
+    "4",
+    "2",
+    "3"
+   ],
+   "a": 3,
+   "e": "pentane, ‏2-methylbutane, ‏2,2-dimethylpropane. היזהרי לא לספור אותה מולקולה פעמיים בציור אחר.",
+   "eEn": "Pentane, 2-methylbutane, 2,2-dimethylpropane. Be careful not to count the same molecule twice drawn differently."
+  },
+  {
+   "q": "How many constitutional isomers have the formula C₂H₃Br₃?",
+   "o": [
+    "1",
+    "4",
+    "2",
+    "3"
+   ],
+   "a": 2,
+   "e": "1,1,1-tribromoethane ו-1,1,2-tribromoethane. כל החלפה נוספת נותנת אחת מהשתיים.",
+   "eEn": "1,1,1-tribromoethane and 1,1,2-tribromoethane. Any further swap gives one of the two again."
+  },
+  {
+   "q": "Describe the relationship between butane and 2-methylbutane:",
+   "o": [
+    "Optical isomers",
+    "Structural isomers",
+    "Not isomers but different compounds",
+    "Geometric isomers"
+   ],
+   "a": 2,
+   "e": "ל-butane ‏4 פחמנים, ל-2-methylbutane ‏5. נוסחה שונה ← לא איזומרים.",
+   "eEn": "Butane has 4 carbons, 2-methylbutane has 5. Different formula → not isomers."
+  },
+  {
+   "q": "CH₃–CH₂–O–CH₂–CH₃ and CH₃CH₂CH₂CH₂–OH are examples of:",
+   "o": [
+    "Optical isomers",
+    "Geometric isomers",
+    "Structural isomers",
+    "Stereoisomers"
+   ],
+   "a": 2,
+   "e": "אתר מול כוהל – functional isomers, שהם סוג של structural.",
+   "eEn": "An ether vs. an alcohol – functional isomers, a kind of structural isomer."
+  },
+  {
+   "q": "Select the one chiral molecule:",
+   "o": [
+    "CH₂Cl₂",
+    "CHFClBr",
+    "CHFCl₂",
+    "CH₃F"
+   ],
+   "a": 1,
+   "e": "רק כאן הפחמן קשור לארבע קבוצות שונות: H, F, Cl, Br.",
+   "eEn": "Only here is the carbon bonded to four different groups: H, F, Cl, Br."
+  },
+  {
+   "q": "Which carbon can be a chiral center?",
+   "o": [
+    "A CH₂ carbon in the middle of a chain",
+    "A CH₃ carbon",
+    "A CH carbon bonded to Cl, CH₃ and CH₂CH₃",
+    "A carbon with a double bond"
+   ],
+   "a": 2,
+   "e": "ארבע קבוצות שונות: H, ‏Cl, ‏methyl, ‏ethyl.",
+   "eEn": "Four different groups: H, Cl, methyl, ethyl."
+  },
+  {
+   "q": "Enantiomers differ from each other in:",
+   "o": [
+    "Boiling point",
+    "The direction they rotate plane-polarized light",
+    "Solubility",
+    "Melting point"
+   ],
+   "a": 1,
+   "e": "לאננטיומרים כל התכונות הפיזיקליות זהות, חוץ מכיוון סיבוב האור המקוטב.",
+   "eEn": "Enantiomers share every physical property except the direction they rotate polarized light."
+  },
+  {
+   "q": "A compound that rotates plane-polarized light counterclockwise is:",
+   "o": [
+    "Achiral",
+    "Racemic",
+    "Levorotatory (−)",
+    "Dextrorotatory (+)"
+   ],
+   "a": 2,
+   "e": "עם כיוון השעון = dextro (+), נגד = levo (−).",
+   "eEn": "Clockwise = dextro (+), counterclockwise = levo (−)."
+  },
+  {
+   "q": "A racemic mixture is:",
+   "o": [
+    "A 1:1 mixture of two enantiomers that does not rotate light",
+    "Optically active",
+    "A pure enantiomer",
+    "A mixture of diastereomers"
+   ],
+   "a": 0,
+   "e": "כמויות שוות משני האננטיומרים – הסיבובים מבטלים זה את זה.",
+   "eEn": "Equal amounts of both enantiomers – the rotations cancel out."
+  },
+  {
+   "q": "Diastereomers are stereoisomers that:",
+   "o": [
+    "Are mirror images",
+    "Have different molecular formulas",
+    "Have identical physical properties",
+    "Are not mirror images and have different physical properties"
+   ],
+   "a": 3,
+   "e": "לא תמונות ראי; התכה, רתיחה וצפיפות שונות.",
+   "eEn": "Not mirror images; different melting point, boiling point and density."
+  },
+  {
+   "q": "Cis–trans isomerism is possible for which alkene?",
+   "o": [
+    "CH₃–CH=CH₂",
+    "CH₂=CH–CH₂–CH₃",
+    "CH₂=CH–CH₂–CH₂–CH₃",
+    "CH₃–CH=CH–CH₂–CH₃"
+   ],
+   "a": 3,
+   "e": "רק כאן לכל פחמן בקשר הכפול שתי קבוצות שונות. באחרים – שני H על פחמן אחד.",
+   "eEn": "Only here does each double-bond carbon have two different groups. In the others – two H on one carbon."
+  },
+  {
+   "q": "How many geometric isomers can be drawn for CH₃CH=CHCH₂CH=C(CH₃)₂?",
+   "o": [
+    "2",
+    "6",
+    "3",
+    "4"
+   ],
+   "a": 0,
+   "e": "רק הקשר הכפול השמאלי יכול להיות cis/trans; בימני שני CH₃ על אותו פחמן.",
+   "eEn": "Only the left double bond can be cis/trans; the right one has two CH₃ on the same carbon."
+  },
+  {
+   "q": "A cyclohexane ring has an ethyl and a methyl group on carbons 1 and 3, on opposite sides of the ring. Its name is:",
+   "o": [
+    "trans-1-methyl-3-ethylcyclohexane",
+    "cis-1-methyl-3-ethylcyclohexane",
+    "cis-1-ethyl-3-methylcyclohexane",
+    "trans-1-ethyl-3-methylcyclohexane"
+   ],
+   "a": 3,
+   "e": "צדדים מנוגדים = trans. עדיפות שווה ← ethyl מקבל 1 לפי אלף-בית.",
+   "eEn": "Opposite sides = trans. Equal priority → ethyl gets 1 alphabetically."
+  },
+  {
+   "q": "Two isomers that interconvert just by rotation around single bonds are:",
+   "o": [
+    "Enantiomers",
+    "Functional isomers",
+    "Positional isomers",
+    "Conformers"
+   ],
+   "a": 3,
+   "e": "Conformers – סוג של diastereomers.",
+   "eEn": "Conformers – a type of diastereomer."
+  },
+  {
+   "q": "The bond angles in the chair conformer of cyclohexane are about:",
+   "o": [
+    "90°",
+    "109.5°",
+    "111°",
+    "120°"
+   ],
+   "a": 2,
+   "e": "111° – קרוב ל-109.5°, ולכן כמעט בלי מתח. טבעת מישורית הייתה נותנת 120°.",
+   "eEn": "111° – close to 109.5°, so almost no strain. A flat ring would give 120°."
+  },
+  {
+   "q": "Which conformer of cyclohexane is the most stable?",
+   "o": [
+    "Twist-free flat",
+    "Chair",
+    "Planar",
+    "Boat"
+   ],
+   "a": 1,
+   "e": "גם ה-boat בלי מתח זווית, אבל הכיסא יציב יותר – רוב המולקולות בצורת כיסא.",
+   "eEn": "The boat is also free of angle strain, but the chair is more stable – most molecules are chairs."
+  },
+  {
+   "q": "Why does only one enantiomer of glucose fuel our cells?",
+   "o": [
+    "Only it fits the active site of the enzyme",
+    "The other one is a gas",
+    "The other one is not chiral",
+    "The other one has a different formula"
+   ],
+   "a": 0,
+   "e": "לאנזים אתר פעיל כיראלי – רק אננטיומר אחד מתאים.",
+   "eEn": "The enzyme has a chiral active site – only one enantiomer fits."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה הקשר בין שתי המולקולות?",
+    "bins": {
+     "ch": "Chain (skeletal)",
+     "pos": "Positional",
+     "fn": "Functional",
+     "en": "Enantiomers",
+     "ct": "Cis–trans",
+     "no": "Not isomers"
+    },
+    "items": [
+     [
+      "Butane / 2-methylpropane",
+      "ch"
+     ],
+     [
+      "Pentane / 2,2-dimethylpropane",
+      "ch"
+     ],
+     [
+      "1-propanol / 2-propanol",
+      "pos"
+     ],
+     [
+      "1-butene / 2-butene",
+      "pos"
+     ],
+     [
+      "Acetone / propanal",
+      "fn"
+     ],
+     [
+      "Diethyl ether / 1-butanol",
+      "fn",
+      "אתר מול כוהל, אותה נוסחה."
+     ],
+     [
+      "Ethanol / dimethyl ether",
+      "fn"
+     ],
+     [
+      "(+) and (−) CHFClBr",
+      "en"
+     ],
+     [
+      "The two mirror-image forms of a chiral drug",
+      "en"
+     ],
+     [
+      "cis-2-butene / trans-2-butene",
+      "ct"
+     ],
+     [
+      "cis- / trans-1,2-dimethylcyclohexane",
+      "ct"
+     ],
+     [
+      "Butane / 2-methylbutane",
+      "no",
+      "נוסחה שונה: 4 מול 5 פחמנים."
+     ],
+     [
+      "Propane / propene",
+      "no"
+     ]
+    ]
+   },
+   {
+    "t": "כיראלי או לא?",
+    "bins": {
+     "y": "Chiral",
+     "n": "Not chiral"
+    },
+    "items": [
+     [
+      "CHFClBr",
+      "y"
+     ],
+     [
+      "C bonded to H, Cl, Br and CH₃",
+      "y"
+     ],
+     [
+      "Carbon 2 of 2-butanol",
+      "y",
+      "H, OH, CH₃, CH₂CH₃ – ארבע שונות."
+     ],
+     [
+      "Carbon 3 of 3-methylhexane",
+      "y"
+     ],
+     [
+      "CH₂Cl₂",
+      "n"
+     ],
+     [
+      "CHFCl₂",
+      "n",
+      "שני Cl זהים."
+     ],
+     [
+      "CH₃F",
+      "n"
+     ],
+     [
+      "Carbon 2 of 2-propanol",
+      "n",
+      "שתי קבוצות CH₃."
+     ],
+     [
+      "A CH₂ in the middle of a chain",
+      "n"
+     ],
+     [
+      "A carbon in a C=C",
+      "n"
+     ]
+    ]
+   },
+   {
+    "t": "למי זה מתאים: אננטיומרים או דיאסטריאומרים?",
+    "bins": {
+     "en": "Enantiomers",
+     "di": "Diastereomers"
+    },
+    "items": [
+     [
+      "Mirror images of each other",
+      "en"
+     ],
+     [
+      "Identical boiling points",
+      "en"
+     ],
+     [
+      "Rotate polarized light in opposite directions",
+      "en"
+     ],
+     [
+      "A 1:1 mixture is racemic",
+      "en"
+     ],
+     [
+      "Not mirror images",
+      "di"
+     ],
+     [
+      "Different melting points",
+      "di"
+     ],
+     [
+      "Different densities",
+      "di"
+     ],
+     [
+      "Cis–trans isomers",
+      "di"
+     ],
+     [
+      "Conformers",
+      "di"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "זיהוי איזומרים – סדר השאלות",
+    "steps": [
+     "Check the molecular formula",
+     "Check whether the atoms are bonded in the same order",
+     "Not the same order: compare the functional groups",
+     "Same groups: compare the carbon skeleton"
+    ],
+    "note": "אותו סדר חיבור ← סטריאואיזומרים: תמונות ראי ← אננטיומרים, אחרת ← דיאסטריאומרים."
+   },
+   {
+    "t": "מהכללי לפרטי – ענף הסטריאואיזומרים",
+    "steps": [
+     "Isomers",
+     "Stereoisomers",
+     "Diastereomers",
+     "Cis–trans (geometric) isomers"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,549 @@
+{
+ "id": "adaptive",
+ "subject": "bio",
+ "group": "cardio",
+ "title": "מערכת החיסון הנרכשת",
+ "en": "2.2C The Adaptive Immune System",
+ "summary": "\n<h3>עקרונות</h3>\n<ul>\n<li>נכנסת לפעולה כשההגנה המולדת נכשלה; תוקפת את הגורם הספציפי למחלה, ומגנה גם מפני סרטן.</li>\n<li>מגיבה ל<b>antigens</b> – מולקולות גדולות (בדרך כלל חלבונים) שמזוהות כזרות: שברי חיידקים, וירוסים, עובש, תולעים, וגם חלבוני ממברנה חריגים של תאי סרטן.</li>\n<li>המערכת מבחינה בין <b>self</b> ל-<b>non-self</b>.</li>\n</ul>\n<h3>Lymphocytes</h3>\n<ul>\n<li>נוצרים במח עצם אדום בצורה לא בשלה. <b>B cells מבשילים במח העצם</b>; <b>T cells מבשילים ב-thymus</b>. אחר כך נודדים לטחול, ל-lymph nodes ולרקמות לימפה וממתינים להפעלה.</li>\n</ul>\n<h3>שתי דרכים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>דרך</th><th>מי</th><th>מטרה</th></tr>\n<tr><td><b>Cell-mediated</b></td><td>T cells</td><td>הורסים תאים שמציגים antigen ספציפי</td></tr>\n<tr><td><b>Antibody-mediated (humoral)</b></td><td>B cells ← antibodies</td><td>antigens חופשיים בנוזלי הגוף</td></tr></table></div>\n\n<h3>T-Cell receptor ו-MHC</h3>\n<ul>\n<li>T cell מופעל כשהוא קושר antigen דרך ה-<b>TCR</b>. ה-TCR קושר רק antigen שעבר עיבוד והוצג על פני תא אחר ע\"י חלבוני <b>MHC</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>MHC class I</th><th>MHC class II</th></tr>\n<tr><td>מקור ה-antigen</td><td>מתוך התא (פפטידים של חלבונים פנימיים)</td><td>מחוץ לתא, דרך phagocytosis</td></tr>\n<tr><td>איפה</td><td><b>כל התאים בעלי גרעין</b></td><td>רק ב-<b>APCs</b> (macrophages, dendritic cells)</td></tr>\n<tr><td>T cell מגיב</td><td><b>CD8+</b></td><td><b>CD4+</b></td></tr></table></div>\n<ul>\n<li>MHC I נקרא \"סמן של self\": נטען בפפטידים בדרכו דרך ה-Golgi לממברנה. פפטיד תקין ← T cells מתעלמים; פפטיד ויראלי או חריג ← הפעלה.</li>\n<li>דחיית שתלים: למרות cross-match, T cells של המושתל מזהים את הרקמה כזרה.</li>\n<li><b>APC</b> = תא שמפעיל הגנת T נגד תאים וחלבונים זרים.</li>\n</ul>\n<h3>הפעלת T cells</h3>\n<ul>\n<li>Dendritic cells עוברים ב-lymph node ומציגים antigens. כשתא CD4+ או CD8+ קושר פפטיד על MHC מתחיל תהליך הפעלה: <b>clonal expansion</b> – מתרבה ומתמיין ל-<b>effector T cells</b> שיוצאים לדם.</li>\n</ul>\n<h3>סוגי CD8 T</h3>\n<ul>\n<li><b>Cytotoxic T (Tc)</b> – הורגים תאים חריגים ונגועים בווירוס (נעים בחופשיות ברקמות פגועות). מזהים antigen על MHC I ← משחררים <b>perforin</b> (פוגע בממברנה) ו-<b>granzymes</b> שמפעילים בתא <b>apoptosis</b>.</li>\n<li><b>Memory T cells</b> – אינם מתמיינים עוד; בפגישה חוזרת עם ה-antigen הופכים מיד ל-Tc ← תגובה מהירה.</li>\n<li><b>Suppressor / Regulatory T (Treg)</b> – מדכאים T ו-B cells ע\"י cytokines מעכבים, באיחור מכוון.</li>\n</ul>\n<h3>סוגי CD4 T (Helper)</h3>\n<ul>\n<li>אחרי הפעלה ע\"י APC: <b>active helper T (Th)</b> + <b>memory helper T</b>.</li>\n<li><b>Th1</b> – מפעילים Tc, מגייסים phagocytes ומגבירים פעילות macrophages (דלקת).</li>\n<li><b>Th2</b> – מפעילים <b>B cells</b>.</li>\n<li>סוג ה-Th נקבע לרוב לפי ה-TLRs שהופעלו ב-APC.</li>\n</ul>\n<h3>B cells</h3>\n<ul>\n<li>לכל B cell קולטן <b>BCR</b> שונה (מיליונים במח העצם).</li>\n<li><b>Clonal selection</b>: B cell שקושר antigen ב-BCR הספציפי שלו מתרבה ל-clones, בהשפעת cytokines מ-helper T.</li>\n<li>רוב ה-clones ← <b>plasma cells</b> (גדולים, עם <b>rough ER</b> נרחב) שמפרישים antibodies זהים ל-BCR. חלק ← <b>memory B cells</b> (חסינות ארוכת טווח).</li>\n<li>אחרי זיהום – plasma cells עוברים apoptosis.</li>\n</ul>\n<h3>Antibodies</h3>\n<ul>\n<li>מולקולת Y: שתי זרועות, בכל אחת שרשרת <b>heavy</b> ו<b>light</b>.</li>\n<li><b>Constant region</b> (בגזע) קובע את המחלקה: <b>IgG, IgM, IgA, IgD, IgE</b>. <b>Variable region</b> = אתר קשירת antigen (מנעול ומפתח).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מנגנון</th><th>מה קורה</th></tr>\n<tr><td><b>Opsonization</b></td><td>antibodies מצפים את הפתוגן ← phagocytes הורסים אותו בקלות</td></tr>\n<tr><td><b>Neutralization</b></td><td>חסימת האינטראקציה עם תאי המארח</td></tr>\n<tr><td><b>Agglutination</b></td><td>הצמדה של antigens; גושים אינם מדביקים וקל לבלוע אותם</td></tr>\n<tr><td><b>Complement activation</b></td><td>antibody קשור מפעיל את מערכת ה-complement</td></tr></table></div>\n\n<h3>חיסונים</h3>\n<ul>\n<li>מכילים antigens מפתוגן מוחלש או שונה; מחקים זיהום ויוצרים <b>memory B ו-T cells</b>.</li>\n<li><b>Subunit</b> – חלבונים וירליים מבודדים. <b>Inactivated</b> – וירוסים שהומתו כימית. <b>Attenuated (live)</b> – חלקיקי וירוס שלמים שמדביקים תאים אך לא גורמים מחלה. <b>mRNA</b> – mRNA גורם לגוף לייצר חלבוני וירוס.</li>\n</ul>\n<h3>הפרעות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מצב</th><th>מה זה</th></tr>\n<tr><td><b>Allergy</b></td><td>תגובה לא מוצדקת ל-<b>allergens</b> (אבקה, מזון, קרדית אבק). דלקת ברירית; <b>anaphylactic shock</b> – חירום, טיפול: זריקת <b>epinephrine</b></td></tr>\n<tr><td><b>SCID</b></td><td>מחלה גנטית נדירה, מערכת חיסון לא תפקודית (\"bubble boy\"). טיפול: השתלת תאי גזע המטופויאטיים או טיפול גנטי</td></tr>\n<tr><td><b>AIDS / HIV</b></td><td>וירוס HIV עובר בנוזלי גוף; תוקף תאי מערכת חיסון ← פגיעות לזיהומים וסרטן. אין ריפוי, אך תרופות מונעות התפתחות ל-AIDS</td></tr>\n<tr><td><b>Rheumatoid arthritis</b></td><td>autoimmune: macrophages ו-T/B נגד antigens במפרקים; כאבים ופגיעה מתקדמת</td></tr>\n<tr><td><b>Type 1 diabetes</b></td><td>autoimmune: תקיפת תאי הלבלב שמפרישים insulin; נדרשות זריקות insulin</td></tr>\n<tr><td><b>Coeliac disease</b></td><td>autoimmune נגד <b>gluten</b> (חיטה, שעורה, שיפון) ← דלקת ונזק למעי הדק; דיאטה נטולת גלוטן</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>CD8 ↔ MHC I ↔ Tc (הורג). CD4 ↔ MHC II ↔ Helper.</li>\n<li>B cells מבשילים במח העצם, T cells ב-thymus.</li>\n<li>Th1 מפעיל Tc ו-macrophages; Th2 מפעיל B cells.</li>\n<li>Plasma cells = בית חרושת ל-antibodies (rough ER). Memory cells = חיסון.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Principles</h3>\n<ul>\n<li>Comes into play when innate defenses fail; attacks the specific disease-causing agent and also protects against cancer.</li>\n<li>Responds to <b>antigens</b> – large molecules (usually proteins) recognized as foreign: fragments of bacteria, viruses, molds, parasitic worms, and abnormal membrane proteins of cancer cells.</li>\n<li>The system distinguishes <b>self</b> from <b>non-self</b>.</li>\n</ul>\n<h3>Lymphocytes</h3>\n<ul>\n<li>Made in red bone marrow in immature form. <b>B cells mature in the bone marrow</b>; <b>T cells mature in the thymus</b>. They then migrate to the spleen, lymph nodes and lymph tissue and wait to be activated.</li>\n</ul>\n<h3>Two pathways</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Pathway</th><th>Who</th><th>Target</th></tr>\n<tr><td><b>Cell-mediated</b></td><td>T cells</td><td>Destroy cells presenting a specific antigen</td></tr>\n<tr><td><b>Antibody-mediated (humoral)</b></td><td>B cells → antibodies</td><td>Free antigens in body fluids</td></tr></table></div>\n\n<h3>T-cell receptor and MHC</h3>\n<ul>\n<li>A T cell is activated when it binds an antigen through its <b>TCR</b>. The TCR binds only antigens processed and presented on another cell by <b>MHC</b> proteins.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>MHC class I</th><th>MHC class II</th></tr>\n<tr><td>Antigen source</td><td>From inside the cell (peptides of internal proteins)</td><td>From outside, taken in by phagocytosis</td></tr>\n<tr><td>Where</td><td><b>All nucleated cells</b></td><td>Only <b>APCs</b> (macrophages, dendritic cells)</td></tr>\n<tr><td>Responding T cell</td><td><b>CD8+</b></td><td><b>CD4+</b></td></tr></table></div>\n<ul>\n<li>MHC I is called a “marker of self”: it picks up peptides on its way through the Golgi to the membrane. Normal peptide → T cells ignore; viral or abnormal peptide → activation.</li>\n<li>Transplant rejection: despite cross-matching, the recipient’s T cells recognize the tissue as foreign.</li>\n<li><b>APC</b> = cell that activates T-cell defenses against foreign cells and proteins.</li>\n</ul>\n<h3>Activation of T cells</h3>\n<ul>\n<li>Dendritic cells passing through a lymph node present antigens. When a CD4+ or CD8+ T cell binds a peptide on MHC, activation starts: <b>clonal expansion</b> – it multiplies and differentiates into <b>effector T cells</b> that enter the blood.</li>\n</ul>\n<h3>CD8 T cell types</h3>\n<ul>\n<li><b>Cytotoxic T (Tc)</b> – kill abnormal and virus-infected cells (roam injured tissue). Recognize antigen on MHC I → release <b>perforin</b> (damages the membrane) and <b>granzymes</b> that trigger <b>apoptosis</b>.</li>\n<li><b>Memory T cells</b> – do not differentiate further; on re-exposure they immediately become Tc → fast response.</li>\n<li><b>Suppressor / Regulatory T (Treg)</b> – suppress T and B cells by inhibitory cytokines, with a deliberate delay.</li>\n</ul>\n<h3>CD4 T cell types (helper)</h3>\n<ul>\n<li>After activation by an APC: <b>active helper T (Th)</b> + <b>memory helper T</b> cells.</li>\n<li><b>Th1</b> – activate Tc, recruit phagocytes and boost macrophage activity (inflammation).</li>\n<li><b>Th2</b> – activate <b>B cells</b>.</li>\n<li>The Th type usually depends on which TLRs were activated in the APC.</li>\n</ul>\n<h3>B cells</h3>\n<ul>\n<li>Each B cell has a different <b>BCR</b> (millions made in bone marrow).</li>\n<li><b>Clonal selection</b>: a B cell that binds antigen through its specific BCR makes clones, stimulated by helper-T cytokines.</li>\n<li>Most clones → <b>plasma cells</b> (large, extensive <b>rough ER</b>) secreting antibodies identical to the BCR. Some → <b>memory B cells</b> (long-term immunity).</li>\n<li>After infection, plasma cells undergo apoptosis.</li>\n</ul>\n<h3>Antibodies</h3>\n<ul>\n<li>Y-shaped: two arms, each with a <b>heavy</b> and a <b>light</b> chain.</li>\n<li>The <b>constant region</b> (trunk) determines the class: <b>IgG, IgM, IgA, IgD, IgE</b>. The <b>variable region</b> is the antigen-binding site (lock and key).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Mechanism</th><th>What happens</th></tr>\n<tr><td><b>Opsonization</b></td><td>Antibodies coat the pathogen → phagocytes destroy it readily</td></tr>\n<tr><td><b>Neutralization</b></td><td>Blocks interaction with host cells</td></tr>\n<tr><td><b>Agglutination</b></td><td>Clumps antigens; clumps cannot infect and are easy prey</td></tr>\n<tr><td><b>Complement activation</b></td><td>Bound antibody activates the complement system</td></tr></table></div>\n\n<h3>Vaccination</h3>\n<ul>\n<li>Contains antigens of a weakened or altered pathogen; mimics infection and creates <b>memory B and T cells</b>.</li>\n<li><b>Subunit</b> – isolated viral proteins. <b>Inactivated</b> – chemically killed viruses. <b>Attenuated (live)</b> – whole viral particles that infect cells but cannot cause illness. <b>mRNA</b> – mRNA makes the body produce viral proteins.</li>\n</ul>\n<h3>Disorders</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Condition</th><th>What it is</th></tr>\n<tr><td><b>Allergy</b></td><td>Unwarranted response to <b>allergens</b> (pollen, food, dust mites). Inflammation mostly of mucous membranes; <b>anaphylactic shock</b> – emergency, treated with an <b>epinephrine</b> injection</td></tr>\n<tr><td><b>SCID</b></td><td>Rare genetic disorder, non-functional immune system (“bubble boy”). Treatment: hematopoietic stem cell transplant or gene therapy</td></tr>\n<tr><td><b>AIDS / HIV</b></td><td>HIV spreads in body fluids; infects immune cells → vulnerable to infections and cancers. No cure, but drugs prevent progression to AIDS</td></tr>\n<tr><td><b>Rheumatoid arthritis</b></td><td>Autoimmune: macrophages and T/B cells against joint antigens; pain and progressive damage</td></tr>\n<tr><td><b>Type 1 diabetes</b></td><td>Autoimmune: attack on insulin-secreting pancreatic cells; insulin injections needed</td></tr>\n<tr><td><b>Coeliac disease</b></td><td>Autoimmune response to <b>gluten</b> (wheat, barley, rye) → inflammation and small-intestine damage; gluten-free diet</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>CD8 ↔ MHC I ↔ Tc (killer). CD4 ↔ MHC II ↔ helper.</li>\n<li>B cells mature in bone marrow, T cells in the thymus.</li>\n<li>Th1 activates Tc and macrophages; Th2 activates B cells.</li>\n<li>Plasma cells = antibody factories (rough ER). Memory cells = immunity.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Antigen",
+   "Large molecule (usually a protein) recognized by the immune system as foreign"
+  ],
+  [
+   "Self vs. non-self",
+   "The immune system does not normally respond to own cells (self) but responds to pathogens (non-self)"
+  ],
+  [
+   "Where do B cells vs. T cells mature?",
+   "B cells: bone marrow\nT cells: thymus"
+  ],
+  [
+   "Cell-mediated vs. antibody-mediated immunity",
+   "Cell-mediated: T cells destroy cells presenting a specific antigen\nAntibody-mediated (humoral): B cells make antibodies against free antigens"
+  ],
+  [
+   "TCR",
+   "T-cell receptor – binds antigen only when presented on an MHC protein"
+  ],
+  [
+   "MHC class I – where and what",
+   "On all nucleated cells; presents peptides from inside the cell; recognized by CD8+ T cells"
+  ],
+  [
+   "MHC class II – where and what",
+   "Only on antigen-presenting cells (macrophages, dendritic cells); presents antigens taken in by phagocytosis; recognized by CD4+ T cells"
+  ],
+  [
+   "Antigen-presenting cells (APCs)",
+   "Specialized cells (macrophages, dendritic cells) that activate T-cell defenses"
+  ],
+  [
+   "Why are transplants rejected?",
+   "Recipient T cells recognize MHC/peptides of the donor tissue as foreign"
+  ],
+  [
+   "Clonal expansion of T cells",
+   "Activated T cell multiplies and differentiates into effector T cells that enter the blood"
+  ],
+  [
+   "Cytotoxic T cells – killing mechanism",
+   "Release perforin (damages membrane) and granzymes (trigger apoptosis)"
+  ],
+  [
+   "Memory T cells",
+   "Remain after the response; on re-exposure immediately become cytotoxic T cells → fast response"
+  ],
+  [
+   "Regulatory (suppressor) T cells",
+   "Suppress T and B cells by inhibitory cytokines, with a delay"
+  ],
+  [
+   "Th1 helper cells",
+   "Activate cytotoxic T cells, recruit phagocytes, boost macrophages (inflammation)"
+  ],
+  [
+   "Th2 helper cells",
+   "Activate B cells"
+  ],
+  [
+   "CD4+ vs. CD8+ T cells",
+   "CD4+: helper; respond to MHC II\nCD8+: cytotoxic; respond to MHC I"
+  ],
+  [
+   "Clonal selection (B cells)",
+   "A B cell binding antigen via its specific BCR makes clones, stimulated by helper-T cytokines"
+  ],
+  [
+   "Plasma cells",
+   "Cloned B cells with extensive rough ER that secrete antibodies; die by apoptosis after infection"
+  ],
+  [
+   "Memory B cells",
+   "Cloned B cells supporting long-term immunity"
+  ],
+  [
+   "Antibody structure",
+   "Y-shaped: two heavy + two light chains; constant region (trunk) and variable region (antigen-binding site)"
+  ],
+  [
+   "5 antibody classes",
+   "IgG, IgM, IgA, IgD, IgE (determined by the constant region)"
+  ],
+  [
+   "4 antibody mechanisms",
+   "Opsonization, neutralization, agglutination, complement activation"
+  ],
+  [
+   "Opsonization",
+   "Antibodies coat pathogens so phagocytes destroy them easily"
+  ],
+  [
+   "Agglutination",
+   "Antibodies clump antigens → clumps cannot infect and are easy targets for phagocytes"
+  ],
+  [
+   "What does a vaccine create?",
+   "Memory B and T cells without causing the disease"
+  ],
+  [
+   "4 types of vaccines",
+   "Subunit, inactivated, attenuated (live), mRNA"
+  ],
+  [
+   "Attenuated (live) vaccine",
+   "Whole virus particles that infect cells but cannot cause illness"
+  ],
+  [
+   "mRNA vaccine",
+   "mRNA makes the body synthesize viral proteins that trigger an immune response"
+  ],
+  [
+   "Anaphylactic shock – emergency treatment",
+   "Epinephrine injection"
+  ],
+  [
+   "SCID",
+   "Severe combined immunodeficiency – rare genetic disorder, non-functional immune system (\"bubble boy\")"
+  ],
+  [
+   "HIV / AIDS",
+   "HIV infects immune cells (spread by body fluids) → vulnerable to infections and cancers; no cure, drugs prevent AIDS"
+  ],
+  [
+   "Autoimmune disorder",
+   "Immune system attacks normal body cells or proteins"
+  ],
+  [
+   "Type 1 diabetes",
+   "Autoimmune destruction of insulin-secreting pancreatic cells → insulin injections needed"
+  ],
+  [
+   "Coeliac disease",
+   "Autoimmune response to gluten (wheat, barley, rye) damaging the small intestine; gluten-free diet"
+  ],
+  [
+   "Rheumatoid arthritis",
+   "Autoimmune attack on joints → pain, limited mobility"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "B lymphocytes mature in the:",
+   "o": [
+    "Bone marrow",
+    "Lymph nodes",
+    "Thymus",
+    "Spleen"
+   ],
+   "a": 0,
+   "e": "B cells מבשילים במח העצם, T cells ב-thymus.",
+   "eEn": "B cells mature in the bone marrow, T cells in the thymus."
+  },
+  {
+   "q": "Which type of immunity involves T cells destroying cells that present a specific antigen?",
+   "o": [
+    "Innate immunity",
+    "Passive immunity",
+    "Humoral immunity",
+    "Cell-mediated immunity"
+   ],
+   "a": 3,
+   "e": "Cell-mediated = T cells. Humoral = antibodies מ-B cells.",
+   "eEn": "Cell-mediated = T cells. Humoral = antibodies from B cells."
+  },
+  {
+   "q": "MHC class I molecules are found on:",
+   "o": [
+    "Only on red blood cells",
+    "All nucleated cells",
+    "Only on B cells",
+    "Only on antigen-presenting cells"
+   ],
+   "a": 1,
+   "e": "MHC I נמצא בכל התאים עם גרעין; MHC II רק ב-APCs.",
+   "eEn": "MHC I is on all nucleated cells; MHC II only on APCs."
+  },
+  {
+   "q": "CD8+ T cells respond to antigens presented on:",
+   "o": [
+    "MHC class II",
+    "MHC class I",
+    "Complement",
+    "Free antibodies"
+   ],
+   "a": 1,
+   "e": "CD8 ↔ MHC I, CD4 ↔ MHC II.",
+   "eEn": "CD8 ↔ MHC I, CD4 ↔ MHC II."
+  },
+  {
+   "q": "Which of the following is an antigen-presenting cell?",
+   "o": [
+    "Dendritic cell",
+    "Plasma cell",
+    "Platelet",
+    "Erythrocyte"
+   ],
+   "a": 0,
+   "e": "APCs: macrophages ו-dendritic cells.",
+   "eEn": "APCs: macrophages and dendritic cells."
+  },
+  {
+   "q": "MHC class II presents antigens that are obtained:",
+   "o": [
+    "From viral proteins made in the cytoplasm",
+    "From the nucleus",
+    "From outside the cell by phagocytosis",
+    "From mitochondria"
+   ],
+   "a": 2,
+   "e": "MHC II קושר antigens שנבלעו ב-phagocytosis.",
+   "eEn": "MHC II presents antigens taken up by phagocytosis."
+  },
+  {
+   "q": "A major reason organ transplants are rejected is that:",
+   "o": [
+    "Recipient T cells recognize the donor tissue as non-self",
+    "Antibodies are absent in the recipient",
+    "Donor cells lack mitochondria",
+    "NK cells are not present"
+   ],
+   "a": 0,
+   "e": "T cells מזהים MHC/פפטידים של התורם כזרים.",
+   "eEn": "T cells recognize the donor’s MHC/peptides as foreign."
+  },
+  {
+   "q": "Cytotoxic T cells kill target cells by releasing:",
+   "o": [
+    "Interferon only",
+    "Perforin and granzymes",
+    "Histamine and heparin",
+    "Immunoglobulins"
+   ],
+   "a": 1,
+   "e": "Perforin פוגע בממברנה, granzymes מפעילים apoptosis.",
+   "eEn": "Perforin damages the membrane; granzymes trigger apoptosis."
+  },
+  {
+   "q": "Which cells give a fast response when the same antigen appears again?",
+   "o": [
+    "Memory T cells",
+    "Platelets",
+    "Basophils",
+    "Neutrophils"
+   ],
+   "a": 0,
+   "e": "Memory T cells הופכים מיד ל-cytotoxic T cells.",
+   "eEn": "Memory T cells immediately become cytotoxic T cells."
+  },
+  {
+   "q": "Th2 helper T cells mainly activate:",
+   "o": [
+    "Cytotoxic T cells only",
+    "B cells",
+    "Red blood cells",
+    "Neutrophils"
+   ],
+   "a": 1,
+   "e": "Th1 מפעיל Tc ו-macrophages; Th2 – B cells.",
+   "eEn": "Th1 activates Tc and macrophages; Th2 activates B cells."
+  },
+  {
+   "q": "Clonal selection means that:",
+   "o": [
+    "All B cells divide whenever infection occurs",
+    "The B cell that binds its specific antigen multiplies into clones",
+    "T cells make antibodies",
+    "Antigens are cloned by plasma cells"
+   ],
+   "a": 1,
+   "e": "רק B cell עם BCR מתאים מתרבה.",
+   "eEn": "Only the B cell with the matching BCR multiplies."
+  },
+  {
+   "q": "Plasma cells have extensive rough ER because they:",
+   "o": [
+    "Produce hormones",
+    "Synthesize large amounts of antibodies",
+    "Phagocytose bacteria",
+    "Store glycogen"
+   ],
+   "a": 1,
+   "e": "Antibodies הם חלבונים מופרשים, שמיוצרים ב-rough ER.",
+   "eEn": "Antibodies are secreted proteins made on rough ER."
+  },
+  {
+   "q": "The antigen-binding site of an antibody is formed by the:",
+   "o": [
+    "Variable regions",
+    "Fc tail",
+    "Constant regions only",
+    "Heavy chain trunk"
+   ],
+   "a": 0,
+   "e": "ה-variable region ספציפי ל-antigen; ה-constant קובע מחלקה.",
+   "eEn": "The variable region is antigen-specific; the constant region sets the class."
+  },
+  {
+   "q": "Antibodies coating a pathogen so that phagocytes destroy it more easily is called:",
+   "o": [
+    "Agglutination",
+    "Lysis",
+    "Neutralization",
+    "Opsonization"
+   ],
+   "a": 3,
+   "e": "Opsonization = ציפוי ← phagocytosis יעילה.",
+   "eEn": "Opsonization = coating → efficient phagocytosis."
+  },
+  {
+   "q": "Clumping of antigens by antibodies is called:",
+   "o": [
+    "Opsonization",
+    "Agglutination",
+    "Apoptosis",
+    "Neutralization"
+   ],
+   "a": 1,
+   "e": "Agglutination = הצמדה.",
+   "eEn": "Agglutination = clumping."
+  },
+  {
+   "q": "A vaccine protects mainly by creating:",
+   "o": [
+    "Memory B and T cells",
+    "Complement proteins",
+    "Mast cells",
+    "Extra neutrophils"
+   ],
+   "a": 0,
+   "e": "חיסון מחקה זיהום ויוצר תאי זיכרון.",
+   "eEn": "A vaccine mimics infection and generates memory cells."
+  },
+  {
+   "q": "Which vaccine consists of whole virus particles that infect cells but cannot cause illness?",
+   "o": [
+    "Subunit vaccine",
+    "Inactivated vaccine",
+    "Attenuated (live) vaccine",
+    "mRNA vaccine"
+   ],
+   "a": 2,
+   "e": "Attenuated = חי ומוחלש.",
+   "eEn": "Attenuated = live but weakened."
+  },
+  {
+   "q": "The emergency treatment for anaphylactic shock is:",
+   "o": [
+    "Epinephrine injection",
+    "Insulin",
+    "Antibiotics",
+    "Gluten-free diet"
+   ],
+   "a": 0,
+   "e": "Epinephrine ניתן בחירום.",
+   "eEn": "Epinephrine is the emergency treatment."
+  },
+  {
+   "q": "Which is an autoimmune disease in which insulin-secreting cells are destroyed?",
+   "o": [
+    "Type 1 diabetes",
+    "Coeliac disease",
+    "Allergy",
+    "SCID"
+   ],
+   "a": 0,
+   "e": "Type 1 – תקיפת תאי הלבלב. Coeliac – תגובה ל-gluten.",
+   "eEn": "Type 1 – attack on pancreatic cells. Coeliac – reaction to gluten."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "תא B או תא T?",
+    "bins": {
+     "b": "B cell",
+     "t": "T cell"
+    },
+    "items": [
+     [
+      "Matures in the bone marrow",
+      "b"
+     ],
+     [
+      "Makes antibodies",
+      "b"
+     ],
+     [
+      "Antibody-mediated (humoral) immunity",
+      "b"
+     ],
+     [
+      "Becomes a plasma cell",
+      "b"
+     ],
+     [
+      "Activated by Th2 cells",
+      "b"
+     ],
+     [
+      "Matures in the thymus",
+      "t"
+     ],
+     [
+      "Cell-mediated immunity",
+      "t"
+     ],
+     [
+      "Has a TCR",
+      "t"
+     ],
+     [
+      "Recognizes antigen on MHC",
+      "t"
+     ],
+     [
+      "Includes helper and cytotoxic cells",
+      "t"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג תא T?",
+    "bins": {
+     "tc": "Cytotoxic T (CD8+)",
+     "th1": "Th1 (CD4+)",
+     "th2": "Th2 (CD4+)",
+     "tr": "Regulatory T",
+     "tm": "Memory T"
+    },
+    "items": [
+     [
+      "Releases perforin and granzymes",
+      "tc"
+     ],
+     [
+      "Kills infected cells",
+      "tc"
+     ],
+     [
+      "Recognizes MHC class I",
+      "tc"
+     ],
+     [
+      "Activates cytotoxic T cells",
+      "th1"
+     ],
+     [
+      "Boosts macrophages",
+      "th1"
+     ],
+     [
+      "Activates B cells",
+      "th2"
+     ],
+     [
+      "Recognizes MHC class II",
+      "th2"
+     ],
+     [
+      "Suppresses T and B cells",
+      "tr"
+     ],
+     [
+      "Ends the immune response",
+      "tr"
+     ],
+     [
+      "Responds quickly on re-exposure",
+      "tm"
+     ],
+     [
+      "Remains after the infection",
+      "tm"
+     ]
+    ]
+   },
+   {
+    "t": "MHC מחלקה I או II?",
+    "bins": {
+     "m1": "MHC class I",
+     "m2": "MHC class II"
+    },
+    "items": [
+     [
+      "On all nucleated cells",
+      "m1"
+     ],
+     [
+      "Presents peptides from inside the cell",
+      "m1"
+     ],
+     [
+      "Shows viral peptides from infected cells",
+      "m1"
+     ],
+     [
+      "Recognized by CD8+ T cells",
+      "m1"
+     ],
+     [
+      "Only on antigen-presenting cells",
+      "m2"
+     ],
+     [
+      "Presents antigens taken in by phagocytosis",
+      "m2"
+     ],
+     [
+      "Recognized by CD4+ T cells",
+      "m2"
+     ],
+     [
+      "On macrophages and dendritic cells",
+      "m2"
+     ],
+     [
+      "Needed to activate helper T cells",
+      "m2"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "תגובה חיסונית תאית",
+    "steps": [
+     "A dendritic cell phagocytoses the pathogen",
+     "It presents the antigen on MHC to a T cell",
+     "The T cell is activated",
+     "Clonal expansion into effector T cells",
+     "Effector cells destroy the infected cells",
+     "Memory T cells remain"
+    ],
+    "note": "מחסנים זוכרים את האנטיגן לתגובה מהירה בהמשך."
+   }
+  ]
+ }
+}

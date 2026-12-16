@@ -1,0 +1,325 @@
+{
+ "id": "cellintro",
+ "subject": "bio",
+ "group": "basic",
+ "title": "מבוא לתא",
+ "en": "1.4 Introduction to the Cell",
+ "summary": "\n<h3>תורת התא</h3>\n<p>בסוף שנות ה-1830 <b>Schleiden</b> (בוטנאי) ו-<b>Schwann</b> (זואולוג) הציעו את <b>unified cell theory</b>:</p>\n<ol>\n<li>כל היצורים בנויים מתאים.</li>\n<li>התאים הם יחידות היסוד של מבנה ותפקוד.</li>\n<li>תאים נוצרים <b>רק מתאים קיימים</b>.</li>\n</ol>\n\n<h3>מאפיינים של כל תא</h3>\n<ol>\n<li><b>Plasma membrane</b> – מחסום בררני שעוטף את התא.</li>\n<li><b>Cytoplasm</b> – כל מה שבתוך הקרום: <b>organelles</b> + <b>cytosol</b> (חומר ג׳לי עם מולקולות ויונים מומסים).</li>\n<li>חומר גנטי בצורת <b>כרומוזומים</b> (DNA + חלבונים).</li>\n<li><b>Ribosomes</b> – מייצרים חלבונים לפי הוראות ה-DNA.</li>\n<li>כל התאים <b>קטנים</b> ← יחס <b>שטח פנים לנפח</b> גבוה ← מעבר יעיל של חומרים.</li>\n</ol>\n\n<h3>איקריוטים מול פרוקריוטים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Eukaryotes</th><th>Prokaryotes</th></tr>\n<tr><td>אברונים עם קרום</td><td><b>יש</b> (גרעין)</td><td><b>אין</b></td></tr>\n<tr><td>מערכה</td><td>Eukarya</td><td>Archaea ו-Bacteria</td></tr>\n<tr><td>גודל</td><td><b>10–100 µm</b></td><td><b>1–10 µm</b></td></tr>\n<tr><td>סוג יצור</td><td>בעיקר רב-תאיים</td><td>בעיקר חד-תאיים</td></tr>\n<tr><td>חומר גנטי</td><td>כרומוזומים <b>ליניאריים</b> רבים, בגרעין</td><td>כרומוזום <b>מעגלי</b> אחד, ב-<b>nucleoid</b></td></tr>\n<tr><td>ריבוזומים</td><td>גדולים ומורכבים</td><td>קטנים ופשוטים</td></tr>\n<tr><td>מטבוליזם</td><td>בעיקר <b>אירובי</b> (עם חמצן)</td><td>אנאירובי או אירובי</td></tr>\n<tr><td>שלד תא</td><td>יש</td><td>אין</td></tr></table></div>\n\n<h3>הגרעין</h3>\n<ul>\n<li>\"מרכז הבקרה\" של התא; מכיל את הכרומוזומים. לרוב התאים גרעין <b>אחד</b>.</li>\n<li>מוקף קרום בררני מאוד, ומלא ב-<b>nucleoplasm</b>.</li>\n</ul>\n\n<h3>דופן התא</h3>\n<ul>\n<li>שכבה חיצונית <b>נוספת</b> לקרום (לא במקומו) – תמיכה והגנה.</li>\n<li>יש ל<b>צמחים, פטריות וכל הפרוקריוטים</b>. <b>לתאי בעלי חיים אין</b>.</li>\n</ul>\n\n<h3>אברונים של אנרגיה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Chloroplasts</th><th>Mitochondria</th></tr>\n<tr><td>מה עושים</td><td>אנרגיית שמש ← <b>פחמימות</b></td><td>מפרקים פחמימות ← <b>ATP</b></td></tr>\n<tr><td>איפה</td><td>צמחים ואצות ירוקות</td><td>בעלי חיים <b>וגם</b> צמחים</td></tr></table></div>\n<p><b>ATP</b> = נשא האנרגיה בתא: לסינתזה, הובלה, כיווץ שריר, הולכה עצבית. בלי אספקה קבועה – אין תא.</p>\n\n<h3>התאוריה האנדוסימביוטית</h3>\n<ul>\n<li>מיטוכונדריה וכלורופלסטים היו פעם <b>חיידקים</b> שנבלעו על ידי תא גדול יותר.</li>\n<li>ראיות: <b>גודל דומה</b> לפרוקריוטים ו<b>חלוקה דומה</b>; יש להם <b>DNA מעגלי</b> משלהם.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>לפרוקריוטים <b>יש</b> ריבוזומים (קטנים), אבל <b>אין</b> אברונים עם קרום.</li>\n<li>לפרוקריוטים יש דופן תא; לתאי בעלי חיים אין.</li>\n<li>מיטוכונדריה נמצאות <b>גם בצמחים</b>.</li>\n<li>Nucleoid ≠ nucleus: ה-nucleoid הוא אזור בלי קרום.</li>\n<li>תאים קטנים ← יחס שטח-לנפח <b>גבוה</b>.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Cell theory</h3>\n<p>In the late 1830s <b>Schleiden</b> (botanist) and <b>Schwann</b> (zoologist) proposed the <b>unified cell theory</b>:</p>\n<ol>\n<li>All organisms are made of cells.</li>\n<li>Cells are the basic units of structure and function.</li>\n<li>Cells come <b>only from preexisting cells</b>.</li>\n</ol>\n\n<h3>Features of all cells</h3>\n<ol>\n<li><b>Plasma membrane</b> – a selective barrier around the cell.</li>\n<li><b>Cytoplasm</b> – everything inside the membrane: <b>organelles</b> + <b>cytosol</b> (jelly-like substance with dissolved molecules and ions).</li>\n<li>Genetic material as <b>chromosomes</b> (DNA + proteins).</li>\n<li><b>Ribosomes</b> – make proteins following DNA instructions.</li>\n<li>All cells are <b>small</b> → a high <b>surface area to volume</b> ratio → efficient exchange of materials.</li>\n</ol>\n\n<h3>Eukaryotes vs. prokaryotes</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Eukaryotes</th><th>Prokaryotes</th></tr>\n<tr><td>Membrane-bound organelles</td><td><b>Yes</b> (nucleus)</td><td><b>No</b></td></tr>\n<tr><td>Domain</td><td>Eukarya</td><td>Archaea and Bacteria</td></tr>\n<tr><td>Size</td><td><b>10–100 µm</b></td><td><b>1–10 µm</b></td></tr>\n<tr><td>Organism type</td><td>Mainly multicellular</td><td>Mainly unicellular</td></tr>\n<tr><td>Genetic material</td><td>Many <b>linear</b> chromosomes in the nucleus</td><td>One <b>circular</b> chromosome in the <b>nucleoid</b></td></tr>\n<tr><td>Ribosomes</td><td>Larger, more complex</td><td>Small, simpler</td></tr>\n<tr><td>Metabolism</td><td>Mostly <b>aerobic</b> (with oxygen)</td><td>Anaerobic or aerobic</td></tr>\n<tr><td>Cytoskeleton</td><td>Yes</td><td>No</td></tr></table></div>\n\n<h3>The nucleus</h3>\n<ul>\n<li>The cell’s “control center”; contains the chromosomes. Most cells have <b>one</b> nucleus.</li>\n<li>Surrounded by a very selective membrane and filled with <b>nucleoplasm</b>.</li>\n</ul>\n\n<h3>The cell wall</h3>\n<ul>\n<li>An <b>additional</b> outer layer (not instead of the membrane) – support and protection.</li>\n<li>Found in <b>plants, fungi and all prokaryotes</b>. <b>Animal cells have none</b>.</li>\n</ul>\n\n<h3>Energy organelles</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Chloroplasts</th><th>Mitochondria</th></tr>\n<tr><td>What they do</td><td>Solar energy → <b>carbohydrates</b></td><td>Break down carbohydrates → <b>ATP</b></td></tr>\n<tr><td>Where</td><td>Plants and green algae</td><td>Animals <b>and</b> plants</td></tr></table></div>\n<p><b>ATP</b> = the energy carrier of the cell: for synthesis, transport, muscle contraction, nerve conduction. Without a constant supply – no cell.</p>\n\n<h3>The endosymbiotic theory</h3>\n<ul>\n<li>Mitochondria and chloroplasts were once <b>bacteria</b> engulfed by a larger cell.</li>\n<li>Evidence: <b>similar size</b> to prokaryotes and <b>similar division</b>; they have their own <b>circular DNA</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Prokaryotes <b>do</b> have ribosomes (small), but <b>no</b> membrane-bound organelles.</li>\n<li>Prokaryotes have a cell wall; animal cells do not.</li>\n<li>Mitochondria are found <b>in plants too</b>.</li>\n<li>Nucleoid ≠ nucleus: the nucleoid is a region without a membrane.</li>\n<li>Small cells → a <b>high</b> surface-to-volume ratio.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Unified cell theory (Schleiden & Schwann)",
+   "All organisms are made of cells; cells are the basic units; cells come only from preexisting cells"
+  ],
+  [
+   "Cytoplasm",
+   "Everything inside the plasma membrane: organelles + cytosol"
+  ],
+  [
+   "Cytosol",
+   "Semifluid jelly-like substance with dissolved molecules and ions"
+  ],
+  [
+   "4 things every cell has",
+   "Plasma membrane, cytoplasm, chromosomes (DNA), ribosomes"
+  ],
+  [
+   "Why are cells small?",
+   "High surface area to volume ratio → efficient exchange of materials"
+  ],
+  [
+   "Eukaryotic vs. prokaryotic size",
+   "Eukaryotes: 10–100 µm\nProkaryotes: 1–10 µm"
+  ],
+  [
+   "Prokaryotic genetic material",
+   "A single circular chromosome in the nucleoid"
+  ],
+  [
+   "Eukaryotic genetic material",
+   "Many linear chromosomes in the nucleus"
+  ],
+  [
+   "Which cells have a cytoskeleton?",
+   "Eukaryotes (not prokaryotes)"
+  ],
+  [
+   "Which cells have a cell wall?",
+   "Plants, fungi and all prokaryotes – not animal cells"
+  ],
+  [
+   "Chloroplasts",
+   "Use solar energy to make carbohydrates; in plants and green algae"
+  ],
+  [
+   "Mitochondria",
+   "Break down carbohydrates to make ATP; in animals and plants"
+  ],
+  [
+   "ATP",
+   "The energy carrier of the cell"
+  ],
+  [
+   "Endosymbiotic theory",
+   "Mitochondria and chloroplasts descend from engulfed ancient bacteria"
+  ],
+  [
+   "Evidence for endosymbiosis",
+   "Prokaryote-like size and division; own circular DNA"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The unified cell theory was proposed by:",
+   "o": [
+    "Schleiden and Schwann",
+    "Mendel and Morgan",
+    "Watson and Crick",
+    "Darwin and Wallace"
+   ],
+   "a": 0,
+   "e": "Schleiden (בוטנאי) ו-Schwann (זואולוג), סוף שנות ה-1830.",
+   "eEn": "Schleiden (botanist) and Schwann (zoologist), late 1830s."
+  },
+  {
+   "q": "Which is NOT part of the unified cell theory?",
+   "o": [
+    "Cells are the basic units of structure and function",
+    "All cells have a nucleus",
+    "All organisms are composed of cells",
+    "Cells come only from preexisting cells"
+   ],
+   "a": 1,
+   "e": "לפרוקריוטים אין גרעין.",
+   "eEn": "Prokaryotes have no nucleus."
+  },
+  {
+   "q": "The cytoplasm includes:",
+   "o": [
+    "Organelles and cytosol",
+    "Only DNA",
+    "Only the nucleus",
+    "Only the cell wall"
+   ],
+   "a": 0,
+   "e": "כל מה שבתוך הקרום: אברונים וציטוזול.",
+   "eEn": "Everything inside the membrane: organelles and cytosol."
+  },
+  {
+   "q": "Which structure is found in ALL cells?",
+   "o": [
+    "Mitochondria",
+    "Chloroplasts",
+    "Nucleus",
+    "Ribosomes"
+   ],
+   "a": 3,
+   "e": "לכל התאים יש ריבוזומים, גם לפרוקריוטים.",
+   "eEn": "All cells have ribosomes, even prokaryotes."
+  },
+  {
+   "q": "Cells are small because a small size provides:",
+   "o": [
+    "A low surface area to volume ratio",
+    "More DNA",
+    "A thicker membrane",
+    "A high surface area to volume ratio"
+   ],
+   "a": 3,
+   "e": "יחס שטח-לנפח גבוה ← מעבר חומרים יעיל.",
+   "eEn": "A high surface-to-volume ratio → efficient exchange."
+  },
+  {
+   "q": "The genetic material of a prokaryote is:",
+   "o": [
+    "Many linear chromosomes in a nucleus",
+    "RNA only",
+    "A single circular chromosome in the nucleoid",
+    "Found only in mitochondria"
+   ],
+   "a": 2,
+   "e": "כרומוזום מעגלי אחד באזור ה-nucleoid.",
+   "eEn": "One circular chromosome in the nucleoid region."
+  },
+  {
+   "q": "The typical size of a prokaryotic cell is:",
+   "o": [
+    "10–100 µm",
+    "100–1000 µm",
+    "1–10 µm",
+    "0.1–1 nm"
+   ],
+   "a": 2,
+   "e": "פרוקריוטים 1–10 µm; איקריוטים 10–100 µm.",
+   "eEn": "Prokaryotes 1–10 µm; eukaryotes 10–100 µm."
+  },
+  {
+   "q": "Which feature is found in eukaryotes but NOT prokaryotes?",
+   "o": [
+    "Ribosomes",
+    "A plasma membrane",
+    "A cytoskeleton",
+    "DNA"
+   ],
+   "a": 2,
+   "e": "לפרוקריוטים אין שלד תא ואין אברונים עם קרום.",
+   "eEn": "Prokaryotes have no cytoskeleton and no membrane-bound organelles."
+  },
+  {
+   "q": "Which cells do NOT have a cell wall?",
+   "o": [
+    "Animal cells",
+    "Plant cells",
+    "Bacterial cells",
+    "Fungal cells"
+   ],
+   "a": 0,
+   "e": "לתאי בעלי חיים אין דופן.",
+   "eEn": "Animal cells have no cell wall."
+  },
+  {
+   "q": "Mitochondria are found in:",
+   "o": [
+    "Prokaryotes only",
+    "Plant cells only",
+    "Both animal and plant cells",
+    "Animal cells only"
+   ],
+   "a": 2,
+   "e": "מיטוכונדריה בבעלי חיים וגם בצמחים; כלורופלסטים רק בצמחים ובאצות.",
+   "eEn": "Mitochondria are in animals and plants; chloroplasts only in plants and algae."
+  },
+  {
+   "q": "ATP is best described as:",
+   "o": [
+    "A type of chromosome",
+    "A storage polysaccharide",
+    "A structural protein",
+    "The energy carrier of the cell"
+   ],
+   "a": 3,
+   "e": "ATP – \"מטבע האנרגיה\" של התא.",
+   "eEn": "ATP – the “energy currency” of the cell."
+  },
+  {
+   "q": "Which is evidence for the endosymbiotic theory?",
+   "o": [
+    "Mitochondria have their own circular DNA",
+    "Chloroplasts are found in animals",
+    "Mitochondria are larger than nuclei",
+    "Mitochondria have no membrane"
+   ],
+   "a": 0,
+   "e": "DNA מעגלי, גודל וחלוקה כמו פרוקריוטים.",
+   "eEn": "Circular DNA, prokaryote-like size and division."
+  },
+  {
+   "q": "Prokaryotes belong to the domains:",
+   "o": [
+    "Bacteria and Eukarya",
+    "Archaea only",
+    "Archaea and Bacteria",
+    "Eukarya only"
+   ],
+   "a": 2,
+   "e": "Archaea ו-Bacteria = פרוקריוטים.",
+   "eEn": "Archaea and Bacteria = prokaryotes."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איקריוטי, פרוקריוטי או שניהם?",
+    "bins": {
+     "eu": "Eukaryotes",
+     "pr": "Prokaryotes",
+     "bo": "Both"
+    },
+    "items": [
+     [
+      "Nucleus",
+      "eu"
+     ],
+     [
+      "Membrane-bound organelles",
+      "eu"
+     ],
+     [
+      "10–100 µm",
+      "eu"
+     ],
+     [
+      "Cytoskeleton",
+      "eu"
+     ],
+     [
+      "Many linear chromosomes",
+      "eu"
+     ],
+     [
+      "Single circular chromosome in a nucleoid",
+      "pr"
+     ],
+     [
+      "1–10 µm",
+      "pr"
+     ],
+     [
+      "Archaea and Bacteria",
+      "pr"
+     ],
+     [
+      "Ribosomes",
+      "bo"
+     ],
+     [
+      "Plasma membrane",
+      "bo"
+     ],
+     [
+      "Cytosol",
+      "bo"
+     ],
+     [
+      "DNA",
+      "bo"
+     ]
+    ]
+   },
+   {
+    "t": "תא של מי?",
+    "bins": {
+     "an": "Animal cell only",
+     "pl": "Plant cell only",
+     "bo": "Both"
+    },
+    "items": [
+     [
+      "Chloroplasts",
+      "pl"
+     ],
+     [
+      "Cell wall",
+      "pl"
+     ],
+     [
+      "Mitochondria",
+      "bo"
+     ],
+     [
+      "Nucleus",
+      "bo"
+     ],
+     [
+      "Plasma membrane",
+      "bo"
+     ],
+     [
+      "No cell wall",
+      "an"
+     ]
+    ]
+   }
+  ]
+ }
+}

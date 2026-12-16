@@ -1,0 +1,310 @@
+{
+ "id": "gen_imf",
+ "subject": "chem",
+ "group": "matter",
+ "title": "כוחות בין-מולקולריים",
+ "en": "C3.1 Intermolecular Forces",
+ "summary": "\n<h3>בין-מולקולריים מול תוך-מולקולריים</h3>\n<ul>\n<li><b>תוך-מולקולריים</b> (intramolecular): קשרים יוניים, קוולנטיים (ומתכתיים). <b>בין-מולקולריים</b>: משיכה בין מולקולות או יונים.</li>\n<li>הכוחות הבין-מולקולריים תמיד <b>הרבה יותר חלשים</b> מהקשרים בתוך המולקולה.</li>\n</ul>\n\n<h3>שלושה סוגים (מהחזק לחלש)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>כוח</th><th>מתי קיים</th><th>הערות</th></tr>\n<tr><td><b>קשר מימן</b> (H-bond)</td><td>H הקשור ל-<b>N, O או F</b> (תורם) ו-N/O/F אחר עם זוג לא קושר (מקבל)</td><td>חזק פי 5–10 מדיפול-דיפול רגיל</td></tr>\n<tr><td><b>דיפול-דיפול</b></td><td>בין מולקולות <b>קוטביות</b> (דיפול קבוע)</td><td>הקצוות הנגדיים נמשכים</td></tr>\n<tr><td><b>London (dispersion)</b></td><td>בין <b>כל</b> המולקולות והיונים</td><td>הכוח היחיד בין מולקולות לא קוטביות. חלש מאוד</td></tr></table></div>\n\n<h3>קשר מימן</h3>\n<ul>\n<li>דרושים <b>גם תורם וגם מקבל</b> לצורך קשר בין מולקולות זהות. H הקשור ל-C <b>אינו</b> תורם.</li>\n<li>דוגמאות שיוצרות קשרי מימן: HCOOH (חומצה קרבוקסילית), אלכוהולים (OH), אמינים (N–H), NH₃, H₂O.</li>\n<li>אתר (CH₃OCH₃) יוצר קשר מימן <b>עם מים</b> (O הוא מקבל) אך לא עם עצמו.</li>\n<li>קשרי מימן אחראים לתכונות המים: <b>נקודת רתיחה גבוהה, קיבולת חום גבוהה, והקרח צף</b> (פחות צפוף מהנוזל).</li>\n<li>קשר מימן מסומן בקו מקווקו בין H לבין N/O/F של מולקולה אחרת, <b>לא</b> בין שני H.</li>\n</ul>\n\n<h3>כוחות London</h3>\n<ul>\n<li>תנועת האלקטרונים יוצרת דיפול רגעי, שמשרה דיפול במולקולה שכנה. המשיכה ביניהם חלשה וקצרת-חיים.</li>\n<li>העוצמה תלויה ב<b>גודל ענן האלקטרונים</b> (יותר אלקטרונים = חזק יותר: I₂ &gt; F₂, C₅H₁₂ &gt; C₂H₆) וב<b>צורה</b> (מולקולה ארוכה חזקה יותר מקומפקטית: butane &gt; isobutane).</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>CH₄, CO₂, CCl₄, SiH₄ הם לא קוטביים → <b>רק London</b>.</li>\n<li>CH₃CN ו-CH₃OCH₃ בלי H על N/O/F → אין קשר מימן עצמי.</li>\n<li>CH₃NHCH₃: הכוח הדומיננטי הוא <b>קשר מימן</b>, אף שיש גם דיפול-דיפול ו-London.</li>\n<li>כדי להרתיח צריך להתגבר על כוחות בין-מולקולריים, לא לשבור קשרים קוולנטיים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Intermolecular vs. intramolecular</h3>\n<ul>\n<li><b>Intramolecular</b>: ionic, covalent (and metallic) bonds. <b>Intermolecular</b>: attractions between molecules or ions.</li>\n<li>Intermolecular forces are always <b>much weaker</b> than bonds inside a molecule.</li>\n</ul>\n\n<h3>Three types (strongest to weakest)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Force</th><th>When it exists</th><th>Notes</th></tr>\n<tr><td><b>Hydrogen bond</b></td><td>H bonded to <b>N, O or F</b> (donor) and another N/O/F with a lone pair (acceptor)</td><td>5–10 times stronger than ordinary dipole-dipole</td></tr>\n<tr><td><b>Dipole-dipole</b></td><td>Between <b>polar</b> molecules (permanent dipole)</td><td>Opposite ends attract</td></tr>\n<tr><td><b>London (dispersion)</b></td><td>Between <b>all</b> molecules and ions</td><td>The only force between nonpolar molecules. Very weak</td></tr></table></div>\n\n<h3>Hydrogen bonds</h3>\n<ul>\n<li>Between identical molecules you need <b>both a donor and an acceptor</b>. An H bonded to C is <b>not</b> a donor.</li>\n<li>Examples that form H-bonds: HCOOH (carboxylic acid), alcohols (OH), amines (N–H), NH₃, H₂O.</li>\n<li>An ether (CH₃OCH₃) forms H-bonds <b>with water</b> (O is an acceptor) but not with itself.</li>\n<li>H-bonds are responsible for water's properties: <b>high boiling point, high heat capacity, and ice floats</b> (less dense than the liquid).</li>\n<li>An H-bond is drawn as a dotted line from H to the N/O/F of another molecule, <b>never</b> between two H atoms.</li>\n</ul>\n\n<h3>London forces</h3>\n<ul>\n<li>Electron motion creates an instantaneous dipole, which induces a dipole in a neighboring molecule. The attraction is weak and short-lived.</li>\n<li>Strength depends on the <b>size of the electron cloud</b> (more electrons = stronger: I₂ &gt; F₂, C₅H₁₂ &gt; C₂H₆) and the <b>shape</b> (long molecules are stronger than compact ones: butane &gt; isobutane).</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>CH₄, CO₂, CCl₄, SiH₄ are nonpolar → <b>London only</b>.</li>\n<li>CH₃CN and CH₃OCH₃ have no H on N/O/F → no self H-bonding.</li>\n<li>CH₃NHCH₃: the dominant force is the <b>hydrogen bond</b>, even though it also has dipole-dipole and London forces.</li>\n<li>Boiling overcomes intermolecular forces; it does not break covalent bonds.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Intramolecular vs. intermolecular",
+   "Intramolecular: bonds inside molecules (ionic, covalent)\nIntermolecular: attractions between molecules; much weaker"
+  ],
+  [
+   "Three intermolecular forces (strong → weak)",
+   "1. Hydrogen bond\n2. Dipole-dipole\n3. London dispersion"
+  ],
+  [
+   "Hydrogen bond requirement",
+   "H covalently bonded to N, O or F, attracted to another N, O or F with a lone pair"
+  ],
+  [
+   "Is a C–H hydrogen a hydrogen-bond donor?",
+   "No; only H bonded to N, O or F"
+  ],
+  [
+   "Dipole-dipole forces occur between…",
+   "Polar molecules (permanent dipoles)"
+  ],
+  [
+   "London dispersion forces",
+   "Exist between all molecules; the only force between nonpolar molecules; weak"
+  ],
+  [
+   "What increases London forces?",
+   "More electrons (larger electron cloud) and long, non-compact shape"
+  ],
+  [
+   "Water properties due to H-bonds",
+   "High boiling point, high heat capacity, ice less dense than liquid water"
+  ],
+  [
+   "Can an ether form hydrogen bonds?",
+   "With water yes (O acceptor); with itself no"
+  ],
+  [
+   "Forces in pure CO₂",
+   "London only (CO₂ is nonpolar)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which pair of molecules has the strongest dipole-dipole interactions?",
+   "o": [
+    "NH₃ and NH₃",
+    "CH₄ and CO₂",
+    "NH₃ and CH₄",
+    "CH₄ and CH₄"
+   ],
+   "a": 0,
+   "e": "דרושות שתי מולקולות קוטביות. רק NH₃ קוטבית.",
+   "eEn": "Both molecules must be polar. Only NH₃ is polar."
+  },
+  {
+   "q": "Which substance forms hydrogen bonds with itself?",
+   "o": [
+    "CH₃OCH₃",
+    "CCl₄",
+    "HCOOH",
+    "CH₃CN"
+   ],
+   "a": 2,
+   "e": "‏HCOOH יש בו H על O (תורם) ו-O (מקבל).",
+   "eEn": "HCOOH has an H on O (donor) and O atoms (acceptors)."
+  },
+  {
+   "q": "Which compound can form hydrogen bonds with water?",
+   "o": [
+    "CBr₄",
+    "CH₃OCH₃",
+    "CH₄",
+    "H₂S"
+   ],
+   "a": 1,
+   "e": "ל-CH₃OCH₃ יש אטום O (מקבל), ולכן הוא יוצר קשר מימן עם מים.",
+   "eEn": "CH₃OCH₃ has an O atom (acceptor), so it can H-bond with water."
+  },
+  {
+   "q": "Of the following, only ____ has London dispersion forces as its only intermolecular force.",
+   "o": [
+    "CH₃OH",
+    "CH₄",
+    "NH₃",
+    "H₂S"
+   ],
+   "a": 1,
+   "e": "‏CH₄ לא קוטבי ואין בו N/O/F, ולכן רק London.",
+   "eEn": "CH₄ is nonpolar with no N/O/F, so only London forces."
+  },
+  {
+   "q": "What intermolecular forces exist in a sample of pure CO₂?",
+   "o": [
+    "Dipole-dipole and H-bonding",
+    "Dispersion only",
+    "Dispersion and dipole-dipole",
+    "Dispersion and H-bonding"
+   ],
+   "a": 1,
+   "e": "CO₂ לינארית ולא קוטבית, ולכן רק כוחות London.",
+   "eEn": "CO₂ is linear and nonpolar, so only London forces."
+  },
+  {
+   "q": "The predominant intermolecular force in CH₃NHCH₃ is:",
+   "o": [
+    "Dipole-dipole forces",
+    "Hydrogen bonding",
+    "London forces",
+    "Ionic bonding"
+   ],
+   "a": 1,
+   "e": "יש N (מקבל) ו-H על N (תורם), ולכן קשר מימן, הכוח החזק ביותר.",
+   "eEn": "It has an N acceptor and an N–H donor, so hydrogen bonding, the strongest force."
+  },
+  {
+   "q": "Which has stronger London forces?",
+   "o": [
+    "They are equal",
+    "F₂ (18 e⁻)",
+    "Neither has London forces",
+    "I₂ (106 e⁻)"
+   ],
+   "a": 3,
+   "e": "יותר אלקטרונים = ענן גדול יותר = כוח London חזק יותר.",
+   "eEn": "More electrons = larger electron cloud = stronger London forces."
+  },
+  {
+   "q": "Which correctly represents a hydrogen bond?",
+   "o": [
+    "Dotted line between two H atoms",
+    "Dotted line between two C atoms",
+    "Dotted line between O and C–H hydrogen",
+    "Dotted line between an H on O and the O of another molecule"
+   ],
+   "a": 3,
+   "e": "קשר מימן נוצר בין H המחובר ל-O/N/F לבין N/O/F של מולקולה אחרת.",
+   "eEn": "An H-bond forms between an H on O/N/F and an N/O/F of another molecule."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מהו כוח הקשר הבין-מולקולרי החזק ביותר?",
+    "bins": {
+     "hb": "Hydrogen bond",
+     "dd": "Dipole-dipole",
+     "ld": "London dispersion"
+    },
+    "items": [
+     [
+      "H₂O",
+      "hb"
+     ],
+     [
+      "NH₃",
+      "hb"
+     ],
+     [
+      "HF",
+      "hb"
+     ],
+     [
+      "CH₃OH",
+      "hb",
+      "יש H שקשור ל-O."
+     ],
+     [
+      "CH₃NH₂",
+      "hb"
+     ],
+     [
+      "HCl",
+      "dd",
+      "מולקולה קוטבית, אבל Cl אינו N, O או F."
+     ],
+     [
+      "H₂S",
+      "dd"
+     ],
+     [
+      "SO₂",
+      "dd"
+     ],
+     [
+      "CH₃Cl",
+      "dd"
+     ],
+     [
+      "CH₃COCH₃",
+      "dd",
+      "אצטון קוטבי אך אין בו H קשור ל-O."
+     ],
+     [
+      "CO₂",
+      "ld",
+      "מולקולה לא קוטבית: רק כוחות לונדון."
+     ],
+     [
+      "CH₄",
+      "ld"
+     ],
+     [
+      "N₂",
+      "ld"
+     ],
+     [
+      "Cl₂",
+      "ld"
+     ],
+     [
+      "CCl₄",
+      "ld"
+     ],
+     [
+      "Ne",
+      "ld"
+     ]
+    ]
+   },
+   {
+    "t": "האם המולקולה יכולה ליצור קשרי מימן עם מולקולה זהה לה?",
+    "bins": {
+     "yes": "Yes",
+     "no": "No"
+    },
+    "items": [
+     [
+      "H₂O",
+      "yes"
+     ],
+     [
+      "NH₃",
+      "yes"
+     ],
+     [
+      "HF",
+      "yes"
+     ],
+     [
+      "Ethanol",
+      "yes"
+     ],
+     [
+      "Acetic acid",
+      "yes"
+     ],
+     [
+      "Ethylamine",
+      "yes"
+     ],
+     [
+      "CH₄",
+      "no"
+     ],
+     [
+      "HCl",
+      "no"
+     ],
+     [
+      "Dimethyl ether (CH₃OCH₃)",
+      "no",
+      "לאתר יש O אבל אין H קשור ל-O: אין קשר מימן עם עצמו (עם מים כן)."
+     ],
+     [
+      "Acetone",
+      "no"
+     ],
+     [
+      "CH₃Cl",
+      "no"
+     ],
+     [
+      "H₂S",
+      "no"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "לפי נקודת רתיחה עולה",
+    "steps": [
+     "CH₄",
+     "HCl",
+     "H₂O"
+    ],
+    "note": "לונדון, אחר כך דיפול-דיפול, ואז קשרי מימן."
+   },
+   {
+    "t": "לפי נקודת רתיחה עולה (גזים אצילים)",
+    "steps": [
+     "Ne",
+     "Ar",
+     "Kr",
+     "Xe"
+    ],
+    "note": "יותר אלקטרונים: כוחות לונדון חזקים יותר."
+   }
+  ]
+ }
+}

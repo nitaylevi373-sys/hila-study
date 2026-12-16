@@ -1,0 +1,4636 @@
+[
+ {
+  "id": "3.1-001",
+  "code": "3.1",
+  "s": "bio",
+  "q": "Which of the following groups consists of prokaryotic organisms?",
+  "o": [
+   "Fungi",
+   "Protists",
+   "Bacteria",
+   "Yeasts"
+  ],
+  "a": 2,
+  "e": "חיידקים הם פרוקריוטים: אין גרעין ואין אברונים עטופי ממברנה. פטריות (כולל שמרים) ופרוטיסטים הם אאוקריוטים."
+ },
+ {
+  "id": "3.1-002",
+  "code": "3.1",
+  "s": "bio",
+  "q": "An infectious agent that is not made of cells and can reproduce only inside a living host cell is a:",
+  "o": [
+   "Bacterium",
+   "Virus",
+   "Protozoan",
+   "Mold"
+  ],
+  "a": 1,
+  "e": "וירוס הוא חומר גנטי עטוף בחלבון, לא תא, ומתרבה רק בתוך תא מאכסן חי."
+ },
+ {
+  "id": "3.1-003",
+  "code": "3.1",
+  "s": "bio",
+  "q": "Which statement about pathogens is correct?",
+  "o": [
+   "Every human disease is caused by a pathogen",
+   "A pathogen is any organism capable of causing disease",
+   "Pathogens are always prokaryotic",
+   "Genetic disorders are a type of pathogenic disease"
+  ],
+  "a": 1,
+  "e": "פתוגן = כל אורגניזם שמסוגל לגרום למחלה. לא כל מחלה נגרמת מפתוגן: יש מחלות מרעלנים או מהפרעות גנטיות."
+ },
+ {
+  "id": "3.1-004",
+  "code": "3.1",
+  "s": "bio",
+  "q": "An organism is eukaryotic, lives in water, is unicellular and cannot be classified as a plant, an animal or a fungus. It is best classified as a:",
+  "o": [
+   "Bacterium",
+   "Protist",
+   "Virus",
+   "Yeast"
+  ],
+  "a": 1,
+  "e": "פרוטיסט מוגדר \"בשלילה\": אאוקריוט שהוא לא צמח, לא חיה ולא פטרייה. חיידק הוא פרוקריוט, ושמר הוא פטרייה."
+ },
+ {
+  "id": "3.2-001",
+  "code": "3.2",
+  "s": "bio",
+  "q": "A bacterial cell differs from a human cell in that the bacterial cell has:",
+  "o": [
+   "Ribosomes",
+   "A plasma membrane",
+   "A nucleoid without a nuclear envelope",
+   "DNA as its genetic material"
+  ],
+  "a": 2,
+  "e": "ריבוזומים, ממברנה ו-DNA קיימים בשני סוגי התאים. רק לחיידק יש nucleoid – אזור DNA בלי ממברנה גרעינית."
+ },
+ {
+  "id": "3.2-002",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Rod-shaped bacteria that are arranged in chains are called:",
+  "o": [
+   "Streptococci",
+   "Staphylococci",
+   "Streptobacilli",
+   "Spirochetes"
+  ],
+  "a": 2,
+  "e": "Bacilli = מוטות; strepto- = בשרשרת. Streptococci הם כדורים בשרשרת."
+ },
+ {
+  "id": "3.2-003",
+  "code": "3.2",
+  "s": "bio",
+  "q": "After Gram staining, a bacterium appears pink/red. Its cell wall most likely:",
+  "o": [
+   "Consists of a thick peptidoglycan layer only",
+   "Has a thin peptidoglycan layer and an outer membrane",
+   "Is made of chitin",
+   "Is absent"
+  ],
+  "a": 1,
+  "e": "Gram-negative נצבע אדום/ורוד: peptidoglycan דק + outer membrane. Gram-positive (Positive = Purple) – peptidoglycan עבה."
+ },
+ {
+  "id": "3.2-004",
+  "code": "3.2",
+  "s": "bio",
+  "q": "The main structural polymer of the bacterial cell wall is:",
+  "o": [
+   "Cellulose",
+   "Chitin",
+   "Peptidoglycan",
+   "Keratin"
+  ],
+  "a": 2,
+  "e": "דופן החיידק בנויה מ-peptidoglycan – סוכרים שמחוברים בפוליפפטידים קצרים. Chitin – בפטריות; cellulose – בצמחים."
+ },
+ {
+  "id": "3.2-005",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Bacterial plasmids:",
+  "o": [
+   "Are essential for bacterial survival",
+   "Contain most of the bacterial genes",
+   "Replicate independently of the chromosome and may carry antibiotic-resistance genes",
+   "Are found only in Gram-positive bacteria"
+  ],
+  "a": 2,
+  "e": "Plasmid = DNA מעגלי קטן, נפרד מהכרומוזום ומשתכפל בנפרד. גנים לא חיוניים שנותנים יתרון, כמו עמידות לאנטיביוטיקה."
+ },
+ {
+  "id": "3.2-006",
+  "code": "3.2",
+  "s": "bio",
+  "q": "A bacterium divides every 20 minutes under ideal conditions. Starting from a single cell, how many cells will there be after 2 hours?",
+  "o": [
+   "12",
+   "64",
+   "128",
+   "6"
+  ],
+  "a": 1,
+  "e": "שעתיים = 120 דקות = 6 דורות. 2⁶ = 64 תאים."
+ },
+ {
+  "id": "3.2-007",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Binary fission in bacteria:",
+  "o": [
+   "Produces genetically different daughter cells",
+   "Requires meiosis",
+   "Produces two genetically identical cells",
+   "Involves the formation of spores"
+  ],
+  "a": 2,
+  "e": "Binary fission היא רבייה א-מינית: ה-DNA המעגלי משוכפל והתא מתפצל לשני תאים זהים."
+ },
+ {
+  "id": "3.2-008",
+  "code": "3.2",
+  "s": "bio",
+  "q": "The uptake by a living bacterium of naked DNA released from a dead bacterium is called:",
+  "o": [
+   "Conjugation",
+   "Transduction",
+   "Transformation",
+   "Binary fission"
+  ],
+  "a": 2,
+  "e": "Transformation = קליטת DNA זר מהסביבה. Transduction = דרך וירוס; Conjugation = מגע ישיר דרך pilus."
+ },
+ {
+  "id": "3.2-009",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Transfer of bacterial genes from one bacterium to another by a bacteriophage is called:",
+  "o": [
+   "Transformation",
+   "Transduction",
+   "Conjugation",
+   "Vertical gene transfer"
+  ],
+  "a": 1,
+  "e": "Transduction: bacteriophage נושא בטעות גנים מחיידק אחד לחיידק אחר."
+ },
+ {
+  "id": "3.2-010",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Which statement correctly describes conjugation in E. coli?",
+  "o": [
+   "An F⁻ cell donates a plasmid to an F⁺ cell",
+   "An F⁺ cell transfers a copy of the F plasmid to an F⁻ cell through a sex pilus",
+   "DNA is carried between the cells by a virus",
+   "The donor cell takes up DNA from the medium"
+  ],
+  "a": 1,
+  "e": "התורם הוא F⁺; ה-sex pilus שלו נקשר ל-F⁻, נוצר conjugation bridge, וה-F plasmid משתכפל ועובר דרכו."
+ },
+ {
+  "id": "3.2-011",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Which of the following is an example of VERTICAL gene transfer?",
+  "o": [
+   "Transformation",
+   "Conjugation",
+   "Passing copies of a plasmid to daughter cells during binary fission",
+   "Transduction"
+  ],
+  "a": 2,
+  "e": "Vertical = מהורה לצאצא. שלוש הדרכים האחרות הן horizontal – לחיידק שאינו צאצא."
+ },
+ {
+  "id": "3.2-012",
+  "code": "3.2",
+  "s": "bio",
+  "q": "According to Koch’s postulates, which of the following is required to prove that a microorganism causes a disease?",
+  "o": [
+   "The microorganism must also be present in healthy individuals",
+   "The microorganism must be grown in pure culture and cause the same disease when introduced into a healthy host",
+   "The microorganism must be a bacterium",
+   "The microorganism must be visible under a light microscope"
+  ],
+  "a": 1,
+  "e": "Koch: נמצא בכל חולה ולא בבריאים; מבודדים ומגדלים ב-pure culture; הדבקת מאכסן בריא גורמת לאותה מחלה; מבודדים אותו שוב."
+ },
+ {
+  "id": "3.2-013",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Endotoxins are:",
+  "o": [
+   "Proteins secreted mainly by Gram-positive bacteria",
+   "Lipopolysaccharides that are part of the outer layer of the Gram-negative cell wall",
+   "Toxins that cause botulism and tetanus",
+   "Toxins produced by viruses"
+  ],
+  "a": 1,
+  "e": "Endotoxin = LPS, חלק מהדופן של gram-negative (לא מופרש). Botulinum ו-tetanus הם exotoxins."
+ },
+ {
+  "id": "3.2-014",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Botulinum toxin is an example of:",
+  "o": [
+   "An endotoxin",
+   "An exotoxin",
+   "A prion",
+   "An antimetabolite"
+  ],
+  "a": 1,
+  "e": "Exotoxin = חלבון מסיס שהחיידק מפריש; מתפשט בדם. Botulinum ו-tetanus הם exotoxins קטלניים."
+ },
+ {
+  "id": "3.2-015",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Penicillin is most effective against:",
+  "o": [
+   "Dormant (non-growing) bacteria",
+   "Actively growing bacteria",
+   "Viruses",
+   "Fungi"
+  ],
+  "a": 1,
+  "e": "Penicillin מונע קשירת שרשראות peptidoglycan בדופן חדשה, ולכן פוגע רק בתאים שגדלים."
+ },
+ {
+  "id": "3.2-016",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Penicillin acts by:",
+  "o": [
+   "Blocking DNA synthesis",
+   "Inhibiting transpeptidase, preventing cross-linking of peptidoglycan",
+   "Damaging the cell membrane",
+   "Inhibiting translation on bacterial ribosomes"
+  ],
+  "a": 1,
+  "e": "Penicillin מעכב את האנזים transpeptidase שקושר שרשראות peptidoglycan, והדופן נחלשת."
+ },
+ {
+  "id": "3.2-017",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Why are Gram-negative bacteria generally harder to treat with antibiotics than Gram-positive bacteria?",
+  "o": [
+   "They lack a cell wall",
+   "Their outer membrane acts as an additional barrier",
+   "Their peptidoglycan layer is thicker",
+   "They reproduce more slowly"
+  ],
+  "a": 1,
+  "e": "ל-gram-negative יש outer membrane שמהווה מחסום נוסף. דווקא שכבת ה-peptidoglycan שלהם דקה."
+ },
+ {
+  "id": "3.2-018",
+  "code": "3.2",
+  "s": "bio",
+  "q": "A patient infected with an antibiotic-resistant bacterial strain is given a double dose of the same antibiotic. What is the expected result?",
+  "o": [
+   "The double dose overcomes the resistance",
+   "The resistant bacteria are not affected at any dose",
+   "The bacteria become sensitive again",
+   "The bacteria turn into Gram-positive bacteria"
+  ],
+  "a": 1,
+  "e": "חיידק עמיד לא מושפע מהתרופה בשום מינון."
+ },
+ {
+  "id": "3.2-019",
+  "code": "3.2",
+  "s": "bio",
+  "q": "Which of the following diseases is caused by a bacterium?",
+  "o": [
+   "Malaria",
+   "Cholera",
+   "Measles",
+   "Thrush"
+  ],
+  "a": 1,
+  "e": "Cholera – חיידק. Malaria – פרוטיסט (Plasmodium); Measles – וירוס; Thrush – שמר (פטרייה)."
+ },
+ {
+  "id": "3.3-001",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Viruses are not considered living organisms mainly because they:",
+  "o": [
+   "Are too small to be seen with a light microscope",
+   "Lack a cellular structure and an independent metabolism",
+   "Contain RNA",
+   "Can infect bacteria"
+  ],
+  "a": 1,
+  "e": "לווירוס אין מבנה תאי, אין מטבוליזם ואין שכפול עצמאי. לכן מתארים אותו כ-active/inactive."
+ },
+ {
+  "id": "3.3-002",
+  "code": "3.3",
+  "s": "bio",
+  "q": "The protein coat that surrounds the viral genome is called the:",
+  "o": [
+   "Envelope",
+   "Capsid",
+   "Capsule",
+   "Cell wall"
+  ],
+  "a": 1,
+  "e": "Capsid = מעטפת החלבון. Envelope – שכבה נוספת אצל חלק מהווירוסים; capsule – רירית סביב דופן של חיידקים."
+ },
+ {
+  "id": "3.3-003",
+  "code": "3.3",
+  "s": "bio",
+  "q": "The envelope of an animal virus is composed of:",
+  "o": [
+   "Peptidoglycan",
+   "Viral proteins, host-cell lipids and glycoproteins",
+   "Chitin",
+   "Cellulose and viral RNA"
+  ],
+  "a": 1,
+  "e": "ה-envelope בנוי מחלבונים ויראליים + ליפידים של התא המאכסן + גליקופרוטאינים."
+ },
+ {
+  "id": "3.3-004",
+  "code": "3.3",
+  "s": "bio",
+  "q": "The fact that the rabies virus infects only neurons is an example of:",
+  "o": [
+   "Host range",
+   "Tissue tropism",
+   "Lysogeny",
+   "Transduction"
+  ],
+  "a": 1,
+  "e": "Tissue tropism – ברב-תאיים הווירוס תוקף רק תאים מסוימים: rabies ← נוירונים, hepatitis ← כבד."
+ },
+ {
+  "id": "3.3-005",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Which stage of the viral reproductive cycle determines the host range of a virus?",
+  "o": [
+   "Assembly",
+   "Release",
+   "Attachment",
+   "Genome replication"
+  ],
+  "a": 2,
+  "e": "Attachment – קשירה לקולטנים ספציפיים על התא – קובעת אילו תאים הווירוס יכול להדביק."
+ },
+ {
+  "id": "3.3-006",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Which sequence shows the correct order of the viral reproductive cycle?",
+  "o": [
+   "Entry → Attachment → Genome replication → Assembly → Release",
+   "Attachment → Entry → Transcription & translation → Genome replication → Assembly → Release",
+   "Attachment → Assembly → Entry → Release → Genome replication",
+   "Entry → Assembly → Attachment → Genome replication → Release"
+  ],
+  "a": 1,
+  "e": "6 השלבים: Attachment → Penetration/Entry → Transcription & Translation → Genome replication → Assembly → Release."
+ },
+ {
+  "id": "3.3-007",
+  "code": "3.3",
+  "s": "bio",
+  "q": "The enzyme reverse transcriptase synthesizes:",
+  "o": [
+   "RNA from a DNA template",
+   "DNA from an RNA template",
+   "Protein from mRNA",
+   "RNA from an RNA template"
+  ],
+  "a": 1,
+  "e": "Reverse transcriptase הופך RNA ל-DNA, שמשתלב בכרומוזום של המאכסן (retroviruses כמו HIV)."
+ },
+ {
+  "id": "3.3-008",
+  "code": "3.3",
+  "s": "bio",
+  "q": "The flow of genetic information in a retrovirus such as HIV is:",
+  "o": [
+   "DNA → RNA → protein",
+   "RNA → DNA → RNA → protein",
+   "Protein → RNA → DNA",
+   "RNA → protein → DNA"
+  ],
+  "a": 1,
+  "e": "ב-retrovirus: RNA ← reverse transcriptase ← DNA, ממנו RNA ואז חלבון."
+ },
+ {
+  "id": "3.3-009",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Influenza vaccines must be updated frequently. The best explanation is that:",
+  "o": [
+   "RNA viruses are larger than DNA viruses",
+   "RNA replication is error-prone, so RNA viruses mutate rapidly",
+   "Influenza replicates in the nucleus",
+   "Influenza has no capsid"
+  ],
+  "a": 1,
+  "e": "שכפול RNA מועד לטעויות ← הרבה מוטציות ← קשה לפתח חיסונים ותרופות."
+ },
+ {
+  "id": "3.3-010",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Where do most DNA viruses replicate their genome?",
+  "o": [
+   "In the cytoplasm of the host cell",
+   "In the nucleus of the host cell",
+   "On the host ribosomes",
+   "Outside the host cell"
+  ],
+  "a": 1,
+  "e": "DNA וירוסים משתכפלים בגרעין של התא המאכסן; RNA וירוסים – בציטופלזמה."
+ },
+ {
+  "id": "3.3-011",
+  "code": "3.3",
+  "s": "bio",
+  "q": "In the lysogenic cycle of a bacteriophage:",
+  "o": [
+   "The host cell is lysed immediately",
+   "The viral genome is integrated as a prophage and replicated together with the host chromosome",
+   "The virus leaves the cell by budding without integrating",
+   "Only viral proteins are produced"
+  ],
+  "a": 1,
+  "e": "Lysogenic: הגנום משתלב ב-DNA החיידק (prophage) ומשוכפל איתו בכל חלוקה. Lytic – פירוק מיידי של התא."
+ },
+ {
+  "id": "3.3-012",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Polio can cause permanent damage, while the common cold usually does not. The best explanation is that:",
+  "o": [
+   "Polio is caused by a bacterium",
+   "Mature neurons cannot regenerate, while respiratory epithelium can",
+   "The rhinovirus lacks a capsid",
+   "The common cold is cured by antibiotics"
+  ],
+  "a": 1,
+  "e": "הנזק תלוי ביכולת הרקמה להתחדש: אפיתל דרכי הנשימה מתחדש, נוירונים בוגרים לא."
+ },
+ {
+  "id": "3.3-013",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Which disease–virus pair is correctly matched?",
+  "o": [
+   "Measles – Paramyxovirus",
+   "Chickenpox – Rhabdovirus",
+   "Rabies – Filovirus",
+   "Ebola – Enterovirus"
+  ],
+  "a": 0,
+  "e": "Measles – Paramyxovirus. Chickenpox – Varicella-zoster; Rabies – Rhabdovirus; Ebola – Filovirus; Polio – Enterovirus."
+ },
+ {
+  "id": "3.3-014",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Prions are:",
+  "o": [
+   "Short circular RNA molecules without a protein coat",
+   "Misfolded proteins that cause normal proteins to misfold",
+   "Viruses without an envelope",
+   "Bacteria without a cell wall"
+  ],
+  "a": 1,
+  "e": "Prion = חלבון בלבד שהתקפל לא נכון ומעביר את הקיפול השגוי. גורם ל-BSE ו-CJD; אין טיפול."
+ },
+ {
+  "id": "3.3-015",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Hepatitis D in humans is caused by:",
+  "o": [
+   "A prion",
+   "A viroid-like RNA packaged inside the capsid of hepatitis B virus",
+   "A retrovirus",
+   "A protist"
+  ],
+  "a": 1,
+  "e": "Hepatitis D – viroid בתוך capsid של HBV."
+ },
+ {
+  "id": "3.3-016",
+  "code": "3.3",
+  "s": "bio",
+  "q": "A viroid consists of:",
+  "o": [
+   "Protein only",
+   "A short, single-stranded, circular RNA without a protein coat",
+   "Double-stranded DNA inside a capsid",
+   "A small bacterial cell"
+  ],
+  "a": 1,
+  "e": "Viroid = RNA חד-גדילי, מעגלי, \"עירום\" וקצר מאוד (250–400 נוקלאוטידים). Prion = חלבון בלבד."
+ },
+ {
+  "id": "3.3-017",
+  "code": "3.3",
+  "s": "bio",
+  "q": "Antibiotics are ineffective against viral infections because viruses:",
+  "o": [
+   "Have a thick peptidoglycan wall",
+   "Lack the cellular structures and metabolic pathways that antibiotics target",
+   "Are too small to absorb the drug",
+   "Are always surrounded by an envelope"
+  ],
+  "a": 1,
+  "e": "אנטיביוטיקה פוגעת בדופן, בריבוזומים או במטבוליזם של חיידקים. לווירוס אין את כל אלה."
+ },
+ {
+  "id": "3.4-001",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Fungal cell walls are composed mainly of:",
+  "o": [
+   "Peptidoglycan",
+   "Cellulose",
+   "Chitin",
+   "Lipopolysaccharide"
+  ],
+  "a": 2,
+  "e": "דופן פטריות = chitin (פולימר סוכרים שמכילים חנקן). דופן חיידקים = peptidoglycan."
+ },
+ {
+  "id": "3.4-002",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Fungi obtain their nutrients by:",
+  "o": [
+   "Photosynthesis",
+   "Phagocytosis",
+   "Secreting digestive enzymes onto the food and absorbing the products",
+   "Chemosynthesis"
+  ],
+  "a": 2,
+  "e": "פטריות הן הטרוטרופים: מפרישות אנזימים על מקור המזון, העיכול חיצוני, ואז סופגות."
+ },
+ {
+  "id": "3.4-003",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Coenocytic hyphae are:",
+  "o": [
+   "Divided by septa into separate cells",
+   "Continuous tubes of cytoplasm containing many nuclei without septa",
+   "Single round cells that reproduce by budding",
+   "Reproductive spores"
+  ],
+  "a": 1,
+  "e": "Coenocytic = בלי מחיצות, רב-גרעיני. Septate = עם מחיצות (septa)."
+ },
+ {
+  "id": "3.4-004",
+  "code": "3.4",
+  "s": "bio",
+  "q": "A tangled network of branched hyphae is called a:",
+  "o": [
+   "Mycelium",
+   "Fruiting body",
+   "Bud",
+   "Spore"
+  ],
+  "a": 0,
+  "e": "Mycelium = רשת של hyphae. פטריות שיוצרות mycelium נקראות molds."
+ },
+ {
+  "id": "3.4-005",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Budding in yeast produces:",
+  "o": [
+   "Genetically varied offspring through meiosis",
+   "Offspring that are genetically identical to the parent",
+   "Spores dispersed by wind",
+   "Septate hyphae"
+  ],
+  "a": 1,
+  "e": "Budding היא רבייה א-מינית: הצאצא הוא שיבוט – זהה גנטית להורה."
+ },
+ {
+  "id": "3.4-006",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Ringworm (tinea) is caused by:",
+  "o": [
+   "A parasitic worm",
+   "A fungus",
+   "A bacterium",
+   "A virus"
+  ],
+  "a": 1,
+  "e": "Ringworm היא פריחה פטרייתית – אין שום תולעת. קרובות: athlete’s foot, jock itch."
+ },
+ {
+  "id": "3.4-007",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Which polymer is found both in fungal cell walls and in the exoskeleton of insects?",
+  "o": [
+   "Peptidoglycan",
+   "Chitin",
+   "Cellulose",
+   "Keratin"
+  ],
+  "a": 1,
+  "e": "Chitin נמצא בדופן הפטריות ובשלד החיצוני של חרקים ופרוקי רגליים."
+ },
+ {
+  "id": "3.4-008",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Sexual reproduction in fungi differs from asexual reproduction in that it:",
+  "o": [
+   "Is faster",
+   "Involves meiosis and produces new genotypes",
+   "Produces clones",
+   "Does not involve spores"
+  ],
+  "a": 1,
+  "e": "רבייה מינית כוללת מיוזה ויוצרת גנוטיפים חדשים; א-מינית – מהירה, מעט שונות."
+ },
+ {
+  "id": "3.4-009",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Which group of patients is at the greatest risk of serious fungal infections?",
+  "o": [
+   "Professional athletes",
+   "Immunosuppressed patients and patients on long-term corticosteroids",
+   "Children with a common cold",
+   "Recently vaccinated adults"
+  ],
+  "a": 1,
+  "e": "בסיכון: מדוכאי חיסון ומי שמקבל סטרואידים למחלות דלקתיות."
+ },
+ {
+  "id": "3.4-010",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Candida species most commonly cause:",
+  "o": [
+   "Infections of the mouth or vagina",
+   "Malaria",
+   "Sleeping sickness",
+   "Tuberculosis"
+  ],
+  "a": 0,
+  "e": "Candida – זיהומים נפוצים בפה (thrush) או בנרתיק."
+ },
+ {
+  "id": "3.4-011",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Penicillin was discovered in 1928 by:",
+  "o": [
+   "Louis Pasteur",
+   "Robert Koch",
+   "Alexander Fleming",
+   "Howard Florey and Ernst Chain"
+  ],
+  "a": 2,
+  "e": "Fleming גילה במקרה (עובש Penicillium). Florey ו-Chain פיתחו את הייצור ב-1939."
+ },
+ {
+  "id": "3.4-012",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Most fungi play which ecological role?",
+  "o": [
+   "Producers",
+   "Decomposers",
+   "Primary consumers",
+   "Nitrogen fixers"
+  ],
+  "a": 1,
+  "e": "רוב הפטריות הן decomposers – מפרקות חומר אורגני מת וממחזרות אותו."
+ },
+ {
+  "id": "3.5-001",
+  "code": "3.5",
+  "s": "bio",
+  "q": "An amoeba moves by means of:",
+  "o": [
+   "Cilia",
+   "Flagella",
+   "Pseudopodia",
+   "Pili"
+  ],
+  "a": 2,
+  "e": "Pseudopodia = שלוחות ציטופלזמה (amoeba). Cilia – קצרים; flagella – ארוכים."
+ },
+ {
+  "id": "3.5-002",
+  "code": "3.5",
+  "s": "bio",
+  "q": "The vector that transmits malaria to humans is the:",
+  "o": [
+   "Tsetse fly",
+   "Female Anopheles mosquito",
+   "Sand fly",
+   "Domestic cat"
+  ],
+  "a": 1,
+  "e": "מלריה – Plasmodium, הנשא: יתושה נקבה (Anopheles). Tsetse – מחלת השינה; sand fly – Leishmania."
+ },
+ {
+  "id": "3.5-003",
+  "code": "3.5",
+  "s": "bio",
+  "q": "A pregnant woman is advised not to clean a cat’s litter box. This advice aims to prevent:",
+  "o": [
+   "Malaria",
+   "Leishmaniasis",
+   "Toxoplasmosis",
+   "Trichomoniasis"
+  ],
+  "a": 2,
+  "e": "Toxoplasma gondii – מחתולים; מסוכן במיוחד בתחילת הריון."
+ },
+ {
+  "id": "3.5-004",
+  "code": "3.5",
+  "s": "bio",
+  "q": "African sleeping sickness is caused by:",
+  "o": [
+   "Plasmodium",
+   "Trypanosoma brucei",
+   "Leishmania",
+   "Toxoplasma gondii"
+  ],
+  "a": 1,
+  "e": "Trypanosoma brucei, דרך זבובי tsetse; פוגע ב-CNS."
+ },
+ {
+  "id": "3.5-005",
+  "code": "3.5",
+  "s": "bio",
+  "q": "Trichomoniasis is:",
+  "o": [
+   "Transmitted by sand flies",
+   "A sexually transmitted infection caused by a protozoan",
+   "A fungal skin infection",
+   "Transmitted by mosquitoes"
+  ],
+  "a": 1,
+  "e": "Trichomonas vaginalis (protozoan) – מחלת מין. בגברים לרוב בלי תסמינים."
+ },
+ {
+  "id": "3.5-006",
+  "code": "3.5",
+  "s": "bio",
+  "q": "Which protist disease, transmitted by sand flies, mainly causes skin sores?",
+  "o": [
+   "Leishmaniasis",
+   "Malaria",
+   "Toxoplasmosis",
+   "Sleeping sickness"
+  ],
+  "a": 0,
+  "e": "Leishmaniasis – פצעים בעור; רוב מחלימים בלי טיפול."
+ },
+ {
+  "id": "3.5-007",
+  "code": "3.5",
+  "s": "bio",
+  "q": "Some protists carry out photosynthesis in light but feed on organic matter in the dark. Which statement best describes them?",
+  "o": [
+   "They are strictly autotrophic",
+   "They can be autotrophic at some times and heterotrophic at others",
+   "They are parasites",
+   "They are prokaryotes"
+  ],
+  "a": 1,
+  "e": "יש פרוטיסטים שמחליפים: אוטוטרופים בזמנים מסוימים והטרוטרופים באחרים."
+ },
+ {
+  "id": "3.5-008",
+  "code": "3.5",
+  "s": "bio",
+  "q": "Which statement about protists is correct?",
+  "o": [
+   "They are all unicellular",
+   "They are all prokaryotes",
+   "They are eukaryotes that may be unicellular, colonial or simple multicellular",
+   "They are all heterotrophs"
+  ],
+  "a": 2,
+  "e": "פרוטיסטים הם אאוקריוטים מגוונים: חד-תאיים, מושבות או רב-תאיים פשוטים; יש אוטוטרופים והטרוטרופים."
+ },
+ {
+  "id": "3.5-009",
+  "code": "3.5",
+  "s": "bio",
+  "q": "Which pair is INCORRECTLY matched?",
+  "o": [
+   "Malaria – Plasmodium",
+   "Sleeping sickness – Trypanosoma",
+   "Toxoplasmosis – tsetse fly",
+   "Leishmaniasis – sand fly"
+  ],
+  "a": 2,
+  "e": "Toxoplasmosis מגיעה מחתולים. Tsetse מעבירים את מחלת השינה."
+ },
+ {
+  "id": "3.1-005",
+  "code": "3.1",
+  "s": "bio",
+  "q": "Which feature is shared by bacteria, fungi and protists but NOT by viruses?",
+  "o": [
+   "Genetic material",
+   "Ribosomes and a cell membrane",
+   "The ability to cause disease",
+   "Proteins"
+  ],
+  "a": 1,
+  "e": "לכולם (גם לווירוסים) יש חומר גנטי וחלבונים. ריבוזומים וממברנה – רק לתאים."
+ },
+ {
+  "id": "3.4-013",
+  "code": "3.4",
+  "s": "bio",
+  "q": "Which structure is present in both bacteria and fungi?",
+  "o": [
+   "Nucleus",
+   "Cell wall",
+   "Mitochondria",
+   "Chitin"
+  ],
+  "a": 1,
+  "e": "לשניהם יש דופן – אבל מחומרים שונים: peptidoglycan בחיידקים, chitin בפטריות."
+ },
+ {
+  "id": "3.4-014",
+  "code": "3.4",
+  "s": "bio",
+  "q": "A pathogen is eukaryotic, has a chitin cell wall and reproduces by budding. It is most likely a:",
+  "o": [
+   "Bacterium",
+   "Yeast",
+   "Protozoan",
+   "Virus"
+  ],
+  "a": 1,
+  "e": "אאוקריוט + chitin + budding = שמר (פטרייה חד-תאית)."
+ },
+ {
+  "id": "3.5-010",
+  "code": "3.5",
+  "s": "bio",
+  "q": "A microorganism is unicellular, has a nucleus, has no cell wall, moves with cilia and ingests food by phagocytosis. It is most likely a:",
+  "o": [
+   "Bacterium",
+   "Yeast",
+   "Protozoan",
+   "Mold"
+  ],
+  "a": 2,
+  "e": "גרעין + בלי דופן + cilia + phagocytosis = protozoan (פרוטיסט דמוי חיה)."
+ },
+ {
+  "id": "4.3-001",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Endocrine glands differ from exocrine glands in that endocrine glands:",
+  "o": [
+   "Secrete their products through ducts",
+   "Secrete hormones into the interstitial fluid and blood without ducts",
+   "Are found only in the brain",
+   "Secrete digestive enzymes"
+  ],
+  "a": 1,
+  "e": "אנדוקריניות מפרישות לנוזל הבין-תאי ומשם לדם, בלי צינורות. אקסוקריניות – לצינורות."
+ },
+ {
+  "id": "4.3-002",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which of the following is an exocrine gland?",
+  "o": [
+   "Thyroid gland",
+   "Adrenal gland",
+   "Sebaceous gland",
+   "Pituitary gland"
+  ],
+  "a": 2,
+  "e": "בלוטות זיעה, sebaceous, ריר ועיכול הן אקסוקריניות."
+ },
+ {
+  "id": "4.3-003",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Steroid hormones are synthesized from:",
+  "o": [
+   "Tyrosine",
+   "Tryptophan",
+   "Cholesterol",
+   "Glucose"
+  ],
+  "a": 2,
+  "e": "סטרואידים (cortisol, aldosterone, הורמוני מין) מסיסים בשומן ונבנים מ-cholesterol."
+ },
+ {
+  "id": "4.3-004",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which of the following hormones is a steroid?",
+  "o": [
+   "Insulin",
+   "Cortisol",
+   "Epinephrine",
+   "Glucagon"
+  ],
+  "a": 1,
+  "e": "Cortisol – סטרואיד מה-adrenal cortex. Insulin ו-glucagon – פפטידים; epinephrine – נגזרת tyrosine."
+ },
+ {
+  "id": "4.3-005",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Thyroxine (T₄) is synthesized from:",
+  "o": [
+   "Cholesterol",
+   "Tyrosine and iodine",
+   "Tryptophan",
+   "Two peptide chains linked by disulfide bonds"
+  ],
+  "a": 1,
+  "e": "T₃ ו-T₄ הם נגזרות חומצות אמינו: tyrosine + iodide."
+ },
+ {
+  "id": "4.3-006",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Melatonin is synthesized from:",
+  "o": [
+   "Tyrosine",
+   "Serotonin, which is derived from tryptophan",
+   "Cholesterol",
+   "Glucose"
+  ],
+  "a": 1,
+  "e": "Melatonin מ-serotonin, שמגיע מ-tryptophan."
+ },
+ {
+  "id": "4.3-007",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which hormone is a peptide (protein) hormone?",
+  "o": [
+   "Testosterone",
+   "Aldosterone",
+   "Insulin",
+   "T₃"
+  ],
+  "a": 2,
+  "e": "Insulin – שתי שרשראות עם קשרי disulfide. Testosterone ו-aldosterone – סטרואידים; T₃ – נגזרת tyrosine."
+ },
+ {
+  "id": "4.3-008",
+  "code": "4.3",
+  "s": "bio",
+  "q": "A hormone that acts on the same cell that secreted it is an example of:",
+  "o": [
+   "Endocrine signaling",
+   "Paracrine signaling",
+   "Autocrine signaling",
+   "Neuroendocrine signaling"
+  ],
+  "a": 2,
+  "e": "Autocrine = פועל על התא שייצר אותו. Paracrine = על תאים קרובים."
+ },
+ {
+  "id": "4.3-009",
+  "code": "4.3",
+  "s": "bio",
+  "q": "In paracrine signaling, the hormone:",
+  "o": [
+   "Travels in the blood to distant target cells",
+   "Diffuses through the interstitial fluid and acts on nearby cells",
+   "Acts on the cell that produced it",
+   "Is released by neurons into the blood"
+  ],
+  "a": 1,
+  "e": "Paracrine – מתפזר בנוזל הבין-תאי ופועל על תאים סמוכים."
+ },
+ {
+  "id": "4.3-010",
+  "code": "4.3",
+  "s": "bio",
+  "q": "A lipid-soluble hormone typically acts by:",
+  "o": [
+   "Binding a membrane G-protein–coupled receptor and raising cAMP",
+   "Crossing the membrane and binding an intracellular receptor; the complex acts as a transcription factor",
+   "Opening ion channels in the membrane only",
+   "Being broken down in the cytoplasm into a second messenger"
+  ],
+  "a": 1,
+  "e": "סטרואידים עוברים את הממברנה ← קולטן בציטופלזמה/גרעין ← hormone–receptor complex = transcription factor."
+ },
+ {
+  "id": "4.3-011",
+  "code": "4.3",
+  "s": "bio",
+  "q": "In the G-protein signaling pathway of water-soluble hormones, the second messenger is:",
+  "o": [
+   "GTP",
+   "cAMP",
+   "ATP",
+   "Adenylyl cyclase"
+  ],
+  "a": 1,
+  "e": "Adenylyl cyclase (אנזים) הופך ATP ל-cAMP – השליח השני, שמפעיל protein kinases."
+ },
+ {
+  "id": "4.3-012",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which sequence correctly describes the action of a water-soluble hormone?",
+  "o": [
+   "Hormone binds membrane receptor → G protein exchanges GDP for GTP → adenylyl cyclase → cAMP → protein kinases",
+   "Hormone enters cell → binds nuclear receptor → mRNA synthesis",
+   "cAMP → adenylyl cyclase → G protein → hormone binding",
+   "Protein kinase → G protein → cAMP → receptor"
+  ],
+  "a": 0,
+  "e": "הורמון מסיס במים לא נכנס לתא: קולטן ← G protein (GTP מחליף GDP) ← adenylyl cyclase ← cAMP ← protein kinases."
+ },
+ {
+  "id": "4.3-013",
+  "code": "4.3",
+  "s": "bio",
+  "q": "The effects of steroid hormones usually appear more slowly than those of peptide hormones because steroids:",
+  "o": [
+   "Are larger molecules",
+   "Act by changing gene transcription and protein synthesis",
+   "Do not travel in the blood",
+   "Bind receptors on the cell membrane"
+  ],
+  "a": 1,
+  "e": "סטרואידים פועלים דרך שינוי שעתוק ← סינתזת חלבונים, תהליך של שעות."
+ },
+ {
+  "id": "4.3-014",
+  "code": "4.3",
+  "s": "bio",
+  "q": "In the blood, steroid and thyroid hormones are mostly:",
+  "o": [
+   "Dissolved freely in plasma",
+   "Carried bound to plasma proteins",
+   "Carried inside red blood cells",
+   "Transported only in lymph"
+  ],
+  "a": 1,
+  "e": "סטרואידים והורמוני תריס נישאים קשורים לחלבוני פלזמה; פפטידים מסיסים בפלזמה."
+ },
+ {
+  "id": "4.3-015",
+  "code": "4.3",
+  "s": "bio",
+  "q": "ADH and oxytocin are:",
+  "o": [
+   "Produced and released by the anterior pituitary",
+   "Produced in the hypothalamus and released from the posterior pituitary",
+   "Produced by epithelial cells of the posterior pituitary",
+   "Produced by the adrenal medulla"
+  ],
+  "a": 1,
+  "e": "הם מיוצרים בהיפותלמוס, יורדים באקסונים ונאגרים ב-posterior pituitary עד שחרור."
+ },
+ {
+  "id": "4.3-016",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Hypothalamic releasing hormones reach the anterior pituitary through:",
+  "o": [
+   "Axons of hypothalamic neurons",
+   "The hypophyseal portal veins",
+   "The lymphatic system",
+   "The cerebrospinal fluid"
+  ],
+  "a": 1,
+  "e": "Releasing/inhibiting hormones ← portal veins ← רשת נימים שנייה ב-anterior pituitary."
+ },
+ {
+  "id": "4.3-017",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Embryologically, the anterior pituitary (adenohypophysis) originates from:",
+  "o": [
+   "Brain tissue",
+   "Epithelial tissue",
+   "Muscle tissue",
+   "Bone tissue"
+  ],
+  "a": 1,
+  "e": "Anterior = אפיתל; Posterior = רקמת מוח."
+ },
+ {
+  "id": "4.3-018",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which hormone is NOT secreted by the anterior pituitary?",
+  "o": [
+   "Growth hormone",
+   "ACTH",
+   "Oxytocin",
+   "TSH"
+  ],
+  "a": 2,
+  "e": "Oxytocin מיוצר בהיפותלמוס ומשתחרר מה-posterior pituitary."
+ },
+ {
+  "id": "4.3-019",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Growth hormone promotes skeletal growth mainly by:",
+  "o": [
+   "Acting directly on bone without intermediates",
+   "Stimulating the liver to produce IGFs",
+   "Inhibiting somatostatin in bone",
+   "Increasing the secretion of T₄"
+  ],
+  "a": 1,
+  "e": "השפעה עקיפה: GH ← כבד מייצר IGFs ← גדילה של השלד והרקמות."
+ },
+ {
+  "id": "4.3-020",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Somatostatin (GHIH) secreted by the hypothalamus:",
+  "o": [
+   "Stimulates GH release",
+   "Inhibits GH release",
+   "Stimulates ACTH release",
+   "Stimulates insulin-like growth factors"
+  ],
+  "a": 1,
+  "e": "GHRH מעודד הפרשת GH; GHIH = somatostatin מעכב."
+ },
+ {
+  "id": "4.3-021",
+  "code": "4.3",
+  "s": "bio",
+  "q": "An adult develops enlarged hands and feet and thickened facial bones without any increase in height. The most likely diagnosis is:",
+  "o": [
+   "Gigantism",
+   "Acromegaly",
+   "Pituitary dwarfism",
+   "Cretinism"
+  ],
+  "a": 1,
+  "e": "עודף GH בבגרות = acromegaly. בילדות = gigantism."
+ },
+ {
+  "id": "4.3-022",
+  "code": "4.3",
+  "s": "bio",
+  "q": "A child has short stature with normal body proportions and normal intelligence. The most likely cause is:",
+  "o": [
+   "Cretinism",
+   "A deficiency of growth hormone",
+   "Addison disease",
+   "Graves’ disease"
+  ],
+  "a": 1,
+  "e": "Pituitary dwarfism – חוסר GH בילדות: נמוך, אבל פרופורציות ואינטליגנציה תקינות. ב-cretinism יש מוגבלות שכלית."
+ },
+ {
+  "id": "4.3-023",
+  "code": "4.3",
+  "s": "bio",
+  "q": "The zona glomerulosa of the adrenal cortex secretes:",
+  "o": [
+   "Cortisol",
+   "Aldosterone",
+   "Androgens",
+   "Epinephrine"
+  ],
+  "a": 1,
+  "e": "Glomerulosa ← aldosterone (mineralocorticoid); Fasciculata ← cortisol; Reticularis ← androgens."
+ },
+ {
+  "id": "4.3-024",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which option lists the zones of the adrenal cortex from the outside inwards, with their main products?",
+  "o": [
+   "Reticularis (androgens) – fasciculata (cortisol) – glomerulosa (aldosterone)",
+   "Glomerulosa (aldosterone) – fasciculata (cortisol) – reticularis (androgens)",
+   "Fasciculata (cortisol) – glomerulosa (aldosterone) – reticularis (androgens)",
+   "Glomerulosa (cortisol) – reticularis (aldosterone) – fasciculata (androgens)"
+  ],
+  "a": 1,
+  "e": "סדר מבחוץ פנימה: G-F-R (Glomerulosa, Fasciculata, Reticularis)."
+ },
+ {
+  "id": "4.3-025",
+  "code": "4.3",
+  "s": "bio",
+  "q": "The adrenal medulla is controlled mainly by:",
+  "o": [
+   "ACTH from the anterior pituitary",
+   "Sympathetic nerves that release acetylcholine",
+   "TSH",
+   "Insulin"
+  ],
+  "a": 1,
+  "e": "ה-medulla היא ממקור עצבי ונשלטת בעצבים סימפתטיים שמשחררים acetylcholine."
+ },
+ {
+  "id": "4.3-026",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which of the following is NOT part of the alarm response caused by epinephrine?",
+  "o": [
+   "Increased heart rate",
+   "Dilation of the bronchi",
+   "Increased digestive activity",
+   "Increased blood glucose"
+  ],
+  "a": 2,
+  "e": "בתגובת alarm העיכול מדוכא; הדופק, הרחבת הסימפונות והגלוקוז בדם עולים."
+ },
+ {
+  "id": "4.3-027",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which pathway describes the hormonal response to chronic stress?",
+  "o": [
+   "Hypothalamus: CRH → anterior pituitary: ACTH → adrenal cortex: cortisol",
+   "Hypothalamus: TRH → anterior pituitary: TSH → thyroid: T₄",
+   "Adrenal cortex: ACTH → hypothalamus: CRH → cortisol",
+   "Posterior pituitary: ACTH → adrenal medulla: epinephrine"
+  ],
+  "a": 0,
+  "e": "stress → CRH → ACTH → cortisol (+ aldosterone) מה-cortex."
+ },
+ {
+  "id": "4.3-028",
+  "code": "4.3",
+  "s": "bio",
+  "q": "A patient takes high doses of a synthetic glucocorticoid for a long time. What happens to the secretion of CRH and ACTH?",
+  "o": [
+   "Both increase",
+   "Both decrease, because of negative feedback",
+   "CRH increases and ACTH decreases",
+   "They do not change"
+  ],
+  "a": 1,
+  "e": "cortisol גבוה מעכב CRH ו-ACTH (negative feedback)."
+ },
+ {
+  "id": "4.3-029",
+  "code": "4.3",
+  "s": "bio",
+  "q": "A patient has a \"moon face\", fat deposits around the trunk and high blood glucose. The most likely diagnosis is:",
+  "o": [
+   "Addison disease",
+   "Cushing’s syndrome",
+   "Hypothyroidism",
+   "Graves’ disease"
+  ],
+  "a": 1,
+  "e": "Cushing = עודף glucocorticoids: שומן סביב הגו, פני ירח, גלוקוז גבוה (adrenal diabetes)."
+ },
+ {
+  "id": "4.3-030",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Addison disease is caused by:",
+  "o": [
+   "An excess of cortisol",
+   "A deficiency of glucocorticoids",
+   "An excess of growth hormone",
+   "Antibodies that activate TSH receptors"
+  ],
+  "a": 1,
+  "e": "Addison = חוסר glucocorticoids: עייפות, חולשה, ירידה במשקל. Addisonian crisis – מסכן חיים."
+ },
+ {
+  "id": "4.3-031",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Graves’ disease is caused by:",
+  "o": [
+   "Antibodies that destroy the thyroid, causing hypothyroidism",
+   "Antibodies that activate TSH receptors, causing hyperthyroidism",
+   "A lack of dietary iodine",
+   "Excess growth hormone"
+  ],
+  "a": 1,
+  "e": "Graves – אוטואימונית: נוגדנים מפעילים את קולטני TSH ← hyperthyroidism, goiter, לעיתים exophthalmos."
+ },
+ {
+  "id": "4.3-032",
+  "code": "4.3",
+  "s": "bio",
+  "q": "A patient loses weight despite eating more than usual, is nervous, and has a very high metabolic rate. The most likely diagnosis is:",
+  "o": [
+   "Hypothyroidism",
+   "Hyperthyroidism",
+   "Addison disease",
+   "Cushing’s syndrome"
+  ],
+  "a": 1,
+  "e": "Hyperthyroidism: מטבוליזם +60%, רעב ואכילה מוגברת אבל ירידה במשקל, עצבנות."
+ },
+ {
+  "id": "4.3-033",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Severe hypothyroidism in infancy that causes intellectual disability and impaired physical development is called:",
+  "o": [
+   "Acromegaly",
+   "Cretinism",
+   "Pituitary dwarfism",
+   "Graves’ disease"
+  ],
+  "a": 1,
+  "e": "Cretinism – היפותירואידיזם קיצוני בינקות/ילדות."
+ },
+ {
+  "id": "4.3-034",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which hormonal sequence is activated by exposure to cold?",
+  "o": [
+   "TRH → TSH → T₃/T₄",
+   "CRH → ACTH → cortisol",
+   "GHRH → GH → IGF",
+   "TSH → TRH → T₄"
+  ],
+  "a": 0,
+  "e": "cold → hypothalamus: TRH → anterior pituitary: TSH → thyroid: T₃ + T₄ → מטבוליזם וחום עולים."
+ },
+ {
+  "id": "4.3-035",
+  "code": "4.3",
+  "s": "bio",
+  "q": "T₃ differs from T₄ in that T₃:",
+  "o": [
+   "Contains three iodine atoms instead of four",
+   "Is a steroid hormone",
+   "Is synthesized from tryptophan",
+   "Is secreted by the parathyroid glands"
+  ],
+  "a": 0,
+  "e": "T₄ (thyroxine) – 4 אטומי יוד; T₃ (triiodothyronine) – 3."
+ },
+ {
+  "id": "4.3-036",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Parathyroid hormone (PTH) regulates the blood level of:",
+  "o": [
+   "Glucose",
+   "Calcium",
+   "Sodium and water",
+   "Iodine"
+  ],
+  "a": 1,
+  "e": "Chief cells בפאראתירואיד מפרישים PTH – מווסת סידן בדם."
+ },
+ {
+  "id": "4.3-037",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Blood levels of melatonin are:",
+  "o": [
+   "High during the day and low at night",
+   "High at night and low during the day",
+   "Constant throughout 24 hours",
+   "Highest right after meals"
+  ],
+  "a": 1,
+  "e": "Melatonin נמוך ביום וגבוה בלילה ← circadian rhythms."
+ },
+ {
+  "id": "4.3-038",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Glucagon raises blood glucose by:",
+  "o": [
+   "Stimulating glucose uptake by muscle cells",
+   "Stimulating glycogen breakdown and gluconeogenesis in the liver",
+   "Increasing fat storage in adipose tissue",
+   "Stimulating insulin secretion"
+  ],
+  "a": 1,
+  "e": "Glucagon: glycogen ← glucose בכבד, ו-gluconeogenesis."
+ },
+ {
+  "id": "4.3-039",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Shortly after a carbohydrate-rich meal:",
+  "o": [
+   "α cells secrete more glucagon",
+   "β cells secrete more insulin",
+   "The liver releases more glucose into the blood",
+   "Gluconeogenesis increases"
+  ],
+  "a": 1,
+  "e": "גלוקוז בדם עולה ← β cells מפרישים insulin."
+ },
+ {
+  "id": "4.3-040",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Which of the following is NOT an effect of insulin?",
+  "o": [
+   "Increased glucose uptake by liver, muscle and fat cells",
+   "The liver stops releasing glucose",
+   "Increased gluconeogenesis",
+   "Increased fat storage"
+  ],
+  "a": 2,
+  "e": "Gluconeogenesis היא השפעה של glucagon. Insulin מוריד גלוקוז ומגביר אגירת שומן."
+ },
+ {
+  "id": "4.3-041",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Type 1 diabetes is characterized by:",
+  "o": [
+   "Insulin resistance with normal insulin levels",
+   "Autoimmune destruction of β cells",
+   "Accounting for over 90% of diabetes cases",
+   "Treatment by diet alone in most patients"
+  ],
+  "a": 1,
+  "e": "Type 1 – T cells הורסים תאי β ← חוסר insulin ← זריקות. מעל 90% מהחולים הם Type 2."
+ },
+ {
+  "id": "4.3-042",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Type 2 diabetes is mainly characterized by:",
+  "o": [
+   "Absence of β cells",
+   "Insulin resistance",
+   "Excess glucagon from a pancreatic tumor",
+   "Autoimmune destruction of α cells"
+  ],
+  "a": 1,
+  "e": "Type 2: יש insulin, אבל התאים לא מגיבים (insulin resistance)."
+ },
+ {
+  "id": "4.3-043",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Leptin is a hormone that:",
+  "o": [
+   "Is released by adipose tissue and acts on the hypothalamus to produce satiety",
+   "Is released by the pancreas and lowers blood glucose",
+   "Is released by the pineal gland at night",
+   "Stimulates hunger before meals"
+  ],
+  "a": 0,
+  "e": "Leptin משתחרר מרקמת שומן אחרי אכילה ← נקשר לנוירונים בהיפותלמוס ← שובע."
+ },
+ {
+  "id": "4.3-044",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Compared with nervous signaling, endocrine signaling has:",
+  "o": [
+   "A faster onset and shorter duration",
+   "A slower onset, a longer duration and widespread targets",
+   "Only local effects",
+   "Neurotransmitters acting at synapses"
+  ],
+  "a": 1,
+  "e": "עצבי: מילישניות, קצר, מקומי. אנדוקריני: שניות עד ימים, ארוך, לכל הגוף."
+ },
+ {
+  "id": "4.3-045",
+  "code": "4.3",
+  "s": "bio",
+  "q": "The hypothalamus is considered the link between the nervous and endocrine systems because:",
+  "o": [
+   "It secretes digestive enzymes",
+   "Its neurons produce hormones that control the pituitary gland",
+   "It is located in the pancreas",
+   "It secretes insulin"
+  ],
+  "a": 1,
+  "e": "נוירונים בהיפותלמוס מייצרים releasing hormones, ADH ו-oxytocin, ושולטים ב-pituitary."
+ },
+ {
+  "id": "4.3-046",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Oxytocin stimulates:",
+  "o": [
+   "Water reabsorption in the kidneys",
+   "Uterine contractions during labor and milk ejection",
+   "An increase in blood glucose",
+   "Calcium release from bone"
+  ],
+  "a": 1,
+  "e": "Oxytocin – צירי לידה ויציאת חלב בהנקה. ספיגת מים בכליות = ADH."
+ },
+ {
+  "id": "4.3-047",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Antidiuretic hormone (ADH) increases:",
+  "o": [
+   "Glucose uptake by cells",
+   "Water reabsorption in the kidneys",
+   "Heart rate",
+   "Melatonin secretion"
+  ],
+  "a": 1,
+  "e": "ADH (vasopressin) – ספיגה חוזרת של מים בכליות."
+ },
+ {
+  "id": "4.3-048",
+  "code": "4.3",
+  "s": "bio",
+  "q": "A drug blocks the enzyme adenylyl cyclase. The action of which hormone would be most directly impaired?",
+  "o": [
+   "Cortisol",
+   "Testosterone",
+   "Glucagon",
+   "Aldosterone"
+  ],
+  "a": 2,
+  "e": "Glucagon הוא פפטיד שפועל דרך G protein ← adenylyl cyclase ← cAMP. שלושת האחרים סטרואידים עם קולטן תוך-תאי."
+ },
+ {
+  "id": "4.3-049",
+  "code": "4.3",
+  "s": "bio",
+  "q": "A tumor of the zona fasciculata that secretes excess hormone would most likely cause:",
+  "o": [
+   "Addison disease",
+   "Cushing’s syndrome",
+   "Acromegaly",
+   "Graves’ disease"
+  ],
+  "a": 1,
+  "e": "Fasciculata ← cortisol. עודף glucocorticoids = Cushing."
+ },
+ {
+  "id": "4.3-050",
+  "code": "4.3",
+  "s": "bio",
+  "q": "A patient with Graves’ disease has a LOW level of TSH in the blood. The best explanation is that:",
+  "o": [
+   "A pituitary tumor destroys TSH-producing cells",
+   "High T₃/T₄ inhibit TRH and TSH by negative feedback, while antibodies keep stimulating the thyroid",
+   "The patient lacks iodine",
+   "ADH secretion is deficient"
+  ],
+  "a": 1,
+  "e": "ב-Graves הנוגדנים מפעילים את הקולטן במקום TSH; ה-T₃/T₄ הגבוהים מדכאים את TRH ו-TSH."
+ },
+ {
+  "id": "4.3-051",
+  "code": "4.3",
+  "s": "bio",
+  "q": "Dietary iodine deficiency lowers the production of thyroid hormones. Which hormone level would be ELEVATED?",
+  "o": [
+   "T₄",
+   "TSH",
+   "Cortisol",
+   "Calcitonin"
+  ],
+  "a": 1,
+  "e": "T₃/T₄ נמוכים ← אין negative feedback ← TRH ו-TSH עולים (ו-TSH מגדיל את הבלוטה – goiter)."
+ },
+ {
+  "id": "7.1-001",
+  "code": "7.1",
+  "s": "chem",
+  "q": "According to the Brønsted–Lowry definition, a base is a(n):",
+  "o": [
+   "Proton donor",
+   "Proton acceptor",
+   "Electron-pair acceptor",
+   "Substance that produces OH⁻ in water only"
+  ],
+  "a": 1,
+  "e": "Brønsted–Lowry: חומצה = proton donor; בסיס = proton acceptor. \"מייצר OH⁻\" זו הגדרת Arrhenius."
+ },
+ {
+  "id": "7.1-002",
+  "code": "7.1",
+  "s": "chem",
+  "q": "In the reaction NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, water acts as a:",
+  "o": [
+   "Brønsted–Lowry acid",
+   "Brønsted–Lowry base",
+   "Lewis acid",
+   "Spectator molecule"
+  ],
+  "a": 0,
+  "e": "המים תורמים H⁺ ל-NH₃, ולכן הם חומצה כאן. NH₃ הוא הבסיס."
+ },
+ {
+  "id": "7.1-003",
+  "code": "7.1",
+  "s": "chem",
+  "q": "The conjugate base of H₂PO₄⁻ is:",
+  "o": [
+   "H₃PO₄",
+   "HPO₄²⁻",
+   "PO₄³⁻",
+   "H₃O⁺"
+  ],
+  "a": 1,
+  "e": "Conjugate base = מורידים H⁺ אחד: H₂PO₄⁻ ← HPO₄²⁻. (H₃PO₄ הוא ה-conjugate acid.)"
+ },
+ {
+  "id": "7.1-004",
+  "code": "7.1",
+  "s": "chem",
+  "q": "The conjugate acid of HCO₃⁻ is:",
+  "o": [
+   "CO₃²⁻",
+   "H₂CO₃",
+   "CO₂",
+   "OH⁻"
+  ],
+  "a": 1,
+  "e": "Conjugate acid = מוסיפים H⁺: HCO₃⁻ ← H₂CO₃."
+ },
+ {
+  "id": "7.1-005",
+  "code": "7.1",
+  "s": "chem",
+  "q": "Which species is amphoteric (can act as both an acid and a base)?",
+  "o": [
+   "NH₄⁺",
+   "Cl⁻",
+   "HCO₃⁻",
+   "Na⁺"
+  ],
+  "a": 2,
+  "e": "HCO₃⁻ יכול לתרום H⁺ (← CO₃²⁻) או לקבל H⁺ (← H₂CO₃). NH₄⁺ לא יכול לקבל עוד H⁺."
+ },
+ {
+  "id": "7.1-006",
+  "code": "7.1",
+  "s": "chem",
+  "q": "Which of the following is a strong acid?",
+  "o": [
+   "HF",
+   "HNO₂",
+   "HClO₄",
+   "H₃PO₄"
+  ],
+  "a": 2,
+  "e": "HClO₄ – 4 חמצנים מול מימן אחד ← חזקה. HF, HNO₂ ו-H₃PO₄ – חלשות."
+ },
+ {
+  "id": "7.1-007",
+  "code": "7.1",
+  "s": "chem",
+  "q": "Which of the following is a weak base?",
+  "o": [
+   "KOH",
+   "Ba(OH)₂",
+   "NH₃",
+   "CsOH"
+  ],
+  "a": 2,
+  "e": "NH₃ בסיס חלש. KOH, CsOH (טור 1) ו-Ba(OH)₂ – בסיסים חזקים."
+ },
+ {
+  "id": "7.1-008",
+  "code": "7.1",
+  "s": "chem",
+  "q": "Which list contains ONLY strong acids?",
+  "o": [
+   "HCl, HNO₃, HF",
+   "HBr, H₂SO₄, HClO₄",
+   "HI, H₂CO₃, HNO₃",
+   "HCl, CH₃COOH, H₂SO₄"
+  ],
+  "a": 1,
+  "e": "HF, H₂CO₃ ו-CH₃COOH הן חלשות. HBr, H₂SO₄ ו-HClO₄ – כולן חזקות."
+ },
+ {
+  "id": "7.1-009",
+  "code": "7.1",
+  "s": "chem",
+  "q": "An aqueous solution of which salt is basic?",
+  "o": [
+   "NH₄Cl",
+   "NaNO₃",
+   "CH₃COONa",
+   "KCl"
+  ],
+  "a": 2,
+  "e": "CH₃COONa: בסיס חזק + חומצה חלשה ← CH₃COO⁻ בסיס חלש ← תמיסה בסיסית."
+ },
+ {
+  "id": "7.1-010",
+  "code": "7.1",
+  "s": "chem",
+  "q": "An aqueous solution of FeCl₃ is:",
+  "o": [
+   "Acidic",
+   "Basic",
+   "Neutral",
+   "Amphoteric"
+  ],
+  "a": 0,
+  "e": "Fe(OH)₃ בסיס חלש + HCl חומצה חזקה ← הקטיון חומצי ← תמיסה חומצית."
+ },
+ {
+  "id": "7.1-011",
+  "code": "7.1",
+  "s": "chem",
+  "q": "In the reaction BF₃ + NH₃ → F₃B–NH₃, ammonia acts as a:",
+  "o": [
+   "Lewis acid",
+   "Lewis base",
+   "Arrhenius acid",
+   "Brønsted–Lowry acid"
+  ],
+  "a": 1,
+  "e": "NH₃ תורם זוג אלקטרונים (Lewis base) לאורביטל הריק של BF₃ (Lewis acid)."
+ },
+ {
+  "id": "7.1-012",
+  "code": "7.1",
+  "s": "chem",
+  "q": "Which species is a Lewis acid but NOT a Brønsted–Lowry acid?",
+  "o": [
+   "HCl",
+   "BF₃",
+   "H₂O",
+   "NH₄⁺"
+  ],
+  "a": 1,
+  "e": "ל-BF₃ אין מימן לתרום, אבל הוא מקבל זוג אלקטרונים. Lewis מרחיב את הגדרת החומצות."
+ },
+ {
+  "id": "7.1-013",
+  "code": "7.1",
+  "s": "chem",
+  "q": "An amino acid with an isoelectric point of about 6 is dissolved in a solution of pH 2. Its predominant form is:",
+  "o": [
+   "Negatively charged",
+   "Positively charged",
+   "A neutral zwitterion",
+   "Uncharged, with no ionized groups"
+  ],
+  "a": 1,
+  "e": "בתמיסה חומצית קבוצת ה-NH₂ מקבלת H⁺ (NH₃⁺) וה-COOH לא מיונן ← מטען חיובי."
+ },
+ {
+  "id": "7.1-014",
+  "code": "7.1",
+  "s": "chem",
+  "q": "A small amount of HCl is added to a solution of acetic acid. What happens to the equilibrium CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺?",
+  "o": [
+   "It shifts to the left, decreasing [CH₃COO⁻]",
+   "It shifts to the right, increasing the ionization of acetic acid",
+   "It is not affected",
+   "The pH increases"
+  ],
+  "a": 0,
+  "e": "יותר H₃O⁺ ← לפי Le Chatelier שיווי המשקל זז שמאלה ← פחות CH₃COO⁻. ה-pH יורד."
+ },
+ {
+  "id": "7.1-015",
+  "code": "7.1",
+  "s": "chem",
+  "q": "Which acid is triprotic?",
+  "o": [
+   "H₂SO₄",
+   "H₃PO₄",
+   "CH₃COOH",
+   "H₂CO₃"
+  ],
+  "a": 1,
+  "e": "H₃PO₄ – 3 שלבי יינון. ל-CH₃COOH יש 4 מימנים אבל רק אחד חומצי (COOH)."
+ },
+ {
+  "id": "7.1-016",
+  "code": "7.1",
+  "s": "chem",
+  "q": "Methanol (CH₃OH) contains an –OH group but is not a base, because:",
+  "o": [
+   "The –OH group is covalently bonded and does not dissociate into OH⁻ ions in water",
+   "Methanol is a strong acid",
+   "Methanol is insoluble in water",
+   "Methanol is an ionic salt"
+  ],
+  "a": 0,
+  "e": "CH₃OH לא מתפרק במים ל-OH⁻, בניגוד ל-NaOH היוני."
+ },
+ {
+  "id": "7.1-017",
+  "code": "7.1",
+  "s": "chem",
+  "q": "Which statement about a weak acid HA dissolved in water is correct?",
+  "o": [
+   "It is completely ionized",
+   "At equilibrium, most of the acid remains as un-ionized HA",
+   "Its conjugate base A⁻ is neutral",
+   "Its Ka is very large"
+  ],
+  "a": 1,
+  "e": "חומצה חלשה מתיוננת חלקית (⇌), ונשארות הרבה מולקולות שלמות. Ka קטן; A⁻ הוא בסיס חלש."
+ },
+ {
+  "id": "7.1-018",
+  "code": "7.1",
+  "s": "chem",
+  "q": "Which of the following is a conjugate acid–base pair?",
+  "o": [
+   "HCl / OH⁻",
+   "NH₄⁺ / NH₃",
+   "H₃O⁺ / OH⁻",
+   "H₂SO₄ / SO₄²⁻"
+  ],
+  "a": 1,
+  "e": "זוג מצומד נבדל ב-H⁺ אחד בדיוק: NH₄⁺ / NH₃. H₃O⁺/OH⁻ נבדלים ב-2."
+ },
+ {
+  "id": "7.2-001",
+  "code": "7.2",
+  "s": "chem",
+  "q": "At 25 °C, a solution has [H₃O⁺] = 1.0 × 10⁻³ M. What is [OH⁻]?",
+  "o": [
+   "1.0 × 10⁻³ M",
+   "1.0 × 10⁻¹¹ M",
+   "1.0 × 10⁻⁷ M",
+   "11 M"
+  ],
+  "a": 1,
+  "e": "[OH⁻] = 10⁻¹⁴ / 10⁻³ = 10⁻¹¹ M."
+ },
+ {
+  "id": "7.2-002",
+  "code": "7.2",
+  "s": "chem",
+  "q": "What is the pH of 0.010 M HNO₃?",
+  "o": [
+   "1",
+   "2",
+   "12",
+   "0.01"
+  ],
+  "a": 1,
+  "e": "חומצה חזקה: [H₃O⁺] = 0.01 = 10⁻² ← pH = 2."
+ },
+ {
+  "id": "7.2-003",
+  "code": "7.2",
+  "s": "chem",
+  "q": "What is the pH of 0.0050 M Ba(OH)₂?",
+  "o": [
+   "11.7",
+   "12.0",
+   "2.0",
+   "2.3"
+  ],
+  "a": 1,
+  "e": "Ba(OH)₂ → 2OH⁻: [OH⁻] = 0.010 ← pOH = 2 ← pH = 12."
+ },
+ {
+  "id": "7.2-004",
+  "code": "7.2",
+  "s": "chem",
+  "q": "What is the pH of 0.050 M H₂SO₄, assuming both protons ionize completely?",
+  "o": [
+   "1.3",
+   "1.0",
+   "0.7",
+   "13.0"
+  ],
+  "a": 1,
+  "e": "[H₃O⁺] = 2 × 0.05 = 0.1 ← pH = 1."
+ },
+ {
+  "id": "7.2-005",
+  "code": "7.2",
+  "s": "chem",
+  "q": "Solution A has pH 3 and solution B has pH 6. The [H₃O⁺] in A is:",
+  "o": [
+   "2 times that in B",
+   "3 times that in B",
+   "1000 times that in B",
+   "1/1000 of that in B"
+  ],
+  "a": 2,
+  "e": "הפרש 3 יחידות pH = פי 10³ = פי 1000 יותר H₃O⁺ ב-A."
+ },
+ {
+  "id": "7.2-006",
+  "code": "7.2",
+  "s": "chem",
+  "q": "A solution has pH 4.5. What is its pOH?",
+  "o": [
+   "4.5",
+   "9.5",
+   "10.5",
+   "3.2 × 10⁻⁵"
+  ],
+  "a": 1,
+  "e": "pOH = 14 − 4.5 = 9.5."
+ },
+ {
+  "id": "7.2-007",
+  "code": "7.2",
+  "s": "chem",
+  "q": "10 mL of 0.10 M HCl is diluted with water to a final volume of 1.0 L. What is the pH of the diluted solution?",
+  "o": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "a": 2,
+  "e": "C₂ = 0.10 × 10 / 1000 = 0.001 M ← pH = 3."
+ },
+ {
+  "id": "7.2-008",
+  "code": "7.2",
+  "s": "chem",
+  "q": "What is the pH of 0.10 M acetic acid (Ka = 1.8 × 10⁻⁵)?",
+  "o": [
+   "1.00",
+   "2.87",
+   "4.74",
+   "5.74"
+  ],
+  "a": 1,
+  "e": "[H₃O⁺] = √(Ka·C) = √(1.8×10⁻⁶) = 1.34×10⁻³ ← pH = 2.87."
+ },
+ {
+  "id": "7.2-009",
+  "code": "7.2",
+  "s": "chem",
+  "q": "A 0.20 M solution of a weak monoprotic acid has pH 3.0. What is its Ka?",
+  "o": [
+   "5.0 × 10⁻⁶",
+   "1.0 × 10⁻³",
+   "5.0 × 10⁻³",
+   "2.0 × 10⁻⁷"
+  ],
+  "a": 0,
+  "e": "[H₃O⁺] = 10⁻³; Ka ≈ [H₃O⁺]² / C = 10⁻⁶ / 0.2 = 5×10⁻⁶."
+ },
+ {
+  "id": "7.2-010",
+  "code": "7.2",
+  "s": "chem",
+  "q": "What is the pH of 0.040 M NH₃ (Kb = 1.8 × 10⁻⁵)?",
+  "o": [
+   "3.07",
+   "10.93",
+   "12.60",
+   "9.26"
+  ],
+  "a": 1,
+  "e": "[OH⁻] = √(1.8×10⁻⁵ × 0.04) = 8.5×10⁻⁴ ← pOH = 3.07 ← pH = 10.93."
+ },
+ {
+  "id": "7.2-011",
+  "code": "7.2",
+  "s": "chem",
+  "q": "Which 0.10 M solution has the LOWEST pH?",
+  "o": [
+   "CH₃COOH",
+   "HCl",
+   "NH₄Cl",
+   "H₂SO₄"
+  ],
+  "a": 3,
+  "e": "H₂SO₄ נותנת 2 H⁺ ← [H₃O⁺] ≈ 0.2 M, יותר מ-HCl (0.1 M). השתיים האחרות חלשות."
+ },
+ {
+  "id": "7.2-012",
+  "code": "7.2",
+  "s": "chem",
+  "q": "A solution has [OH⁻] = 2.5 × 10⁻⁴ M. What is its pH?",
+  "o": [
+   "3.60",
+   "10.40",
+   "10.60",
+   "4.00"
+  ],
+  "a": 1,
+  "e": "pOH = −log(2.5×10⁻⁴) = 3.60 ← pH = 14 − 3.60 = 10.40."
+ },
+ {
+  "id": "7.2-013",
+  "code": "7.2",
+  "s": "chem",
+  "q": "Gastric juice has a pH of 1.7. What is its [H₃O⁺]?",
+  "o": [
+   "2.0 × 10⁻² M",
+   "1.7 × 10⁻¹ M",
+   "5.0 × 10⁻¹³ M",
+   "1.7 × 10⁻² M"
+  ],
+  "a": 0,
+  "e": "[H₃O⁺] = 10⁻¹·⁷ ≈ 0.020 M."
+ },
+ {
+  "id": "7.2-014",
+  "code": "7.2",
+  "s": "chem",
+  "q": "How much water must be added to 100 mL of an HCl solution of pH 2 to obtain a solution of pH 3?",
+  "o": [
+   "100 mL",
+   "900 mL",
+   "1000 mL",
+   "10 mL"
+  ],
+  "a": 1,
+  "e": "pH עולה ב-1 ← מיהול פי 10 ← נפח סופי 1000 mL ← מוסיפים 900 mL."
+ },
+ {
+  "id": "7.2-015",
+  "code": "7.2",
+  "s": "chem",
+  "q": "2.0 g of NaOH (M = 40 g/mol) is dissolved in water to make 500 mL of solution. What is the pH?",
+  "o": [
+   "12.0",
+   "13.0",
+   "1.0",
+   "12.7"
+  ],
+  "a": 1,
+  "e": "n = 2/40 = 0.05 mol; C = 0.05/0.5 = 0.1 M ← pOH = 1 ← pH = 13."
+ },
+ {
+  "id": "7.2-016",
+  "code": "7.2",
+  "s": "chem",
+  "q": "Arrange these 0.1 M solutions in order of INCREASING pH: NaCl, HCl, CH₃COONa, NH₄Cl.",
+  "o": [
+   "HCl < NH₄Cl < NaCl < CH₃COONa",
+   "NH₄Cl < HCl < NaCl < CH₃COONa",
+   "HCl < NaCl < NH₄Cl < CH₃COONa",
+   "CH₃COONa < NaCl < NH₄Cl < HCl"
+  ],
+  "a": 0,
+  "e": "חומצה חזקה, מלח חומצי (NH₄⁺), מלח ניטרלי, מלח בסיסי (CH₃COO⁻)."
+ },
+ {
+  "id": "7.3-001",
+  "code": "7.3",
+  "s": "chem",
+  "q": "Which mixture forms a buffer solution?",
+  "o": [
+   "HCl + NaCl",
+   "CH₃COOH + CH₃COONa",
+   "NaOH + NaCl",
+   "HNO₃ + KNO₃"
+  ],
+  "a": 1,
+  "e": "בופר = חומצה חלשה + מלח של הבסיס המצומד שלה. חומצה/בסיס חזק + המלח שלו – לא בופר."
+ },
+ {
+  "id": "7.3-002",
+  "code": "7.3",
+  "s": "chem",
+  "q": "A small amount of HCl is added to an NH₃/NH₄Cl buffer. Which species neutralizes the added acid?",
+  "o": [
+   "NH₃, which reacts with H₃O⁺ to form NH₄⁺",
+   "Cl⁻, which forms HCl",
+   "NH₄⁺, which releases H⁺",
+   "Water, which forms OH⁻"
+  ],
+  "a": 0,
+  "e": "הבסיס בבופר (NH₃) מנטרל את החומצה שנוספה: NH₃ + H₃O⁺ → NH₄⁺ + H₂O."
+ },
+ {
+  "id": "7.3-003",
+  "code": "7.3",
+  "s": "chem",
+  "q": "What is the pH of a buffer containing 0.10 M CH₃COOH and 0.10 M CH₃COONa (pKa = 4.75)?",
+  "o": [
+   "2.87",
+   "4.75",
+   "7.00",
+   "9.25"
+  ],
+  "a": 1,
+  "e": "[base] = [acid] ← log 1 = 0 ← pH = pKa = 4.75."
+ },
+ {
+  "id": "7.3-004",
+  "code": "7.3",
+  "s": "chem",
+  "q": "A buffer contains 0.50 M CH₃COOH and 0.050 M CH₃COONa (pKa = 4.75). What is its pH?",
+  "o": [
+   "3.75",
+   "4.75",
+   "5.75",
+   "2.75"
+  ],
+  "a": 0,
+  "e": "pH = 4.75 + log(0.05/0.5) = 4.75 − 1 = 3.75."
+ },
+ {
+  "id": "7.3-005",
+  "code": "7.3",
+  "s": "chem",
+  "q": "A buffer made from a weak acid HA (pKa = 7.2) and its salt NaA must have pH 8.2. The ratio [A⁻]/[HA] must be:",
+  "o": [
+   "0.1",
+   "1",
+   "10",
+   "100"
+  ],
+  "a": 2,
+  "e": "8.2 = 7.2 + log(ratio) ← log(ratio) = 1 ← ratio = 10."
+ },
+ {
+  "id": "7.3-006",
+  "code": "7.3",
+  "s": "chem",
+  "q": "Which acid/conjugate-base pair is the best choice for preparing a buffer of pH 9.0?",
+  "o": [
+   "CH₃COOH / CH₃COO⁻ (pKa 4.75)",
+   "H₂PO₄⁻ / HPO₄²⁻ (pKa 7.2)",
+   "NH₄⁺ / NH₃ (pKa 9.25)",
+   "HF / F⁻ (pKa 3.2)"
+  ],
+  "a": 2,
+  "e": "טווח בופר = pKa ± 1. רק ל-NH₄⁺/NH₃ יש pKa קרוב ל-9."
+ },
+ {
+  "id": "7.3-007",
+  "code": "7.3",
+  "s": "chem",
+  "q": "A buffer is most effective within which pH range?",
+  "o": [
+   "pKa ± 1",
+   "pKa ± 3",
+   "pH 6–8 only",
+   "pH 0–14"
+  ],
+  "a": 0,
+  "e": "Range = pKa ± 1."
+ },
+ {
+  "id": "7.3-008",
+  "code": "7.3",
+  "s": "chem",
+  "q": "Which of the following acetate buffers has the GREATEST buffer capacity?",
+  "o": [
+   "0.01 M CH₃COOH + 0.01 M CH₃COONa",
+   "0.5 M CH₃COOH + 0.5 M CH₃COONa",
+   "0.5 M CH₃COOH + 0.05 M CH₃COONa",
+   "0.05 M CH₃COOH + 0.5 M CH₃COONa"
+  ],
+  "a": 1,
+  "e": "הקיבולת גדלה כשהריכוזים גבוהים יותר ושווים יותר."
+ },
+ {
+  "id": "7.3-009",
+  "code": "7.3",
+  "s": "chem",
+  "q": "100 mL of 0.20 M CH₃COOH (pKa = 4.75) is mixed with 50 mL of 0.20 M NaOH. What is the pH of the resulting solution?",
+  "o": [
+   "7.00",
+   "4.75",
+   "2.87",
+   "9.25"
+  ],
+  "a": 1,
+  "e": "0.02 mol חומצה, 0.01 mol OH⁻ ← נשארים 0.01 mol CH₃COOH ו-0.01 mol CH₃COO⁻ ← pH = pKa = 4.75 (חצי נטרול)."
+ },
+ {
+  "id": "7.3-010",
+  "code": "7.3",
+  "s": "chem",
+  "q": "The main buffer system that maintains the pH of blood plasma is:",
+  "o": [
+   "Carbonic acid–bicarbonate",
+   "Acetic acid–acetate",
+   "Ammonia–ammonium",
+   "Hydrochloric acid–chloride"
+  ],
+  "a": 0,
+  "e": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H₃O⁺."
+ },
+ {
+  "id": "7.3-011",
+  "code": "7.3",
+  "s": "chem",
+  "q": "A patient hyperventilates during a panic attack. Which acid–base disturbance is most likely?",
+  "o": [
+   "Respiratory acidosis",
+   "Respiratory alkalosis",
+   "Metabolic acidosis",
+   "Metabolic alkalosis"
+  ],
+  "a": 1,
+  "e": "נשימה מהירה ← CO₂ נמוך ← שיווי המשקל זז שמאלה, H₃O⁺ יורד ← respiratory alkalosis."
+ },
+ {
+  "id": "7.3-012",
+  "code": "7.3",
+  "s": "chem",
+  "q": "A patient with emphysema retains CO₂ in the blood. What is expected?",
+  "o": [
+   "Blood pH rises – respiratory alkalosis",
+   "Blood pH falls – respiratory acidosis",
+   "Metabolic alkalosis",
+   "No change in blood pH"
+  ],
+  "a": 1,
+  "e": "CO₂ גבוה ← יותר H₂CO₃ ו-H₃O⁺ ← pH יורד ← respiratory acidosis."
+ },
+ {
+  "id": "7.3-013",
+  "code": "7.3",
+  "s": "chem",
+  "q": "Prolonged vomiting most likely leads to:",
+  "o": [
+   "Respiratory acidosis",
+   "Metabolic acidosis",
+   "Metabolic alkalosis",
+   "Respiratory alkalosis"
+  ],
+  "a": 2,
+  "e": "איבוד חומצת קיבה ← HCO₃⁻ בדם גבוה ← metabolic alkalosis."
+ },
+ {
+  "id": "7.3-014",
+  "code": "7.3",
+  "s": "chem",
+  "q": "In severe uncontrolled diabetes, the blood bicarbonate level falls. This condition is called:",
+  "o": [
+   "Metabolic acidosis",
+   "Metabolic alkalosis",
+   "Respiratory acidosis",
+   "Respiratory alkalosis"
+  ],
+  "a": 0,
+  "e": "Metabolic = HCO₃⁻; נמוך ← acidosis."
+ },
+ {
+  "id": "7.3-015",
+  "code": "7.3",
+  "s": "chem",
+  "q": "In the blood, CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H₃O⁺. If [H₃O⁺] increases, the equilibrium:",
+  "o": [
+   "Shifts to the left, producing more CO₂ to be exhaled",
+   "Shifts to the right, producing more HCO₃⁻",
+   "Is not affected",
+   "Shifts to the right, consuming CO₂"
+  ],
+  "a": 0,
+  "e": "יותר H₃O⁺ ← שמאלה ← יותר CO₂ שמסולק בנשימה."
+ },
+ {
+  "id": "7.3-016",
+  "code": "7.3",
+  "s": "chem",
+  "q": "The blood pH of a patient is 7.52. This indicates:",
+  "o": [
+   "Normal blood pH",
+   "Acidosis",
+   "Alkalosis",
+   "A strongly acidic blood"
+  ],
+  "a": 2,
+  "e": "pH דם תקין 7.35–7.45; מעל זה = alkalosis."
+ },
+ {
+  "id": "7.3-017",
+  "code": "7.3",
+  "s": "chem",
+  "q": "A small amount of HCl is added to an acetate buffer. The pH of the buffer:",
+  "o": [
+   "Decreases slightly",
+   "Drops sharply to about 1",
+   "Increases",
+   "Remains exactly the same"
+  ],
+  "a": 0,
+  "e": "הבופר מנטרל את רוב החומצה, אבל היחס [base]/[acid] משתנה קצת ← ירידה קטנה ב-pH."
+ },
+ {
+  "id": "7.3-018",
+  "code": "7.3",
+  "s": "chem",
+  "q": "1.0 L of buffer contains 0.10 mol CH₃COOH and 0.10 mol CH₃COONa (pKa = 4.75). After adding 0.010 mol HCl (no volume change), the pH is closest to:",
+  "o": [
+   "4.66",
+   "4.84",
+   "2.00",
+   "4.75"
+  ],
+  "a": 0,
+  "e": "H⁺ הופך acetate לחומצה: acid = 0.11, base = 0.09 ← pH = 4.75 + log(0.09/0.11) = 4.66."
+ },
+ {
+  "id": "7.4-001",
+  "code": "7.4",
+  "s": "chem",
+  "q": "What volume of 0.20 M NaOH is needed to neutralize 25 mL of 0.10 M HCl?",
+  "o": [
+   "12.5 mL",
+   "25 mL",
+   "50 mL",
+   "6.25 mL"
+  ],
+  "a": 0,
+  "e": "n(HCl) = 0.0025 mol ← V = 0.0025/0.2 = 0.0125 L = 12.5 mL."
+ },
+ {
+  "id": "7.4-002",
+  "code": "7.4",
+  "s": "chem",
+  "q": "What volume of 0.10 M NaOH is needed to neutralize 20 mL of 0.050 M H₂SO₄?",
+  "o": [
+   "10 mL",
+   "20 mL",
+   "40 mL",
+   "5 mL"
+  ],
+  "a": 1,
+  "e": "n(H⁺) = 2 × 0.05 × 0.02 = 0.002 mol ← V = 0.002/0.1 = 20 mL."
+ },
+ {
+  "id": "7.4-003",
+  "code": "7.4",
+  "s": "chem",
+  "q": "What volume of 0.10 M HCl is needed to neutralize 15 mL of 0.20 M Ca(OH)₂?",
+  "o": [
+   "30 mL",
+   "60 mL",
+   "15 mL",
+   "120 mL"
+  ],
+  "a": 1,
+  "e": "n(OH⁻) = 2 × 0.2 × 0.015 = 0.006 mol ← V = 0.006/0.1 = 60 mL."
+ },
+ {
+  "id": "7.4-004",
+  "code": "7.4",
+  "s": "chem",
+  "q": "In a titration, 25.0 mL of HCl requires 20.0 mL of 0.125 M NaOH to reach the equivalence point. What is the concentration of the HCl?",
+  "o": [
+   "0.156 M",
+   "0.100 M",
+   "0.125 M",
+   "0.0800 M"
+  ],
+  "a": 1,
+  "e": "C(acid) = 0.125 × 20 / 25 = 0.100 M."
+ },
+ {
+  "id": "7.4-005",
+  "code": "7.4",
+  "s": "chem",
+  "q": "10.0 mL of H₂SO₄ is neutralized by 25.0 mL of 0.20 M NaOH. What is the concentration of the H₂SO₄?",
+  "o": [
+   "0.50 M",
+   "0.25 M",
+   "0.125 M",
+   "0.10 M"
+  ],
+  "a": 1,
+  "e": "n(OH⁻) = 0.005 ← n(H₂SO₄) = 0.0025 mol ← C = 0.0025/0.01 = 0.25 M."
+ },
+ {
+  "id": "7.4-006",
+  "code": "7.4",
+  "s": "chem",
+  "q": "50 mL of 0.10 M HCl is mixed with 50 mL of 0.060 M NaOH. What is the pH of the mixture?",
+  "o": [
+   "1.0",
+   "1.7",
+   "2.0",
+   "7.0"
+  ],
+  "a": 1,
+  "e": "H⁺: 0.005, OH⁻: 0.003 ← עודף 0.002 mol / 0.100 L = 0.02 M ← pH = 1.7."
+ },
+ {
+  "id": "7.4-007",
+  "code": "7.4",
+  "s": "chem",
+  "q": "100 mL of 0.10 M NaOH is mixed with 50 mL of 0.10 M H₂SO₄. What is the pH of the mixture?",
+  "o": [
+   "7.0",
+   "1.3",
+   "12.7",
+   "2.0"
+  ],
+  "a": 0,
+  "e": "OH⁻: 0.01 mol; H⁺: 2 × 0.005 = 0.01 mol ← נטרול מלא ← pH = 7."
+ },
+ {
+  "id": "7.4-008",
+  "code": "7.4",
+  "s": "chem",
+  "q": "200 mL of 0.050 M HNO₃ is mixed with 300 mL of 0.050 M KOH. What is the pH of the mixture?",
+  "o": [
+   "2.0",
+   "12.0",
+   "7.0",
+   "11.3"
+  ],
+  "a": 1,
+  "e": "H⁺: 0.010; OH⁻: 0.015 ← עודף 0.005 mol / 0.5 L = 0.01 M ← pOH = 2 ← pH = 12."
+ },
+ {
+  "id": "7.4-009",
+  "code": "7.4",
+  "s": "chem",
+  "q": "What mass of NaOH (M = 40 g/mol) is needed to neutralize 250 mL of 0.40 M HCl?",
+  "o": [
+   "1.0 g",
+   "4.0 g",
+   "10 g",
+   "16 g"
+  ],
+  "a": 1,
+  "e": "n = 0.25 × 0.4 = 0.1 mol ← m = 0.1 × 40 = 4.0 g."
+ },
+ {
+  "id": "7.4-010",
+  "code": "7.4",
+  "s": "chem",
+  "q": "HCl in a flask containing phenolphthalein is titrated with NaOH. At the end point the solution:",
+  "o": [
+   "Turns from colorless to pink",
+   "Turns from pink to colorless",
+   "Turns from red to blue",
+   "Remains colorless"
+  ],
+  "a": 0,
+  "e": "Phenolphthalein חסר צבע בחומצה וורוד בבסיס."
+ },
+ {
+  "id": "7.4-011",
+  "code": "7.4",
+  "s": "chem",
+  "q": "At the equivalence point of a titration of a strong acid with a strong base, the pH is:",
+  "o": [
+   "Less than 7",
+   "Equal to 7",
+   "Greater than 7",
+   "Equal to the pKa of the acid"
+  ],
+  "a": 1,
+  "e": "חזק-חזק: המלח ניטרלי ← pH = 7."
+ },
+ {
+  "id": "7.4-012",
+  "code": "7.4",
+  "s": "chem",
+  "q": "At the equivalence point of an acid–base titration:",
+  "o": [
+   "The volumes of acid and base are always equal",
+   "The moles of OH⁻ added equal the moles of H₃O⁺ originally present",
+   "The pH is always 7",
+   "The indicator has not yet changed color"
+  ],
+  "a": 1,
+  "e": "Equivalence point = n(OH⁻) = n(H₃O⁺). הנפחים לא בהכרח שווים, וה-pH לא תמיד 7."
+ },
+ {
+  "id": "7.4-013",
+  "code": "7.4",
+  "s": "chem",
+  "q": "On the titration curve of a strong acid with a strong base, near the equivalence point:",
+  "o": [
+   "The pH hardly changes",
+   "The pH changes sharply with a very small added volume",
+   "The pH decreases",
+   "The curve becomes horizontal at pH 14"
+  ],
+  "a": 1,
+  "e": "ליד נקודת השקילות יש קפיצה חדה ב-pH."
+ },
+ {
+  "id": "7.4-014",
+  "code": "7.4",
+  "s": "chem",
+  "q": "In a titration, the solution of accurately known concentration that is added gradually from the burette is called the:",
+  "o": [
+   "Analyte",
+   "Titrant (standard solution)",
+   "Indicator",
+   "Buffer"
+  ],
+  "a": 1,
+  "e": "Titrant / standard solution – ריכוז ידוע, מוסיפים לאט עד נטרול."
+ },
+ {
+  "id": "7.4-015",
+  "code": "7.4",
+  "s": "chem",
+  "q": "What are the products of the reaction between HNO₃ and KOH?",
+  "o": [
+   "KNO₃ and H₂O",
+   "KH and NO₃OH",
+   "K₂O and HNO₂",
+   "KNO₂ and H₂O₂"
+  ],
+  "a": 0,
+  "e": "acid + base → salt + water: HNO₃ + KOH → KNO₃ + H₂O."
+ },
+ {
+  "id": "7.4-016",
+  "code": "7.4",
+  "s": "chem",
+  "q": "When acetic acid is titrated with NaOH, the pH at the equivalence point is:",
+  "o": [
+   "Less than 7",
+   "Exactly 7",
+   "Greater than 7",
+   "Equal to the pKa"
+  ],
+  "a": 2,
+  "e": "בנקודת השקילות יש CH₃COONa – CH₃COO⁻ בסיס חלש ← pH > 7. (pH = pKa בחצי הדרך.)"
+ },
+ {
+  "id": "7.4-017",
+  "code": "7.4",
+  "s": "chem",
+  "q": "0.49 g of H₂SO₄ (M = 98 g/mol) is neutralized by 0.10 M NaOH. What volume of NaOH is required?",
+  "o": [
+   "50 mL",
+   "100 mL",
+   "200 mL",
+   "25 mL"
+  ],
+  "a": 1,
+  "e": "n(H₂SO₄) = 0.005 mol ← n(H⁺) = 0.010 ← V = 0.01/0.1 = 0.1 L = 100 mL."
+ },
+ {
+  "id": "7.4-018",
+  "code": "7.4",
+  "s": "chem",
+  "q": "HCl is titrated with NaOH. Before the equivalence point, the solution in the flask:",
+  "o": [
+   "Contains excess H₃O⁺ and is acidic",
+   "Contains excess OH⁻ and is basic",
+   "Is exactly neutral",
+   "Contains only NaOH"
+  ],
+  "a": 0,
+  "e": "לפני נקודת השקילות עוד לא נוספו מספיק מולים של OH⁻ ← נשארת חומצה בעודף."
+ },
+ {
+  "id": "G-bio-001",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "In pea plants, tall (T) is dominant over short (t). Two heterozygous tall plants are crossed. What fraction of the offspring is expected to be short?",
+  "o": [
+   "0",
+   "1/4",
+   "1/2",
+   "3/4"
+  ],
+  "a": 1,
+  "e": "Tt × Tt ← TT : Tt : tt = 1:2:1 ← רבע נמוכים."
+ },
+ {
+  "id": "G-bio-002",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "A cross between a heterozygous individual (Aa) and a homozygous recessive individual (aa) is called a test cross. The expected phenotypic ratio of the offspring is:",
+  "o": [
+   "3:1",
+   "1:2:1",
+   "1:1",
+   "9:3:3:1"
+  ],
+  "a": 2,
+  "e": "Aa × aa ← חצי Aa וחצי aa ← 1:1."
+ },
+ {
+  "id": "G-bio-003",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "Which base pairs with adenine in DNA?",
+  "o": [
+   "Uracil",
+   "Guanine",
+   "Cytosine",
+   "Thymine",
+   "Adenine"
+  ],
+  "a": 3,
+  "e": "ב-DNA: A–T ו-G–C. ב-RNA, U מחליף את T."
+ },
+ {
+  "id": "G-bio-004",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "DNA replication is described as semi-conservative because:",
+  "o": [
+   "Only half of the DNA is copied",
+   "Each new DNA molecule contains one old strand and one new strand",
+   "The old DNA is completely broken down",
+   "Only one strand is used as a template in the whole cell"
+  ],
+  "a": 1,
+  "e": "כל מולקולה חדשה מכילה גדיל ישן אחד (תבנית) וגדיל חדש אחד."
+ },
+ {
+  "id": "G-bio-005",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "In which cellular structure does translation take place?",
+  "o": [
+   "Nucleus",
+   "Ribosome",
+   "Golgi apparatus",
+   "Lysosome",
+   "Nucleolus"
+  ],
+  "a": 1,
+  "e": "Translation (תרגום mRNA לחלבון) מתרחש בריבוזומים. Transcription – בגרעין."
+ },
+ {
+  "id": "G-bio-006",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "Which organelle is the main site of lipid synthesis and detoxification?",
+  "o": [
+   "Rough endoplasmic reticulum",
+   "Smooth endoplasmic reticulum",
+   "Ribosome",
+   "Centriole",
+   "Nucleolus"
+  ],
+  "a": 1,
+  "e": "Smooth ER – סינתזת ליפידים וסטרואידים ופירוק רעלים (בעיקר בכבד). Rough ER – סינתזת חלבונים."
+ },
+ {
+  "id": "G-bio-007",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "A human somatic cell contains 46 chromosomes. How many chromosomes are present in a human sperm cell?",
+  "o": [
+   "92",
+   "46",
+   "23",
+   "22",
+   "44"
+  ],
+  "a": 2,
+  "e": "גמטות הפלואידיות (n = 23) – תוצר של מיוזה."
+ },
+ {
+  "id": "G-bio-008",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "During which phase of mitosis do sister chromatids separate and move to opposite poles?",
+  "o": [
+   "Prophase",
+   "Metaphase",
+   "Anaphase",
+   "Telophase",
+   "Interphase"
+  ],
+  "a": 2,
+  "e": "ב-anaphase הכרומטידות האחיות נפרדות ונמשכות לקטבים."
+ },
+ {
+  "id": "G-bio-009",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "Which process produces the largest amount of ATP during aerobic respiration?",
+  "o": [
+   "Glycolysis",
+   "Krebs cycle",
+   "Oxidative phosphorylation (electron transport chain)",
+   "Fermentation"
+  ],
+  "a": 2,
+  "e": "שרשרת העברת האלקטרונים + ATP synthase מייצרים את רוב ה-ATP (כ-34 מתוך ~38)."
+ },
+ {
+  "id": "G-bio-010",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "The products of the light-dependent reactions of photosynthesis that are used in the Calvin cycle are:",
+  "o": [
+   "CO₂ and H₂O",
+   "ATP and NADPH",
+   "Glucose and O₂",
+   "ADP and NADP⁺"
+  ],
+  "a": 1,
+  "e": "תגובות האור מייצרות ATP ו-NADPH (ו-O₂ כתוצר לוואי), ומחזור קלווין משתמש בהם לקיבוע CO₂."
+ },
+ {
+  "id": "G-bio-011",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "Which blood vessels carry blood away from the heart?",
+  "o": [
+   "Veins",
+   "Arteries",
+   "Capillaries",
+   "Venules",
+   "Lymphatic vessels"
+  ],
+  "a": 1,
+  "e": "עורקים – מהלב החוצה; ורידים – חזרה ללב; נימים – חילוף חומרים."
+ },
+ {
+  "id": "G-bio-012",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "In the human heart, oxygenated blood returning from the lungs enters the:",
+  "o": [
+   "Right atrium",
+   "Right ventricle",
+   "Left atrium",
+   "Left ventricle"
+  ],
+  "a": 2,
+  "e": "ורידי הריאה ← עלייה שמאלית ← חדר שמאלי ← אאורטה."
+ },
+ {
+  "id": "G-bio-013",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "A person with blood group AB can receive red blood cells from donors of which groups (ABO only)?",
+  "o": [
+   "AB only",
+   "A and B only",
+   "O only",
+   "A, B, AB and O"
+  ],
+  "a": 3,
+  "e": "ל-AB אין נוגדנים anti-A או anti-B בפלזמה, ולכן הוא \"מקבל אוניברסלי\"."
+ },
+ {
+  "id": "G-bio-014",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "An organism that makes its own organic food from inorganic substances using light energy is a:",
+  "o": [
+   "Heterotroph",
+   "Decomposer",
+   "Photoautotroph",
+   "Consumer",
+   "Parasite"
+  ],
+  "a": 2,
+  "e": "Photoautotroph – מייצר מזון אורגני מ-CO₂ בעזרת אנרגיית אור (צמחים, אצות)."
+ },
+ {
+  "id": "G-bio-015",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "Which level of classification contains the greatest number of different organisms?",
+  "o": [
+   "Species",
+   "Genus",
+   "Family",
+   "Kingdom",
+   "Order"
+  ],
+  "a": 3,
+  "e": "מהרחב לצר: Domain › Kingdom › Phylum › Class › Order › Family › Genus › Species."
+ },
+ {
+  "id": "G-bio-016",
+  "code": "G-bio",
+  "s": "bio",
+  "q": "A mutation in which one nucleotide is inserted into the coding region of a gene usually causes:",
+  "o": [
+   "A silent mutation",
+   "A frameshift mutation",
+   "No change in the protein",
+   "A chromosome duplication"
+  ],
+  "a": 1,
+  "e": "הוספה (או מחיקה) של נוקלאוטיד אחד משנה את מסגרת הקריאה של כל הקודונים שאחריה – frameshift."
+ },
+ {
+  "id": "G-chem-001",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "How many moles are present in 4.4 g of CO₂ (M = 44 g/mol)?",
+  "o": [
+   "0.1 mol",
+   "1 mol",
+   "10 mol",
+   "0.44 mol"
+  ],
+  "a": 0,
+  "e": "n = m / M = 4.4 / 44 = 0.1 mol."
+ },
+ {
+  "id": "G-chem-002",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "What is the mass of 0.5 mol of NaCl (M = 58.5 g/mol)?",
+  "o": [
+   "117 g",
+   "58.5 g",
+   "29.25 g",
+   "5.85 g"
+  ],
+  "a": 2,
+  "e": "m = n × M = 0.5 × 58.5 = 29.25 g."
+ },
+ {
+  "id": "G-chem-003",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "At constant temperature, the pressure of a gas is doubled. Its volume will:",
+  "o": [
+   "Double",
+   "Be halved",
+   "Stay the same",
+   "Increase four times"
+  ],
+  "a": 1,
+  "e": "Boyle: P₁V₁ = P₂V₂ ← לחץ כפול = נפח חצי."
+ },
+ {
+  "id": "G-chem-004",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "Which element has the electron configuration 1s² 2s² 2p⁶ 3s¹?",
+  "o": [
+   "Magnesium",
+   "Sodium",
+   "Neon",
+   "Potassium"
+  ],
+  "a": 1,
+  "e": "11 אלקטרונים = Na (טור 1, אלקטרון ערכיות אחד)."
+ },
+ {
+  "id": "G-chem-005",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "Isotopes of the same element differ in the number of:",
+  "o": [
+   "Protons",
+   "Electrons",
+   "Neutrons",
+   "Valence electrons"
+  ],
+  "a": 2,
+  "e": "איזוטופים – אותו מספר פרוטונים, מספר נייטרונים שונה ← מספר מסה שונה."
+ },
+ {
+  "id": "G-chem-006",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "Which type of bond holds the atoms together in a molecule of Cl₂?",
+  "o": [
+   "Ionic bond",
+   "Nonpolar covalent bond",
+   "Polar covalent bond",
+   "Metallic bond"
+  ],
+  "a": 1,
+  "e": "שני אטומים זהים ← אין הפרש אלקטרושליליות ← קוולנטי אל-קוטבי."
+ },
+ {
+  "id": "G-chem-007",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, which species is oxidized?",
+  "o": [
+   "Zn",
+   "Cu²⁺",
+   "Zn²⁺",
+   "Cu"
+  ],
+  "a": 0,
+  "e": "Zn מאבד 2 אלקטרונים (0 → +2) ← מתחמצן; הוא המחזר. Cu²⁺ מתחזר."
+ },
+ {
+  "id": "G-chem-008",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "What is the oxidation number of manganese in KMnO₄?",
+  "o": [
+   "+2",
+   "+4",
+   "+7",
+   "+6"
+  ],
+  "a": 2,
+  "e": "K = +1, O = −2 × 4 = −8 ← Mn = +7."
+ },
+ {
+  "id": "G-chem-009",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "Which compound is an isomer of butane (C₄H₁₀)?",
+  "o": [
+   "Propane",
+   "2-methylpropane",
+   "Butene",
+   "Cyclobutane"
+  ],
+  "a": 1,
+  "e": "2-methylpropane (isobutane) – אותה נוסחה C₄H₁₀, מבנה מסועף. Butene ו-cyclobutane הם C₄H₈."
+ },
+ {
+  "id": "G-chem-010",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "The functional group –COOH is characteristic of:",
+  "o": [
+   "Alcohols",
+   "Aldehydes",
+   "Carboxylic acids",
+   "Esters",
+   "Ketones"
+  ],
+  "a": 2,
+  "e": "–COOH = carboxyl ← חומצות קרבוקסיליות. –OH אלכוהול, –CHO אלדהיד, –COO– אסטר."
+ },
+ {
+  "id": "G-chem-011",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "Which general formula corresponds to the alkanes?",
+  "o": [
+   "CₙH₂ₙ",
+   "CₙH₂ₙ₊₂",
+   "CₙH₂ₙ₋₂",
+   "CₙHₙ"
+  ],
+  "a": 1,
+  "e": "אלקנים רוויים: CₙH₂ₙ₊₂. אלקנים עם קשר כפול (alkenes): CₙH₂ₙ; אלקינים: CₙH₂ₙ₋₂."
+ },
+ {
+  "id": "G-chem-012",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "Adding a catalyst to a reaction:",
+  "o": [
+   "Increases the equilibrium constant",
+   "Lowers the activation energy",
+   "Makes the reaction more exothermic",
+   "Shifts the equilibrium to the right"
+  ],
+  "a": 1,
+  "e": "זרז מוריד את אנרגיית השפעול ומאיץ את שתי התגובות באותה מידה – לא משנה K, ΔH או מיקום שיווי המשקל."
+ },
+ {
+  "id": "G-chem-013",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "An exothermic reaction is one in which:",
+  "o": [
+   "ΔH > 0 and heat is absorbed",
+   "ΔH < 0 and heat is released",
+   "The products have more energy than the reactants",
+   "The temperature of the surroundings decreases"
+  ],
+  "a": 1,
+  "e": "אקסותרמית: ΔH שלילי, חום משתחרר לסביבה, לתוצרים פחות אנרגיה."
+ },
+ {
+  "id": "G-chem-014",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing the pressure will:",
+  "o": [
+   "Shift the equilibrium to the left",
+   "Shift the equilibrium to the right",
+   "Have no effect",
+   "Change the value of K"
+  ],
+  "a": 1,
+  "e": "4 מול גז משמאל, 2 מימין ← לחץ גבוה מזיז לצד עם פחות מולים של גז (ימינה)."
+ },
+ {
+  "id": "G-chem-015",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "After emitting one beta particle (β⁻), the nucleus of ¹⁴C becomes:",
+  "o": [
+   "¹⁴N",
+   "¹⁴B",
+   "¹³C",
+   "¹⁰Be"
+  ],
+  "a": 0,
+  "e": "β⁻: נייטרון הופך לפרוטון ← Z עולה ב-1, A לא משתנה ← ¹⁴N."
+ },
+ {
+  "id": "G-chem-016",
+  "code": "G-chem",
+  "s": "chem",
+  "q": "What is the molarity of a solution prepared by dissolving 0.2 mol of glucose in water to a total volume of 500 mL?",
+  "o": [
+   "0.1 M",
+   "0.4 M",
+   "0.2 M",
+   "4 M"
+  ],
+  "a": 1,
+  "e": "C = n / V = 0.2 / 0.5 = 0.4 M."
+ },
+ {
+  "id": "L-bio-001",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Regulation of internal body temperature within a narrow range is an example of:",
+  "o": [
+   "Anabolism",
+   "Inheritance",
+   "Catabolism",
+   "Metabolism",
+   "Homeostasis"
+  ],
+  "a": 4,
+  "e": "Homeostasis = שמירה על סביבה פנימית יציבה (טמפרטורה, pH, גלוקוז) בטווח צר.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-002",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "The sequential stages through which individuals develop (encoded in DNA) are the ____ of an organism.",
+  "o": [
+   "Inheritance",
+   "Life cycle",
+   "Development",
+   "Reproduction",
+   "Transcription"
+  ],
+  "a": 1,
+  "e": "Life cycle = רצף השלבים שהפרט עובר במהלך חייו, לפי התוכנית שב-DNA.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-003",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which of the chemical elements can be found in proteins?",
+  "o": [
+   "C, H, O, N, S",
+   "C, H, O",
+   "C, K, O, N, H",
+   "C, H, O, N, P",
+   "C, H, O, N, Na"
+  ],
+  "a": 0,
+  "e": "חלבונים בנויים מ-C, H, O, N, ו-S מגיע מחומצות האמינו cysteine ו-methionine. P אופייני לחומצות גרעין.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-004",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which of the following organelles is NOT bounded by a single membrane?",
+  "o": [
+   "Digestive vacuole",
+   "Golgi apparatus",
+   "Lysosome",
+   "Central vacuole",
+   "Mitochondria"
+  ],
+  "a": 4,
+  "e": "למיטוכונדריה (וגם לגרעין ולכלורופלסט) יש ממברנה כפולה. השאר עטופים בממברנה אחת. (במבחן המקורי הופיע Flagella במקום Golgi.)",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-005",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "The fluid mosaic model describes the structure of which cell component?",
+  "o": [
+   "Cytoskeleton",
+   "Nucleus",
+   "Mitochondria",
+   "Plasma membrane",
+   "Lysosome"
+  ],
+  "a": 3,
+  "e": "Fluid mosaic model – ממברנת התא: שכבה כפולה של פוספוליפידים עם חלבונים \"פזורים\" בתוכה ונעים בה.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-006",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "In the genetic code there are:",
+  "o": [
+   "More tRNAs than codons",
+   "The same number of codons and amino acids",
+   "More codons than amino acids",
+   "More nucleotides than codons"
+  ],
+  "a": 2,
+  "e": "יש 64 קודונים ורק 20 חומצות אמינו, ולכן לרוב חומצות האמינו יש יותר מקודון אחד.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-007",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "In the genetic code there are more codons than amino acids. This property of the code is called:",
+  "o": [
+   "Comma-less",
+   "Co-linearity",
+   "Universality",
+   "Polarity",
+   "Degeneracy"
+  ],
+  "a": 4,
+  "e": "Degeneracy (redundancy) – כמה קודונים שונים מקודדים לאותה חומצת אמינו.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-008",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "In chloroplasts, chlorophyll is situated in the:",
+  "o": [
+   "Stroma",
+   "Thylakoid membrane",
+   "Outer membrane",
+   "Intermembrane space",
+   "Inner membrane"
+  ],
+  "a": 1,
+  "e": "הכלורופיל נמצא בממברנות ה-thylakoid, שם מתרחשות תגובות האור. ב-stroma מתרחש מחזור קלווין.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-009",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "In mitochondria, ATP synthase is situated in (on) the:",
+  "o": [
+   "Inner membrane",
+   "Outer membrane",
+   "Intermembrane space",
+   "Matrix",
+   "Inner membrane and outer membrane"
+  ],
+  "a": 0,
+  "e": "ATP synthase נמצא בממברנה הפנימית (ה-cristae). פרוטונים זורמים דרכו מה-intermembrane space חזרה ל-matrix.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-010",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Chromosomes that make up a tetrad at prophase of meiosis I are called ____.",
+  "o": [
+   "Complementary",
+   "Parallel",
+   "Homologous",
+   "Non-disjunctive",
+   "Heterologous"
+  ],
+  "a": 2,
+  "e": "Tetrad (bivalent) = זוג כרומוזומים הומולוגיים, כל אחד עם 2 כרומטידות, שמתצמדים ב-prophase I (synapsis).",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-011",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which statement best describes a homozygote?",
+  "o": [
+   "An individual that always expresses the recessive trait",
+   "An individual with two different alleles",
+   "An individual that produces four types of gametes",
+   "An individual with two identical alleles"
+  ],
+  "a": 3,
+  "e": "Homozygote = שני אללים זהים (AA או aa). Heterozygote = שני אללים שונים (Aa).",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-012",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which of the following is a key difference between sexual and asexual reproduction?",
+  "o": [
+   "Asexual reproduction involves fusion of gametes",
+   "Asexual reproduction requires two parents",
+   "Sexual reproduction generates genetic variation",
+   "Sexual reproduction produces identical offspring",
+   "Sexual reproduction is evolutionarily older than asexual"
+  ],
+  "a": 2,
+  "e": "רבייה מינית (מיוזה + הפריה) יוצרת שונות גנטית. רבייה א-מינית יוצרת שיבוטים מהורה אחד.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-013",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "The pedigree below shows a trait in three generations (squares = males, circles = females, filled symbol = affected). Which mode of inheritance does it represent?",
+  "o": [
+   "Autosomal dominant",
+   "X-linked recessive",
+   "X-linked dominant",
+   "Autosomal recessive",
+   "Holandric"
+  ],
+  "a": 3,
+  "e": "בת חולה נולדה להורים בריאים ← התכונה רצסיבית (שני ההורים נשאים). אילו הייתה X-linked recessive, האב של בת חולה היה חייב להיות חולה, ולכן היא אוטוזומלית רצסיבית.",
+  "fix": 1,
+  "img": "pedigree"
+ },
+ {
+  "id": "L-bio-014",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "In a dividing cell, homologous chromosomes – each still made of two sister chromatids – are moving to opposite poles of the spindle. Which phase of meiosis is this?",
+  "o": [
+   "Prophase II",
+   "Anaphase I",
+   "Prophase I",
+   "Anaphase II"
+  ],
+  "a": 1,
+  "e": "ב-anaphase I נפרדים ההומולוגים, וכל כרומוזום עדיין בנוי מ-2 כרומטידות. ב-anaphase II נפרדות הכרומטידות האחיות. (במקור – שאלה עם תמונה.)",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-015",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "In a population, the frequency of the recessive allele (q) is 0.4. What is the frequency of the dominant homozygous genotype (AA)?",
+  "o": [
+   "0.64",
+   "0.48",
+   "0.005",
+   "0.16",
+   "0.36"
+  ],
+  "a": 4,
+  "e": "p = 1 − q = 0.6, ולכן לפי Hardy–Weinberg: AA = p² = 0.36. (0.48 = 2pq, 0.16 = q²)",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-016",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "A(n) ____ is a collection of tissues that structurally form a functional unit specialized to perform a particular function.",
+  "o": [
+   "Organ system",
+   "Homeostasis",
+   "Organ",
+   "Cell",
+   "Organism"
+  ],
+  "a": 2,
+  "e": "רמות הארגון: תא ← רקמה ← איבר (organ) ← מערכת איברים ← אורגניזם.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-017",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which neuron type carries signals away from the CNS to muscles or glands?",
+  "o": [
+   "Sensory receptor",
+   "Afferent neuron",
+   "Efferent neuron",
+   "Interneuron",
+   "Astrocyte"
+  ],
+  "a": 2,
+  "e": "Efferent (מוטורי) – מה-CNS החוצה לשרירים ובלוטות. Afferent (תחושתי) – אל ה-CNS. Astrocyte הוא תא גליה.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-018",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "A person’s plasma contains both anti-A and anti-B antibodies. According to the antibodies found in plasma, this plasma belongs to blood group:",
+  "o": [
+   "A",
+   "AB",
+   "Rhesus +",
+   "B",
+   "O"
+  ],
+  "a": 4,
+  "e": "לסוג דם O אין אנטיגנים A או B על כדוריות הדם, ולכן בפלזמה יש גם anti-A וגם anti-B. ל-AB אין נוגדנים כלל. (במקור – שאלה עם טבלה.)",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-019",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which two hormones are known as \"fight-or-flight\" hormones?",
+  "o": [
+   "Antidiuretic hormone and epinephrine (adrenaline)",
+   "Thyroxine and calcitonin",
+   "Insulin and glucagon",
+   "Epinephrine and norepinephrine",
+   "Epinephrine and insulin"
+  ],
+  "a": 3,
+  "e": "Epinephrine ו-norepinephrine (catecholamines) מה-adrenal medulla – תגובת alarm / fight-or-flight.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-020",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which answer about the composition of blood in the renal vein and the renal artery is correct?",
+  "o": [
+   "The arterial blood has less urea and more oxygen than the vein blood.",
+   "The blood in the vein has less urea and more oxygen than the blood in the artery.",
+   "The blood composition is the same.",
+   "The vein blood has more urea and carbon dioxide than blood in the artery.",
+   "The blood in the artery has more urea and less carbon dioxide than in the vein."
+  ],
+  "a": 4,
+  "e": "הכליה מסננת אוריאה מהדם וצורכת חמצן: בעורק הכליה יש יותר אוריאה ויותר O₂, ובווריד – פחות אוריאה ויותר CO₂.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-021",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which statement correctly compares open and closed circulatory systems?",
+  "o": [
+   "Open systems release haemolymph into body cavities, while closed systems keep blood confined to vessels.",
+   "Closed systems release plasma into tissues, while open systems circulate blood only through veins.",
+   "Open systems use blood confined to vessels, while closed systems release haemolymph into body sinuses."
+  ],
+  "a": 0,
+  "e": "במערכת פתוחה (פרוקי רגליים, רוב הרכיכות) ה-haemolymph יוצא לחללי הגוף. במערכת סגורה (חולייתנים, תולעים טבעתיות) הדם נשאר בכלי הדם.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-022",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "A prokaryotic cell does NOT have:",
+  "o": [
+   "Nucleus",
+   "Plasma membrane",
+   "Cytoplasm",
+   "Flagellum"
+  ],
+  "a": 0,
+  "e": "לפרוקריוט אין גרעין (יש nucleoid). יש לו ממברנה, ציטופלזמה, ולרבים גם flagellum.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-023",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "An unsegmented worm with a long cylindrical body tapered at both ends and a complete digestive tract (mouth and anus) is a:",
+  "o": [
+   "Flat worm",
+   "Round worm",
+   "Protist",
+   "Ringed worm",
+   "Fluke"
+  ],
+  "a": 1,
+  "e": "Roundworm (Nematoda): גוף גלילי לא מחולק, קצוות מחודדים, מערכת עיכול מלאה. לתולעת שטוחה (flatworm, fluke) – פתח אחד; לתולעת טבעתית – גוף מחולק לטבעות. (במקור – שאלה עם תמונה.)",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-024",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Animals with jointed appendages and a chitinous exoskeleton belong to which phylum?",
+  "o": [
+   "Arthropoda",
+   "Mammalia",
+   "Echinodermata",
+   "Annelida",
+   "Mollusca"
+  ],
+  "a": 0,
+  "e": "Arthropoda – רגליים מפרקיות ושלד חיצוני מ-chitin (חרקים, סרטנים, עכבישים).",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-025",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which structure is the main site of photosynthesis?",
+  "o": [
+   "Roots",
+   "Leaves",
+   "Flowers",
+   "Stem"
+  ],
+  "a": 1,
+  "e": "העלים – שם רוב הכלורופלסטים (ב-mesophyll).",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-026",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "Which of the following features is NOT common for monocots?",
+  "o": [
+   "Flower parts in multiples of 3",
+   "One cotyledon",
+   "Parallel leaf venation",
+   "Tap root system",
+   "Scattered vascular bundles in stem"
+  ],
+  "a": 3,
+  "e": "לחד-פסיגיים יש מערכת שורשים ציצית (fibrous). שורש ראשי (tap root) אופייני לדו-פסיגיים.",
+  "fix": 1
+ },
+ {
+  "id": "L-bio-027",
+  "code": "L-bio",
+  "s": "bio",
+  "q": "The food web: carrots and grasses are eaten by rabbits; grasses and grains are eaten by mice and grasshoppers; grasshoppers are eaten by birds and owls; mice are eaten by owls; rabbits and birds are eaten by foxes. How many secondary consumers are there?",
+  "o": [
+   "5",
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "a": 2,
+  "e": "צרכנים ראשוניים: ארנבות, עכברים, חגבים. צרכנים שניוניים (אוכלים צרכן ראשוני): ציפורים, ינשופים, שועלים = 3. (במקור – שאלה עם ציור של רשת מזון.)",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-001",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "How do properties of elements in the periodic table change going down the group?",
+  "o": [
+   "Electronegativity increases.",
+   "Metallic properties increase.",
+   "First ionization energy increases.",
+   "Non-metallic properties increase."
+  ],
+  "a": 1,
+  "e": "בירידה בטור הרדיוס גדל, האלקטרונים החיצוניים רחוקים יותר מהגרעין ← קל יותר לאבד אותם ← אופי מתכתי עולה; אלקטרושליליות ואנרגיית יינון יורדות.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-002",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "When a chemical reaction takes place, one might observe various changes. What must remain the same during a chemical reaction?",
+  "o": [
+   "Mass of reactants",
+   "Temperature",
+   "Colour",
+   "Number of atoms"
+  ],
+  "a": 3,
+  "e": "חוק שימור המסה: מספר האטומים מכל סוג נשמר. מסת המגיבים קטנה כי הם הופכים לתוצרים.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-003",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "A coordination bond in a molecule is also a(n):",
+  "o": [
+   "Ionic bond",
+   "Covalent nonpolar bond",
+   "Covalent polar bond",
+   "Hydrogen bond"
+  ],
+  "a": 2,
+  "e": "קשר קואורדינטיבי (dative) = קשר קוולנטי שבו שני האלקטרונים מגיעים מאטום אחד, ולכן הוא קוטבי (למשל N→H ב-NH₄⁺).",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-004",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Which of these compounds has only covalent bonds?",
+  "o": [
+   "MgO",
+   "NaOH",
+   "NaHCO₃",
+   "H₂CO₃"
+  ],
+  "a": 3,
+  "e": "H₂CO₃ בנויה רק מאל-מתכות ← רק קשרים קוולנטיים. MgO יוני; ב-NaOH ו-NaHCO₃ יש קשר יוני בין Na⁺ ליון הרב-אטומי.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-005",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "When an ionic compound dissolves in water, ions are surrounded by water molecules due to:",
+  "o": [
+   "Ionization of water molecules.",
+   "Coordination bonds formed between water molecules and metal ions.",
+   "Hydrogen bonding between water molecules.",
+   "Polarity of water molecules."
+  ],
+  "a": 3,
+  "e": "מים הם מולקולה קוטבית: הצד השלילי (O) פונה לקטיונים והצד החיובי (H) לאניונים ← hydration.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-006",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "What is the concentration of hydrogen ions in an HCl solution of pH 3?",
+  "o": [
+   "0.002 M",
+   "0.1 M",
+   "0.001 M",
+   "3 M"
+  ],
+  "a": 2,
+  "e": "[H⁺] = 10⁻ᵖᴴ = 10⁻³ = 0.001 M.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-007",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "What determines the identity of an element?",
+  "o": [
+   "The number of protons in the nucleus.",
+   "The number of neutrons in the nucleus.",
+   "The number of electrons in the valence shell.",
+   "The number of protons and neutrons in the atom."
+  ],
+  "a": 0,
+  "e": "המספר האטומי (מספר הפרוטונים) קובע איזה יסוד זה. מספר נייטרונים שונה = איזוטופ.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-008",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "What is the expected product of the reaction between 2-butene and bromine water?",
+  "o": [
+   "1-bromobutene",
+   "2-bromobutane",
+   "3,3-dibromobutane",
+   "2,3-dibromobutane"
+  ],
+  "a": 3,
+  "e": "תגובת סיפוח: Br₂ מתחבר לשני הפחמנים של הקשר הכפול (C2 ו-C3) ← 2,3-dibromobutane.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-009",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "An organic compound contains 3 sigma bonds and one pi bond. This compound could be:",
+  "o": [
+   "Methanal",
+   "Ethyne",
+   "Methane",
+   "Methanol"
+  ],
+  "a": 0,
+  "e": "Methanal H₂C=O: שני קשרי C–H + קשר σ ב-C=O = 3σ, ועוד π אחד. Ethyne: 3σ + 2π; methane: 4σ; methanol: 5σ.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-010",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Which reaction is used to identify alkenes?",
+  "o": [
+   "Addition of H₂, the density increases.",
+   "Reaction with bromine water, the brown colour fades.",
+   "Substitution with chlorine, the green colour fades.",
+   "Polymerization, a solid substance is formed."
+  ],
+  "a": 1,
+  "e": "אלקן מסופח Br₂ ומי הברום החומים מאבדים את צבעם – מבחן הזיהוי הקלאסי לקשר כפול.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-011",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Which sample represents a homogeneous mixture?",
+  "o": [
+   "CO₂(s) ⇌ CO₂(g)",
+   "CO₂(l) ⇌ CO₂(g)",
+   "CO₂(g) / H₂O(l)",
+   "CO₂(aq)"
+  ],
+  "a": 3,
+  "e": "CO₂(aq) = CO₂ מומס במים – תמיסה, כלומר תערובת הומוגנית. A ו-B הם חומר אחד בשני מצבים; C – שתי פאזות.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-012",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Oxygen is one of the most electronegative elements due to:",
+  "o": [
+   "Small atomic radius.",
+   "Small number of electrons.",
+   "Big atomic mass.",
+   "Big nuclear charge."
+  ],
+  "a": 0,
+  "e": "לחמצן רדיוס קטן, ולכן הגרעין מושך חזק את אלקטרוני הקשר. (למשל לכלור מטען גרעיני גדול יותר, אבל הוא פחות אלקטרושלילי.)",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-013",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Considering the properties of halogens, which statement is CORRECT?",
+  "o": [
+   "All neutral halogen atoms can lose an electron to become a halide ion",
+   "All halogens in nature are found only in compounds",
+   "All halogen molecules are diatomic and polar",
+   "All halogen molecules exhibit reducing properties"
+  ],
+  "a": 1,
+  "e": "הלוגנים ריאקטיביים מאוד ולכן נמצאים בטבע רק בתרכובות. הם מקבלים אלקטרון (לא מאבדים), המולקולות X₂ אל-קוטביות, והם מחמצנים.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-014",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Different allotropic forms of the same element:",
+  "o": [
+   "Have atoms of the same atomic number but different mass number.",
+   "Can change from one form to another.",
+   "Have the same molecular structure.",
+   "Exhibit the same physical properties."
+  ],
+  "a": 1,
+  "e": "אלוטרופים (יהלום/גרפיט, O₂/O₃) – אותו יסוד במבנה שונה, עם תכונות שונות, ויכולים לעבור מצורה לצורה. A מתאר איזוטופים.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-015",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Which of the following nuclides would be most likely to undergo thermonuclear fusion?",
+  "o": [
+   "¹⁴¹Ba",
+   "²H",
+   "²³⁵U",
+   "⁵⁶Fe"
+  ],
+  "a": 1,
+  "e": "היתוך מתרחש בגרעינים קלים (דאוטריום ²H). ²³⁵U עובר ביקוע; ⁵⁶Fe הוא היציב ביותר.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-016",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "The decomposition of sodium chlorate can be described by the thermochemical equation 2NaClO₃(s) → 2NaCl(s) + 3O₂(g), ΔH = −104.6 kJ. What is the heat effect of the decomposition of 1 mole of NaClO₃?",
+  "o": [
+   "−52.3 kJ",
+   "−104.6 kJ",
+   "+209.2 kJ",
+   "+52.3 kJ"
+  ],
+  "a": 0,
+  "e": "ΔH נתון ל-2 מול; למול אחד: −104.6 / 2 = −52.3 kJ.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-017",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Which of the listed reactants will result in a double replacement reaction?",
+  "o": [
+   "Copper sulphate with iron",
+   "Silver nitrate with hydrochloric acid",
+   "Potassium iodide with sodium chloride",
+   "All of them"
+  ],
+  "a": 1,
+  "e": "AgNO₃ + HCl → AgCl↓ + HNO₃ – החלפה כפולה עם משקע. CuSO₄ + Fe היא החלפה יחידה; KI + NaCl לא מגיבים.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-018",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "What is the molecular formula of 1,4-dimethylbenzene (a benzene ring with two –CH₃ groups)?",
+  "o": [
+   "C₂H₆",
+   "C₈H₁₀",
+   "C₈H₈",
+   "C₈H₁₂"
+  ],
+  "a": 1,
+  "e": "C₆H₄ (טבעת עם שני מתמירים) + 2 CH₃ = C₈H₁₀. (במקור – שאלה עם נוסחת מבנה.)",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-019",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Emission of which one of the following leaves both atomic number and mass number unchanged?",
+  "o": [
+   "Alpha particle",
+   "Gamma radiation",
+   "Beta particle",
+   "Neutron"
+  ],
+  "a": 1,
+  "e": "קרינת γ היא אנרגיה בלבד. α: Z−2, A−4; β⁻: Z+1; נייטרון: A−1.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-020",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Nitrogen can form many different oxides. How many moles of oxygen atoms would be present in 2 moles of dinitrogen tetroxide?",
+  "o": [
+   "2",
+   "16",
+   "4",
+   "8"
+  ],
+  "a": 3,
+  "e": "N₂O₄ – 4 אטומי O במולקולה ← 2 × 4 = 8 mol.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-021",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "When one mole of gas is at 20 °C and 1 atm pressure, its volume will be:",
+  "o": [
+   "24.04 mL",
+   "22.4 L",
+   "22.4 mL",
+   "24.04 L"
+  ],
+  "a": 3,
+  "e": "V = nRT/P = 0.0821 × 293 ≈ 24.0 L. (22.4 L זה ב-0 °C.)",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-022",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Which of these amino acids contains a side chain capable of hydrogen bonding?",
+  "o": [
+   "Valine (side chain –CH(CH₃)₂)",
+   "Threonine (side chain –CH(OH)CH₃)",
+   "Alanine (side chain –CH₃)",
+   "Glycine (side chain –H)"
+  ],
+  "a": 1,
+  "e": "ל-threonine יש קבוצת –OH בשרשרת הצד, שיכולה ליצור קשרי מימן. השאר פחמימניים.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-023",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "How many H₂O molecules are present in 180 mL of water?",
+  "o": [
+   "6.02 × 10²⁴",
+   "6.02 × 10²³",
+   "Avogadro’s number",
+   "One mole"
+  ],
+  "a": 0,
+  "e": "180 mL = 180 g = 10 mol ← 10 × 6.02×10²³ = 6.02×10²⁴ מולקולות.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-024",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Acid A has a pKa value of 4.23 and acid B has a pKa value of 3.97. Which of the two acids is the weaker?",
+  "o": [
+   "Acid B because it dissociates to a greater extent.",
+   "Both acids are strong because the dissociation is complete.",
+   "Acid B because its pKa is lower.",
+   "Acid A because it dissociates to a lesser extent."
+  ],
+  "a": 3,
+  "e": "pKa גבוה יותר = Ka קטן יותר = פחות דיסוציאציה = חומצה חלשה יותר ← A.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-025",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Give the IUPAC name for the compound (CH₃)₃CCl.",
+  "o": [
+   "2-methyl-2-isobutane",
+   "2-chloro-2-methylpropane",
+   "2-methyl-2-propyl chloride",
+   "Trimethyl chloride"
+  ],
+  "a": 1,
+  "e": "השרשרת הארוכה: 3 פחמנים (propane); על C2 יש Cl ו-CH₃ ← 2-chloro-2-methylpropane.",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-026",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Consider the equilibrium N₂O₄(g) ⇌ 2NO₂(g). The temperature was increased to give more NO₂. The reaction equilibrium constant:",
+  "o": [
+   "Decreased.",
+   "Increased.",
+   "Remained the same.",
+   "More information is needed."
+  ],
+  "a": 1,
+  "e": "העלאת טמפרטורה הזיזה ימינה ← התגובה אנדותרמית, ו-K עלה (K תלוי רק בטמפרטורה).",
+  "fix": 1
+ },
+ {
+  "id": "L-chem-027",
+  "code": "L-chem",
+  "s": "chem",
+  "q": "Oleic acid is an 18-carbon fatty acid with one C=C double bond in the cis configuration. Which statement about its structure and physical state at room temperature is correct?",
+  "o": [
+   "Oleic acid is liquid because it has a double bond and exists as a trans isomer",
+   "Oleic acid is solid because it has a rigid double bond in its 18-carbon chain",
+   "Oleic acid is liquid because it has a double bond and exists as a cis isomer",
+   "Oleic acid is an 18-carbon chain hydrocarbon and is solid"
+  ],
+  "a": 2,
+  "e": "הקשר הכפול ב-cis יוצר \"כיפוף\" בשרשרת ← המולקולות לא נארזות צפוף ← נוזל בטמפרטורת החדר.",
+  "fix": 1
+ },
+ {
+  "id": "8.1-001",
+  "code": "8.1",
+  "s": "chem",
+  "q": "2-bromopropane reacts with a strong base to give propene and HBr. This is:",
+  "o": [
+   "An addition reaction",
+   "An elimination reaction",
+   "A substitution reaction",
+   "A rearrangement reaction"
+  ],
+  "a": 1,
+  "e": "מגיב אחד ← שני מוצרים, ונוצר קשר כפול."
+ },
+ {
+  "id": "8.1-002",
+  "code": "8.1",
+  "s": "chem",
+  "q": "Which reaction produces a single product that is an isomer of the starting material?",
+  "o": [
+   "Addition",
+   "Elimination",
+   "Substitution",
+   "Rearrangement"
+  ],
+  "a": 3,
+  "e": "Rearrangement: אותה נוסחה מולקולרית, מבנה אחר."
+ },
+ {
+  "id": "8.1-003",
+  "code": "8.1",
+  "s": "chem",
+  "q": "CH₃–CH₂–Cl + NaOH → CH₃–CH₂–OH + NaCl is classified as:",
+  "o": [
+   "Addition",
+   "Elimination",
+   "Substitution",
+   "Rearrangement"
+  ],
+  "a": 2,
+  "e": "Cl הוחלף ב-OH: ‏AB + C → AC + B."
+ },
+ {
+  "id": "8.1-004",
+  "code": "8.1",
+  "s": "chem",
+  "q": "Propene + Br₂ → 1,2-dibromopropane is classified as:",
+  "o": [
+   "Addition",
+   "Elimination",
+   "Substitution",
+   "Rearrangement"
+  ],
+  "a": 0,
+  "e": "שני מגיבים ← מוצר אחד; הקשר הכפול נפתח."
+ },
+ {
+  "id": "8.1-005",
+  "code": "8.1",
+  "s": "chem",
+  "q": "Which pair of reaction types are opposites of each other?",
+  "o": [
+   "Addition and elimination",
+   "Substitution and rearrangement",
+   "Addition and substitution",
+   "Elimination and rearrangement"
+  ],
+  "a": 0,
+  "e": "Addition פותח קשר כפול; elimination יוצר אחד."
+ },
+ {
+  "id": "8.2-001",
+  "code": "8.2",
+  "s": "chem",
+  "q": "How many carbon atoms does a molecule of nonane contain?",
+  "o": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "a": 2,
+  "e": "non = 9. נוסחה: C₉H₂₀."
+ },
+ {
+  "id": "8.2-002",
+  "code": "8.2",
+  "s": "chem",
+  "q": "What is the molecular formula of the alkane with 12 carbon atoms?",
+  "o": [
+   "C₁₂H₂₄",
+   "C₁₂H₂₆",
+   "C₁₂H₂₂",
+   "C₁₂H₂₈"
+  ],
+  "a": 1,
+  "e": "CₙH₂ₙ₊₂: ‏2·12 + 2 = 26."
+ },
+ {
+  "id": "8.2-003",
+  "code": "8.2",
+  "s": "chem",
+  "q": "How many moles of O₂ are needed for the complete combustion of one mole of propane (C₃H₈)?",
+  "o": [
+   "3",
+   "4",
+   "5",
+   "7"
+  ],
+  "a": 2,
+  "e": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O."
+ },
+ {
+  "id": "8.2-004",
+  "code": "8.2",
+  "s": "chem",
+  "q": "Which compound has the highest boiling point?",
+  "o": [
+   "Methane",
+   "Propane",
+   "Hexane",
+   "Decane"
+  ],
+  "a": 3,
+  "e": "רק כוחות London – גדלים עם גודל המולקולה."
+ },
+ {
+  "id": "8.2-005",
+  "code": "8.2",
+  "s": "chem",
+  "q": "The correct IUPAC name of (CH₃)₂CH–CH₂–CH(CH₃)–CH₃ is:",
+  "o": [
+   "2,4-dimethylpentane",
+   "1,1,3-trimethylbutane",
+   "2-methyl-4-methylpentane",
+   "Isoheptane"
+  ],
+  "a": 0,
+  "e": "שרשרת של 5, ‏methyl על 2 ועל 4 ← 2,4-dimethylpentane."
+ },
+ {
+  "id": "8.2-006",
+  "code": "8.2",
+  "s": "chem",
+  "q": "Which formula could belong to a cycloalkane?",
+  "o": [
+   "C₄H₁₀",
+   "C₆H₁₂",
+   "C₆H₁₄",
+   "C₃H₄"
+  ],
+  "a": 1,
+  "e": "Cycloalkane: CₙH₂ₙ."
+ },
+ {
+  "id": "8.2-007",
+  "code": "8.2",
+  "s": "chem",
+  "q": "Which statement about alkanes is correct?",
+  "o": [
+   "They are polar and dissolve in water",
+   "They are denser than water",
+   "Their main intermolecular forces are London dispersion forces",
+   "They readily undergo addition reactions"
+  ],
+  "a": 2,
+  "e": "לא קוטביים, צפים על מים, ועוברים בעיקר התמרה ובעירה – לא סיפוח."
+ },
+ {
+  "id": "8.3-001",
+  "code": "8.3",
+  "s": "chem",
+  "q": "Which compound is an alkyne?",
+  "o": [
+   "C₃H₈",
+   "C₃H₆",
+   "C₃H₄",
+   "C₆H₁₂"
+  ],
+  "a": 2,
+  "e": "אלקין: CₙH₂ₙ₋₂ ← C₃H₄ (propyne)."
+ },
+ {
+  "id": "8.3-002",
+  "code": "8.3",
+  "s": "chem",
+  "q": "The H–C–H bond angle around a carbon in a C=C double bond is about:",
+  "o": [
+   "90°",
+   "109.5°",
+   "120°",
+   "180°"
+  ],
+  "a": 2,
+  "e": "פחמן בקשר כפול – trigonal planar, ‏120°."
+ },
+ {
+  "id": "8.3-003",
+  "code": "8.3",
+  "s": "chem",
+  "q": "What is the major product of the reaction of propene with HCl?",
+  "o": [
+   "1-chloropropane",
+   "2-chloropropane",
+   "1,2-dichloropropane",
+   "Propane"
+  ],
+  "a": 1,
+  "e": "Markovnikov: ה-H הולך ל-CH₂ הקצה, ה-Cl לפחמן 2."
+ },
+ {
+  "id": "8.3-004",
+  "code": "8.3",
+  "s": "chem",
+  "q": "Which alkene shows cis–trans isomerism?",
+  "o": [
+   "1-butene",
+   "2-methylpropene",
+   "2-pentene",
+   "Ethene"
+  ],
+  "a": 2,
+  "e": "ב-2-pentene לכל פחמן של הקשר הכפול יש שתי קבוצות שונות."
+ },
+ {
+  "id": "8.3-005",
+  "code": "8.3",
+  "s": "chem",
+  "q": "Hydration of 2-methylpropene, CH₂=C(CH₃)₂, with H₂O and H₂SO₄ gives mainly:",
+  "o": [
+   "2-methyl-1-propanol",
+   "2-methyl-2-propanol",
+   "Butane",
+   "2-methylpropane"
+  ],
+  "a": 1,
+  "e": "ה-H ל-CH₂, ה-OH לפחמן המרכזי (בלי H) ← 2-methyl-2-propanol."
+ },
+ {
+  "id": "8.3-006",
+  "code": "8.3",
+  "s": "chem",
+  "q": "How many moles of H₂ are needed to convert one mole of 1,3-butadiene completely into butane?",
+  "o": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "a": 1,
+  "e": "שני קשרים כפולים ← 2 מול H₂."
+ },
+ {
+  "id": "8.3-007",
+  "code": "8.3",
+  "s": "chem",
+  "q": "Which catalyst is typically used to hydrogenate an alkene?",
+  "o": [
+   "Pt",
+   "H₂SO₄",
+   "NaOH",
+   "KMnO₄"
+  ],
+  "a": 0,
+  "e": "Pt, Ni או Pd. ‏H₂SO₄ משמש ל-hydration."
+ },
+ {
+  "id": "8.4-001",
+  "code": "8.4",
+  "s": "chem",
+  "q": "Which haloalkane has the highest boiling point?",
+  "o": [
+   "CH₃CH₂F",
+   "CH₃CH₂Cl",
+   "CH₃CH₂Br",
+   "CH₃CH₂I"
+  ],
+  "a": 3,
+  "e": "נקודת הרתיחה עולה מ-F ל-I."
+ },
+ {
+  "id": "8.4-002",
+  "code": "8.4",
+  "s": "chem",
+  "q": "Which compound is LESS dense than water?",
+  "o": [
+   "CHCl₃",
+   "CH₂Br₂",
+   "CH₃I",
+   "C₆H₁₄"
+  ],
+  "a": 3,
+  "e": "הקסאן הוא פחמימן – צף. רב-כלוריים, ברומו ויודו – צפופים ממים."
+ },
+ {
+  "id": "8.4-003",
+  "code": "8.4",
+  "s": "chem",
+  "q": "The IUPAC name of CH₃–CHCl–CH₂–CH₃ is:",
+  "o": [
+   "2-chlorobutane",
+   "3-chlorobutane",
+   "1-methyl-1-chloropropane",
+   "Butyl chloride"
+  ],
+  "a": 0,
+  "e": "מספור מהקצה הקרוב ל-Cl ← 2."
+ },
+ {
+  "id": "8.4-004",
+  "code": "8.4",
+  "s": "chem",
+  "q": "Why do haloalkanes have very limited solubility in water?",
+  "o": [
+   "They are ionic",
+   "They cannot form hydrogen bonds",
+   "They are gases",
+   "They are denser than water"
+  ],
+  "a": 1,
+  "e": "כל המימנים קשורים לפחמן."
+ },
+ {
+  "id": "8.4-005",
+  "code": "8.4",
+  "s": "chem",
+  "q": "In naming CH₂=CH–CH₂–CHBr–CH₃, numbering starts from the CH₂= end because:",
+  "o": [
+   "Bromine has the highest priority",
+   "The double bond has priority over halogens",
+   "Numbering always starts on the left",
+   "The bromine is on carbon 4"
+  ],
+  "a": 1,
+  "e": "Alkene > alkyne > halogen/alkyl ← 4-bromo-1-pentene."
+ },
+ {
+  "id": "8.5-001",
+  "code": "8.5",
+  "s": "chem",
+  "q": "Which alcohol is secondary?",
+  "o": [
+   "1-butanol",
+   "2-butanol",
+   "2-methyl-2-propanol",
+   "Methanol"
+  ],
+  "a": 1,
+  "e": "ב-2-butanol הפחמן עם ה-OH קשור לשני פחמנים אחרים."
+ },
+ {
+  "id": "8.5-002",
+  "code": "8.5",
+  "s": "chem",
+  "q": "What is the IUPAC name of CH₃–CH(OH)–CH₂–CH₃?",
+  "o": [
+   "1-butanol",
+   "2-butanol",
+   "3-butanol",
+   "Butyl alcohol"
+  ],
+  "a": 1,
+  "e": "4 פחמנים, ה-OH על פחמן 2 (מספרים מהקצה הקרוב ל-OH)."
+ },
+ {
+  "id": "8.5-003",
+  "code": "8.5",
+  "s": "chem",
+  "q": "Oxidation of a secondary alcohol gives:",
+  "o": [
+   "An aldehyde",
+   "A ketone",
+   "A carboxylic acid",
+   "No reaction"
+  ],
+  "a": 1,
+  "e": "כוהל שניוני מתחמצן לקטון. כוהל ראשוני → אלדהיד ואז חומצה. שלישוני לא מגיב."
+ },
+ {
+  "id": "8.5-004",
+  "code": "8.5",
+  "s": "chem",
+  "q": "Why is a tertiary alcohol not readily oxidized?",
+  "o": [
+   "It has no OH",
+   "No hydrogen on the carbon bearing the OH",
+   "It is too large",
+   "It is a gas"
+  ],
+  "a": 1,
+  "e": "לחמצון צריך מימן על הפחמן שנושא את ה-OH, ובכוהל שלישוני אין."
+ },
+ {
+  "id": "8.5-005",
+  "code": "8.5",
+  "s": "chem",
+  "q": "The main product of heating 2-butanol with H₂SO₄ is:",
+  "o": [
+   "1-butene",
+   "2-butene",
+   "Butane",
+   "2-butanone"
+  ],
+  "a": 1,
+  "e": "דהידרציה: התוצר העיקרי הוא האלקן עם יותר קבוצות alkyl על הקשר הכפול (2-butene)."
+ },
+ {
+  "id": "8.5-006",
+  "code": "8.5",
+  "s": "chem",
+  "q": "Two –SH groups oxidize to form:",
+  "o": [
+   "A disulfide bond S–S",
+   "An ether",
+   "Two alcohols",
+   "A sulfone"
+  ],
+  "a": 0,
+  "e": "חמצון של שני תיולים יוצר גשר דיסולפידי, כמו בין ציסטאינים בחלבון."
+ },
+ {
+  "id": "8.5-007",
+  "code": "8.5",
+  "s": "chem",
+  "q": "Which compound is soluble in water?",
+  "o": [
+   "1-propanol",
+   "1-hexanol",
+   "Hexane",
+   "Chloroethane"
+  ],
+  "a": 0,
+  "e": "לכוהל קצר (1–3 פחמנים) יש קשרי מימן עם המים. שרשרת ארוכה מורידה מסיסות."
+ },
+ {
+  "id": "8.6-001",
+  "code": "8.6",
+  "s": "chem",
+  "q": "What is the IUPAC name of CH₃CH₂CH₂COOH?",
+  "o": [
+   "Propanoic acid",
+   "Butanoic acid",
+   "Butanal",
+   "1-butanoic acid"
+  ],
+  "a": 1,
+  "e": "4 פחמנים כולל ה-COOH ← butanoic acid (שם מקובל: butyric acid)."
+ },
+ {
+  "id": "8.6-002",
+  "code": "8.6",
+  "s": "chem",
+  "q": "Which reagent converts a carboxylic acid into an acid chloride?",
+  "o": [
+   "LiAlH₄",
+   "SOCl₂",
+   "NaOH",
+   "H₂O"
+  ],
+  "a": 1,
+  "e": "SOCl₂, ‏PCl₃ או PCl₅. ‏LiAlH₄ מחזר לכוהל ראשוני."
+ },
+ {
+  "id": "8.6-003",
+  "code": "8.6",
+  "s": "chem",
+  "q": "Of these compounds with similar molar mass, which boils highest?",
+  "o": [
+   "Butane",
+   "Diethyl ether",
+   "Propanoic acid",
+   "Propanal"
+  ],
+  "a": 2,
+  "e": "לחומצה קרבוקסילית קשרי מימן + dipole–dipole."
+ },
+ {
+  "id": "8.7-001",
+  "code": "8.7",
+  "s": "chem",
+  "q": "The ester CH₃COOCH₂CH₃ is named:",
+  "o": [
+   "Ethyl ethanoate",
+   "Methyl propanoate",
+   "Propyl methanoate",
+   "Ethyl methanoate"
+  ],
+  "a": 0,
+  "e": "חומצה: ethanoic; כוהל: ethanol ← ethyl ethanoate (ethyl acetate)."
+ },
+ {
+  "id": "8.7-002",
+  "code": "8.7",
+  "s": "chem",
+  "q": "Base hydrolysis of methyl ethanoate with NaOH gives:",
+  "o": [
+   "Ethanoic acid and methanol",
+   "Sodium ethanoate and methanol",
+   "Methanol and ethanal",
+   "Sodium methoxide and ethanoic acid"
+  ],
+  "a": 1,
+  "e": "Saponification ← מלח carboxylate + כוהל."
+ },
+ {
+  "id": "8.7-003",
+  "code": "8.7",
+  "s": "chem",
+  "q": "Compared with 1-propanol, methoxyethane (similar mass):",
+  "o": [
+   "Boils higher, because it forms hydrogen bonds",
+   "Boils lower, because it cannot hydrogen-bond with itself",
+   "Has the same boiling point",
+   "Is an ionic compound"
+  ],
+  "a": 1,
+  "e": "לאתר אין OH ← אין קשרי מימן בין המולקולות."
+ },
+ {
+  "id": "8.8-001",
+  "code": "8.8",
+  "s": "chem",
+  "q": "Which reagent gives a silver mirror with propanal but not with propanone?",
+  "o": [
+   "Tollens' reagent (AgNO₃ + NH₃)",
+   "Benedict's solution",
+   "LiAlH₄",
+   "H₂SO₄"
+  ],
+  "a": 0,
+  "e": "Tollens' מחמצן אלדהידים בלבד; Ag⁺ מתחזר לכסף."
+ },
+ {
+  "id": "8.8-002",
+  "code": "8.8",
+  "s": "chem",
+  "q": "Reduction of propanal gives:",
+  "o": [
+   "1-propanol",
+   "2-propanol",
+   "Propanoic acid",
+   "Propanone"
+  ],
+  "a": 0,
+  "e": "אלדהיד ← כוהל ראשוני."
+ },
+ {
+  "id": "8.8-003",
+  "code": "8.8",
+  "s": "chem",
+  "q": "The IUPAC name of CH₃COCH₂CH₂CH₃ is:",
+  "o": [
+   "2-pentanone",
+   "4-pentanone",
+   "Pentanal",
+   "2-pentanal"
+  ],
+  "a": 0,
+  "e": "הקרבוניל מקבל את המספר הנמוך ← 2."
+ },
+ {
+  "id": "8.8-004",
+  "code": "8.8",
+  "s": "chem",
+  "q": "An acetal contains:",
+  "o": [
+   "One OR and one OH on the same carbon",
+   "Two OR groups on the same carbon",
+   "A C=O and an OR group",
+   "Two OH groups on the same carbon"
+  ],
+  "a": 1,
+  "e": "Acetal = שני OR; ‏hemiacetal = OH + OR."
+ },
+ {
+  "id": "8.9-001",
+  "code": "8.9",
+  "s": "chem",
+  "q": "Which compound is a secondary amine?",
+  "o": [
+   "CH₃CH₂NH₂",
+   "(CH₃CH₂)₂NH",
+   "(CH₃)₃N",
+   "CH₃CONH₂"
+  ],
+  "a": 1,
+  "e": "שתי קבוצות alkyl על ה-N."
+ },
+ {
+  "id": "8.9-002",
+  "code": "8.9",
+  "s": "chem",
+  "q": "Which amine cannot react with a carboxylic acid to form an amide?",
+  "o": [
+   "Methylamine",
+   "Dimethylamine",
+   "Trimethylamine",
+   "Ammonia"
+  ],
+  "a": 2,
+  "e": "לאמין שלישוני אין H על ה-N."
+ },
+ {
+  "id": "8.9-003",
+  "code": "8.9",
+  "s": "chem",
+  "q": "Which has the lowest boiling point? (similar molecular mass)",
+  "o": [
+   "1-propanol",
+   "Propylamine",
+   "Trimethylamine",
+   "Ethylmethylamine"
+  ],
+  "a": 2,
+  "e": "לאמין שלישוני אין קשרי מימן בין המולקולות."
+ },
+ {
+  "id": "8.10-001",
+  "code": "8.10",
+  "s": "chem",
+  "q": "How many chiral centers are there in 2-butanol, CH₃CH(OH)CH₂CH₃?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 1,
+  "e": "רק פחמן 2: H, ‏OH, ‏CH₃, ‏CH₂CH₃."
+ },
+ {
+  "id": "8.10-002",
+  "code": "8.10",
+  "s": "chem",
+  "q": "1-propanol and 2-propanol are:",
+  "o": [
+   "Chain isomers",
+   "Positional isomers",
+   "Functional isomers",
+   "Enantiomers"
+  ],
+  "a": 1,
+  "e": "אותו שלד ואותה קבוצה, מיקום שונה."
+ },
+ {
+  "id": "8.10-003",
+  "code": "8.10",
+  "s": "chem",
+  "q": "Which property differs between two enantiomers?",
+  "o": [
+   "Boiling point",
+   "Density",
+   "Direction of rotation of plane-polarized light",
+   "Solubility in water"
+  ],
+  "a": 2,
+  "e": "כל שאר התכונות הפיזיקליות זהות."
+ },
+ {
+  "id": "8.11-001",
+  "code": "8.11",
+  "s": "chem",
+  "q": "Which reagents are used for the chlorination of benzene?",
+  "o": [
+   "Cl₂ and FeCl₃",
+   "HCl and H₂O",
+   "Cl₂ only, in the dark",
+   "NaCl and H₂SO₄"
+  ],
+  "a": 0,
+  "e": "הלוגנציה של בנזן היא התמרה בזרז FeCl₃."
+ },
+ {
+  "id": "8.11-002",
+  "code": "8.11",
+  "s": "chem",
+  "q": "Toluene is:",
+  "o": [
+   "C₆H₅–OH",
+   "C₆H₅–NH₂",
+   "C₆H₅–CH₃",
+   "C₆H₅–CHO"
+  ],
+  "a": 2,
+  "e": "Toluene = בנזן + methyl."
+ },
+ {
+  "id": "8.11-003",
+  "code": "8.11",
+  "s": "chem",
+  "q": "1,4-dichlorobenzene can also be called:",
+  "o": [
+   "o-dichlorobenzene",
+   "m-dichlorobenzene",
+   "p-dichlorobenzene",
+   "Dichlorotoluene"
+  ],
+  "a": 2,
+  "e": "1,4 = para."
+ },
+ {
+  "id": "8.12-001",
+  "code": "8.12",
+  "s": "chem",
+  "q": "A molecule has both an aldehyde and an alcohol group. Which sets the base name?",
+  "o": [
+   "The alcohol",
+   "The aldehyde",
+   "Whichever is on carbon 1",
+   "Both equally"
+  ],
+  "a": 1,
+  "e": "Aldehyde (4) מעל alcohol (6); ה-OH נקרא hydroxy."
+ },
+ {
+  "id": "8.12-002",
+  "code": "8.12",
+  "s": "chem",
+  "q": "In the new IUPAC convention, 1,4-butanediol is written:",
+  "o": [
+   "Butane-1,4-diol",
+   "1,4-butane-diol",
+   "Butanediol-1,4",
+   "Butan-1,4-ol"
+  ],
+  "a": 0,
+  "e": "המספרים עוברים לפני הסיומת."
+ },
+ {
+  "id": "8.12-003",
+  "code": "8.12",
+  "s": "chem",
+  "q": "Which pair is in the correct priority order?",
+  "o": [
+   "Ether > amine",
+   "Amine > alcohol",
+   "Ketone > aldehyde",
+   "Ester > aldehyde"
+  ],
+  "a": 3,
+  "e": "acid > ester > amide > aldehyde > ketone > alcohol > thiol > amine > ether."
+ }
+]

@@ -1,0 +1,488 @@
+{
+ "id": "electrochem",
+ "subject": "chem",
+ "group": "chem",
+ "title": "אלקטרוכימיה",
+ "en": "6.2 Electrochemistry",
+ "summary": "\n<h3>מה זה אלקטרוכימיה?</h3>\n<ul>\n<li>התחום שעוסק בקשר בין <b>חשמל</b> ל<b>כימיה</b>. זרם חשמלי הוא תנועה של מטענים: אלקטרונים בתיל או יונים בתמיסה.</li>\n<li>היא עוסקת בתגובות redox, כי בהן עוברים אלקטרונים.</li>\n<li>שני כיוונים: תגובה <b>ספונטנית</b> מייצרת זרם (תא גלווני, סוללה), וזרם חשמלי <b>מכריח</b> תגובה לא ספונטנית (אלקטרוליזה).</li>\n</ul>\n\n<h3>התא הגלווני (Voltaic / Galvanic cell)</h3>\n<p>מפרידים בין שני החלקים של תגובה ספונטנית, כך שהאלקטרונים חייבים לעבור דרך תיל חיצוני ויוצרים זרם.</p>\n<div class=\"formula\">Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>מושג</th><th>משמעות</th></tr>\n<tr><td><b>Half cell</b></td><td>כל אחד משני התאים</td></tr>\n<tr><td><b>Electrodes</b></td><td>שני מוטות המתכת (כאן Zn ו-Cu)</td></tr>\n<tr><td><b>Anode</b></td><td>האלקטרודה שבה מתרחש <b>חמצון</b>: Zn → Zn²⁺ + 2e⁻. מוט האבץ <b>קטן</b></td></tr>\n<tr><td><b>Cathode</b></td><td>האלקטרודה שבה מתרחש <b>חיזור</b>: Cu²⁺ + 2e⁻ → Cu. מוט הנחושת <b>גדל</b></td></tr>\n<tr><td>אלקטרונים</td><td>זורמים בתיל <b>מהאנודה לקתודה</b></td></tr></table></div>\n<div class=\"tip\"><b>red cat</b>: <b>red</b>uction at the <b>cat</b>hode. ומכאן שבאנודה תמיד יש חמצון.</div>\n\n<h3>גשר מלח (Salt bridge)</h3>\n<p>בלי גשר, צד האנודה נטען חיובית (נוספים יוני Zn²⁺) וצד הקתודה נטען שלילית (יוני Cu²⁺ נעלמים), והזרם נעצר.</p>\n<ul>\n<li>צינור בצורת U עם אלקטרוליט שלא מגיב עם שאר החומרים בתא, למשל KNO₃.</li>\n<li><b>אניונים (NO₃⁻) נעים לאנודה</b> ו<b>קטיונים (K⁺) נעים לקתודה</b>, וכך שני הצדדים נשארים ניטרליים.</li>\n</ul>\n\n<h3>כתיב סטנדרטי של תא</h3>\n<div class=\"formula\">Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)<br>anode                         cathode</div>\n<ul>\n<li>האנודה משמאל, והאלקטרודה שלה כתובה <b>ראשונה</b>.</li>\n<li>קו אחד | הוא גבול הפאזה בין האלקטרודה לתמיסה. שני קווים || הם ההפרדה בין שני חצאי התא.</li>\n<li>הקתודה מימין, והאלקטרודה שלה כתובה <b>אחרונה</b>. המוצקים תמיד בשני הקצוות.</li>\n</ul>\n\n<h3>פוטנציאל חיזור (E°red)</h3>\n<ul>\n<li>מדד לנטייה של חומר <b>לעבור חיזור</b>, ביחידות וולט (V). בתנאים סטנדרטיים מסמנים E°red.</li>\n<li>נקודת האפס נקבעה שרירותית: 2H⁺ + 2e⁻ → H₂, ‏E° = 0 V.</li>\n<li>ערך חיובי פירושו נטייה גבוהה יותר מ-H⁺ להתחזר. ערך שלילי פירושו נטייה נמוכה יותר.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>E°red (V)</th><th>Reduction half-reaction</th></tr>\n<tr><td>+2.87</td><td>F₂ + 2e⁻ → 2F⁻</td></tr>\n<tr><td>+1.51</td><td>MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O</td></tr>\n<tr><td>+1.36</td><td>Cl₂ + 2e⁻ → 2Cl⁻</td></tr>\n<tr><td>+1.23</td><td>O₂ + 4H⁺ + 4e⁻ → 2H₂O</td></tr>\n<tr><td>+1.06</td><td>Br₂ + 2e⁻ → 2Br⁻</td></tr>\n<tr><td>+0.80</td><td>Ag⁺ + e⁻ → Ag</td></tr>\n<tr><td>+0.77</td><td>Fe³⁺ + e⁻ → Fe²⁺</td></tr>\n<tr><td>+0.34</td><td>Cu²⁺ + 2e⁻ → Cu</td></tr>\n<tr><td>0</td><td>2H⁺ + 2e⁻ → H₂ (reference)</td></tr>\n<tr><td>−0.44</td><td>Fe²⁺ + 2e⁻ → Fe</td></tr>\n<tr><td>−0.76</td><td>Zn²⁺ + 2e⁻ → Zn</td></tr>\n<tr><td>−1.66</td><td>Al³⁺ + 3e⁻ → Al</td></tr>\n<tr><td>−2.71</td><td>Na⁺ + e⁻ → Na</td></tr>\n<tr><td>−3.05</td><td>Li⁺ + e⁻ → Li</td></tr></table></div>\n\n<h3>פוטנציאל התא (E°cell)</h3>\n<div class=\"formula\" style=\"font-size:1.15rem\">E°cell = E°red(cathode) − E°red(anode)</div>\n<ul>\n<li>בתא גלווני שעובד: <b>E°cell &gt; 0</b>. אם התוצאה שלילית, התגובה לא ספונטנית.</li>\n<li>שמות נוספים: potential difference, ‏emf (electromotive force), ‏voltage.</li>\n<li><b>לא מכפילים</b> את E° במקדמים של התגובה.</li>\n</ul>\n<div class=\"tip\">דוגמה: בתא Zn/Cu, ‏E°cell = 0.34 − (−0.76) = <b>+1.10 V</b>.<br>איך מזהים אנודה וקתודה בתגובה נתונה? מחשבים דרגות חמצון: מה שעלה התחמצן (אנודה), ומה שירד התחזר (קתודה).</div>\n\n<h3>חוזק מחמצנים ומחזרים</h3>\n<ul>\n<li>הטבלה מסודרת לפי נטייה יורדת להתחזר. נטייה להתחזר = כוח <b>מחמצן</b>.</li>\n<li>כל מה <b>שמשמאל</b> לחץ (F₂, ‏Ag⁺...) הוא מחמצן. ככל ש-E° גבוה יותר, המחמצן חזק יותר: ‏<b>F₂</b> הכי חזק, ‏<b>Li⁺</b> הכי חלש.</li>\n<li>כל מה <b>שמימין</b> לחץ (F⁻, ‏Ag, ‏Li...) הוא מחזר. הופכים את הסימן של E° ומקבלים פוטנציאל חמצון: ‏<b>Li</b> הכי חזק, ‏<b>F⁻</b> הכי חלש.</li>\n</ul>\n<div class=\"tip\">דוגמה: Fe²⁺ (−0.44), ‏Ag⁺ (+0.80), ‏Al³⁺ (−1.66).<br>מחמצן הכי חזק: Ag⁺. הכי חלש: Al³⁺.<br>מחזר הכי חזק: Al(s) (+1.66). הכי חלש: Ag(s) (−0.80).</div>\n<div class=\"tip\">מי מתחזר בתגובה ספונטנית? החומר עם E°red <b>הגבוה</b>. למשל Br₂ (+1.07) מול I₂ (+0.54): ‏Br₂ + 2I⁻ → 2Br⁻ + I₂.</div>\n\n<h3>טור הפעילות של המתכות</h3>\n<p>רשימת מתכות לפי פעילות יורדת: Li, ‏Cs, ‏K, ‏Na, ‏Ca, ‏Mg, ‏Al, ‏Zn, ‏Fe, ‏Sn, ‏Pb, ‏Cu, ‏Ag, ‏Au. מתכת גבוהה יותר היא מחזר חזק יותר ומתחמצנת בקלות רבה יותר.</p>\n<div class=\"tip\">מתכת מוצקה יכולה לחזר יון של מתכת <b>שנמוכה ממנה</b> בטור. ‏Zn + Cu²⁺ ספונטני. ‏Cd + Al³⁺ לא ספונטני, כי Cd נמוך מ-Al.</div>\n\n<h3>אלקטרוליזה</h3>\n<p>שימוש בזרם חשמלי (סוללה) כדי להכריח תגובת redox <b>לא ספונטנית</b>. גם כאן: חמצון באנודה וחיזור בקתודה.</p>\n<div class=\"formula\">2H₂O → 2H₂ + O₂     O: −2 → 0 (anode)     H: +1 → 0 (cathode)</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>שימוש</th><th>איך זה עובד</th></tr>\n<tr><td><b>הפקת מתכות מעפרות</b></td><td>צריך לחזר את יוני המתכת. מתכות שהן מחזרים חזקים יותר מפחמן (Al, ‏Na, ‏K) אי אפשר לחזר בפחמן, ולכן משתמשים באלקטרוליזה. המתכת מצטברת ליד הקתודה.</td></tr>\n<tr><td><b>זיקוק מתכות</b> (refining)</td><td>המתכת הלא טהורה היא האנודה (+), ורדיד טהור הוא הקתודה (−). המתכת מתמוססת באנודה ומצטברת על הקתודה, והזיהומים נשארים בצד האנודה.</td></tr>\n<tr><td><b>ציפוי</b> (electroplating)</td><td>החפץ שרוצים לצפות (כף נחושת) הוא הקתודה, ומתכת הציפוי (כסף) היא האנודה. ‏Ag → Ag⁺ באנודה, ו-Ag⁺ → Ag על הכף.</td></tr>\n<tr><td><b>אילגון</b> (anodizing)</td><td>שכבת החוץ של האנודה מתחמצנת לתחמוצת קשה שמגינה מפני קורוזיה, למשל באלומיניום. דומה לתהליך הטבעי של פסיבציה.</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>אנודה = חמצון וקתודה = חיזור, גם בתא גלווני וגם באלקטרוליזה.</li>\n<li>באלקטרוליזה האנודה מחוברת לפלוס של הסוללה, והקתודה למינוס.</li>\n<li>בשאלה \"מה יכול לקרות באנודה\" מחפשים <b>עלייה</b> בדרגת החמצון. ‏Cr₂O₇²⁻ → Cr²⁺, ‏F₂ → F⁻ ו-O₂ → H₂O הם כולם חיזור.</li>\n<li>E°cell = קתודה פחות אנודה, עם ערכי החיזור כמו שהם בטבלה. לא הופכים סימן ולא מכפילים במקדמים.</li>\n<li>בשאלה על \"המחזר החזק ביותר\" התשובה נמצאת בצד ימין של התגובות: Al, לא Al³⁺.</li>\n<li>Zn(s)|Zn²⁺||Ag(s)|Ag⁺ שגוי: המוצק של הקתודה צריך להיות בסוף.</li>\n</ul></div>",
+ "summaryEn": "<h3>What is electrochemistry?</h3>\n<ul>\n<li>The field dealing with the relationship between <b>electricity</b> and <b>chemistry</b>. Electric current is the movement of charge: electrons in a wire or ions in solution.</li>\n<li>It deals with redox reactions, because electrons are transferred in them.</li>\n<li>Two directions: a <b>spontaneous</b> reaction produces current (galvanic cell, battery), and electric current <b>drives</b> a non-spontaneous reaction (electrolysis).</li>\n</ul>\n\n<h3>The galvanic (voltaic) cell</h3>\n<p>The two halves of a spontaneous reaction are separated, so electrons must pass through an external wire and create a current.</p>\n<div class=\"formula\">Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>Meaning</th></tr>\n<tr><td><b>Half cell</b></td><td>Each of the two compartments</td></tr>\n<tr><td><b>Electrodes</b></td><td>The two metal rods (here Zn and Cu)</td></tr>\n<tr><td><b>Anode</b></td><td>The electrode where <b>oxidation</b> occurs: Zn → Zn²⁺ + 2e⁻. The zinc rod <b>shrinks</b></td></tr>\n<tr><td><b>Cathode</b></td><td>The electrode where <b>reduction</b> occurs: Cu²⁺ + 2e⁻ → Cu. The copper rod <b>grows</b></td></tr>\n<tr><td>Electrons</td><td>Flow through the wire <b>from anode to cathode</b></td></tr></table></div>\n<div class=\"tip\"><b>red cat</b>: <b>red</b>uction at the <b>cat</b>hode. So the anode always has oxidation.</div>\n\n<h3>The salt bridge</h3>\n<p>Without a bridge, the anode side becomes positive (Zn²⁺ ions added) and the cathode side negative (Cu²⁺ ions removed), and the current stops.</p>\n<ul>\n<li>A U-shaped tube with an electrolyte that doesn’t react with the other substances in the cell, e.g. KNO₃.</li>\n<li><b>Anions (NO₃⁻) move to the anode</b> and <b>cations (K⁺) move to the cathode</b>, keeping both sides neutral.</li>\n</ul>\n\n<h3>Standard cell notation</h3>\n<div class=\"formula\">Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)<br>anode                         cathode</div>\n<ul>\n<li>The anode is on the left, and its electrode is written <b>first</b>.</li>\n<li>A single line | is a phase boundary between electrode and solution. A double line || separates the two half cells.</li>\n<li>The cathode is on the right, and its electrode is written <b>last</b>. The solids are always at both ends.</li>\n</ul>\n\n<h3>Reduction potential (E°red)</h3>\n<ul>\n<li>A measure of a substance’s tendency <b>to be reduced</b>, in volts (V). Under standard conditions it is written E°red.</li>\n<li>The zero point was set arbitrarily: 2H⁺ + 2e⁻ → H₂, E° = 0 V.</li>\n<li>A positive value means a greater tendency than H⁺ to be reduced. A negative value means a smaller tendency.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>E°red (V)</th><th>Reduction half-reaction</th></tr>\n<tr><td>+2.87</td><td>F₂ + 2e⁻ → 2F⁻</td></tr>\n<tr><td>+1.51</td><td>MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O</td></tr>\n<tr><td>+1.36</td><td>Cl₂ + 2e⁻ → 2Cl⁻</td></tr>\n<tr><td>+1.23</td><td>O₂ + 4H⁺ + 4e⁻ → 2H₂O</td></tr>\n<tr><td>+1.06</td><td>Br₂ + 2e⁻ → 2Br⁻</td></tr>\n<tr><td>+0.80</td><td>Ag⁺ + e⁻ → Ag</td></tr>\n<tr><td>+0.77</td><td>Fe³⁺ + e⁻ → Fe²⁺</td></tr>\n<tr><td>+0.34</td><td>Cu²⁺ + 2e⁻ → Cu</td></tr>\n<tr><td>0</td><td>2H⁺ + 2e⁻ → H₂ (reference)</td></tr>\n<tr><td>−0.44</td><td>Fe²⁺ + 2e⁻ → Fe</td></tr>\n<tr><td>−0.76</td><td>Zn²⁺ + 2e⁻ → Zn</td></tr>\n<tr><td>−1.66</td><td>Al³⁺ + 3e⁻ → Al</td></tr>\n<tr><td>−2.71</td><td>Na⁺ + e⁻ → Na</td></tr>\n<tr><td>−3.05</td><td>Li⁺ + e⁻ → Li</td></tr></table></div>\n\n<h3>Cell potential (E°cell)</h3>\n<div class=\"formula\" style=\"font-size:1.15rem\">E°cell = E°red(cathode) − E°red(anode)</div>\n<ul>\n<li>In a working galvanic cell: <b>E°cell &gt; 0</b>. If the result is negative, the reaction is not spontaneous.</li>\n<li>Other names: potential difference, emf (electromotive force), voltage.</li>\n<li><b>Don’t multiply</b> E° by the reaction coefficients.</li>\n</ul>\n<div class=\"tip\">Example: in a Zn/Cu cell, E°cell = 0.34 − (−0.76) = <b>+1.10 V</b>.<br>How to identify anode and cathode in a given reaction? Work out oxidation numbers: what rose was oxidized (anode), and what fell was reduced (cathode).</div>\n\n<h3>Strength of oxidizing and reducing agents</h3>\n<ul>\n<li>The table is ordered by decreasing tendency to be reduced. Tendency to be reduced = <b>oxidizing</b> strength.</li>\n<li>Everything on the <b>left</b> of the arrow (F₂, Ag⁺...) is an oxidizing agent. The higher E°, the stronger the oxidizer: <b>F₂</b> strongest, <b>Li⁺</b> weakest.</li>\n<li>Everything on the <b>right</b> of the arrow (F⁻, Ag, Li...) is a reducing agent. Reverse the sign of E° to get the oxidation potential: <b>Li</b> strongest, <b>F⁻</b> weakest.</li>\n</ul>\n<div class=\"tip\">Example: Fe²⁺ (−0.44), Ag⁺ (+0.80), Al³⁺ (−1.66).<br>Strongest oxidizer: Ag⁺. Weakest: Al³⁺.<br>Strongest reducer: Al(s) (+1.66). Weakest: Ag(s) (−0.80).</div>\n<div class=\"tip\">Which is reduced in a spontaneous reaction? The one with the <b>higher</b> E°red. E.g. Br₂ (+1.07) vs I₂ (+0.54): Br₂ + 2I⁻ → 2Br⁻ + I₂.</div>\n\n<h3>The activity series of metals</h3>\n<p>Metals in decreasing activity: Li, Cs, K, Na, Ca, Mg, Al, Zn, Fe, Sn, Pb, Cu, Ag, Au. A higher metal is a stronger reducing agent and is oxidized more easily.</p>\n<div class=\"tip\">A solid metal can reduce the ion of a metal <b>below it</b> in the series. Zn + Cu²⁺ is spontaneous. Cd + Al³⁺ is not, because Cd is below Al.</div>\n\n<h3>Electrolysis</h3>\n<p>Using electric current (a battery) to drive a <b>non-spontaneous</b> redox reaction. Here too: oxidation at the anode and reduction at the cathode.</p>\n<div class=\"formula\">2H₂O → 2H₂ + O₂     O: −2 → 0 (anode)     H: +1 → 0 (cathode)</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Use</th><th>How it works</th></tr>\n<tr><td><b>Extracting metals from ores</b></td><td>The metal ions must be reduced. Metals that are stronger reducing agents than carbon (Al, Na, K) can’t be reduced by carbon, so electrolysis is used. The metal builds up at the cathode.</td></tr>\n<tr><td><b>Refining metals</b></td><td>The impure metal is the anode (+), and a pure foil is the cathode (−). The metal dissolves at the anode and builds up on the cathode, and impurities stay on the anode side.</td></tr>\n<tr><td><b>Electroplating</b></td><td>The object to be coated (a copper spoon) is the cathode, and the plating metal (silver) is the anode. Ag → Ag⁺ at the anode, and Ag⁺ → Ag on the spoon.</td></tr>\n<tr><td><b>Anodizing</b></td><td>The outer layer of the anode is oxidized to a hard oxide that protects against corrosion, e.g. aluminum. Similar to the natural process of passivation.</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Anode = oxidation and cathode = reduction, both in galvanic cells and in electrolysis.</li>\n<li>In electrolysis the anode is connected to the battery’s plus, and the cathode to the minus.</li>\n<li>For “what could happen at the anode”, look for an <b>increase</b> in oxidation number. Cr₂O₇²⁻ → Cr²⁺, F₂ → F⁻ and O₂ → H₂O are all reductions.</li>\n<li>E°cell = cathode minus anode, using the reduction values as they appear in the table. Don’t flip signs and don’t multiply by coefficients.</li>\n<li>For “the strongest reducing agent” the answer is on the right side of the reactions: Al, not Al³⁺.</li>\n<li>Zn(s)|Zn²⁺||Ag(s)|Ag⁺ is wrong: the cathode’s solid must be at the end.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Electrochemistry",
+   "The relationship between electricity and chemistry (redox reactions)"
+  ],
+  [
+   "Electric current",
+   "Flow of charges: electrons in a wire or ions in a solution"
+  ],
+  [
+   "Galvanic (voltaic) cell",
+   "A spontaneous redox reaction produces an electric current"
+  ],
+  [
+   "Electrolysis",
+   "An electric current forces a NON-spontaneous redox reaction"
+  ],
+  [
+   "Half cell",
+   "Each of the two compartments of the cell"
+  ],
+  [
+   "Electrodes",
+   "The two solid metal bars"
+  ],
+  [
+   "Anode",
+   "Electrode where OXIDATION occurs\n(Zn/Cu cell: the Zn bar loses mass)"
+  ],
+  [
+   "Cathode",
+   "Electrode where REDUCTION occurs\n(Zn/Cu cell: the Cu bar gains mass)"
+  ],
+  [
+   "red cat",
+   "REDuction at the CAThode"
+  ],
+  [
+   "Electron flow in a galvanic cell",
+   "Through the wire, from the anode to the cathode"
+  ],
+  [
+   "Salt bridge",
+   "Keeps both half cells neutral (e.g. KNO₃)\nAnions (NO₃⁻) → anode, cations (K⁺) → cathode"
+  ],
+  [
+   "Standard cell notation",
+   "anode | anode solution || cathode solution | cathode\nZn(s)|Zn²⁺(aq)||Cu²⁺(aq)|Cu(s)"
+  ],
+  [
+   "| vs. ||",
+   "| = phase boundary (electrode / solution)\n|| = separation between the two half cells"
+  ],
+  [
+   "Standard reduction potential E°red",
+   "Tendency to be reduced, in volts (V), under standard conditions"
+  ],
+  [
+   "Reference half-reaction (zero)",
+   "2H⁺ + 2e⁻ → H₂, E° = 0 V"
+  ],
+  [
+   "Cell potential",
+   "E°cell = E°red(cathode) − E°red(anode)"
+  ],
+  [
+   "Sign of E°cell",
+   "> 0: spontaneous (working galvanic cell)\n< 0: non-spontaneous"
+  ],
+  [
+   "Other names for E°cell",
+   "Potential difference, emf (electromotive force), voltage"
+  ],
+  [
+   "Coefficients and E°",
+   "Do NOT multiply E° by the stoichiometric coefficients"
+  ],
+  [
+   "Strongest oxidizing agent in the table",
+   "F₂ (highest E°red, +2.87 V)"
+  ],
+  [
+   "Strongest reducing agent in the table",
+   "Li (lowest E°red, −3.05 V)"
+  ],
+  [
+   "Oxidizing vs. reducing agents in the table",
+   "Left of the arrow: oxidizing agents\nRight of the arrow: reducing agents (reverse the sign → oxidation potential)"
+  ],
+  [
+   "Which half-reaction is reduced?",
+   "The one with the HIGHER E°red"
+  ],
+  [
+   "Metal activity series",
+   "Metals in decreasing reactivity\nHigher = stronger reducing agent, oxidized more easily"
+  ],
+  [
+   "Spontaneous metal displacement",
+   "A solid metal reduces ions of a metal LOWER in the activity series"
+  ],
+  [
+   "Extraction of metals by electrolysis",
+   "Used for metals that are stronger reducing agents than carbon (Al, Na, K)"
+  ],
+  [
+   "Metal refining",
+   "Impure metal = anode (+), pure foil = cathode (−)\nImpurities stay at the anode side"
+  ],
+  [
+   "Electroplating",
+   "Object to coat = cathode\nCoating metal = anode"
+  ],
+  [
+   "Anodizing",
+   "The anode surface is oxidized to a hard, protective oxide layer (e.g. aluminum)"
+  ],
+  [
+   "Electrolysis – battery connection",
+   "Anode → + terminal\nCathode → − terminal"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A galvanic cell consists of an Ag(s)|Ag⁺(aq) half-cell and a Zn(s)|Zn²⁺(aq) half-cell connected by a salt bridge. Oxidation occurs in the zinc half-cell. The cell can be represented in standard notation as:",
+   "o": [
+    "Ag(s)|Ag⁺(aq)|Zn(s)|Zn²⁺(aq)",
+    "Zn(s)|Zn²⁺(aq)||Ag(s)|Ag⁺(aq)",
+    "Ag⁺(aq)|Ag(s)||Zn(s)|Zn²⁺(aq)",
+    "Zn²⁺(aq)|Zn(s)||Ag(s)|Ag⁺(aq)",
+    "Zn(s)|Zn²⁺(aq)||Ag⁺(aq)|Ag(s)"
+   ],
+   "a": 4,
+   "e": "האנודה תמיד משמאל. החמצון קורה באבץ, אז Zn הוא האנודה ו-Ag הקתודה (red cat). המוצקים צריכים להיות בשני הקצוות.",
+   "eEn": "The anode is always on the left. Oxidation occurs at zinc, so Zn is the anode and Ag the cathode (red cat). The solids must be at both ends."
+  },
+  {
+   "q": "Which transformation could take place at the anode of an electrochemical cell?",
+   "o": [
+    "Cr₂O₇²⁻ → Cr²⁺",
+    "F₂ → F⁻",
+    "O₂ → H₂O",
+    "None of the above could take place at the anode"
+   ],
+   "a": 3,
+   "e": "באנודה מתרחש חמצון, כלומר עלייה בדרגת החמצון. ‏Cr יורד מ-+6 ל-+2, ‏F מ-0 ל-−1, ו-O מ-0 ל-−2. כולם חיזור.",
+   "eEn": "Oxidation occurs at the anode, meaning an increase in oxidation number. Cr falls from +6 to +2, F from 0 to −1, and O from 0 to −2 – all reductions."
+  },
+  {
+   "q": "Using the standard reduction potentials:\nAu³⁺ + 3e⁻ ⇌ Au(s)   +1.42 V\nCa²⁺ + 2e⁻ ⇌ Ca(s)   −2.76 V\nCalculate E°cell for: 2Au(s) + 3Ca²⁺(aq) → 2Au³⁺(aq) + 3Ca(s)",
+   "o": [
+    "−1.43 V",
+    "+1.34 V",
+    "−4.18 V",
+    "+4.18 V",
+    "−1.34 V"
+   ],
+   "a": 2,
+   "e": "Au עולה מ-0 ל-+3 (מתחמצן, אנודה), ו-Ca²⁺ יורד ל-0 (מתחזר, קתודה). ‏E°cell = −2.76 − 1.42 = −4.18 V. התוצאה שלילית, אז התא לא ספונטני. לא מכפילים במקדמים.",
+   "eEn": "Au rises from 0 to +3 (oxidized, anode), and Ca²⁺ falls to 0 (reduced, cathode). E°cell = −2.76 − 1.42 = −4.18 V. It is negative, so the cell is not spontaneous. Don’t multiply by coefficients."
+  },
+  {
+   "q": "The overall reaction 2Co³⁺(aq) + 2Cl⁻(aq) → 2Co²⁺(aq) + Cl₂(g) has E°cell = 0.46 V. Given E° = 1.36 V for Cl₂(g) + 2e⁻ → 2Cl⁻(aq), calculate the standard reduction potential for:\nCo³⁺ + e⁻ → Co²⁺",
+   "o": [
+    "1.82 V",
+    "−0.90 V",
+    "0.90 V",
+    "−1.82 V",
+    "−1.36 V"
+   ],
+   "a": 0,
+   "e": "Cl⁻ עולה מ-−1 ל-0 (אנודה), ו-Co³⁺ יורד ל-+2 (קתודה). ‏0.46 = E(cathode) − 1.36, ולכן E(cathode) = 1.82 V.",
+   "eEn": "Cl⁻ rises from −1 to 0 (anode), and Co³⁺ falls to +2 (cathode). 0.46 = E(cathode) − 1.36, so E(cathode) = 1.82 V."
+  },
+  {
+   "q": "Given:\nI₂(s) + 2e⁻ → 2I⁻(aq)   E° = +0.54 V\nBr₂ + 2e⁻ → 2Br⁻(aq)   E° = +1.07 V\nWhich reaction will be spontaneous?",
+   "o": [
+    "Br₂ + I₂ → 2Br⁻ + 2I⁻",
+    "2Br⁻ + 2I⁻ → Br₂ + I₂",
+    "Br₂ + 2I⁻ → 2Br⁻ + I₂",
+    "2Br⁻ + I₂ → Br₂ + 2I⁻",
+    "They will not react since both are electronegative halogens"
+   ],
+   "a": 2,
+   "e": "ל-Br₂ פוטנציאל חיזור גבוה יותר, אז הוא מתחזר (מקבל אלקטרונים), ויוני I⁻ מתחמצנים (מוסרים אלקטרונים).",
+   "eEn": "Br₂ has a higher reduction potential, so it is reduced (gains electrons), and I⁻ ions are oxidized (give up electrons)."
+  },
+  {
+   "q": "In a standard electrochemical cell, the two half cells are:\nCu(s)|CuSO₄(aq)  E° = +0.34 V\nZn(s)|ZnSO₄(aq)  E° = −0.76 V\nWhich statements are true?\n1. Cu metal is the anode\n2. Zn metal loses electrons\n3. During operation, the Zn electrode becomes smaller\n4. The redox reaction is Cu(s) + ZnSO₄(aq) → Zn(s) + CuSO₄(aq)",
+   "o": [
+    "1",
+    "2, 3",
+    "3, 4",
+    "2, 3, 4",
+    "1, 2, 3, 4"
+   ],
+   "a": 1,
+   "e": "ל-Cu פוטנציאל חיזור גבוה יותר, אז יוני Cu²⁺ מתחזרים בקתודה ו-Zn מתחמצן באנודה. ‏Zn(s) הופך ליונים מומסים, ולכן האלקטרודה קטנה. התגובה הנכונה היא Zn + CuSO₄ → Cu + ZnSO₄.",
+   "eEn": "Cu has a higher reduction potential, so Cu²⁺ ions are reduced at the cathode and Zn is oxidized at the anode. Zn(s) turns into dissolved ions, so the electrode shrinks. The correct reaction is Zn + CuSO₄ → Cu + ZnSO₄."
+  },
+  {
+   "q": "Consider the standard reduction potentials:\nAl³⁺ + 3e⁻ → Al(s)   −1.66 V\nAgBr(s) + e⁻ → Ag(s) + Br⁻   +0.07 V\nSn⁴⁺ + 2e⁻ → Sn²⁺   +0.14 V\nFe³⁺ + e⁻ → Fe²⁺   +0.77 V\nThe strongest reducing agent among those shown is:",
+   "o": [
+    "Fe³⁺",
+    "Fe²⁺",
+    "Br⁻",
+    "Al³⁺",
+    "Al"
+   ],
+   "a": 4,
+   "e": "מחזרים נמצאים בצד ימין של התגובות. הופכים את הסימנים ומקבלים פוטנציאל חמצון: ל-Al(s) יש +1.66 V, הגבוה ביותר.",
+   "eEn": "Reducing agents are on the right side of the reactions. Reverse the signs to get oxidation potentials: Al(s) has +1.66 V, the highest."
+  },
+  {
+   "q": "The activity series of metals is:\nAu < Ag < Cu < Sn < Cd < Zn < Al < Mg < Na < Cs\nWhich element below would undergo oxidation most readily?",
+   "o": [
+    "Mg",
+    "Al",
+    "Cu",
+    "Cd",
+    "Zn"
+   ],
+   "a": 0,
+   "e": "הטור מסדר את המתכות לפי כוחן כמחזרים, ומחזר הוא מה שמתחמצן. מבין האפשרויות, Mg הכי גבוה בטור.",
+   "eEn": "The series ranks metals by strength as reducing agents, and a reducing agent is what gets oxidized. Of the options, Mg is highest in the series."
+  },
+  {
+   "q": "The activity series of metals is:\nAu < Ag < Cu < Sn < Cd < Zn < Al < Mg < Na < Cs\nWhich reaction does NOT occur spontaneously upon mixing the reagents?",
+   "o": [
+    "Cd(s) + Al³⁺(aq) → Cd²⁺(aq) + Al(s)",
+    "Cd(s) + Cu²⁺(aq) → Cd²⁺(aq) + Cu(s)",
+    "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)",
+    "Al(s) + Ag⁺(aq) → Al³⁺(aq) + Ag(s)",
+    "Cu(s) + Au³⁺(aq) → Cu²⁺(aq) + Au(s)"
+   ],
+   "a": 0,
+   "e": "כדי שהתגובה תהיה ספונטנית, המתכת המוצקה צריכה להיות פעילה יותר מהיון. ‏Cd פחות פעיל מ-Al, ולכן לא יכול לחזר את Al³⁺.",
+   "eEn": "For the reaction to be spontaneous, the solid metal must be more active than the ion. Cd is less active than Al, so it cannot reduce Al³⁺."
+  },
+  {
+   "q": "In a Zn/Cu galvanic cell with a KNO₃ salt bridge, how do the salt bridge ions move?",
+   "o": [
+    "NO₃⁻ moves to the cathode, K⁺ moves to the anode",
+    "Both ions move to the anode",
+    "NO₃⁻ moves to the anode, K⁺ moves to the cathode",
+    "The ions do not move"
+   ],
+   "a": 2,
+   "e": "צד האנודה נטען חיובית (נוספים Zn²⁺), אז אניונים נעים אליו. צד הקתודה נטען שלילית, אז קטיונים נעים אליו.",
+   "eEn": "The anode side becomes positively charged (Zn²⁺ added), so anions move toward it. The cathode side becomes negative, so cations move toward it."
+  },
+  {
+   "q": "Using E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V, the standard cell potential of the Zn/Cu galvanic cell is:",
+   "o": [
+    "+1.10 V",
+    "−1.10 V",
+    "+0.42 V",
+    "−0.42 V"
+   ],
+   "a": 0,
+   "e": "Cu היא הקתודה (E° גבוה יותר), ו-Zn האנודה. ‏E°cell = 0.34 − (−0.76) = +1.10 V.",
+   "eEn": "Cu is the cathode (higher E°) and Zn the anode. E°cell = 0.34 − (−0.76) = +1.10 V."
+  },
+  {
+   "q": "Using E°(Ag⁺/Ag) = +0.80 V and E°(Cu²⁺/Cu) = +0.34 V, the standard potential of a galvanic cell built from these half cells is:",
+   "o": [
+    "+1.14 V",
+    "+0.46 V",
+    "−0.46 V",
+    "+1.26 V"
+   ],
+   "a": 1,
+   "e": "Ag⁺ מתחזר (E° גבוה יותר), ולכן Ag היא הקתודה. ‏E°cell = 0.80 − 0.34 = +0.46 V. לא מכפילים ב-2 למרות שצריך 2Ag⁺.",
+   "eEn": "Ag⁺ is reduced (higher E°), so Ag is the cathode. E°cell = 0.80 − 0.34 = +0.46 V. Don’t multiply by 2 even though 2Ag⁺ are needed."
+  },
+  {
+   "q": "In a galvanic cell, electrons flow through the external wire:",
+   "o": [
+    "From the anode to the cathode",
+    "From the cathode to the anode",
+    "Through the salt bridge",
+    "In both directions equally"
+   ],
+   "a": 0,
+   "e": "באנודה נוצרים אלקטרונים (חמצון), והם עוברים בתיל לקתודה, שם הם נצרכים (חיזור). בגשר המלח עוברים יונים, לא אלקטרונים.",
+   "eEn": "Electrons are produced at the anode (oxidation) and travel through the wire to the cathode, where they are consumed (reduction). Ions, not electrons, move through the salt bridge."
+  },
+  {
+   "q": "In the Zn/Cu galvanic cell, which electrode gains mass during operation?",
+   "o": [
+    "The Zn anode",
+    "The Cu cathode",
+    "Both electrodes",
+    "Neither electrode"
+   ],
+   "a": 1,
+   "e": "בקתודה יוני Cu²⁺ מתחזרים ל-Cu מוצק ונצמדים למוט. מוט האבץ באנודה מאבד מסה.",
+   "eEn": "At the cathode Cu²⁺ ions are reduced to solid Cu and plate onto the rod. The zinc rod at the anode loses mass."
+  },
+  {
+   "q": "Which of the following best describes electrolysis?",
+   "o": [
+    "A spontaneous reaction that produces electric current",
+    "Using electric current to drive a non-spontaneous redox reaction",
+    "A reaction with no electron transfer",
+    "A reaction in which E°cell > 0 without an external source"
+   ],
+   "a": 1,
+   "e": "באלקטרוליזה הסוללה מספקת אנרגיה שמכריחה תגובת redox לא ספונטנית. תא גלווני הוא ההפך.",
+   "eEn": "In electrolysis the battery supplies energy that drives a non-spontaneous redox reaction. A galvanic cell is the opposite."
+  },
+  {
+   "q": "In the electrolysis of water (2H₂O → 2H₂ + O₂), what is formed at the anode?",
+   "o": [
+    "H₂, by oxidation",
+    "O₂, by oxidation",
+    "O₂, by reduction",
+    "H₂, by reduction"
+   ],
+   "a": 1,
+   "e": "באנודה תמיד חמצון: החמצן עולה מ-−2 ל-0 ונוצר O₂. בקתודה המימן יורד מ-+1 ל-0 ונוצר H₂.",
+   "eEn": "The anode is always oxidation: oxygen rises from −2 to 0 and O₂ forms. At the cathode hydrogen falls from +1 to 0 and H₂ forms."
+  },
+  {
+   "q": "To electroplate a copper spoon with silver, the spoon should be:",
+   "o": [
+    "The anode",
+    "The cathode",
+    "Connected to the + terminal",
+    "Placed in the salt bridge"
+   ],
+   "a": 1,
+   "e": "על החפץ שמצפים מצטברת המתכת, כלומר יוני Ag⁺ מתחזרים עליו, ולכן הוא הקתודה (מחוברת למינוס). מוט הכסף הוא האנודה.",
+   "eEn": "Metal builds up on the object being plated, i.e. Ag⁺ ions are reduced on it, so it is the cathode (connected to −). The silver bar is the anode."
+  },
+  {
+   "q": "In electrolytic refining of copper, the impure copper block is:",
+   "o": [
+    "The cathode, connected to the − terminal",
+    "The anode, connected to the + terminal",
+    "Dissolved in the salt bridge",
+    "Not part of the circuit"
+   ],
+   "a": 1,
+   "e": "המתכת הלא טהורה היא האנודה: היא מתחמצנת ומתמוססת. הנחושת מצטברת על קתודה טהורה, והזיהומים נשארים בצד האנודה.",
+   "eEn": "The impure metal is the anode: it is oxidized and dissolves. Copper builds up on a pure cathode, and impurities remain on the anode side."
+  },
+  {
+   "q": "Which metal is typically extracted from its ore by electrolysis rather than by reduction with carbon?",
+   "o": [
+    "Copper",
+    "Iron",
+    "Aluminum",
+    "Silver"
+   ],
+   "a": 2,
+   "e": "אלומיניום הוא מחזר חזק יותר מפחמן, ולכן פחמן לא יכול לחזר את יוני Al³⁺. משתמשים באלקטרוליזה.",
+   "eEn": "Aluminum is a stronger reducing agent than carbon, so carbon cannot reduce Al³⁺ ions. Electrolysis is used."
+  },
+  {
+   "q": "Which is the strongest oxidizing agent in the standard reduction potential table?",
+   "o": [
+    "Li⁺",
+    "F₂",
+    "H⁺",
+    "F⁻"
+   ],
+   "a": 1,
+   "e": "ל-F₂ יש E°red הגבוה ביותר (+2.87 V), כלומר הנטייה הגדולה ביותר להתחזר. ‏F⁻ הוא מחזר חלש מאוד, ו-Li⁺ המחמצן החלש ביותר.",
+   "eEn": "F₂ has the highest E°red (+2.87 V), meaning the greatest tendency to be reduced. F⁻ is a very weak reducing agent, and Li⁺ the weakest oxidizing agent."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "אנודה או קתודה?",
+    "bins": {
+     "an": "Anode",
+     "ca": "Cathode"
+    },
+    "items": [
+     [
+      "Oxidation happens here",
+      "an"
+     ],
+     [
+      "Reduction happens here",
+      "ca",
+      "red cat."
+     ],
+     [
+      "The Zn bar in a Zn/Cu cell",
+      "an"
+     ],
+     [
+      "The Cu bar in a Zn/Cu cell",
+      "ca"
+     ],
+     [
+      "Loses mass in a galvanic cell",
+      "an"
+     ],
+     [
+      "Gains mass in a galvanic cell",
+      "ca"
+     ],
+     [
+      "NO₃⁻ from the salt bridge moves here",
+      "an"
+     ],
+     [
+      "K⁺ from the salt bridge moves here",
+      "ca"
+     ],
+     [
+      "Written on the left in cell notation",
+      "an"
+     ],
+     [
+      "Electroplating: the object being coated",
+      "ca"
+     ],
+     [
+      "Refining: the impure metal",
+      "an"
+     ],
+     [
+      "Electrolysis: connected to the + terminal",
+      "an"
+     ]
+    ]
+   },
+   {
+    "t": "תא גלווני או אלקטרוליזה?",
+    "bins": {
+     "g": "Galvanic cell",
+     "e": "Electrolysis"
+    },
+    "items": [
+     [
+      "Spontaneous reaction",
+      "g"
+     ],
+     [
+      "Non-spontaneous reaction",
+      "e"
+     ],
+     [
+      "Produces an electric current",
+      "g"
+     ],
+     [
+      "Needs an external power source",
+      "e"
+     ],
+     [
+      "E°cell > 0",
+      "g"
+     ],
+     [
+      "A battery",
+      "g"
+     ],
+     [
+      "Electroplating",
+      "e"
+     ],
+     [
+      "Splitting water into H₂ and O₂",
+      "e"
+     ],
+     [
+      "Anodizing aluminum",
+      "e"
+     ]
+    ]
+   }
+  ]
+ }
+}

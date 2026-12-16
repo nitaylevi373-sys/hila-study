@@ -1,0 +1,459 @@
+{
+ "id": "orgsummary",
+ "subject": "chem",
+ "group": "org",
+ "title": "סיכום כימיה אורגנית",
+ "en": "8.12 Organic Chemistry Summary",
+ "summary": "\n<h3>סדר העדיפויות של הקבוצות הפונקציונליות</h3>\n<p>הקבוצה עם העדיפות הגבוהה ביותר נותנת את <b>שם הבסיס והסיומת</b>, ומקבלת את <b>המספר הנמוך</b>. כל השאר נכתבות כמתמירים.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>‎#</th><th>קבוצה</th><th>מבנה</th><th>סיומת</th><th>כמתמיר</th></tr>\n<tr><td>‎<b>1</b></td><td>‎Carboxylic acid</td><td>‎–COOH</td><td>‎-oic acid</td><td>‎–‎</td></tr>\n<tr><td>‎<b>2</b></td><td>‎Ester</td><td>‎–COO–R</td><td>‎alkyl …-oate</td><td>‎–‎</td></tr>\n<tr><td>‎<b>3</b></td><td>‎Amide</td><td>‎–CO–NH₂</td><td>‎-amide</td><td>‎–‎</td></tr>\n<tr><td>‎<b>4</b></td><td>‎Aldehyde</td><td>‎–CHO</td><td>‎-al</td><td>‎oxo</td></tr>\n<tr><td>‎<b>5</b></td><td>‎Ketone</td><td>‎–CO–‎</td><td>‎-one</td><td>‎oxo</td></tr>\n<tr><td>‎<b>6</b></td><td>‎Alcohol</td><td>‎–OH</td><td>‎-ol</td><td>‎hydroxy</td></tr>\n<tr><td>‎<b>7</b></td><td>‎Thiol</td><td>‎–SH</td><td>‎-thiol</td><td>‎mercapto</td></tr>\n<tr><td>‎<b>8</b></td><td>‎Amine</td><td>‎–NH₂</td><td>‎-amine</td><td>‎amino</td></tr>\n<tr><td>‎<b>9</b></td><td>‎Ether</td><td>‎–O–‎</td><td>‎ether</td><td>‎alkoxy (methoxy, ethoxy)</td></tr>\n<tr><td>‎<b>10</b></td><td>‎Alkene</td><td>‎C=C</td><td>‎-ene</td><td>‎–‎</td></tr>\n<tr><td>‎<b>11</b></td><td>‎Alkyne</td><td>‎C≡C</td><td>‎-yne</td><td>‎–‎</td></tr>\n<tr><td>‎<b>12</b></td><td>‎Halogen / Alkane</td><td>‎–X / –R</td><td>‎-ane</td><td>‎fluoro, chloro, bromo · methyl, ethyl, isopropyl</td></tr></table></div>\n<div class=\"formula\">acid › ester › amide › aldehyde › ketone › alcohol › thiol › amine › ether › alkene › alkyne › halogen = alkyl</div>\n<p>‏<b>NO₂</b> תמיד מתמיר בשם <b>nitro</b>. אלקן ואלקין \"נכנסים\" לשם הבסיס יחד עם הקבוצה החזקה (3-butenoic acid).</p>\n\n<h3>דוגמאות מהשקפים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>שם</th><th>הקבוצה הקובעת</th><th>המתמירים</th></tr>\n<tr><td>‎<b>4-oxopentanoic acid</b></td><td>‎COOH</td><td>‎ketone ← oxo</td></tr>\n<tr><td>‎<b>2-hydroxycyclopentanone</b></td><td>‎ketone</td><td>‎OH ← hydroxy</td></tr>\n<tr><td>‎<b>5-chloro-1-pentyne</b></td><td>‎alkyne</td><td>‎Cl ← chloro</td></tr>\n<tr><td>‎<b>3-bromopropanamide</b></td><td>‎amide</td><td>‎Br ← bromo</td></tr>\n<tr><td>‎<b>4-chloro-2-butanone</b></td><td>‎ketone</td><td>‎Cl ← chloro</td></tr>\n<tr><td>‎<b>3-methoxypropanal</b></td><td>‎aldehyde</td><td>‎ether ← methoxy</td></tr>\n<tr><td>‎<b>4-chloro-3-hydroxy-5-methoxypentanoic acid</b></td><td>‎COOH</td><td>chloro, hydroxy, methoxy – לפי אלף-בית</td></tr>\n<tr><td>‎<b>2-ethoxyethanethiol</b></td><td>‎thiol</td><td>‎ether ← ethoxy</td></tr>\n<tr><td>‎<b>methyl 3-chloropropanoate</b></td><td>‎ester</td><td>‎Cl ← chloro</td></tr></table></div>\n\n<h3>כללי IUPAC החדשים</h3>\n<p>לאלקנים, אלקינים וכוהלים: מספר הקבוצה עובר ל<b>מיד לפני הסיומת</b>. הצורה הישנה מקובלת, אבל החדשה מועדפת. המתמירים לא משתנים.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>ישן</th><th>חדש</th></tr>\n<tr><td>‎2-butene</td><td>‎<b>but-2-ene</b></td></tr>\n<tr><td>‎1-pentyne</td><td>‎<b>pent-1-yne</b></td></tr>\n<tr><td>‎2-propanol</td><td>‎<b>propan-2-ol</b></td></tr>\n<tr><td>‎1,4-butanediol</td><td>‎<b>butane-1,4-diol</b></td></tr>\n<tr><td>‎2,3-dichloro-1-butanol</td><td>‎<b>2,3-dichlorobutan-1-ol</b></td></tr>\n<tr><td>‎2-methylbutane</td><td>2-methylbutane (ללא שינוי – אין קבוצה פונקציונלית)</td></tr></table></div>\n\n<h3>כל התגובות והזרזים במקום אחד</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תגובה</th><th>מגיבים / זרז</th><th>מוצר</th></tr>\n<tr><td>Hydrogenation של אלקן</td><td>‎H₂ + Pt / Ni / Pd</td><td>אלקן ← אלקאן</td></tr>\n<tr><td>Hydration של אלקן</td><td>‎H₂O + H₂SO₄</td><td>כוהל (Markovnikov)</td></tr>\n<tr><td>Halogenation של אלקאן</td><td>Cl₂ / Br₂ + אור או חום</td><td>הלואלקאן (התמרה)</td></tr>\n<tr><td>‎Esterification</td><td>חומצה + כוהל, ‏H₂SO₄</td><td>אסטר + H₂O</td></tr>\n<tr><td>‎Amidation</td><td>חומצה + NH₃ / אמין 1°, ‏2°</td><td>אמיד + H₂O</td></tr>\n<tr><td>חיזור חומצה</td><td>‎LiAlH₄</td><td>כוהל ראשוני</td></tr>\n<tr><td>יצירת acid chloride</td><td>‎SOCl₂ / PCl₃ / PCl₅</td><td>‎R–COCl</td></tr>\n<tr><td>הידרוליזה של אסטר</td><td>‎H₂O + H⁺ · NaOH/KOH</td><td>חומצה + כוהל · מלח + כוהל</td></tr>\n<tr><td>חמצון כוהל</td><td>‎1° · 2°</td><td>אלדהיד · קטון</td></tr>\n<tr><td>חמצון אלדהיד</td><td>מחמצן (Tollens': AgNO₃ + NH₃)</td><td>חומצה קרבוקסילית</td></tr>\n<tr><td>‎Acetal</td><td>אלדהיד/קטון + 2 כוהל, זרז חומצה</td><td>‎acetal + H₂O</td></tr>\n<tr><td>Nitration · Halogenation · Sulfonation של בנזן</td><td>‎HNO₃/H₂SO₄ · X₂/FeX₃ · SO₃/H₂SO₄</td><td>התמרה על הטבעת</td></tr></table></div>\n\n<h3>נקודות רתיחה ומסיסות – תמונה כללית</h3>\n<ul>\n<li>קשרי מימן בין המולקולות (OH, ‏NH, ‏COOH) ← רתיחה גבוהה. <b>חומצה &gt; כוהל &gt; אמין 1°/2°</b>.</li>\n<li>קוטביות בלי קשרי מימן בין המולקולות (אלדהיד, קטון, אתר, אמין 3°, הלואלקאן) ← בין הכוהלים לאלקנים.</li>\n<li><b>אלקנים</b> – רק כוחות London ← הכי נמוך.</li>\n<li>מסיסות במים: כמה שיותר נקודות לקשרי מימן וכמה שפחות פחמנים. חומצות ואמידים עד ~5 C, אמינים עד ~6 C, אלדהידים/קטונים עד 5–6 C.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>אסטר ואמיד מעל אלדהיד; קטון מתחת לאלדהיד.</li>\n<li>אמין (8) <b>מעל</b> אתר (9), שניהם מתחת לכוהל ול-thiol.</li>\n<li>הלוגן ו-alkyl שווים – מכריע האלף-בית.</li>\n<li>בשם החדש המספר עובר לפני הסיומת: propan-2-ol, לא 2-propan-ol.</li>\n<li>Ketone כמתמיר = oxo, לא \"keto\". ‏SH = mercapto.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Priority of functional groups</h3>\n<p>The highest-priority group gives the <b>base name and suffix</b> and gets the <b>lowest number</b>. All the others are written as substituents.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>#</th><th>Group</th><th>Structure</th><th>Suffix</th><th>As a substituent</th></tr>\n<tr><td><b>1</b></td><td>Carboxylic acid</td><td>–COOH</td><td>-oic acid</td><td>–</td></tr>\n<tr><td><b>2</b></td><td>Ester</td><td>–COO–R</td><td>alkyl …-oate</td><td>–</td></tr>\n<tr><td><b>3</b></td><td>Amide</td><td>–CO–NH₂</td><td>-amide</td><td>–</td></tr>\n<tr><td><b>4</b></td><td>Aldehyde</td><td>–CHO</td><td>-al</td><td>oxo</td></tr>\n<tr><td><b>5</b></td><td>Ketone</td><td>–CO–</td><td>-one</td><td>oxo</td></tr>\n<tr><td><b>6</b></td><td>Alcohol</td><td>–OH</td><td>-ol</td><td>hydroxy</td></tr>\n<tr><td><b>7</b></td><td>Thiol</td><td>–SH</td><td>-thiol</td><td>mercapto</td></tr>\n<tr><td><b>8</b></td><td>Amine</td><td>–NH₂</td><td>-amine</td><td>amino</td></tr>\n<tr><td><b>9</b></td><td>Ether</td><td>–O–</td><td>ether</td><td>alkoxy (methoxy, ethoxy)</td></tr>\n<tr><td><b>10</b></td><td>Alkene</td><td>C=C</td><td>-ene</td><td>–</td></tr>\n<tr><td><b>11</b></td><td>Alkyne</td><td>C≡C</td><td>-yne</td><td>–</td></tr>\n<tr><td><b>12</b></td><td>Halogen / Alkane</td><td>–X / –R</td><td>-ane</td><td>fluoro, chloro, bromo · methyl, ethyl, isopropyl</td></tr></table></div>\n<div class=\"formula\">acid › ester › amide › aldehyde › ketone › alcohol › thiol › amine › ether › alkene › alkyne › halogen = alkyl</div>\n<p><b>NO₂</b> is always a substituent called <b>nitro</b>. An alkene or alkyne \"joins\" the base name together with the stronger group (3-butenoic acid).</p>\n\n<h3>Examples from the slides</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Name</th><th>Deciding group</th><th>Substituents</th></tr>\n<tr><td><b>4-oxopentanoic acid</b></td><td>COOH</td><td>ketone → oxo</td></tr>\n<tr><td><b>2-hydroxycyclopentanone</b></td><td>ketone</td><td>OH → hydroxy</td></tr>\n<tr><td><b>5-chloro-1-pentyne</b></td><td>alkyne</td><td>Cl → chloro</td></tr>\n<tr><td><b>3-bromopropanamide</b></td><td>amide</td><td>Br → bromo</td></tr>\n<tr><td><b>4-chloro-2-butanone</b></td><td>ketone</td><td>Cl → chloro</td></tr>\n<tr><td><b>3-methoxypropanal</b></td><td>aldehyde</td><td>ether → methoxy</td></tr>\n<tr><td><b>4-chloro-3-hydroxy-5-methoxypentanoic acid</b></td><td>COOH</td><td>chloro, hydroxy, methoxy – alphabetical</td></tr>\n<tr><td><b>2-ethoxyethanethiol</b></td><td>thiol</td><td>ether → ethoxy</td></tr>\n<tr><td><b>methyl 3-chloropropanoate</b></td><td>ester</td><td>Cl → chloro</td></tr></table></div>\n\n<h3>The new IUPAC conventions</h3>\n<p>For alkenes, alkynes and alcohols: the group's number moves to <b>right before the suffix</b>. The old form is accepted, but the new one is preferred. Substituents do not change.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Old</th><th>New</th></tr>\n<tr><td>2-butene</td><td><b>but-2-ene</b></td></tr>\n<tr><td>1-pentyne</td><td><b>pent-1-yne</b></td></tr>\n<tr><td>2-propanol</td><td><b>propan-2-ol</b></td></tr>\n<tr><td>1,4-butanediol</td><td><b>butane-1,4-diol</b></td></tr>\n<tr><td>2,3-dichloro-1-butanol</td><td><b>2,3-dichlorobutan-1-ol</b></td></tr>\n<tr><td>2-methylbutane</td><td>2-methylbutane (unchanged – no functional group)</td></tr></table></div>\n\n<h3>All reactions and catalysts in one place</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Reaction</th><th>Reagents / catalyst</th><th>Product</th></tr>\n<tr><td>Hydrogenation of an alkene</td><td>H₂ + Pt / Ni / Pd</td><td>alkene → alkane</td></tr>\n<tr><td>Hydration of an alkene</td><td>H₂O + H₂SO₄</td><td>alcohol (Markovnikov)</td></tr>\n<tr><td>Halogenation of an alkane</td><td>Cl₂ / Br₂ + light or heat</td><td>haloalkane (substitution)</td></tr>\n<tr><td>Esterification</td><td>acid + alcohol, H₂SO₄</td><td>ester + H₂O</td></tr>\n<tr><td>Amidation</td><td>acid + NH₃ / 1°, 2° amine</td><td>amide + H₂O</td></tr>\n<tr><td>Reduction of an acid</td><td>LiAlH₄</td><td>primary alcohol</td></tr>\n<tr><td>Making an acid chloride</td><td>SOCl₂ / PCl₃ / PCl₅</td><td>R–COCl</td></tr>\n<tr><td>Ester hydrolysis</td><td>H₂O + H⁺ · NaOH/KOH</td><td>acid + alcohol · salt + alcohol</td></tr>\n<tr><td>Oxidation of an alcohol</td><td>1° · 2°</td><td>aldehyde · ketone</td></tr>\n<tr><td>Oxidation of an aldehyde</td><td>oxidant (Tollens': AgNO₃ + NH₃)</td><td>carboxylic acid</td></tr>\n<tr><td>Acetal</td><td>aldehyde/ketone + 2 alcohol, acid catalyst</td><td>acetal + H₂O</td></tr>\n<tr><td>Nitration · Halogenation · Sulfonation of benzene</td><td>HNO₃/H₂SO₄ · X₂/FeX₃ · SO₃/H₂SO₄</td><td>substitution on the ring</td></tr></table></div>\n\n<h3>Boiling points and solubility – the big picture</h3>\n<ul>\n<li>Hydrogen bonds between molecules (OH, NH, COOH) → high boiling point. <b>Acid &gt; alcohol &gt; 1°/2° amine</b>.</li>\n<li>Polar but no hydrogen bonds between molecules (aldehyde, ketone, ether, 3° amine, haloalkane) → between alcohols and alkanes.</li>\n<li><b>Alkanes</b> – only London forces → the lowest.</li>\n<li>Water solubility: as many hydrogen-bond sites and as few carbons as possible. Acids and amides up to ~5 C, amines up to ~6 C, aldehydes/ketones up to 5–6 C.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Ester and amide are above aldehyde; ketone is below aldehyde.</li>\n<li>Amine (8) is <b>above</b> ether (9); both are below alcohol and thiol.</li>\n<li>Halogen and alkyl are equal – the alphabet decides.</li>\n<li>In the new form the number moves before the suffix: propan-2-ol, not 2-propan-ol.</li>\n<li>A ketone as a substituent = oxo, not \"keto\". SH = mercapto.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Functional-group priority (top 5)",
+   "Carboxylic acid > ester > amide > aldehyde > ketone"
+  ],
+  [
+   "Functional-group priority (6–12)",
+   "Alcohol > thiol > amine > ether > alkene > alkyne > halogen/alkane"
+  ],
+  [
+   "What the highest-priority group decides",
+   "The base name, the suffix and the lowest number"
+  ],
+  [
+   "Suffixes: acid / ester / amide",
+   "-oic acid / alkyl …-oate / -amide"
+  ],
+  [
+   "Suffixes: aldehyde / ketone / alcohol",
+   "-al / -one / -ol"
+  ],
+  [
+   "Substituent name: C=O",
+   "Oxo"
+  ],
+  [
+   "Substituent name: OH",
+   "Hydroxy"
+  ],
+  [
+   "Substituent name: SH",
+   "Mercapto"
+  ],
+  [
+   "Substituent name: NH₂",
+   "Amino"
+  ],
+  [
+   "Substituent name: NO₂",
+   "Nitro (always a substituent)"
+  ],
+  [
+   "Substituent name: O–R",
+   "Alkoxy (methoxy, ethoxy…)"
+  ],
+  [
+   "Halogen substituent names",
+   "Fluoro, chloro, bromo, iodo"
+  ],
+  [
+   "New IUPAC form of 2-butene",
+   "But-2-ene"
+  ],
+  [
+   "New IUPAC form of 2-propanol",
+   "Propan-2-ol"
+  ],
+  [
+   "New IUPAC form of 1,4-butanediol",
+   "Butane-1,4-diol"
+  ],
+  [
+   "New IUPAC form of 2,3-dichloro-1-butanol",
+   "2,3-dichlorobutan-1-ol"
+  ],
+  [
+   "CH₃COCH₂CH₂COOH",
+   "4-oxopentanoic acid"
+  ],
+  [
+   "ClCH₂CH₂COOCH₃",
+   "Methyl 3-chloropropanoate"
+  ],
+  [
+   "CH₃OCH₂CH₂CHO",
+   "3-methoxypropanal"
+  ],
+  [
+   "CH₃CH₂OCH₂CH₂SH",
+   "2-ethoxyethanethiol"
+  ],
+  [
+   "Reducing agent for carboxylic acids",
+   "LiAlH₄ → primary alcohol"
+  ],
+  [
+   "Catalysts for alkene hydrogenation",
+   "Pt, Ni or Pd"
+  ],
+  [
+   "Catalyst for esterification and hydration",
+   "H₂SO₄ (strong acid)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which functional group has the highest naming priority?",
+   "o": [
+    "Aldehyde",
+    "Carboxylic acid",
+    "Alcohol",
+    "Ester"
+   ],
+   "a": 1,
+   "e": "Carboxylic acid ראשונה ברשימה – תמיד קובעת את שם הבסיס.",
+   "eEn": "The carboxylic acid is first on the list – it always sets the base name."
+  },
+  {
+   "q": "According to the summary list, which order is correct?",
+   "o": [
+    "Ketone > aldehyde > amide > ester",
+    "Ester > amide > aldehyde > ketone",
+    "Amide > ester > ketone > aldehyde",
+    "Aldehyde > ester > amide > ketone"
+   ],
+   "a": 1,
+   "e": "acid > ester > amide > aldehyde > ketone > alcohol…",
+   "eEn": "Acid > ester > amide > aldehyde > ketone > alcohol…"
+  },
+  {
+   "q": "Which group ranks higher: an amine or an ether?",
+   "o": [
+    "Ether",
+    "It depends on chain length",
+    "They are equal",
+    "Amine"
+   ],
+   "a": 3,
+   "e": "Amine במקום 8, ‏ether במקום 9.",
+   "eEn": "Amine is number 8, ether is number 9."
+  },
+  {
+   "q": "When a ketone is part of a molecule with a carboxylic acid, the ketone is named as:",
+   "o": [
+    "Carbonyl",
+    "Keto",
+    "Oxo",
+    "Hydroxy"
+   ],
+   "a": 2,
+   "e": "C=O כמתמיר = oxo, למשל 4-oxopentanoic acid.",
+   "eEn": "C=O as a substituent = oxo, e.g. 4-oxopentanoic acid."
+  },
+  {
+   "q": "The –SH group named as a substituent is:",
+   "o": [
+    "Mercapto",
+    "Hydroxy",
+    "Thio",
+    "Sulfo"
+   ],
+   "a": 0,
+   "e": "SH = mercapto. ‏OH = hydroxy.",
+   "eEn": "SH = mercapto. OH = hydroxy."
+  },
+  {
+   "q": "Which substituent name belongs to –NH₂?",
+   "o": [
+    "Ammonium",
+    "Amino",
+    "Nitro",
+    "Amido"
+   ],
+   "a": 1,
+   "e": "NH₂ = amino. ‏NO₂ = nitro.",
+   "eEn": "NH₂ = amino. NO₂ = nitro."
+  },
+  {
+   "q": "CH₃–O–CH₂CH₂–CHO is named:",
+   "o": [
+    "Methyl propanal ether",
+    "3-methoxypropanal",
+    "3-propanalmethoxy",
+    "1-methoxypropanal"
+   ],
+   "a": 1,
+   "e": "האלדהיד קובע (propanal, ‏C=O = 1); האתר הוא מתמיר methoxy על 3.",
+   "eEn": "The aldehyde decides (propanal, C=O = 1); the ether is a methoxy substituent on 3."
+  },
+  {
+   "q": "Cl–CH₂CH₂–CO–O–CH₃ is named:",
+   "o": [
+    "3-chloropropyl methanoate",
+    "3-chloro-methylpropanoate",
+    "Methyl 3-chloropropanoate",
+    "Methyl 2-chloropropanoate"
+   ],
+   "a": 2,
+   "e": "אסטר: methyl מהכוהל + propanoate מהחומצה; ה-Cl על פחמן 3 (פחמן הקרבוניל = 1).",
+   "eEn": "Ester: methyl from the alcohol + propanoate from the acid; Cl on carbon 3 (carbonyl carbon = 1)."
+  },
+  {
+   "q": "Which name is written in the new IUPAC form?",
+   "o": [
+    "2-propanol",
+    "2-propan-ol",
+    "Propan-2-ol",
+    "Propanol-2"
+   ],
+   "a": 2,
+   "e": "המספר עובר מיד לפני הסיומת: propan-2-ol.",
+   "eEn": "The number moves right before the suffix: propan-2-ol."
+  },
+  {
+   "q": "The new IUPAC form of 1-pentyne is:",
+   "o": [
+    "1-pent-yne",
+    "Pent-yne-1",
+    "Pent-1-yne",
+    "Pentyne-1"
+   ],
+   "a": 2,
+   "e": "pent-1-yne.",
+   "eEn": "Pent-1-yne."
+  },
+  {
+   "q": "In the new IUPAC convention, which name stays the same?",
+   "o": [
+    "2-butene",
+    "1,4-butanediol",
+    "2-propanol",
+    "2-methylbutane"
+   ],
+   "a": 3,
+   "e": "הכלל משנה רק אלקנים, אלקינים וכוהלים. ‏2-methylbutane נשאר.",
+   "eEn": "The rule only changes alkenes, alkynes and alcohols. 2-methylbutane stays."
+  },
+  {
+   "q": "The new IUPAC name of 2,3-dichloro-1-butanol is:",
+   "o": [
+    "1-hydroxy-2,3-dichlorobutane",
+    "2,3-dichlorobutan-1-ol",
+    "2,3-dichloro-butanol-1",
+    "Butan-1-ol-2,3-dichloro"
+   ],
+   "a": 1,
+   "e": "מספרי המתמירים לא משתנים; רק מספר ה-OH עובר לפני -ol.",
+   "eEn": "Substituent numbers do not change; only the OH number moves before -ol."
+  },
+  {
+   "q": "CH₃–CO–CH₂–CH₂–Cl is named:",
+   "o": [
+    "4-chlorobutanal",
+    "4-chloro-2-butanone",
+    "1-chloro-3-butanone",
+    "Chloromethyl ethyl ketone"
+   ],
+   "a": 1,
+   "e": "הקטון קובע ומקבל את המספר הנמוך (2); ה-Cl על 4.",
+   "eEn": "The ketone decides and gets the lower number (2); Cl on 4."
+  },
+  {
+   "q": "A molecule contains an alcohol and an amine. Which sets the base name?",
+   "o": [
+    "Alphabetical order",
+    "The longer chain",
+    "The alcohol",
+    "The amine"
+   ],
+   "a": 2,
+   "e": "Alcohol (6) מעל amine (8); האמין יהיה amino.",
+   "eEn": "Alcohol (6) outranks amine (8); the amine becomes \"amino\"."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איך קוראים לזה כמתמיר?",
+    "bins": {
+     "oxo": "Oxo",
+     "hy": "Hydroxy",
+     "me": "Mercapto",
+     "am": "Amino",
+     "ni": "Nitro",
+     "alk": "Alkoxy"
+    },
+    "items": [
+     [
+      "C=O next to an acid or ester",
+      "oxo"
+     ],
+     [
+      "The ketone in 4-oxopentanoic acid",
+      "oxo"
+     ],
+     [
+      "–OH",
+      "hy"
+     ],
+     [
+      "The OH in 3-hydroxypropanal",
+      "hy"
+     ],
+     [
+      "–SH",
+      "me"
+     ],
+     [
+      "–NH₂",
+      "am"
+     ],
+     [
+      "–NO₂",
+      "ni"
+     ],
+     [
+      "–OCH₃",
+      "alk",
+      "methoxy."
+     ],
+     [
+      "–OCH₂CH₃",
+      "alk"
+     ]
+    ]
+   },
+   {
+    "t": "איזו סיומת?",
+    "bins": {
+     "oic": "-oic acid",
+     "oate": "-oate",
+     "amide": "-amide",
+     "al": "-al",
+     "one": "-one",
+     "ol": "-ol"
+    },
+    "items": [
+     [
+      "Carboxylic acid",
+      "oic"
+     ],
+     [
+      "CH₃CH₂COOH",
+      "oic"
+     ],
+     [
+      "Ester",
+      "oate"
+     ],
+     [
+      "CH₃COOCH₃",
+      "oate"
+     ],
+     [
+      "Amide",
+      "amide"
+     ],
+     [
+      "CH₃CONH₂",
+      "amide"
+     ],
+     [
+      "Aldehyde",
+      "al"
+     ],
+     [
+      "CH₃CH₂CHO",
+      "al"
+     ],
+     [
+      "Ketone",
+      "one"
+     ],
+     [
+      "CH₃COCH₃",
+      "one"
+     ],
+     [
+      "Alcohol",
+      "ol"
+     ],
+     [
+      "CH₃CH₂OH",
+      "ol"
+     ]
+    ]
+   },
+   {
+    "t": "צורה ישנה או צורת IUPAC החדשה?",
+    "bins": {
+     "old": "Older form",
+     "new": "New form"
+    },
+    "items": [
+     [
+      "2-butene",
+      "old"
+     ],
+     [
+      "1-pentyne",
+      "old"
+     ],
+     [
+      "2-propanol",
+      "old"
+     ],
+     [
+      "1,4-butanediol",
+      "old"
+     ],
+     [
+      "but-2-ene",
+      "new"
+     ],
+     [
+      "pent-1-yne",
+      "new"
+     ],
+     [
+      "propan-2-ol",
+      "new"
+     ],
+     [
+      "butane-1,4-diol",
+      "new"
+     ],
+     [
+      "2,3-dichlorobutan-1-ol",
+      "new"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "סדר העדיפויות – חלק 1",
+    "steps": [
+     "Carboxylic acid",
+     "Ester",
+     "Amide",
+     "Aldehyde",
+     "Ketone",
+     "Alcohol"
+    ]
+   },
+   {
+    "t": "סדר העדיפויות – חלק 2",
+    "steps": [
+     "Alcohol",
+     "Thiol",
+     "Amine",
+     "Ether",
+     "Alkene",
+     "Alkyne",
+     "Halogen / alkane"
+    ],
+    "note": "הלוגן ו-alkyl שווים – מכריע האלף-בית."
+   }
+  ]
+ }
+}

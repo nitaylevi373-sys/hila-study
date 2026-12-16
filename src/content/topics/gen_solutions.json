@@ -1,0 +1,414 @@
+{
+ "id": "gen_solutions",
+ "subject": "chem",
+ "group": "matter",
+ "title": "תמיסות",
+ "en": "C3.3 Solutions",
+ "summary": "\n<h3>תערובות</h3>\n<ul>\n<li><b>תערובת הטרוגנית</b>: ניתן להבחין בין הרכיבים (חול ומים). <b>הומוגנית = תמיסה</b>: אי אפשר להבחין בין הרכיבים.</li>\n<li>שיטות הפרדה פיזיקליות: <b>chromatography</b> (שלב נייד ושלב נייח), <b>distillation</b> (נוזלים, לפי טמפרטורות עיבוי), <b>evaporation</b> (מוצק מומס), <b>filtration</b> (חלקיקים גדולים).</li>\n</ul>\n\n<h3>תמיסות</h3>\n<ul>\n<li>תמיסה = תערובת הומוגנית שבה <b>solute</b> (מומס) מפוזר בתוך <b>solvent</b> (ממס). המצב הפיזי של התמיסה הוא כמו של הממס.</li>\n<li>דוגמאות: אוויר (גז בגז), סודה (גז בנוזל), חומץ (נוזל בנוזל), מי ים (מוצק בנוזל), פליז ופלדה (<b>alloys</b>, מוצק במוצק).</li>\n<li><b>Like dissolves like</b>: ממס קוטבי (מים) ממיס מומסים קוטביים או יוניים; ממס לא קוטבי ממיס מומסים לא קוטביים. מוצקים קוולנטיים (יהלום, קוורץ) לא מסיסים.</li>\n</ul>\n\n<h3>מומסים יוניים וקוטביים</h3>\n<ul>\n<li>במים נוצר קשר <b>ion-dipole</b>: אניונים נמשכים ל-H של המים, קטיונים ל-O. אם המשיכה למים חזקה מהקשר היוני, היונים נפרדים מהגביש.</li>\n<li>משוואה: NaCl(s) → Na⁺(aq) + Cl⁻(aq). מומס לא קוטבי ממס לא קוטבי: I₂(s) → I₂(C₅H₁₀) (הממס בסוגריים, לא aq).</li>\n<li>קשרי מימן מעלים מסיסות במים (NH₃, CH₃OH, גלוקוז).</li>\n<li>מסיסות מולקולה אורגנית במים תלויה ביחס בין מספר קשרי המימן לאורך שרשרת הפחמן: <b>שרשרת ארוכה = פחות מסיס</b>. מתנול &gt; פרופנול. פנטן (לא קוטבי) הכי פחות מסיס.</li>\n</ul>\n\n<h3>אלקטרוליטים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>מה קורה במים</th><th>דוגמאות</th></tr>\n<tr><td><b>Strong electrolyte</b></td><td>100% התפרקות ליונים. חץ אחד →</td><td>מלחים, בסיסים חזקים (XOH), חומצות חזקות (HCl, HBr, HNO₃, HClO₃, HClO₄, H₂SO₄)</td></tr>\n<tr><td><b>Weak electrolyte</b></td><td>מעט התפרקות. שני חצים ⇌</td><td>חומצות חלשות (HF, CH₃COOH, H₂CO₃, H₃PO₄), בסיס חלש NH₃</td></tr>\n<tr><td><b>Non-electrolyte</b></td><td>לא מתפרק ליונים, לא מוליך</td><td>גלוקוז, אתנול</td></tr></table></div>\n\n<h3>מסיסות (Solubility)</h3>\n<ul>\n<li><b>Solubility</b> = כמות מקסימלית של מומס בכמות נתונה של ממס בטמפרטורה נתונה. <b>Saturated</b> = בכמות המקסימלית; <b>unsaturated</b> = פחות; <b>supersaturated</b> = יותר (לא יציב, ויתגבש בנקישה).</li>\n<li>מסיסות רוב המוצקים <b>עולה</b> עם הטמפרטורה. מסיסות <b>גז</b> במים <b>יורדת</b> עם הטמפרטורה.</li>\n<li><b>חוק הנרי</b>: מסיסות גז בנוזל פרופורציונית ללחץ הגז מעליו.</li>\n<li>עקומת מסיסות: מראה מסיסות מקסימלית לכל טמפרטורה (g ל-100 mL).</li>\n</ul>\n<div class=\"tip\">דוגמה: מסיסות KCl ב-40°C היא 36 g/100 mL. ב-400 mL אפשר להמיס 144 g. אם כבר הומסו 50 g, אפשר להוסיף עוד <b>94 g</b>.</div>\n\n<h3>קולואידים וסוספנזיות</h3>\n<ul>\n<li><b>קולואיד</b>: חלקיקים של 1–1000 nm, מפוזרים באחידות, לא נתפסים במסנן (אבל כן בממברנה חדירה למחצה). <b>Tyndall effect</b> = פיזור אור. דוגמאות: ערפל, עשן, קצף, פלזמת דם.</li>\n<li><b>סוספנזיה</b>: חלקיקים גדולים, נראים בעין, נתפסים במסנן ושוקעים. דוגמאות: מים עכורים, קמח ומים.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>גלוקוז ואתנול לא מתפרקים ליונים. K₂SO₄ ו-NaCl כן.</li>\n<li>KBr (יוני) מסיס באתנול (קוטבי) ולא בהקסאן או בנזן.</li>\n<li>מסיסות גז יורדת בחימום (משקה חם מאבד גז).</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Mixtures</h3>\n<ul>\n<li><b>Heterogeneous mixture</b>: the components can be distinguished (sand and water). <b>Homogeneous = solution</b>: the components cannot be distinguished.</li>\n<li>Physical separation methods: <b>chromatography</b> (mobile and stationary phase), <b>distillation</b> (liquids, by condensation temperature), <b>evaporation</b> (dissolved solid), <b>filtration</b> (large particles).</li>\n</ul>\n\n<h3>Solutions</h3>\n<ul>\n<li>A solution = a homogeneous mixture in which the <b>solute</b> is dispersed in the <b>solvent</b>. The physical state of the solution is that of the solvent.</li>\n<li>Examples: air (gas in gas), soda water (gas in liquid), vinegar (liquid in liquid), seawater (solid in liquid), brass and steel (<b>alloys</b>, solid in solid).</li>\n<li><b>Like dissolves like</b>: a polar solvent (water) dissolves polar or ionic solutes; a nonpolar solvent dissolves nonpolar solutes. Network solids (diamond, quartz) are insoluble.</li>\n</ul>\n\n<h3>Ionic and polar solutes</h3>\n<ul>\n<li>In water, <b>ion-dipole</b> attraction forms: anions are attracted to the H of water, cations to the O. If attraction to water exceeds the ionic bond, the ions leave the crystal.</li>\n<li>Equation: NaCl(s) → Na⁺(aq) + Cl⁻(aq). Nonpolar solute in a nonpolar solvent: I₂(s) → I₂(C₅H₁₀) (the solvent is written in parentheses, not aq).</li>\n<li>Hydrogen bonds promote solubility in water (NH₃, CH₃OH, glucose).</li>\n<li>The solubility of an organic molecule in water depends on the ratio of H-bonds to carbon-chain length: <b>longer chain = less soluble</b>. Methanol &gt; propanol. Pentane (nonpolar) is the least soluble.</li>\n</ul>\n\n<h3>Electrolytes</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>What happens in water</th><th>Examples</th></tr>\n<tr><td><b>Strong electrolyte</b></td><td>100% dissociation. One arrow →</td><td>Salts, strong bases (XOH), strong acids (HCl, HBr, HNO₃, HClO₃, HClO₄, H₂SO₄)</td></tr>\n<tr><td><b>Weak electrolyte</b></td><td>Little dissociation. Two arrows ⇌</td><td>Weak acids (HF, CH₃COOH, H₂CO₃, H₃PO₄), weak base NH₃</td></tr>\n<tr><td><b>Non-electrolyte</b></td><td>No ions, no conduction</td><td>Glucose, ethanol</td></tr></table></div>\n\n<h3>Solubility</h3>\n<ul>\n<li><b>Solubility</b> = maximum amount of solute in a given amount of solvent at a given temperature. <b>Saturated</b> = maximum; <b>unsaturated</b> = less; <b>supersaturated</b> = more (unstable, crystallizes when agitated).</li>\n<li>Solubility of most solids <b>increases</b> with temperature. Solubility of a <b>gas</b> in water <b>decreases</b> with temperature.</li>\n<li><b>Henry's law</b>: gas solubility in a liquid is proportional to the pressure of the gas above it.</li>\n<li>Solubility curve: shows maximum solubility at each temperature (g per 100 mL).</li>\n</ul>\n<div class=\"tip\">Example: KCl solubility at 40°C is 36 g/100 mL. In 400 mL, 144 g can dissolve. If 50 g are already dissolved, <b>94 g</b> more can be added.</div>\n\n<h3>Colloids and suspensions</h3>\n<ul>\n<li><b>Colloid</b>: particles of 1–1000 nm, uniformly dispersed, not caught by filters (but separated by a semipermeable membrane). <b>Tyndall effect</b> = scattering of light. Examples: fog, smoke, foam, blood plasma.</li>\n<li><b>Suspension</b>: large particles, visible, caught by filters and they settle. Examples: muddy water, flour and water.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Glucose and ethanol do not dissociate into ions. K₂SO₄ and NaCl do.</li>\n<li>KBr (ionic) dissolves in ethanol (polar) and not in hexane or benzene.</li>\n<li>Gas solubility falls when heated (a warm drink loses gas).</li>\n</ul></div>",
+ "cards": [
+  [
+   "Homogeneous vs. heterogeneous mixture",
+   "Homogeneous = solution (components not distinguishable)\nHeterogeneous: components visible and easily separated"
+  ],
+  [
+   "Separation methods",
+   "Chromatography, distillation (liquids), evaporation (dissolved solid), filtration (large particles)"
+  ],
+  [
+   "Solute vs. solvent",
+   "Solute: dissolved substance (the smaller amount)\nSolvent: the medium; the solution takes its physical state"
+  ],
+  [
+   "Like dissolves like",
+   "Polar/ionic dissolve in polar solvents; nonpolar dissolve in nonpolar"
+  ],
+  [
+   "Ion-dipole interaction",
+   "Water’s H attracts anions; water’s O attracts cations"
+  ],
+  [
+   "Strong electrolyte",
+   "100% dissociation (one arrow): salts, strong acids, strong bases"
+  ],
+  [
+   "Weak electrolyte",
+   "Partial dissociation (⇌): weak acids (HF, CH₃COOH), NH₃"
+  ],
+  [
+   "Non-electrolyte",
+   "Does not give ions, no conductivity (glucose, ethanol)"
+  ],
+  [
+   "Solubility",
+   "Max amount of solute per amount of solvent at a given temperature"
+  ],
+  [
+   "Saturated / unsaturated / supersaturated",
+   "Maximum / less than maximum / more than maximum (unstable)"
+  ],
+  [
+   "Temperature and solubility",
+   "Most solids: increases\nGases: decreases"
+  ],
+  [
+   "Henry’s law",
+   "Gas solubility in a liquid is proportional to the gas pressure above it"
+  ],
+  [
+   "Colloid vs. suspension",
+   "Colloid: 1–1000 nm, stays dispersed, Tyndall effect\nSuspension: large particles, settle, filtered out"
+  ],
+  [
+   "Organic molecules in water",
+   "Longer carbon chain = less soluble; more H-bond groups = more soluble"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which force is most important in dissolving NH₃ in water?",
+   "o": [
+    "Hydrogen bonding",
+    "Ionic bonding",
+    "Ion-dipole",
+    "Dipole-induced dipole"
+   ],
+   "a": 0,
+   "e": "NH₃ יכולה לתרום ולקבל קשרי מימן עם מים.",
+   "eEn": "NH₃ can both donate and accept hydrogen bonds with water."
+  },
+  {
+   "q": "In which solvent is KBr most soluble?",
+   "o": [
+    "Hexane",
+    "Benzene",
+    "Ethanol",
+    "Carbon tetrachloride"
+   ],
+   "a": 2,
+   "e": "KBr יוני, ורק אתנול קוטבי מבין האפשרויות.",
+   "eEn": "KBr is ionic and only ethanol among the options is polar."
+  },
+  {
+   "q": "Which compound is least soluble in water?",
+   "o": [
+    "CH₃NH₂",
+    "CH₃CH₂CH₂CH₂CH₃",
+    "CH₃COOH",
+    "CH₃CH₂OH"
+   ],
+   "a": 1,
+   "e": "פנטן לא קוטבי ואין בו קבוצה היוצרת קשרי מימן.",
+   "eEn": "Pentane is nonpolar and has no hydrogen-bonding group."
+  },
+  {
+   "q": "Which is most soluble in water?",
+   "o": [
+    "CH₃CH₂CH₂OH",
+    "CH₃(CH₂)₃OH",
+    "CH₃OH",
+    "CH₃(CH₂)₄OH"
+   ],
+   "a": 2,
+   "e": "ככל שהזנב הלא קוטבי קצר יותר המסיסות גבוהה יותר.",
+   "eEn": "The shorter the nonpolar tail, the higher the solubility."
+  },
+  {
+   "q": "Which would be a good solvent for I₂?",
+   "o": [
+    "CS₂",
+    "H₂O",
+    "CH₃OH",
+    "HCl"
+   ],
+   "a": 0,
+   "e": "I₂ לא קוטבי, ולכן נמס בממס לא קוטבי (CS₂).",
+   "eEn": "I₂ is nonpolar, so it dissolves in a nonpolar solvent (CS₂)."
+  },
+  {
+   "q": "Which compounds dissociate into ions in water? 1. glucose 2. K₂SO₄ 3. NaCl 4. ethanol",
+   "o": [
+    "1 and 4",
+    "2 and 3",
+    "Only 2",
+    "Only 3"
+   ],
+   "a": 1,
+   "e": "K₂SO₄ ו-NaCl יוניים ומתפרקים. גלוקוז ואתנול מולקולריים.",
+   "eEn": "K₂SO₄ and NaCl are ionic and dissociate. Glucose and ethanol are molecular."
+  },
+  {
+   "q": "How does the solubility of a gas in water change with rising temperature?",
+   "o": [
+    "First increases then decreases",
+    "Increases",
+    "No change",
+    "Decreases"
+   ],
+   "a": 3,
+   "e": "בטמפרטורה גבוהה יותר מולקולות גז יוצאות מהתמיסה בקלות.",
+   "eEn": "At higher temperature more gas molecules have the energy to escape."
+  },
+  {
+   "q": "Solubility of KCl at 40°C is 36 g/100 mL. 50 g are dissolved in 400 mL. How much more can be added?",
+   "o": [
+    "144 g",
+    "94 g",
+    "50 g",
+    "36 g"
+   ],
+   "a": 1,
+   "e": "400 mL × 0.36 g/mL = 144 g מקסימום. 144 − 50 = 94 g.",
+   "eEn": "400 mL × 0.36 g/mL = 144 g maximum. 144 − 50 = 94 g."
+  },
+  {
+   "q": "Which mixture shows the Tyndall effect and cannot be separated by an ordinary filter?",
+   "o": [
+    "Flour and water",
+    "Fog",
+    "Muddy water",
+    "Sand and water"
+   ],
+   "a": 1,
+   "e": "ערפל הוא קולואיד, ואילו האחרים סוספנזיות.",
+   "eEn": "Fog is a colloid, while the others are suspensions."
+  },
+  {
+   "q": "A strong electrolyte:",
+   "o": [
+    "Does not dissociate",
+    "Is always a gas",
+    "Dissociates completely into ions",
+    "Dissociates a little"
+   ],
+   "a": 2,
+   "e": "אלקטרוליט חזק מתפרק ב-100% ליונים.",
+   "eEn": "A strong electrolyte dissociates 100% into ions."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג אלקטרוליט?",
+    "bins": {
+     "s": "Strong electrolyte",
+     "w": "Weak electrolyte",
+     "n": "Non-electrolyte"
+    },
+    "items": [
+     [
+      "NaCl",
+      "s"
+     ],
+     [
+      "KNO₃",
+      "s"
+     ],
+     [
+      "CaCl₂",
+      "s"
+     ],
+     [
+      "HCl",
+      "s"
+     ],
+     [
+      "HNO₃",
+      "s"
+     ],
+     [
+      "NaOH",
+      "s"
+     ],
+     [
+      "CH₃COOH",
+      "w",
+      "חומצה חלשה: התפרקות חלקית."
+     ],
+     [
+      "HF",
+      "w"
+     ],
+     [
+      "NH₃",
+      "w"
+     ],
+     [
+      "Glucose",
+      "n",
+      "לא מתפרק ליונים ולכן לא מוליך."
+     ],
+     [
+      "Ethanol",
+      "n"
+     ],
+     [
+      "Sucrose",
+      "n"
+     ]
+    ]
+   },
+   {
+    "t": "האם יתמוסס במים? (דומה מתמוסס בדומה)",
+    "bins": {
+     "yes": "Dissolves in water",
+     "no": "Does not dissolve in water"
+    },
+    "items": [
+     [
+      "NaCl",
+      "yes"
+     ],
+     [
+      "Glucose",
+      "yes"
+     ],
+     [
+      "Ethanol",
+      "yes"
+     ],
+     [
+      "KNO₃",
+      "yes"
+     ],
+     [
+      "NH₃",
+      "yes"
+     ],
+     [
+      "Hexane",
+      "no",
+      "לא קוטבי, כמו שמן."
+     ],
+     [
+      "Vegetable oil",
+      "no"
+     ],
+     [
+      "Benzene",
+      "no"
+     ],
+     [
+      "CCl₄",
+      "no"
+     ],
+     [
+      "Methane",
+      "no"
+     ],
+     [
+      "1-Octanol (long carbon chain)",
+      "no",
+      "שרשרת פחמנית ארוכה מקטינה את המסיסות."
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג תערובת?",
+    "bins": {
+     "hom": "Homogeneous (solution)",
+     "het": "Heterogeneous",
+     "col": "Colloid"
+    },
+    "items": [
+     [
+      "Salt in water",
+      "hom"
+     ],
+     [
+      "Air",
+      "hom"
+     ],
+     [
+      "Sugar in tea",
+      "hom"
+     ],
+     [
+      "Brass (an alloy)",
+      "hom"
+     ],
+     [
+      "Sand in water",
+      "het"
+     ],
+     [
+      "Oil and water",
+      "het"
+     ],
+     [
+      "Orange juice with pulp",
+      "het"
+     ],
+     [
+      "Muddy water",
+      "het"
+     ],
+     [
+      "Milk",
+      "col",
+      "חלקיקים של 1–1000 ננומטר, נשארים מפוזרים ומפזרים אור (Tyndall)."
+     ],
+     [
+      "Fog",
+      "col"
+     ],
+     [
+      "Gelatin",
+      "col"
+     ]
+    ]
+   },
+   {
+    "t": "איזו שיטת הפרדה?",
+    "bins": {
+     "chr": "Chromatography",
+     "dis": "Distillation",
+     "eva": "Evaporation",
+     "fil": "Filtration"
+    },
+    "items": [
+     [
+      "Separating the pigments of ink",
+      "chr"
+     ],
+     [
+      "Separating plant pigments",
+      "chr"
+     ],
+     [
+      "Separating ethanol from water",
+      "dis"
+     ],
+     [
+      "Two liquids with different boiling points",
+      "dis"
+     ],
+     [
+      "Making pure water by condensing vapor",
+      "dis"
+     ],
+     [
+      "Recovering salt from seawater",
+      "eva"
+     ],
+     [
+      "A dissolved solid from its solvent",
+      "eva"
+     ],
+     [
+      "Removing sand from water",
+      "fil"
+     ],
+     [
+      "Coffee grounds from coffee",
+      "fil"
+     ],
+     [
+      "Large particles from a liquid",
+      "fil"
+     ]
+    ]
+   }
+  ]
+ }
+}

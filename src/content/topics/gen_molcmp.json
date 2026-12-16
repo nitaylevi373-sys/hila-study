@@ -1,0 +1,325 @@
+{
+ "id": "gen_molcmp",
+ "subject": "chem",
+ "group": "bond",
+ "title": "תרכובות מולקולריות ומבני לואיס",
+ "en": "C2.3 Molecular Compounds",
+ "summary": "\n<h3>סוגי נוסחאות</h3>\n<ul>\n<li><b>מולקולה</b> = קבוצת אטומים ניטרלית שמוחזקת בקשרים קוולנטיים (בדרך כלל רק אל-מתכות).</li>\n<li><b>Molecular formula</b>: המספר האמיתי של כל אטום (H₂O₂, C₄H₁₀).</li>\n<li><b>Empirical formula</b>: היחס הקטן ביותר בין האטומים. H₂O₂ → <b>HO</b>; C₄H₁₀ → <b>C₂H₅</b>. מנוסחה מולקולרית אפשר לקבל אמפירית, ההפך דורש מידע נוסף.</li>\n<li><b>Structural formula</b>: ייצוג גרפי של המבנה.</li>\n</ul>\n\n<h3>סמלי לואיס ומבני לואיס</h3>\n<ul>\n<li><b>Lewis symbol</b>: אלקטרוני ערכיות כנקודות סביב הסמל (1–4 כנקודות בודדות, מ-5 מתחילים להזדווג).</li>\n<li>במבנה לואיס כל האטומים משלימים <b>אוקטט</b> (מימן: 2). זוג משותף = קו. זוג שאינו קושר = <b>lone pair</b>.</li>\n<li>קשרים כפולים ומשולשים נוצרים כשקשרים בודדים לא מספיקים (CO₂, N₂).</li>\n</ul>\n\n<h3>מספר הקשרים הקוולנטיים לפי הקבוצה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצה</th><th>דוגמאות</th><th>קשרים</th><th>זוגות לא קושרים</th></tr>\n<tr><td>4A</td><td>C, Si</td><td><b>4</b></td><td>0</td></tr>\n<tr><td>5A</td><td>N, P</td><td><b>3</b></td><td>1</td></tr>\n<tr><td>6A</td><td>O, S</td><td><b>2</b></td><td>2</td></tr>\n<tr><td>7A</td><td>F, Cl, Br</td><td><b>1</b></td><td>3</td></tr>\n<tr><td>מימן</td><td>H</td><td><b>1</b></td><td>0</td></tr></table></div>\n\n<h3>שיטת ציור מבנה לואיס</h3>\n<ol>\n<li><b>למקם אטומים</b>: אטומי המרכז (עם יותר קשרים) במרכז; \"אטומי צד\" (H והלוגנים) מסביב.</li>\n<li><b>ליצור קשרים</b>: קשרים בודדים בין המרכז לצד. לאטומים אחרים מוסיפים קשרים כפולים או משולשים לפי הצורך כדי להגיע למספר הקשרים הנכון.</li>\n<li><b>להוסיף זוגות לא קושרים</b> עד שלכל אטום יש אוקטט.</li>\n</ol>\n<p>דוגמאות: CO₂ O=C=O; HCN H–C≡N; N₂H₂ H–N=N–H; C₂H₄ H₂C=CH₂.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>תרכובת קוולנטית: מכילה אל-מתכות בלבד (CF₄). KF, CaCl₂, Al₂O₃ יוניות.</li>\n<li>במי חמצן H₂O₂: ‏<b>2 קשרים קוטביים</b> (O–H) ו-<b>קשר אחד לא קוטבי</b> (O–O).</li>\n<li>בפורמלדהיד ל-O יש 4 אלקטרונים לא משותפים (2 זוגות).</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Types of formulas</h3>\n<ul>\n<li>A <b>molecule</b> is an electrically neutral group of atoms held by covalent bonds (usually only nonmetals).</li>\n<li><b>Molecular formula</b>: the actual number of each atom (H₂O₂, C₄H₁₀).</li>\n<li><b>Empirical formula</b>: the smallest ratio of atoms. H₂O₂ → <b>HO</b>; C₄H₁₀ → <b>C₂H₅</b>. From a molecular formula you can get the empirical one; the reverse needs extra information.</li>\n<li><b>Structural formula</b>: a graphic representation of the structure.</li>\n</ul>\n\n<h3>Lewis symbols and structures</h3>\n<ul>\n<li><b>Lewis symbol</b>: valence electrons as dots around the symbol (1–4 single dots; from 5 they start to pair).</li>\n<li>In a Lewis structure all atoms complete an <b>octet</b> (hydrogen: 2). A shared pair = a line. A non-bonding pair = a <b>lone pair</b>.</li>\n<li>Double and triple bonds form when single bonds are not enough (CO₂, N₂).</li>\n</ul>\n\n<h3>Number of covalent bonds by group</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Group</th><th>Examples</th><th>Bonds</th><th>Lone pairs</th></tr>\n<tr><td>4A</td><td>C, Si</td><td><b>4</b></td><td>0</td></tr>\n<tr><td>5A</td><td>N, P</td><td><b>3</b></td><td>1</td></tr>\n<tr><td>6A</td><td>O, S</td><td><b>2</b></td><td>2</td></tr>\n<tr><td>7A</td><td>F, Cl, Br</td><td><b>1</b></td><td>3</td></tr>\n<tr><td>Hydrogen</td><td>H</td><td><b>1</b></td><td>0</td></tr></table></div>\n\n<h3>Method for drawing a Lewis structure</h3>\n<ol>\n<li><b>Position the atoms</b>: central atoms (more bonds) in the middle; “side atoms” (H and halogens) around them.</li>\n<li><b>Create bonds</b>: single bonds between central and side atoms. For other atoms add double or triple bonds as needed to reach the right number of bonds.</li>\n<li><b>Add lone pairs</b> until every atom has an octet.</li>\n</ol>\n<p>Examples: CO₂ O=C=O; HCN H–C≡N; N₂H₂ H–N=N–H; C₂H₄ H₂C=CH₂.</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>A covalent compound contains only nonmetals (CF₄). KF, CaCl₂, Al₂O₃ are ionic.</li>\n<li>In hydrogen peroxide H₂O₂: <b>2 polar bonds</b> (O–H) and <b>1 nonpolar bond</b> (O–O).</li>\n<li>In formaldehyde the O has 4 non-shared electrons (2 lone pairs).</li>\n</ul></div>",
+ "cards": [
+  [
+   "Molecule",
+   "Neutral group of atoms held by covalent bonds (usually nonmetals only)"
+  ],
+  [
+   "Molecular vs. empirical formula",
+   "Molecular: actual atom counts (C₄H₁₀)\nEmpirical: smallest ratio (C₂H₅)"
+  ],
+  [
+   "Empirical formula of H₂O₂",
+   "HO"
+  ],
+  [
+   "Covalent bonds by group",
+   "C: 4, N: 3, O: 2, halogens: 1, H: 1"
+  ],
+  [
+   "Lone pairs by group",
+   "N: 1, O: 2, halogens (F, Cl, Br): 3"
+  ],
+  [
+   "Lewis structure step 1",
+   "Position the atoms: central atoms in the middle, H and halogens as side atoms"
+  ],
+  [
+   "Lewis structure step 2",
+   "Create covalent bonds; add double/triple bonds where needed"
+  ],
+  [
+   "Lewis structure step 3",
+   "Add lone pairs until every atom has an octet (H has 2)"
+  ],
+  [
+   "Lewis structure of CO₂",
+   "O=C=O, each O has 2 lone pairs"
+  ],
+  [
+   "Bonds in H₂O₂",
+   "2 polar O–H bonds and 1 nonpolar O–O bond"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which compound is most likely covalent?",
+   "o": [
+    "Al₂O₃",
+    "CF₄",
+    "KF",
+    "CaCl₂"
+   ],
+   "a": 1,
+   "e": "CF₄ מורכבת רק מאל-מתכות ולכן קוולנטית.",
+   "eEn": "CF₄ consists only of nonmetals, so it is covalent."
+  },
+  {
+   "q": "How many atoms of each element are in H₂S₂O₇?",
+   "o": [
+    "2H, 4S, 4O",
+    "1H, 2S, 4O",
+    "1H, 1S, 1O",
+    "2H, 2S, 7O"
+   ],
+   "a": 3,
+   "e": "המנויים בנוסחה: H₂, S₂, O₇.",
+   "eEn": "The subscripts give H₂, S₂, O₇."
+  },
+  {
+   "q": "What is the empirical formula of butane, C₄H₁₀?",
+   "o": [
+    "C₂H₁₀",
+    "CH₂",
+    "C₄H₁₀",
+    "C₂H₅"
+   ],
+   "a": 3,
+   "e": "מחלקים את שני המנויים ב-2: ‏C₂H₅.",
+   "eEn": "Divide both subscripts by 2: C₂H₅."
+  },
+  {
+   "q": "How many covalent bonds does a nitrogen atom typically form?",
+   "o": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": 0,
+   "e": "חנקן בקבוצה 5A, ויוצר 3 קשרים ועוד זוג אלקטרונים לא קושר.",
+   "eEn": "Nitrogen is in group 5A and forms 3 bonds plus one lone pair."
+  },
+  {
+   "q": "In the Lewis structure of formaldehyde (H₂C=O), which statement is INCORRECT?",
+   "o": [
+    "O has four non-shared valence electrons",
+    "Two electrons are shared between C and O",
+    "C and O each have an octet",
+    "Hydrogen atoms have filled valence shells"
+   ],
+   "a": 1,
+   "e": "בקשר הכפול C=O משותפים 4 אלקטרונים, לא 2.",
+   "eEn": "The C=O double bond shares 4 electrons, not 2."
+  },
+  {
+   "q": "How many polar and nonpolar bonds are in hydrogen peroxide, H₂O₂ (H–O–O–H)?",
+   "o": [
+    "0 polar, 3 nonpolar",
+    "2 polar, 1 nonpolar",
+    "1 polar, 2 nonpolar",
+    "3 polar, 0 nonpolar"
+   ],
+   "a": 1,
+   "e": "שני קשרי O–H קוטביים וקשר O–O בין אטומים זהים אינו קוטבי.",
+   "eEn": "The two O–H bonds are polar; the O–O bond between identical atoms is nonpolar."
+  },
+  {
+   "q": "In the Lewis structure of HCN, the bond between C and N is:",
+   "o": [
+    "Triple",
+    "Double",
+    "Ionic",
+    "Single"
+   ],
+   "a": 0,
+   "e": "‏C מקבל 4 קשרים: אחד עם H ושלושה עם N (H–C≡N).",
+   "eEn": "C needs 4 bonds: one with H and three with N (H–C≡N)."
+  },
+  {
+   "q": "How many lone pairs does each Cl atom have in CCl₄?",
+   "o": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "a": 0,
+   "e": "כלור בקבוצה 7A: קשר אחד ו-3 זוגות לא קושרים.",
+   "eEn": "Chlorine is in group 7A: one bond and 3 lone pairs."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "כמה קשרים קוולנטיים יוצר האטום בדרך כלל?",
+    "bins": {
+     "1": "1",
+     "2": "2",
+     "3": "3",
+     "4": "4"
+    },
+    "items": [
+     [
+      "Hydrogen",
+      "1"
+     ],
+     [
+      "Fluorine",
+      "1"
+     ],
+     [
+      "Chlorine",
+      "1"
+     ],
+     [
+      "Bromine",
+      "1"
+     ],
+     [
+      "Oxygen",
+      "2"
+     ],
+     [
+      "Sulfur",
+      "2"
+     ],
+     [
+      "Nitrogen",
+      "3"
+     ],
+     [
+      "Phosphorus",
+      "3"
+     ],
+     [
+      "Carbon",
+      "4"
+     ],
+     [
+      "Silicon",
+      "4"
+     ]
+    ]
+   },
+   {
+    "t": "כמה זוגות אלקטרונים לא קושרים יש לאטום?",
+    "bins": {
+     "0": "0",
+     "1": "1",
+     "2": "2",
+     "3": "3"
+    },
+    "items": [
+     [
+      "Carbon",
+      "0"
+     ],
+     [
+      "Hydrogen",
+      "0"
+     ],
+     [
+      "Nitrogen",
+      "1",
+      "ב-NH₃ יש זוג בודד אחד."
+     ],
+     [
+      "Phosphorus",
+      "1"
+     ],
+     [
+      "Oxygen",
+      "2",
+      "ב-H₂O יש שני זוגות בודדים."
+     ],
+     [
+      "Sulfur",
+      "2"
+     ],
+     [
+      "Fluorine",
+      "3"
+     ],
+     [
+      "Chlorine",
+      "3"
+     ],
+     [
+      "Bromine",
+      "3"
+     ]
+    ]
+   },
+   {
+    "t": "נוסחה מולקולרית או אמפירית?",
+    "bins": {
+     "mol": "Molecular formula (can be reduced)",
+     "emp": "Already an empirical formula"
+    },
+    "items": [
+     [
+      "C₆H₁₂O₆",
+      "mol",
+      "מצטמצם ל-CH₂O."
+     ],
+     [
+      "H₂O₂",
+      "mol",
+      "מצטמצם ל-HO."
+     ],
+     [
+      "C₂H₄",
+      "mol"
+     ],
+     [
+      "C₄H₁₀",
+      "mol"
+     ],
+     [
+      "C₆H₆",
+      "mol"
+     ],
+     [
+      "N₂O₄",
+      "mol"
+     ],
+     [
+      "P₄O₁₀",
+      "mol"
+     ],
+     [
+      "CH₂O",
+      "emp"
+     ],
+     [
+      "H₂O",
+      "emp"
+     ],
+     [
+      "CH₄",
+      "emp"
+     ],
+     [
+      "NH₃",
+      "emp"
+     ],
+     [
+      "CO₂",
+      "emp"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "ציור מבנה לואיס",
+    "steps": [
+     "Position the atoms: central atom in the middle, H and halogens on the sides",
+     "Connect the atoms with single covalent bonds",
+     "Add double or triple bonds where atoms need more bonds",
+     "Add lone pairs until each atom has an octet (H has 2)",
+     "Check that every atom has the right number of bonds and lone pairs"
+    ],
+    "note": "מימן והלוגנים תמיד בצדדים."
+   }
+  ]
+ }
+}

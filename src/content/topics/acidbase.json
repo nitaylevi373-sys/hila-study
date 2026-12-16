@@ -1,0 +1,587 @@
+{
+ "id": "acidbase",
+ "subject": "chem",
+ "group": "acid",
+ "title": "חומצות ובסיסים",
+ "en": "7.1 Acids and Bases",
+ "summary": "\n<h3>תכונות כלליות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חומצה</th><th>בסיס</th></tr>\n<tr><td>טעם <b>חמוץ</b>, ממיסה מתכות רבות, הופכת <b>לקמוס לאדום</b>, מנטרלת בסיסים</td><td>טעם <b>מר</b>, תחושה <b>חלקלקה</b>, הופך <b>לקמוס לכחול</b>, מנטרל חומצות</td></tr></table></div>\n<p>שלוש הגדרות. אף אחת לא \"הנכונה\" – כל אחת שימושית במצב אחר.</p>\n\n<h3>Arrhenius</h3>\n<ul>\n<li><b>חומצה</b> – מייצרת <b>H⁺</b> בתמיסה מימית. <b>בסיס</b> – מייצר <b>OH⁻</b> בתמיסה מימית.</li>\n<li>HCl הוא תרכובת קוולנטית, אבל במים <b>מתיינן לגמרי</b>: HCl → H⁺ + Cl⁻.</li>\n<li>H⁺ ריאקטיבי מאוד ונקשר למים: <b>H₃O⁺ (hydronium)</b>. ‏[H₃O⁺] = [H⁺] – אותו דבר!</li>\n<li>NaOH יוני, ובמים <b>מתפרק</b> (dissociates): NaOH → Na⁺ + OH⁻.</li>\n<li>נטרול: H⁺ + OH⁻ → H₂O. בחומצות כותבים את ה-H ראשון: HCl, HNO₃, H₂SO₄.</li>\n<li>CH₃OH (אלכוהול) הוא <b>לא</b> בסיס – לא מתפרק במים. ‏–COOH הוא חומצה.</li>\n</ul>\n\n<h3>Brønsted–Lowry</h3>\n<div class=\"formula\">Acid = proton (H⁺) donor   ·   Base = proton (H⁺) acceptor</div>\n<ul>\n<li>HCl + H₂O → H₃O⁺ + Cl⁻ – HCl חומצה, H₂O בסיס.</li>\n<li>NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ – <b>NH₃ בסיס</b> בלי שיש לו OH⁻; H₂O כאן חומצה.</li>\n<li>קבוצות כמו NH⁺, NH₃⁺, NH₄⁺ מתנהגות כחומצות (יכולות לתרום H⁺). ‏<b>NH₄⁺ לא יכול לקבל עוד H⁺</b> – לא בסיס.</li>\n</ul>\n\n<h3>חזקות וחלשות</h3>\n<ul>\n<li><b>חזקה</b> – מתיוננת <b>לגמרי</b> (חץ אחד →). <b>חלשה</b> – <b>חלקית</b> (חץ שיווי משקל ⇌), נשארות הרבה מולקולות שלמות.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>חומצות חזקות (לשנן!)</th><th>חומצות חלשות</th></tr>\n<tr><td><b>HCl, HBr, HI, H₂SO₄, HNO₃, HClO₃, HClO₄</b></td><td>HF, HClO₂, HNO₂, H₂SO₃, H₃PO₃, H₃PO₄, H₂CO₃, HCN, H₂S, HCOOH, CH₃COOH, (COOH)₂ – וכל ה-COOH</td></tr>\n<tr><th>בסיסים חזקים</th><th>בסיסים חלשים</th></tr>\n<tr><td><b>LiOH, NaOH, KOH, RbOH, CsOH, Ca(OH)₂, Sr(OH)₂, Ba(OH)₂</b></td><td>Mg(OH)₂, Fe(OH)₂, Fe(OH)₃, Cu(OH)₂, Zn(OH)₂, Al(OH)₃, NH₄OH, <b>NH₃</b> ו-amines</td></tr></table></div>\n<div class=\"tip\">טריק: חומצות חזקות = HCl, HBr, HI + חומצות חמצן שבהן מספר החמצנים גדול <b>לפחות ב-2</b> ממספר המימנים: HNO₃, H₂SO₄, HClO₃, HClO₄. בסיסים חזקים = OH של מתכות <b>טור 1</b> + Ca, Sr, Ba.</div>\n\n<h3>Amphoteric, Polyprotic, Autoionization</h3>\n<ul>\n<li><b>Amphoteric / amphiprotic</b> – יכול להיות גם חומצה וגם בסיס: <b>H₂O</b>, <b>HCO₃⁻</b>, <b>HPO₄²⁻</b>, H₂PO₄⁻, חומצות אמינו.</li>\n<li><b>Autoionization</b> של מים: <b>2H₂O ⇌ H₃O⁺ + OH⁻</b> – מולקולה אחת חומצה והשנייה בסיס.</li>\n<li><b>Polyprotic</b> – תורמות יותר מפרוטון אחד. <b>Diprotic</b>: H₂SO₄, H₂SO₃, H₂CO₃, H₂S. <b>Triprotic</b>: <b>H₃PO₄</b> (3 שלבי יינון).</li>\n</ul>\n\n<h3>זוגות מצומדים (Conjugate pairs)</h3>\n<div class=\"formula\">NH₃ (base) + H₂O (acid) ⇌ NH₄⁺ (conjugate acid) + OH⁻ (conjugate base)</div>\n<ul>\n<li><b>Conjugate acid</b> = הבסיס <b>אחרי שקיבל</b> H⁺. ‏NH₃ ← NH₄⁺; H₂O ← H₃O⁺; H₂PO₄⁻ ← H₃PO₄.</li>\n<li><b>Conjugate base</b> = החומצה <b>אחרי שאיבדה</b> H⁺. ‏CH₃COOH ← CH₃COO⁻; H₂PO₄⁻ ← HPO₄²⁻.</li>\n<li>הוספת חומצה חזקה לתמיסת חומצה חלשה ← יותר H₃O⁺ ← שיווי המשקל <b>זז שמאלה</b> (Le Chatelier).</li>\n</ul>\n\n<h3>מלחים כחומצות או בסיסים</h3>\n<ul>\n<li>אניון A⁻ = הבסיס המצומד של HA. אם HA <b>חזקה</b> ← A⁻ <b>ניטרלי</b>; אם HA <b>חלשה</b> ← A⁻ <b>בסיס חלש</b>.</li>\n<li>קטיון X⁺ = החומצה המצומדת של XOH. אם XOH <b>חזק</b> ← X⁺ <b>ניטרלי</b>; אם <b>חלש</b> ← X⁺ <b>חומצה חלשה</b>.</li>\n<li>איך מזהים: לקטיון מוסיפים OH (Na⁺ ← NaOH), לאניון מוסיפים H (Cl⁻ ← HCl).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מלח</th><th>מקור</th><th>התמיסה</th></tr>\n<tr><td>NaCl, NaNO₃</td><td>בסיס חזק + חומצה חזקה</td><td><b>ניטרלית</b></td></tr>\n<tr><td>KCN, CH₃COONa</td><td>בסיס חזק + חומצה חלשה</td><td><b>בסיסית</b></td></tr>\n<tr><td>NH₄NO₃, NH₄Cl, FeCl₃</td><td>בסיס חלש + חומצה חזקה</td><td><b>חומצית</b></td></tr></table></div>\n\n<h3>חומצות אמינו</h3>\n<ul>\n<li>Amphoteric: <b>COOH</b> = חומצה, <b>NH₂</b> = בסיס.</li>\n<li><b>Zwitterion</b> – COO⁻ בצד אחד ו-NH₃⁺ בצד השני; בסך הכל <b>ניטרלי</b>. כך נמצאות בתמיסה ניטרלית.</li>\n<li><b>Isoelectric point</b> – ה-pH שבו המטען נטו = 0. לרוב החומצות האמינו בערך <b>pH 6</b>.</li>\n<li>בתמיסה <b>בסיסית</b> ← COOH מאבד H⁺ ← מטען <b>שלילי</b>. בתמיסה <b>חומצית</b> ← NH₂ מקבל H⁺ ← מטען <b>חיובי</b>.</li>\n</ul>\n\n<h3>Lewis</h3>\n<div class=\"formula\">Lewis acid = electron-pair ACCEPTOR   ·   Lewis base = electron-pair DONOR</div>\n<ul>\n<li>H⁺ + NH₃: ‏H⁺ מקבל זוג אלקטרונים (חומצה), NH₃ תורם (בסיס).</li>\n<li>Lewis <b>לא מרחיב הרבה את הבסיסים</b>, אבל <b>מרחיב מאוד את החומצות</b> – חומצה לא חייבת מימן!</li>\n<li>דוגמה: <b>BF₃</b> עם <b>אורביטל ריק</b> מקבל זוג אלקטרונים מ-NH₃ ← <b>adduct</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>H₃O⁺ ו-H⁺ = אותו דבר בשאלות.</li>\n<li>HF היא חומצה <b>חלשה</b> (למרות שהיא מסוכנת). H₃PO₄ חלשה.</li>\n<li>NH₃ בסיס חלש; Ca(OH)₂ ו-Ba(OH)₂ חזקים; Mg(OH)₂ ו-Al(OH)₃ חלשים.</li>\n<li>Conjugate acid = מוסיפים H⁺. Conjugate base = מורידים H⁺.</li>\n<li>NH₄⁺ לא יכול להיות בסיס.</li>\n<li>Lewis acid = <b>מקבל</b> זוג אלקטרונים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>General properties</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Acid</th><th>Base</th></tr>\n<tr><td><b>Sour</b> taste, dissolves many metals, turns <b>litmus red</b>, neutralizes bases</td><td><b>Bitter</b> taste, <b>slippery</b> feel, turns <b>litmus blue</b>, neutralizes acids</td></tr></table></div>\n<p>Three definitions. None is “the correct one” – each is useful in a different situation.</p>\n\n<h3>Arrhenius</h3>\n<ul>\n<li><b>Acid</b> – produces <b>H⁺</b> in aqueous solution. <b>Base</b> – produces <b>OH⁻</b> in aqueous solution.</li>\n<li>HCl is a covalent compound, but in water it <b>ionizes completely</b>: HCl → H⁺ + Cl⁻.</li>\n<li>H⁺ is very reactive and binds water: <b>H₃O⁺ (hydronium)</b>. [H₃O⁺] = [H⁺] – the same thing!</li>\n<li>NaOH is ionic, and in water it <b>dissociates</b>: NaOH → Na⁺ + OH⁻.</li>\n<li>Neutralization: H⁺ + OH⁻ → H₂O. In acids the H is written first: HCl, HNO₃, H₂SO₄.</li>\n<li>CH₃OH (an alcohol) is <b>not</b> a base – it doesn’t dissociate in water. –COOH is an acid.</li>\n</ul>\n\n<h3>Brønsted–Lowry</h3>\n<div class=\"formula\">Acid = proton (H⁺) donor   ·   Base = proton (H⁺) acceptor</div>\n<ul>\n<li>HCl + H₂O → H₃O⁺ + Cl⁻ – HCl is the acid, H₂O the base.</li>\n<li>NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ – <b>NH₃ is a base</b> even without OH⁻; here H₂O is the acid.</li>\n<li>Groups like NH⁺, NH₃⁺, NH₄⁺ behave as acids (can donate H⁺). <b>NH₄⁺ cannot accept another H⁺</b> – not a base.</li>\n</ul>\n\n<h3>Strong and weak</h3>\n<ul>\n<li><b>Strong</b> – ionizes <b>completely</b> (single arrow →). <b>Weak</b> – <b>partially</b> (equilibrium arrow ⇌), many intact molecules remain.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Strong acids (memorize!)</th><th>Weak acids</th></tr>\n<tr><td><b>HCl, HBr, HI, H₂SO₄, HNO₃, HClO₃, HClO₄</b></td><td>HF, HClO₂, HNO₂, H₂SO₃, H₃PO₃, H₃PO₄, H₂CO₃, HCN, H₂S, HCOOH, CH₃COOH, (COOH)₂ – and all –COOH</td></tr>\n<tr><th>Strong bases</th><th>Weak bases</th></tr>\n<tr><td><b>LiOH, NaOH, KOH, RbOH, CsOH, Ca(OH)₂, Sr(OH)₂, Ba(OH)₂</b></td><td>Mg(OH)₂, Fe(OH)₂, Fe(OH)₃, Cu(OH)₂, Zn(OH)₂, Al(OH)₃, NH₄OH, <b>NH₃</b> and amines</td></tr></table></div>\n<div class=\"tip\">Trick: strong acids = HCl, HBr, HI + oxyacids in which the number of oxygens exceeds the number of hydrogens <b>by at least 2</b>: HNO₃, H₂SO₄, HClO₃, HClO₄. Strong bases = hydroxides of <b>group 1</b> metals + Ca, Sr, Ba.</div>\n\n<h3>Amphoteric, polyprotic, autoionization</h3>\n<ul>\n<li><b>Amphoteric / amphiprotic</b> – can act as both acid and base: <b>H₂O</b>, <b>HCO₃⁻</b>, <b>HPO₄²⁻</b>, H₂PO₄⁻, amino acids.</li>\n<li><b>Autoionization</b> of water: <b>2H₂O ⇌ H₃O⁺ + OH⁻</b> – one molecule acts as acid and the other as base.</li>\n<li><b>Polyprotic</b> – donate more than one proton. <b>Diprotic</b>: H₂SO₄, H₂SO₃, H₂CO₃, H₂S. <b>Triprotic</b>: <b>H₃PO₄</b> (3 ionization steps).</li>\n</ul>\n\n<h3>Conjugate pairs</h3>\n<div class=\"formula\">NH₃ (base) + H₂O (acid) ⇌ NH₄⁺ (conjugate acid) + OH⁻ (conjugate base)</div>\n<ul>\n<li><b>Conjugate acid</b> = the base <b>after gaining</b> H⁺. NH₃ → NH₄⁺; H₂O → H₃O⁺; H₂PO₄⁻ → H₃PO₄.</li>\n<li><b>Conjugate base</b> = the acid <b>after losing</b> H⁺. CH₃COOH → CH₃COO⁻; H₂PO₄⁻ → HPO₄²⁻.</li>\n<li>Adding a strong acid to a weak acid solution → more H₃O⁺ → the equilibrium <b>shifts left</b> (Le Chatelier).</li>\n</ul>\n\n<h3>Salts as acids or bases</h3>\n<ul>\n<li>An anion A⁻ is the conjugate base of HA. If HA is <b>strong</b> → A⁻ is <b>neutral</b>; if HA is <b>weak</b> → A⁻ is a <b>weak base</b>.</li>\n<li>A cation X⁺ is the conjugate acid of XOH. If XOH is <b>strong</b> → X⁺ is <b>neutral</b>; if <b>weak</b> → X⁺ is a <b>weak acid</b>.</li>\n<li>How to identify: add OH to the cation (Na⁺ → NaOH), add H to the anion (Cl⁻ → HCl).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Salt</th><th>Origin</th><th>Solution</th></tr>\n<tr><td>NaCl, NaNO₃</td><td>Strong base + strong acid</td><td><b>Neutral</b></td></tr>\n<tr><td>KCN, CH₃COONa</td><td>Strong base + weak acid</td><td><b>Basic</b></td></tr>\n<tr><td>NH₄NO₃, NH₄Cl, FeCl₃</td><td>Weak base + strong acid</td><td><b>Acidic</b></td></tr></table></div>\n\n<h3>Amino acids</h3>\n<ul>\n<li>Amphoteric: <b>COOH</b> = acid, <b>NH₂</b> = base.</li>\n<li><b>Zwitterion</b> – COO⁻ on one side and NH₃⁺ on the other; overall <b>neutral</b>. This is their form in a neutral solution.</li>\n<li><b>Isoelectric point</b> – the pH at which the net charge = 0. For most amino acids about <b>pH 6</b>.</li>\n<li>In a <b>basic</b> solution → COOH loses H⁺ → <b>negative</b> charge. In an <b>acidic</b> solution → NH₂ gains H⁺ → <b>positive</b> charge.</li>\n</ul>\n\n<h3>Lewis</h3>\n<div class=\"formula\">Lewis acid = electron-pair ACCEPTOR   ·   Lewis base = electron-pair DONOR</div>\n<ul>\n<li>H⁺ + NH₃: H⁺ accepts an electron pair (acid), NH₃ donates (base).</li>\n<li>Lewis <b>doesn’t expand the range of bases much</b>, but <b>greatly expands the range of acids</b> – an acid need not contain hydrogen!</li>\n<li>Example: <b>BF₃</b> with an <b>empty orbital</b> accepts an electron pair from NH₃ → an <b>adduct</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>H₃O⁺ and H⁺ are the same thing in questions.</li>\n<li>HF is a <b>weak</b> acid (even though it is dangerous). H₃PO₄ is weak.</li>\n<li>NH₃ is a weak base; Ca(OH)₂ and Ba(OH)₂ are strong; Mg(OH)₂ and Al(OH)₃ are weak.</li>\n<li>Conjugate acid = add H⁺. Conjugate base = remove H⁺.</li>\n<li>NH₄⁺ cannot be a base.</li>\n<li>Lewis acid = <b>accepts</b> an electron pair.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Properties of acids",
+   "Sour, dissolve many metals, turn litmus RED, neutralize bases"
+  ],
+  [
+   "Properties of bases",
+   "Bitter, slippery, turn litmus BLUE, neutralize acids"
+  ],
+  [
+   "Arrhenius acid",
+   "Produces H⁺ ions in aqueous solution"
+  ],
+  [
+   "Arrhenius base",
+   "Produces OH⁻ ions in aqueous solution"
+  ],
+  [
+   "Hydronium ion",
+   "H₃O⁺ – H⁺ bonded to water ([H₃O⁺] = [H⁺])"
+  ],
+  [
+   "Is CH₃OH an Arrhenius base?",
+   "No – it has an OH group but does not dissociate in water"
+  ],
+  [
+   "Brønsted–Lowry acid",
+   "Proton (H⁺) donor"
+  ],
+  [
+   "Brønsted–Lowry base",
+   "Proton (H⁺) acceptor"
+  ],
+  [
+   "Why is NH₃ a base?",
+   "It accepts a proton: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻"
+  ],
+  [
+   "Strong acid",
+   "Ionizes completely in solution (single arrow)"
+  ],
+  [
+   "Weak acid",
+   "Ionizes only partially (equilibrium arrow); many intact molecules remain"
+  ],
+  [
+   "The 7 strong acids",
+   "HCl, HBr, HI, H₂SO₄, HNO₃, HClO₃, HClO₄"
+  ],
+  [
+   "HF – strong or weak?",
+   "Weak"
+  ],
+  [
+   "Carboxylic acids (–COOH)",
+   "Weak acids (e.g., acetic acid CH₃COOH, formic acid HCOOH)"
+  ],
+  [
+   "Strong bases",
+   "LiOH, NaOH, KOH, RbOH, CsOH, Ca(OH)₂, Sr(OH)₂, Ba(OH)₂"
+  ],
+  [
+   "Weak bases – examples",
+   "NH₃, amines, Mg(OH)₂, Al(OH)₃, Fe(OH)₃, Zn(OH)₂, Cu(OH)₂"
+  ],
+  [
+   "Amphoteric (amphiprotic)",
+   "Can act as both an acid and a base (H₂O, HCO₃⁻, HPO₄²⁻)"
+  ],
+  [
+   "Autoionization of water",
+   "2H₂O ⇌ H₃O⁺ + OH⁻"
+  ],
+  [
+   "Polyprotic acid",
+   "Donates more than one proton"
+  ],
+  [
+   "Diprotic acids – examples",
+   "H₂SO₄, H₂SO₃, H₂CO₃, H₂S"
+  ],
+  [
+   "Triprotic acid – example",
+   "H₃PO₄ (ionizes in 3 steps)"
+  ],
+  [
+   "Conjugate acid",
+   "The base after it has GAINED a proton"
+  ],
+  [
+   "Conjugate base",
+   "The acid after it has LOST a proton"
+  ],
+  [
+   "Conjugate acid of NH₃",
+   "NH₄⁺"
+  ],
+  [
+   "Conjugate acid of H₂O",
+   "H₃O⁺"
+  ],
+  [
+   "Conjugate base of CH₃COOH",
+   "CH₃COO⁻"
+  ],
+  [
+   "Conjugate acid of H₂PO₄⁻",
+   "H₃PO₄ (its conjugate base is HPO₄²⁻)"
+  ],
+  [
+   "Anion of a strong acid (e.g., Cl⁻)",
+   "Neutral"
+  ],
+  [
+   "Anion of a weak acid (e.g., CN⁻)",
+   "Weak base"
+  ],
+  [
+   "Cation of a strong base (e.g., Na⁺)",
+   "Neutral"
+  ],
+  [
+   "Cation of a weak base (e.g., NH₄⁺)",
+   "Weak acid"
+  ],
+  [
+   "Salt: strong base + weak acid (KCN)",
+   "Basic solution"
+  ],
+  [
+   "Salt: weak base + strong acid (NH₄NO₃)",
+   "Acidic solution"
+  ],
+  [
+   "Salt: strong base + strong acid (NaCl)",
+   "Neutral solution"
+  ],
+  [
+   "Zwitterion",
+   "Amino acid with COO⁻ and NH₃⁺ – overall neutral"
+  ],
+  [
+   "Isoelectric point",
+   "pH where an amino acid has zero net charge (~pH 6 for most)"
+  ],
+  [
+   "Amino acid in basic solution",
+   "Carboxyl group loses H⁺ → negatively charged"
+  ],
+  [
+   "Lewis acid",
+   "Electron-pair ACCEPTOR (has an empty orbital, e.g., BF₃, H⁺)"
+  ],
+  [
+   "Lewis base",
+   "Electron-pair DONOR (e.g., NH₃)"
+  ],
+  [
+   "What does the Lewis model expand?",
+   "The range of ACIDS – an acid need not contain hydrogen"
+  ],
+  [
+   "Adduct",
+   "Product of a Lewis acid–base reaction (e.g., BF₃·NH₃)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "According to the Arrhenius theory, which of the following is a base?",
+   "o": [
+    "HCOOH",
+    "CsOH",
+    "CH₃OH",
+    "HOOH"
+   ],
+   "a": 1,
+   "e": "CsOH → Cs⁺ + OH⁻. ‏CH₃OH הוא אלכוהול שלא מתפרק, ו-HCOOH היא חומצה.",
+   "eEn": "CsOH → Cs⁺ + OH⁻. CH₃OH is an alcohol that does not dissociate, and HCOOH is an acid."
+  },
+  {
+   "q": "Bases turn litmus paper:",
+   "o": [
+    "Red",
+    "Blue",
+    "Colorless",
+    "Pink"
+   ],
+   "a": 1,
+   "e": "חומצה ← אדום; בסיס ← כחול.",
+   "eEn": "Acid → red; base → blue."
+  },
+  {
+   "q": "A Brønsted–Lowry acid is defined as a:",
+   "o": [
+    "Producer of OH⁻ ions",
+    "Electron-pair acceptor",
+    "Proton acceptor",
+    "Proton donor"
+   ],
+   "a": 3,
+   "e": "חומצה תורמת H⁺, בסיס מקבל H⁺.",
+   "eEn": "An acid donates H⁺, a base accepts H⁺."
+  },
+  {
+   "q": "Which of the following does NOT fit the definition of a Brønsted base?",
+   "o": [
+    "NH₄⁺",
+    "HCO₃⁻",
+    "NH₃",
+    "CO₃²⁻"
+   ],
+   "a": 0,
+   "e": "NH₄⁺ לא יכול לקבל עוד H⁺. כל השאר יכולים.",
+   "eEn": "NH₄⁺ cannot accept another H⁺. All the others can."
+  },
+  {
+   "q": "Which of the following is a strong acid?",
+   "o": [
+    "HF",
+    "H₃PO₄",
+    "CH₃COOH",
+    "HNO₃"
+   ],
+   "a": 3,
+   "e": "החזקות: HCl, HBr, HI, H₂SO₄, HNO₃, HClO₃, HClO₄.",
+   "eEn": "The strong ones: HCl, HBr, HI, H₂SO₄, HNO₃, HClO₃, HClO₄."
+  },
+  {
+   "q": "Which of the following is a weak base?",
+   "o": [
+    "NH₃",
+    "NaOH",
+    "Ba(OH)₂",
+    "KOH"
+   ],
+   "a": 0,
+   "e": "NH₃ מתיינן רק חלקית.",
+   "eEn": "NH₃ ionizes only partially."
+  },
+  {
+   "q": "In the reaction NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, water acts as:",
+   "o": [
+    "A conjugate base",
+    "A base",
+    "An acid",
+    "A Lewis acid only"
+   ],
+   "a": 2,
+   "e": "המים תורמים H⁺ ל-NH₃, ולכן הם החומצה כאן.",
+   "eEn": "Water donates H⁺ to NH₃, so it is the acid here."
+  },
+  {
+   "q": "Which equation best represents the autoionization of water?",
+   "o": [
+    "H₂O → H⁺ + OH⁻ (complete)",
+    "2H₂O ⇌ 2H₂ + O₂",
+    "2H₂O ⇌ H₃O⁺ + OH⁻",
+    "H₂O ⇌ H₂ + O²⁻"
+   ],
+   "a": 2,
+   "e": "מולקולה אחת תורמת H⁺ לשנייה.",
+   "eEn": "One molecule donates H⁺ to the other."
+  },
+  {
+   "q": "Which acid ionizes in three ionization steps?",
+   "o": [
+    "HCl",
+    "H₂CO₃",
+    "H₃PO₄",
+    "H₂SO₄"
+   ],
+   "a": 2,
+   "e": "H₃PO₄ היא triprotic. H₂SO₄ ו-H₂CO₃ הן diprotic.",
+   "eEn": "H₃PO₄ is triprotic. H₂SO₄ and H₂CO₃ are diprotic."
+  },
+  {
+   "q": "Which of the following species can be characterized as amphiprotic?",
+   "o": [
+    "HPO₄²⁻ only",
+    "HCO₃⁻ only",
+    "H₂O only",
+    "H₂O, HCO₃⁻ and HPO₄²⁻"
+   ],
+   "a": 3,
+   "e": "כולם יכולים גם לקבל וגם לתרום H⁺.",
+   "eEn": "All of them can both accept and donate H⁺."
+  },
+  {
+   "q": "Butanoic acid (weak) dissociates: C₃H₇COOH + H₂O ⇌ C₃H₇COO⁻ + H₃O⁺. Adding sulfuric acid will:",
+   "o": [
+    "Fully ionize the butanoic acid",
+    "Shift the equilibrium to the left",
+    "Shift the equilibrium to the right",
+    "Not affect the equilibrium"
+   ],
+   "a": 1,
+   "e": "H₂SO₄ חזקה ומוסיפה H₃O⁺ (מוצר), ולכן שיווי המשקל זז שמאלה.",
+   "eEn": "H₂SO₄ is strong and adds H₃O⁺ (a product), so the equilibrium shifts left."
+  },
+  {
+   "q": "The conjugate acid of ammonia, NH₃, is:",
+   "o": [
+    "NH₂⁻",
+    "NH₄⁺",
+    "H⁺",
+    "H₃O⁺"
+   ],
+   "a": 1,
+   "e": "Conjugate acid = מוסיפים H⁺.",
+   "eEn": "Conjugate acid = add H⁺."
+  },
+  {
+   "q": "The conjugate base of acetic acid, CH₃COOH, is:",
+   "o": [
+    "CH₃COO⁻",
+    "H₃O⁺",
+    "OH⁻",
+    "CH₃COOH₂⁺"
+   ],
+   "a": 0,
+   "e": "Conjugate base = מורידים H⁺.",
+   "eEn": "Conjugate base = remove H⁺."
+  },
+  {
+   "q": "The conjugate acid of H₂PO₄⁻ is:",
+   "o": [
+    "H₃O⁺",
+    "HPO₄²⁻",
+    "PO₄³⁻",
+    "H₃PO₄"
+   ],
+   "a": 3,
+   "e": "מוסיפים H⁺ ל-H₂PO₄⁻. ‏HPO₄²⁻ הוא הבסיס המצומד שלו.",
+   "eEn": "Add H⁺ to H₂PO₄⁻. HPO₄²⁻ is its conjugate base."
+  },
+  {
+   "q": "The conjugate acid of water is:",
+   "o": [
+    "O²⁻",
+    "H₂",
+    "H₃O⁺",
+    "OH⁻"
+   ],
+   "a": 2,
+   "e": "H₂O + H⁺ → H₃O⁺.",
+   "eEn": "H₂O + H⁺ → H₃O⁺."
+  },
+  {
+   "q": "Which salt forms a basic solution in water?",
+   "o": [
+    "NaNO₃",
+    "NaCl",
+    "KCN",
+    "NH₄NO₃"
+   ],
+   "a": 2,
+   "e": "KOH חזק + HCN חלשה ← CN⁻ הוא בסיס חלש ← תמיסה בסיסית.",
+   "eEn": "KOH strong + HCN weak → CN⁻ is a weak base → basic solution."
+  },
+  {
+   "q": "Which salt forms an acidic solution in water?",
+   "o": [
+    "NH₄Cl",
+    "NaCl",
+    "KNO₃",
+    "CH₃COONa"
+   ],
+   "a": 0,
+   "e": "NH₃ חלש + HCl חזקה ← NH₄⁺ הוא חומצה חלשה.",
+   "eEn": "NH₃ weak + HCl strong → NH₄⁺ is a weak acid."
+  },
+  {
+   "q": "An anion that is the conjugate base of a strong acid is:",
+   "o": [
+    "A weak acid",
+    "A strong base",
+    "Neutral",
+    "A weak base"
+   ],
+   "a": 2,
+   "e": "למשל Cl⁻ – ניטרלי.",
+   "eEn": "For example Cl⁻ – neutral."
+  },
+  {
+   "q": "In a basic solution, an amino acid is:",
+   "o": [
+    "A neutral zwitterion",
+    "Negatively charged",
+    "Positively charged",
+    "At its isoelectric point"
+   ],
+   "a": 1,
+   "e": "בתמיסה בסיסית קבוצת ה-COOH מאבדת H⁺ ← מטען שלילי.",
+   "eEn": "In a basic solution the COOH group loses H⁺ → negative charge."
+  },
+  {
+   "q": "The isoelectric point of most amino acids is roughly at:",
+   "o": [
+    "pH 9",
+    "pH 6",
+    "pH 12",
+    "pH 2"
+   ],
+   "a": 1,
+   "e": "בנקודה האיזואלקטרית המטען נטו = 0.",
+   "eEn": "At the isoelectric point the net charge = 0."
+  },
+  {
+   "q": "In the reaction between BF₃ and NH₃, BF₃ acts as:",
+   "o": [
+    "An Arrhenius base",
+    "A Lewis base",
+    "A Lewis acid",
+    "A Brønsted acid"
+   ],
+   "a": 2,
+   "e": "ל-BF₃ אורביטל ריק שמקבל זוג אלקטרונים, ולכן הוא Lewis acid (בלי מימן!).",
+   "eEn": "BF₃ has an empty orbital that accepts an electron pair, so it is a Lewis acid (with no hydrogen!)."
+  },
+  {
+   "q": "A Lewis base is a(n):",
+   "o": [
+    "Electron-pair acceptor",
+    "OH⁻ producer only",
+    "Electron-pair donor",
+    "Proton donor"
+   ],
+   "a": 2,
+   "e": "Lewis base תורם זוג אלקטרונים.",
+   "eEn": "A Lewis base donates an electron pair."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "חזק או חלש?",
+    "bins": {
+     "sa": "חומצה חזקה",
+     "wa": "חומצה חלשה",
+     "sb": "בסיס חזק",
+     "wb": "בסיס חלש"
+    },
+    "items": [
+     [
+      "HCl",
+      "sa"
+     ],
+     [
+      "HBr",
+      "sa"
+     ],
+     [
+      "HI",
+      "sa"
+     ],
+     [
+      "H₂SO₄",
+      "sa"
+     ],
+     [
+      "HNO₃",
+      "sa"
+     ],
+     [
+      "HClO₄",
+      "sa"
+     ],
+     [
+      "HF",
+      "wa"
+     ],
+     [
+      "CH₃COOH",
+      "wa"
+     ],
+     [
+      "H₃PO₄",
+      "wa"
+     ],
+     [
+      "H₂CO₃",
+      "wa"
+     ],
+     [
+      "HCN",
+      "wa"
+     ],
+     [
+      "HNO₂",
+      "wa"
+     ],
+     [
+      "NaOH",
+      "sb"
+     ],
+     [
+      "KOH",
+      "sb"
+     ],
+     [
+      "Ca(OH)₂",
+      "sb"
+     ],
+     [
+      "Ba(OH)₂",
+      "sb"
+     ],
+     [
+      "NH₃",
+      "wb"
+     ],
+     [
+      "Mg(OH)₂",
+      "wb"
+     ],
+     [
+      "Al(OH)₃",
+      "wb"
+     ],
+     [
+      "Fe(OH)₃",
+      "wb"
+     ]
+    ]
+   },
+   {
+    "t": "איזו תמיסה המלח ייצור?",
+    "bins": {
+     "a": "חומצית",
+     "n": "ניטרלית",
+     "b": "בסיסית"
+    },
+    "items": [
+     [
+      "NaCl",
+      "n",
+      "NaOH חזק + HCl חזקה."
+     ],
+     [
+      "KNO₃",
+      "n"
+     ],
+     [
+      "NaNO₃",
+      "n"
+     ],
+     [
+      "KCN",
+      "b",
+      "KOH חזק + HCN חלשה."
+     ],
+     [
+      "CH₃COONa",
+      "b"
+     ],
+     [
+      "NaF",
+      "b",
+      "HF חלשה."
+     ],
+     [
+      "NH₄Cl",
+      "a",
+      "NH₃ חלש + HCl חזקה."
+     ],
+     [
+      "NH₄NO₃",
+      "a"
+     ],
+     [
+      "FeCl₃",
+      "a",
+      "Fe(OH)₃ חלש."
+     ]
+    ]
+   }
+  ]
+ }
+}

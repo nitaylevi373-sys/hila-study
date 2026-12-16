@@ -1,0 +1,410 @@
+{
+ "id": "mutations",
+ "subject": "bio",
+ "group": "gen",
+ "title": "מוטציות גנטיות",
+ "en": "5.5 Genetic Mutations",
+ "summary": "\n<h3>מה זו מוטציה?</h3>\n<ul>\n<li>DNA יציב מאוד, אבל לפעמים יש <b>mutation</b> – שינוי ברצף הנוקלאוטידים של גן.</li>\n<li>אם לא תוקנה – השכפול מעתיק את הרצף המשונה ומעביר אותו הלאה.</li>\n<li><b>רוב</b> המוטציות שלא תוקנו <b>שקטות</b>. חלקן מזיקות (מחלות תורשתיות, סרטן), חלקן מועילות (תכונות חדשות, אבולוציה).</li>\n</ul>\n\n<h3>Base-pair substitutions – החלפת בסיס</h3>\n<p>המוטציה הפשוטה: שינוי של <b>זוג נוקלאוטידים אחד</b>, לרוב משגיאה בשכפול.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מה קורה</th><th>השפעה</th></tr>\n<tr><td><b>Silent</b></td><td>הקודון החדש מקודד ל<b>אותה</b> חומצת אמינו</td><td>אין שינוי בחלבון</td></tr>\n<tr><td><b>Missense</b></td><td>חומצת אמינו <b>אחת מוחלפת</b> באחרת</td><td>טווח רחב: באתר הפעיל ← פעילות יורדת או נהרסת; מחוץ לו או חומצת אמינו דומה ← אולי בלי השפעה</td></tr>\n<tr><td><b>Nonsense</b></td><td>קודון הופך ל-<b>stop codon</b></td><td>החלבון נקטע; בדרך כלל <b>הורס</b> את תפקוד הגן</td></tr></table></div>\n\n<h3>Frameshift mutations</h3>\n<ul>\n<li><b>הוספה או מחיקה</b> של 1 או 2 זוגות נוקלאוטידים ← <b>מסגרת הקריאה</b> זזה.</li>\n<li>כל הקודונים אחרי המוטציה משתנים ← רצף חומצות אמינו חדש לגמרי, או <b>stop codon</b> קרוב (nonsense).</li>\n<li>אם הגן מקודד לאנזים – בדרך כלל <b>נהרס</b>.</li>\n</ul>\n<div class=\"tip\">הוספה/מחיקה של <b>3</b> נוקלאוטידים לא מזיזה את המסגרת – רק מוסיפה/מורידה חומצת אמינו אחת.</div>\n\n<h3>שינויים במספר הכרומוזומים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מונח</th><th>משמעות</th></tr>\n<tr><td><b>Nondisjunction</b></td><td>שגיאה במיוזה או מיטוזה: הומולוגים או כרומטידות אחיות <b>לא נפרדים</b> כמו שצריך</td></tr>\n<tr><td><b>Aneuploidy</b></td><td>מספר לא תקין של כרומוזומים (למשל 45 או 47 במקום 46)</td></tr>\n<tr><td><b>Polyploidy</b></td><td>יותר מהמספר התקין של <b>סטים</b> שלמים</td></tr>\n<tr><td><b>Monoploidy</b></td><td>רק <b>סט אחד</b></td></tr></table></div>\n\n<h3>שינויים במבנה הכרומוזום</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מה קורה</th></tr>\n<tr><td><b>Deletion</b></td><td>אובדן חלק מהכרומוזום</td></tr>\n<tr><td><b>Duplication</b></td><td>עותק נוסף (או יותר) של קטע</td></tr>\n<tr><td><b>Inversion</b></td><td>קטע מתנתק, <b>מתהפך</b> ומתחבר הפוך</td></tr>\n<tr><td><b>Translocation</b></td><td>קטע עובר לכרומוזום <b>לא הומולוגי</b>; לעיתים קרובות מחליפים קטעים</td></tr></table></div>\n<ul>\n<li>גם מוטציות כרומוזומליות יכולות להיות מזיקות, נייטרליות או מועילות.</li>\n<li>חלקן לא מתבטאות בנשא אבל גורמות לבעיות ב<b>מיוזה</b>: inversions ו-translocations ← גמטות פגומות ← צאצאים עם <b>trisomy</b> או <b>monosomy</b>.</li>\n</ul>\n\n<h3>גורמי מוטציות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Spontaneous</th><th>Induced</th></tr>\n<tr><td>בלי סיבה נראית. בסיס עובר שינוי כימי ← זיווג שגוי (קורה יותר ל-<b>A ו-G</b>). DNA polymerase לא מושלמת: <b>שגיאה לכל מיליארד</b> זוגות, גם עם הגהה</td><td>נגרמות על ידי <b>mutagens</b>: קרינה (X-rays), כימיקלים אורגניים. רבים הם <b>carcinogens</b> (מסרטנים) – למשל בעשן טבק. <b>כשליש</b> ממקרי המוות מסרטן – מעישון</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Silent = אותה חומצת אמינו; missense = חומצת אמינו אחרת; nonsense = stop.</li>\n<li>Frameshift = 1 או 2 נוקלאוטידים; 3 לא מזיזים מסגרת.</li>\n<li>Frameshift יכול לגרום ל-nonsense.</li>\n<li>Aneuploidy = כרומוזום בודד חסר/עודף; polyploidy = סטים שלמים.</li>\n<li>Translocation – לכרומוזום <b>לא הומולוגי</b>.</li>\n<li>Inversion ו-translocation לא תמיד מזיקים לנשא, אבל פוגעים בגמטות.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is a mutation?</h3>\n<ul>\n<li>DNA is very stable, but sometimes there is a <b>mutation</b> – a change in the nucleotide sequence of a gene.</li>\n<li>If not corrected, replication copies the altered sequence and passes it on.</li>\n<li><b>Most</b> uncorrected mutations are <b>silent</b>. Some are harmful (inherited diseases, cancer), some useful (new traits, evolution).</li>\n</ul>\n\n<h3>Base-pair substitutions</h3>\n<p>The simplest mutation: a change in <b>one nucleotide pair</b>, often from a replication error.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>What happens</th><th>Effect</th></tr>\n<tr><td><b>Silent</b></td><td>The new codon codes for the <b>same</b> amino acid</td><td>No change in the protein</td></tr>\n<tr><td><b>Missense</b></td><td>One amino acid is <b>replaced</b> by another</td><td>Wide range: at the active site → activity drops or is destroyed; elsewhere or a similar amino acid → maybe no effect</td></tr>\n<tr><td><b>Nonsense</b></td><td>A codon becomes a <b>stop codon</b></td><td>The protein is cut short; usually <b>destroys</b> gene function</td></tr></table></div>\n\n<h3>Frameshift mutations</h3>\n<ul>\n<li><b>Insertion or deletion</b> of 1 or 2 nucleotide pairs → the <b>reading frame</b> shifts.</li>\n<li>All codons after the mutation change → an entirely new amino acid sequence, or an early <b>stop codon</b> (nonsense).</li>\n<li>If the gene codes for an enzyme – it is usually <b>ruined</b>.</li>\n</ul>\n<div class=\"tip\">Inserting or deleting <b>3</b> nucleotides does not shift the frame – it just adds or removes one amino acid.</div>\n\n<h3>Changes in chromosome number</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>Meaning</th></tr>\n<tr><td><b>Nondisjunction</b></td><td>An error in meiosis or mitosis: homologs or sister chromatids <b>fail to separate</b> properly</td></tr>\n<tr><td><b>Aneuploidy</b></td><td>An abnormal number of chromosomes (e.g. 45 or 47 instead of 46)</td></tr>\n<tr><td><b>Polyploidy</b></td><td>More than the normal number of complete <b>sets</b></td></tr>\n<tr><td><b>Monoploidy</b></td><td>Only <b>one set</b></td></tr></table></div>\n\n<h3>Changes in chromosome structure</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>What happens</th></tr>\n<tr><td><b>Deletion</b></td><td>Loss of part of a chromosome</td></tr>\n<tr><td><b>Duplication</b></td><td>One or more extra copies of a segment</td></tr>\n<tr><td><b>Inversion</b></td><td>A segment detaches, <b>flips</b> and reattaches reversed</td></tr>\n<tr><td><b>Translocation</b></td><td>A segment moves to a <b>non-homologous</b> chromosome; often segments are exchanged</td></tr></table></div>\n<ul>\n<li>Chromosome mutations can also be harmful, neutral or beneficial.</li>\n<li>Some are not expressed in the carrier but cause problems in <b>meiosis</b>: inversions and translocations → defective gametes → offspring with <b>trisomy</b> or <b>monosomy</b>.</li>\n</ul>\n\n<h3>Causes of mutations</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Spontaneous</th><th>Induced</th></tr>\n<tr><td>No apparent reason. A base changes chemically → mispairing (more often <b>A and G</b>). DNA polymerase is not perfect: <b>one error per billion</b> pairs, even with proofreading</td><td>Caused by <b>mutagens</b>: radiation (X-rays), organic chemicals. Many are <b>carcinogens</b> – e.g. in tobacco smoke. About <b>one-third</b> of cancer deaths are attributed to smoking</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Silent = same amino acid; missense = different amino acid; nonsense = stop.</li>\n<li>Frameshift = 1 or 2 nucleotides; 3 does not shift the frame.</li>\n<li>A frameshift can cause a nonsense mutation.</li>\n<li>Aneuploidy = a single chromosome missing/extra; polyploidy = whole sets.</li>\n<li>Translocation – to a <b>non-homologous</b> chromosome.</li>\n<li>Inversions and translocations do not always harm the carrier, but damage gametes.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Mutation",
+   "A change in the nucleotide sequence of a gene"
+  ],
+  [
+   "Effects of most uncorrected mutations",
+   "Silent – no noticeable effect"
+  ],
+  [
+   "Base-pair substitution",
+   "A change in a single nucleotide pair"
+  ],
+  [
+   "Silent mutation",
+   "Substitution that does not change the amino acid"
+  ],
+  [
+   "Missense mutation",
+   "Substitution that replaces one amino acid with another"
+  ],
+  [
+   "When does a missense mutation matter most?",
+   "At or near the active site of an enzyme"
+  ],
+  [
+   "Nonsense mutation",
+   "Substitution that turns a codon into a stop codon; usually destroys gene function"
+  ],
+  [
+   "Frameshift mutation",
+   "Insertion or deletion of 1–2 nucleotides that shifts the reading frame"
+  ],
+  [
+   "Nondisjunction",
+   "Homologs or sister chromatids fail to separate in meiosis or mitosis"
+  ],
+  [
+   "Aneuploidy",
+   "Abnormal number of chromosomes (e.g. 45 or 47)"
+  ],
+  [
+   "Polyploidy vs. monoploidy",
+   "Polyploidy: extra complete sets\nMonoploidy: only one set"
+  ],
+  [
+   "Deletion / duplication",
+   "Loss of a segment / extra copies of a segment"
+  ],
+  [
+   "Inversion",
+   "A segment detaches, flips and reattaches reversed"
+  ],
+  [
+   "Translocation",
+   "A segment moves to a non-homologous chromosome (often exchanged)"
+  ],
+  [
+   "Why can inversions and translocations harm offspring?",
+   "They cause defective gametes → trisomies or monosomies"
+  ],
+  [
+   "Spontaneous mutations",
+   "Chemical change in a base (more often A and G), or DNA polymerase errors (~1 per billion)"
+  ],
+  [
+   "Mutagens",
+   "Environmental factors that alter DNA, e.g. X-rays and certain chemicals"
+  ],
+  [
+   "Carcinogens",
+   "Cancer-causing mutagens, e.g. chemicals in tobacco smoke (~⅓ of cancer deaths)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Most uncorrected mutations are:",
+   "o": [
+    "Lethal",
+    "Beneficial",
+    "Always inherited diseases",
+    "Silent, with no noticeable effect"
+   ],
+   "a": 3,
+   "e": "רוב המוטציות שלא תוקנו שקטות.",
+   "eEn": "Most uncorrected mutations are silent."
+  },
+  {
+   "q": "A base-pair substitution that does not change the amino acid sequence is a:",
+   "o": [
+    "Silent mutation",
+    "Nonsense mutation",
+    "Missense mutation",
+    "Frameshift mutation"
+   ],
+   "a": 0,
+   "e": "הקוד מיותר – קודון שונה יכול לקודד לאותה חומצת אמינו.",
+   "eEn": "The code is redundant – a different codon can code for the same amino acid."
+  },
+  {
+   "q": "A missense mutation:",
+   "o": [
+    "Creates a stop codon",
+    "Shifts the reading frame",
+    "Replaces one amino acid with another",
+    "Has no effect on the codon"
+   ],
+   "a": 2,
+   "e": "Missense = חומצת אמינו אחת מוחלפת באחרת.",
+   "eEn": "Missense = one amino acid is replaced by another."
+  },
+  {
+   "q": "A missense mutation is most likely to destroy enzyme activity if it occurs:",
+   "o": [
+    "In an intron",
+    "Outside the active site",
+    "At or near the active site",
+    "In a silent position"
+   ],
+   "a": 2,
+   "e": "שינוי באתר הפעיל פוגע בפעילות; מחוצה לו – לעיתים בלי השפעה.",
+   "eEn": "A change at the active site harms activity; elsewhere – often no effect."
+  },
+  {
+   "q": "A substitution that converts an amino acid codon into a stop codon is a:",
+   "o": [
+    "Silent mutation",
+    "Missense mutation",
+    "Nonsense mutation",
+    "Duplication"
+   ],
+   "a": 2,
+   "e": "Nonsense ← החלבון נקטע, ובדרך כלל הגן מאבד תפקוד.",
+   "eEn": "Nonsense → the protein is cut short and the gene usually loses function."
+  },
+  {
+   "q": "A frameshift mutation is caused by:",
+   "o": [
+    "Inversion of a chromosome segment",
+    "Insertion or deletion of one or two nucleotides",
+    "Substitution of one base",
+    "Insertion of exactly three nucleotides"
+   ],
+   "a": 1,
+   "e": "הוספה/מחיקה של 1–2 נוקלאוטידים מזיזה את מסגרת הקריאה.",
+   "eEn": "Inserting/deleting 1–2 nucleotides shifts the reading frame."
+  },
+  {
+   "q": "Why is a frameshift usually more harmful than a single substitution?",
+   "o": [
+    "It changes every codon after the mutation",
+    "It changes only one amino acid",
+    "It is always silent",
+    "It only affects introns"
+   ],
+   "a": 0,
+   "e": "כל הקודונים אחרי המוטציה נקראים אחרת, ולעיתים נוצר stop קרוב.",
+   "eEn": "All codons after the mutation are read differently, sometimes creating an early stop."
+  },
+  {
+   "q": "A human cell with 47 chromosomes shows:",
+   "o": [
+    "Inversion",
+    "Monoploidy",
+    "Polyploidy",
+    "Aneuploidy"
+   ],
+   "a": 3,
+   "e": "Aneuploidy = מספר לא תקין של כרומוזומים בודדים.",
+   "eEn": "Aneuploidy = an abnormal number of individual chromosomes."
+  },
+  {
+   "q": "Failure of homologous chromosomes or sister chromatids to separate properly is called:",
+   "o": [
+    "Nondisjunction",
+    "Crossing over",
+    "Translocation",
+    "Duplication"
+   ],
+   "a": 0,
+   "e": "Nondisjunction ← גמטות עם כרומוזום עודף או חסר.",
+   "eEn": "Nondisjunction → gametes with an extra or missing chromosome."
+  },
+  {
+   "q": "An organism with more than two complete sets of homologous chromosomes is:",
+   "o": [
+    "Monoploid",
+    "Haploid",
+    "Polyploid",
+    "Aneuploid"
+   ],
+   "a": 2,
+   "e": "Polyploidy = יותר סטים שלמים מהתקין.",
+   "eEn": "Polyploidy = more complete sets than normal."
+  },
+  {
+   "q": "A chromosome segment detaches, flips around and reattaches. This is a(n):",
+   "o": [
+    "Translocation",
+    "Duplication",
+    "Inversion",
+    "Deletion"
+   ],
+   "a": 2,
+   "e": "Inversion = הקטע מתהפך.",
+   "eEn": "Inversion = the segment is flipped."
+  },
+  {
+   "q": "A segment moves from one chromosome to a non-homologous chromosome. This is a(n):",
+   "o": [
+    "Nondisjunction",
+    "Inversion",
+    "Duplication",
+    "Translocation"
+   ],
+   "a": 3,
+   "e": "Translocation – לכרומוזום לא הומולוגי, לעיתים בהחלפה.",
+   "eEn": "Translocation – to a non-homologous chromosome, often as an exchange."
+  },
+  {
+   "q": "A carrier of an inversion or translocation may be healthy, but:",
+   "o": [
+    "Will pass it only to sons",
+    "Cannot produce gametes",
+    "May produce defective gametes, leading to trisomies or monosomies in offspring",
+    "Will always have cancer"
+   ],
+   "a": 2,
+   "e": "הבעיה מתגלה במיוזה וביצירת הגמטות.",
+   "eEn": "The problem appears in meiosis and gamete formation."
+  },
+  {
+   "q": "Spontaneous base changes leading to mispairing happen more often to:",
+   "o": [
+    "All bases equally",
+    "Uracil only",
+    "Adenine and guanine",
+    "Thymine and cytosine"
+   ],
+   "a": 2,
+   "e": "לפי המצגת – יותר ל-A ול-G.",
+   "eEn": "According to the slides – more often A and G."
+  },
+  {
+   "q": "Even with proofreading, DNA polymerase makes about one mistake per:",
+   "o": [
+    "Trillion trillion pairs",
+    "Million nucleotide pairs",
+    "Billion nucleotide pairs",
+    "Hundred nucleotide pairs"
+   ],
+   "a": 2,
+   "e": "שגיאה לכל מיליארד זוגות.",
+   "eEn": "One error per billion pairs."
+  },
+  {
+   "q": "X-rays and certain organic chemicals that alter DNA are called:",
+   "o": [
+    "Telomerases",
+    "Enzymes",
+    "Transcription factors",
+    "Mutagens"
+   ],
+   "a": 3,
+   "e": "Mutagens גורמים למוטציות מושרות; רבים מהם גם carcinogens.",
+   "eEn": "Mutagens cause induced mutations; many are also carcinogens."
+  },
+  {
+   "q": "About what fraction of cancer deaths are attributed to smoking?",
+   "o": [
+    "Nine-tenths",
+    "One-third",
+    "One-half",
+    "One-tenth"
+   ],
+   "a": 1,
+   "e": "עשן טבק מכיל כמה carcinogens; כשליש ממקרי המוות מסרטן.",
+   "eEn": "Tobacco smoke contains several carcinogens; about one-third of cancer deaths."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג מוטציה נקודתית?",
+    "bins": {
+     "si": "Silent",
+     "mi": "Missense",
+     "no": "Nonsense",
+     "fs": "Frameshift"
+    },
+    "items": [
+     [
+      "Codon changes but codes the same amino acid",
+      "si"
+     ],
+     [
+      "No change in the protein",
+      "si"
+     ],
+     [
+      "One amino acid replaced by another",
+      "mi"
+     ],
+     [
+      "Similar amino acid substituted – maybe undetectable",
+      "mi"
+     ],
+     [
+      "Codon becomes UAA (stop)",
+      "no"
+     ],
+     [
+      "Protein cut short after the mutant codon",
+      "no"
+     ],
+     [
+      "One nucleotide inserted",
+      "fs"
+     ],
+     [
+      "Two nucleotides deleted",
+      "fs"
+     ],
+     [
+      "Every codon after the change is different",
+      "fs"
+     ]
+    ]
+   },
+   {
+    "t": "שינוי במבנה או במספר הכרומוזומים?",
+    "bins": {
+     "de": "Deletion",
+     "du": "Duplication",
+     "inv": "Inversion",
+     "tr": "Translocation",
+     "an": "Aneuploidy",
+     "po": "Polyploidy"
+    },
+    "items": [
+     [
+      "Loss of part of a chromosome",
+      "de"
+     ],
+     [
+      "Extra copy of a segment",
+      "du"
+     ],
+     [
+      "Segment flipped and reattached",
+      "inv"
+     ],
+     [
+      "Segment moved to a non-homologous chromosome",
+      "tr"
+     ],
+     [
+      "A human cell with 45 chromosomes",
+      "an"
+     ],
+     [
+      "Trisomy 21",
+      "an"
+     ],
+     [
+      "Extra complete sets of chromosomes",
+      "po"
+     ]
+    ]
+   },
+   {
+    "t": "ספונטנית או מושרית?",
+    "bins": {
+     "sp": "Spontaneous",
+     "ind": "Induced"
+    },
+    "items": [
+     [
+      "DNA polymerase error (1 per billion)",
+      "sp"
+     ],
+     [
+      "Chemical change in adenine leading to mispairing",
+      "sp"
+     ],
+     [
+      "X-ray exposure",
+      "ind"
+     ],
+     [
+      "Tobacco smoke carcinogens",
+      "ind"
+     ],
+     [
+      "Harmful organic chemicals",
+      "ind"
+     ]
+    ]
+   }
+  ]
+ }
+}

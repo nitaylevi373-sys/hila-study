@@ -1,0 +1,317 @@
+{
+ "id": "elements",
+ "subject": "bio",
+ "group": "basic",
+ "title": "יסודות החיים",
+ "en": "1.6 Elements of Life",
+ "summary": "\n<h3>יסודות במערכות חיות</h3>\n<ul>\n<li>מתוך <b>90</b> היסודות הטבעיים, רק <b>12</b> נמצאים ביצורים חיים בכמות של <b>0.01% ומעלה</b>.</li>\n<li>היסודות החיוניים דומים בין יצורים, עם הבדלים: <b>אדם צריך 25</b>, <b>צמחים 17</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Primary – <b>96%</b> ממשקל הגוף</th><th colspan=\"2\">Secondary – רק <b>4%</b></th></tr>\n<tr><td><b>C</b> – Carbon</td><td><b>P</b> – Phosphorus</td><td><b>Ca</b> – Calcium</td></tr>\n<tr><td><b>H</b> – Hydrogen</td><td><b>S</b> – Sulfur</td><td><b>Mg</b> – Magnesium</td></tr>\n<tr><td><b>O</b> – Oxygen</td><td><b>Na</b> – Sodium</td><td><b>Fe</b> – Iron</td></tr>\n<tr><td><b>N</b> – Nitrogen</td><td><b>K</b> – Potassium</td><td><b>Cl</b> – Chlorine</td></tr></table></div>\n<div class=\"tip\">ארבעת העיקריים: <b>CHON</b> = ‏96% מהגוף.</div>\n\n<h3>Trace elements</h3>\n<ul>\n<li>יסודות שנמצאים ב<b>כמויות קטנות מאוד</b>: <b>I</b> (יוד), <b>Mn</b>, <b>Cu</b>, <b>Zn</b>, <b>Co</b>, <b>F</b>...</li>\n<li>חלקם, כמו <b>ברזל (Fe)</b>, נחוצים לכל צורות החיים; אחרים רק למינים מסוימים.</li>\n<li>יש יסודות <b>רעילים</b>: למשל <b>ארסן</b> – קשור למחלות רבות ועלול להיות קטלני.</li>\n</ul>\n\n<h3>תפקידי היסודות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>יסוד</th><th>תפקיד</th></tr>\n<tr><td><b>O</b></td><td>בכל רוב התרכובות האורגניות ובמים; נחוץ ל<b>נשימה תאית אירובית</b></td></tr>\n<tr><td><b>C</b></td><td><b>השלד</b> של כל התרכובות האורגניות</td></tr>\n<tr><td><b>H</b></td><td>בתרכובות אורגניות ובמים; יוני H⁺ בתהליכי אנרגיה</td></tr>\n<tr><td><b>N</b></td><td>ב<b>חלבונים</b>, <b>חומצות גרעין</b> ו<b>כלורופיל</b></td></tr>\n<tr><td><b>Ca</b></td><td>עצמות, שיניים, דופן תא בצמחים; Ca²⁺ בפעילות <b>עצבים</b> ו<b>כיווץ שריר</b></td></tr>\n<tr><td><b>P</b></td><td><b>פוספוליפידים</b>, חומצות גרעין ו-<b>ATP</b></td></tr>\n<tr><td><b>K</b></td><td>K⁺ – תפקוד <b>עצבים</b> וכיווץ שריר; בנוזל הבין-תאי</td></tr>\n<tr><td><b>S</b></td><td>רכיב בחלבונים רבים</td></tr>\n<tr><td><b>Na</b></td><td>Na⁺ – עצבים, פוטוסינתזה בצמחים, <b>מאזן נוזלים</b>; בנוזל הבין-תאי</td></tr>\n<tr><td><b>Mg</b></td><td>רכיב ב<b>כלורופיל</b>; בדם וברקמות; <b>מפעיל אנזימים</b></td></tr>\n<tr><td><b>Cl</b></td><td>Cl⁻ – מאזן נוזלים ופוטוסינתזה; בנוזל הבין-תאי</td></tr>\n<tr><td><b>Fe</b></td><td>רכיב מרכזי ב<b>המוגלובין</b> (נושא חמצן); מפעיל אנזימים</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>12 יסודות מעל 0.01%; ‏C, H, O, N = ‏96%.</li>\n<li>אדם צריך 25 יסודות, צמחים 17.</li>\n<li>Mg בכלורופיל; Fe בהמוגלובין – לא להחליף.</li>\n<li>N בחלבונים וחומצות גרעין; P בפוספוליפידים, חומצות גרעין ו-ATP; S בחלבונים.</li>\n<li>ברזל הוא trace element, אבל נחוץ לכל היצורים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Elements in living systems</h3>\n<ul>\n<li>Of the <b>90</b> natural elements, only <b>12</b> are found in living things at <b>0.01% or more</b>.</li>\n<li>Essential elements are similar among organisms, with differences: <b>humans need 25</b>, <b>plants 17</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Primary – <b>96%</b> of body weight</th><th colspan=\"2\">Secondary – only <b>4%</b></th></tr>\n<tr><td><b>C</b> – Carbon</td><td><b>P</b> – Phosphorus</td><td><b>Ca</b> – Calcium</td></tr>\n<tr><td><b>H</b> – Hydrogen</td><td><b>S</b> – Sulfur</td><td><b>Mg</b> – Magnesium</td></tr>\n<tr><td><b>O</b> – Oxygen</td><td><b>Na</b> – Sodium</td><td><b>Fe</b> – Iron</td></tr>\n<tr><td><b>N</b> – Nitrogen</td><td><b>K</b> – Potassium</td><td><b>Cl</b> – Chlorine</td></tr></table></div>\n<div class=\"tip\">The four main ones: <b>CHON</b> = 96% of the body.</div>\n\n<h3>Trace elements</h3>\n<ul>\n<li>Elements present in <b>very small amounts</b>: <b>I</b> (iodine), <b>Mn</b>, <b>Cu</b>, <b>Zn</b>, <b>Co</b>, <b>F</b>...</li>\n<li>Some, like <b>iron (Fe)</b>, are needed by all forms of life; others only by certain species.</li>\n<li>Some elements are <b>toxic</b>: e.g. <b>arsenic</b> – linked to many diseases and can be lethal.</li>\n</ul>\n\n<h3>Functions of the elements</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Element</th><th>Function</th></tr>\n<tr><td><b>O</b></td><td>In most organic compounds and water; needed for <b>aerobic cellular respiration</b></td></tr>\n<tr><td><b>C</b></td><td>The <b>backbone</b> of all organic compounds</td></tr>\n<tr><td><b>H</b></td><td>In organic compounds and water; H⁺ ions in energy processes</td></tr>\n<tr><td><b>N</b></td><td>In <b>proteins</b>, <b>nucleic acids</b> and <b>chlorophyll</b></td></tr>\n<tr><td><b>Ca</b></td><td>Bones, teeth, plant cell walls; Ca²⁺ in <b>nerve</b> function and <b>muscle contraction</b></td></tr>\n<tr><td><b>P</b></td><td><b>Phospholipids</b>, nucleic acids and <b>ATP</b></td></tr>\n<tr><td><b>K</b></td><td>K⁺ – <b>nerve</b> function and muscle contraction; in interstitial fluid</td></tr>\n<tr><td><b>S</b></td><td>Component of many proteins</td></tr>\n<tr><td><b>Na</b></td><td>Na⁺ – nerves, plant photosynthesis, <b>fluid balance</b>; in interstitial fluid</td></tr>\n<tr><td><b>Mg</b></td><td>Component of <b>chlorophyll</b>; in blood and tissues; <b>enzyme activator</b></td></tr>\n<tr><td><b>Cl</b></td><td>Cl⁻ – fluid balance and photosynthesis; in interstitial fluid</td></tr>\n<tr><td><b>Fe</b></td><td>Key component of <b>hemoglobin</b> (oxygen carrier); enzyme activator</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>12 elements above 0.01%; C, H, O, N = 96%.</li>\n<li>Humans need 25 elements, plants 17.</li>\n<li>Mg is in chlorophyll; Fe is in hemoglobin – do not swap them.</li>\n<li>N in proteins and nucleic acids; P in phospholipids, nucleic acids and ATP; S in proteins.</li>\n<li>Iron is a trace element, but needed by all organisms.</li>\n</ul></div>",
+ "cards": [
+  [
+   "How many elements are found in living things above trace amounts?",
+   "12 (of 90 natural elements), at 0.01% or more"
+  ],
+  [
+   "Primary elements",
+   "C, H, O, N – 96% of human body weight"
+  ],
+  [
+   "Secondary elements",
+   "P, S, Na, K, Ca, Mg, Fe, Cl – only 4%"
+  ],
+  [
+   "Essential elements: humans vs. plants",
+   "Humans need 25, plants need 17"
+  ],
+  [
+   "Trace elements",
+   "Present in very small amounts: I, Mn, Cu, Zn, Co, F, Fe"
+  ],
+  [
+   "A toxic element",
+   "Arsenic – linked to many diseases, can be lethal"
+  ],
+  [
+   "Carbon – function",
+   "Backbone of all organic compounds"
+  ],
+  [
+   "Nitrogen – function",
+   "Proteins, nucleic acids, chlorophyll"
+  ],
+  [
+   "Phosphorus – function",
+   "Phospholipids, nucleic acids, ATP"
+  ],
+  [
+   "Calcium – function",
+   "Bones, teeth, plant cell walls; Ca²⁺ in nerves and muscle contraction"
+  ],
+  [
+   "Magnesium – function",
+   "Chlorophyll component; enzyme activator"
+  ],
+  [
+   "Iron – function",
+   "Hemoglobin (carries oxygen); enzyme activator"
+  ],
+  [
+   "Sodium and chloride ions",
+   "Fluid balance (and Na⁺ in nerve function)"
+  ],
+  [
+   "Potassium ions",
+   "Nerve function and muscle contraction"
+  ],
+  [
+   "Sulfur – function",
+   "Component of many proteins"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "How many of the 90 naturally occurring elements are found in living systems at more than trace amounts?",
+   "o": [
+    "90",
+    "12",
+    "25",
+    "4"
+   ],
+   "a": 1,
+   "e": "12 יסודות בכמות של 0.01% ומעלה.",
+   "eEn": "12 elements at 0.01% or more."
+  },
+  {
+   "q": "Which four elements make up about 96% of human body weight?",
+   "o": [
+    "Na, Cl, K, Ca",
+    "C, H, O, N",
+    "C, H, P, S",
+    "Ca, Mg, Fe, K"
+   ],
+   "a": 1,
+   "e": "CHON = ‏96%.",
+   "eEn": "CHON = 96%."
+  },
+  {
+   "q": "Humans need about ___ essential elements, while plants need about ___.",
+   "o": [
+    "17; 25",
+    "12; 12",
+    "90; 12",
+    "25; 17"
+   ],
+   "a": 3,
+   "e": "אדם 25, צמחים 17.",
+   "eEn": "Humans 25, plants 17."
+  },
+  {
+   "q": "Which element is a key component of hemoglobin?",
+   "o": [
+    "Iodine",
+    "Magnesium",
+    "Calcium",
+    "Iron"
+   ],
+   "a": 3,
+   "e": "Fe בהמוגלובין, נושא החמצן.",
+   "eEn": "Fe is in hemoglobin, the oxygen carrier."
+  },
+  {
+   "q": "Which element is a component of chlorophyll and is often an enzyme activator?",
+   "o": [
+    "Iron",
+    "Sodium",
+    "Magnesium",
+    "Chlorine"
+   ],
+   "a": 2,
+   "e": "Mg בכלורופיל.",
+   "eEn": "Mg is in chlorophyll."
+  },
+  {
+   "q": "Phosphorus is a component of:",
+   "o": [
+    "Phospholipids, nucleic acids and ATP",
+    "Chlorophyll only",
+    "Hemoglobin and keratin",
+    "Starch"
+   ],
+   "a": 0,
+   "e": "P – פוספוליפידים, DNA/RNA ו-ATP.",
+   "eEn": "P – phospholipids, DNA/RNA and ATP."
+  },
+  {
+   "q": "Which element forms the backbone of all organic compounds?",
+   "o": [
+    "Oxygen",
+    "Hydrogen",
+    "Carbon",
+    "Nitrogen"
+   ],
+   "a": 2,
+   "e": "פחמן – השלד של התרכובות האורגניות.",
+   "eEn": "Carbon – the backbone of organic compounds."
+  },
+  {
+   "q": "Nitrogen is a component of:",
+   "o": [
+    "Fats only",
+    "Proteins and nucleic acids",
+    "Bones",
+    "Carbohydrates only"
+   ],
+   "a": 1,
+   "e": "N – חלבונים, חומצות גרעין וכלורופיל.",
+   "eEn": "N – proteins, nucleic acids and chlorophyll."
+  },
+  {
+   "q": "Which element is a major component of bones and teeth and is involved in muscle contraction?",
+   "o": [
+    "Calcium",
+    "Sulfur",
+    "Potassium",
+    "Iron"
+   ],
+   "a": 0,
+   "e": "Ca – עצמות ושיניים; Ca²⁺ בכיווץ שריר ובעצבים.",
+   "eEn": "Ca – bones and teeth; Ca²⁺ in muscle contraction and nerves."
+  },
+  {
+   "q": "Which of the following is a trace element?",
+   "o": [
+    "Iodine",
+    "Carbon",
+    "Oxygen",
+    "Nitrogen"
+   ],
+   "a": 0,
+   "e": "יוד – בכמות קטנה מאוד.",
+   "eEn": "Iodine – in very small amounts."
+  },
+  {
+   "q": "Which element is toxic to humans and can be lethal?",
+   "o": [
+    "Fluorine",
+    "Zinc",
+    "Arsenic",
+    "Cobalt"
+   ],
+   "a": 2,
+   "e": "ארסן – רעיל.",
+   "eEn": "Arsenic – toxic."
+  },
+  {
+   "q": "Which ions are mainly responsible for fluid balance and are present in interstitial fluid?",
+   "o": [
+    "I⁻ and F⁻",
+    "Ca²⁺ only",
+    "Na⁺ and Cl⁻",
+    "Fe²⁺ and Mg²⁺"
+   ],
+   "a": 2,
+   "e": "Na⁺ ו-Cl⁻ חשובים למאזן הנוזלים.",
+   "eEn": "Na⁺ and Cl⁻ are key to fluid balance."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "ראשי, משני או קורט?",
+    "bins": {
+     "p": "Primary (96%)",
+     "s": "Secondary (4%)",
+     "t": "Trace"
+    },
+    "items": [
+     [
+      "Carbon",
+      "p"
+     ],
+     [
+      "Hydrogen",
+      "p"
+     ],
+     [
+      "Oxygen",
+      "p"
+     ],
+     [
+      "Nitrogen",
+      "p"
+     ],
+     [
+      "Phosphorus",
+      "s"
+     ],
+     [
+      "Calcium",
+      "s"
+     ],
+     [
+      "Sodium",
+      "s"
+     ],
+     [
+      "Magnesium",
+      "s"
+     ],
+     [
+      "Iodine",
+      "t"
+     ],
+     [
+      "Zinc",
+      "t"
+     ],
+     [
+      "Copper",
+      "t"
+     ],
+     [
+      "Manganese",
+      "t"
+     ]
+    ]
+   },
+   {
+    "t": "איזה יסוד?",
+    "bins": {
+     "fe": "Fe",
+     "mg": "Mg",
+     "ca": "Ca",
+     "p": "P",
+     "n": "N",
+     "k": "K"
+    },
+    "items": [
+     [
+      "Hemoglobin",
+      "fe"
+     ],
+     [
+      "Chlorophyll component and enzyme activator",
+      "mg"
+     ],
+     [
+      "Bones, teeth and plant cell walls",
+      "ca"
+     ],
+     [
+      "ATP and phospholipids",
+      "p"
+     ],
+     [
+      "Proteins and nucleic acids (not P)",
+      "n",
+      "גם P בחומצות גרעין, אבל לא בחלבונים."
+     ],
+     [
+      "Its ion helps nerve function and muscle contraction (not Ca or Na)",
+      "k"
+     ]
+    ]
+   }
+  ]
+ }
+}

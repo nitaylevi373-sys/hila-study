@@ -1,0 +1,216 @@
+{
+ "id": "gen_limiting",
+ "subject": "chem",
+ "group": "stoich",
+ "title": "מגיב מגביל",
+ "en": "C4.9 Limiting Reactants",
+ "summary": "\n<h3>הרעיון: פיצה</h3>\n<p>לפיצה צריך בסיס אחד, 200 mL רוטב ו-2 כוסות גבינה. יש 4 בסיסים, 800 mL רוטב, 6 כוסות גבינה: אפשר 4, 4 ו-3 פיצות, ולכן אפשר רק <b>3 פיצות</b>. הגבינה <b>מגבילה</b>.</p>\n\n<h3>מגיב מגביל (limiting reactant)</h3>\n<ul>\n<li>המגיב שנגמר ראשון ו<b>מגביל את כמות התוצר</b>. תמיד נצרך במלואו. השני הוא <b>מגיב עודף (excess)</b>.</li>\n</ul>\n\n<h3>שיטה</h3>\n<ol>\n<li>ממירים את הנתונים למולים (n = m/M).</li>\n<li>לכל מגיב מחשבים כמה תוצר אפשר לקבל ממנו (או מחלקים n במקדם).</li>\n<li>הנמוך מביניהם הוא המגביל, והוא קובע את כמות התוצר.</li>\n</ol>\n<div class=\"tip\">4NH₃ + 5O₂ → 4NO + 6H₂O. נתונים 12 mol NH₃ ו-10 mol O₂.<br>מ-NH₃: 12 × 6/4 = 18 mol H₂O. מ-O₂: 10 × 6/5 = 12 mol H₂O.<br>המגביל: <b>O₂</b>, ונוצרים <b>12 mol</b> מים.</div>\n<div class=\"tip\">2NO + O₂ → 2NO₂ עם 0.68 mol NO ו-0.79 mol O₂: ל-NO דרוש 0.34 mol O₂ בלבד, לכן <b>NO מגביל</b>.</div>\n<div class=\"tip\">Ca + 2H₂O → Ca(OH)₂ + H₂: ‏3.00 g Ca = 0.0749 mol; ‏8.00 g H₂O = 0.444 mol (דרושים 0.150). המגביל: <b>Ca</b>.</div>\n\n<h3>בנוסף</h3>\n<ul>\n<li>כמות המגיב שנשאר = ההתחלתית − מה שהגיב.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות</b><ul>\n<li>המגיב בעל המסה/מספר המולים הקטן ביותר <b>אינו בהכרח</b> המגביל: צריך להשוות לפי המקדמים.</li>\n<li>תוצר מחשבים תמיד לפי המגביל.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The idea: pizza</h3>\n<p>A pizza needs 1 crust, 200 mL sauce and 2 cups of cheese. With 4 crusts, 800 mL sauce and 6 cups of cheese you can make 4, 4 and 3 pizzas, so only <b>3 pizzas</b>. The cheese is <b>limiting</b>.</p>\n\n<h3>Limiting reactant</h3>\n<ul>\n<li>The reactant that runs out first and <b>limits the amount of product</b>. It is always completely consumed. The other is the <b>excess reactant</b>.</li>\n</ul>\n\n<h3>Method</h3>\n<ol>\n<li>Convert the data to moles (n = m/M).</li>\n<li>For each reactant calculate how much product it could give (or divide n by its coefficient).</li>\n<li>The smaller result belongs to the limiting reactant and sets the amount of product.</li>\n</ol>\n<div class=\"tip\">4NH₃ + 5O₂ → 4NO + 6H₂O. Given 12 mol NH₃ and 10 mol O₂.<br>From NH₃: 12 × 6/4 = 18 mol H₂O. From O₂: 10 × 6/5 = 12 mol H₂O.<br>The limiting reactant is <b>O₂</b>, and <b>12 mol</b> of water form.</div>\n<div class=\"tip\">2NO + O₂ → 2NO₂ with 0.68 mol NO and 0.79 mol O₂: NO needs only 0.34 mol O₂, so <b>NO is limiting</b>.</div>\n<div class=\"tip\">Ca + 2H₂O → Ca(OH)₂ + H₂: 3.00 g Ca = 0.0749 mol; 8.00 g H₂O = 0.444 mol (0.150 needed). Limiting: <b>Ca</b>.</div>\n\n<h3>Also</h3>\n<ul>\n<li>Amount of excess reactant left = initial − amount that reacted.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Traps</b><ul>\n<li>The reactant with the smaller mass or number of moles is <b>not necessarily</b> the limiting one: compare using the coefficients.</li>\n<li>Always calculate the product from the limiting reactant.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Limiting reactant",
+   "The reactant that is used up first and limits the amount of product"
+  ],
+  [
+   "Excess reactant",
+   "The reactant left over after the reaction"
+  ],
+  [
+   "Is the limiting reactant fully consumed?",
+   "Yes, always"
+  ],
+  [
+   "How to find the limiting reactant",
+   "Convert to moles, compute the product from each; the smallest product amount (or smallest n/coefficient) is limiting"
+  ],
+  [
+   "4NH₃ + 5O₂ → 4NO + 6H₂O with 12 mol NH₃ and 10 mol O₂",
+   "O₂ limiting; 12 mol H₂O"
+  ],
+  [
+   "Product amount is based on…",
+   "The limiting reactant"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "2NO + O₂ → 2NO₂. 0.68 mol NO reacts with 0.79 mol O₂. The limiting reactant is:",
+   "o": [
+    "Both",
+    "NO₂",
+    "NO",
+    "O₂"
+   ],
+   "a": 2,
+   "e": "ל-0.68 mol NO דרוש 0.34 mol O₂ בלבד, ולכן O₂ בעודף ו-NO מגביל.",
+   "eEn": "0.68 mol NO needs only 0.34 mol O₂, so O₂ is in excess and NO is limiting."
+  },
+  {
+   "q": "Ca + 2H₂O → Ca(OH)₂ + H₂. Which is limiting with 3.00 g Ca (40.08) and 8.00 g H₂O (18.02)?",
+   "o": [
+    "Ca(OH)₂",
+    "Ca",
+    "H₂O",
+    "H₂"
+   ],
+   "a": 1,
+   "e": "‏Ca: 0.0749 mol (דרושים 0.150 mol מים). מים: 0.444 mol, בעודף.",
+   "eEn": "Ca: 0.0749 mol (needs 0.150 mol water). Water: 0.444 mol, in excess."
+  },
+  {
+   "q": "4NH₃ + 5O₂ → 4NO + 6H₂O. How many moles of water form from 12 mol NH₃ and 10 mol O₂?",
+   "o": [
+    "18",
+    "15",
+    "10",
+    "12"
+   ],
+   "a": 3,
+   "e": "‏O₂ מגביל: 10×6/5 = 12 mol.",
+   "eEn": "O₂ is limiting: 10×6/5 = 12 mol."
+  },
+  {
+   "q": "N₂ + 3H₂ → 2NH₃ with 2 mol N₂ and 3 mol H₂. How many moles of NH₃ form?",
+   "o": [
+    "3",
+    "6",
+    "2",
+    "4"
+   ],
+   "a": 2,
+   "e": "‏H₂ מגביל: 3×2/3 = 2 mol NH₃.",
+   "eEn": "H₂ is limiting: 3×2/3 = 2 mol NH₃."
+  },
+  {
+   "q": "2H₂ + O₂ → 2H₂O with 4 mol H₂ and 4 mol O₂. How much O₂ is left over?",
+   "o": [
+    "0",
+    "4 mol",
+    "2 mol",
+    "1 mol"
+   ],
+   "a": 2,
+   "e": "‏4 mol H₂ צורכים 2 mol O₂, נשארים 2 mol.",
+   "eEn": "4 mol H₂ uses 2 mol O₂, leaving 2 mol."
+  },
+  {
+   "q": "The limiting reactant is:",
+   "o": [
+    "The one with the smallest mass",
+    "The product",
+    "The one that determines the amount of product",
+    "The one in largest amount"
+   ],
+   "a": 2,
+   "e": "הוא המגיב שנגמר ראשון וקובע את כמות התוצר.",
+   "eEn": "It is the reactant that runs out first and determines the amount of product."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מי הגורם המגביל? (N₂ + 3H₂ → 2NH₃)",
+    "bins": {
+     "n": "N₂ is limiting",
+     "h": "H₂ is limiting",
+     "x": "Neither (exact amounts)"
+    },
+    "items": [
+     [
+      "2 mol N₂ and 3 mol H₂",
+      "h",
+      "ל-2 מול N₂ צריך 6 מול H₂."
+     ],
+     [
+      "10 mol N₂ and 6 mol H₂",
+      "h"
+     ],
+     [
+      "3 mol N₂ and 6 mol H₂",
+      "h"
+     ],
+     [
+      "1 mol N₂ and 6 mol H₂",
+      "n",
+      "ל-1 מול N₂ צריך רק 3 מול H₂."
+     ],
+     [
+      "5 mol N₂ and 30 mol H₂",
+      "n"
+     ],
+     [
+      "0.5 mol N₂ and 3 mol H₂",
+      "n"
+     ],
+     [
+      "2 mol N₂ and 6 mol H₂",
+      "x"
+     ],
+     [
+      "4 mol N₂ and 12 mol H₂",
+      "x"
+     ],
+     [
+      "1 mol N₂ and 3 mol H₂",
+      "x"
+     ]
+    ]
+   },
+   {
+    "t": "נכון או לא נכון?",
+    "bins": {
+     "t": "True",
+     "f": "False"
+    },
+    "items": [
+     [
+      "The limiting reactant is completely consumed",
+      "t"
+     ],
+     [
+      "The amount of product is set by the limiting reactant",
+      "t"
+     ],
+     [
+      "The limiting reactant has the smallest n / coefficient",
+      "t"
+     ],
+     [
+      "Some excess reactant remains after the reaction",
+      "t"
+     ],
+     [
+      "Adding more of the limiting reactant increases the product",
+      "t"
+     ],
+     [
+      "The excess reactant is completely consumed",
+      "f"
+     ],
+     [
+      "The reactant with the smaller mass is always limiting",
+      "f",
+      "מה שקובע הוא מספר המולים, לא המסה."
+     ],
+     [
+      "Adding more of the excess reactant increases the product",
+      "f"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מציאת הגורם המגביל וחישוב התוצר",
+    "steps": [
+     "Write the balanced equation",
+     "Convert each reactant mass to moles",
+     "Divide each amount by its coefficient",
+     "The smallest value is the limiting reactant",
+     "Use it to calculate the amount of product"
+    ],
+    "note": "התוצר תמיד מחושב לפי הגורם המגביל."
+   }
+  ]
+ }
+}

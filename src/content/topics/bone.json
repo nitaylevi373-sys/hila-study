@@ -1,0 +1,510 @@
+{
+ "id": "bone",
+ "subject": "bio",
+ "group": "bio",
+ "title": "סחוס ועצם",
+ "en": "3.2 Bone Tissue",
+ "summary": "\n<h3>סחוס (Cartilage)</h3>\n<ul>\n<li>תמיכה, חוזק וגמישות. מרכיב כמעט את כל שלד העובר; אחרי הלידה נשאר בלוחיות הגדילה ובמשטחי המפרקים.</li>\n<li>מטריקס: collagen + elastic fibers בתוך <b>chondroitin sulfate</b> (ג'ל שנותן גמישות).</li>\n<li>תאים: <b>chondrocytes</b> בתוך <b>lacunae</b>.</li>\n<li><b>Perichondrium</b> – dense irregular CT עם כלי דם ועצבים, מקור לתאי סחוס חדשים.</li>\n<li><b>אין כלי דם ועצבים במטריקס</b>, ולכן סחוס מחלים רע.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מאפיינים</th><th>איפה</th></tr>\n<tr><td><b>Hyaline</b></td><td>הנפוץ ביותר <b>והחלש ביותר</b>; לבן-כחלחל; מעט קולגן; יש perichondrium</td><td>קצות עצמות ארוכות, קדמת הצלעות, אף, גרון, קנה, ברונכים</td></tr>\n<tr><td><b>Elastic</b></td><td>רשת סיבים אלסטיים; יש perichondrium</td><td>epiglottis, אפרכסת (auricle), auditory tubes</td></tr>\n<tr><td><b>Fibrocartilage</b></td><td><b>החזק ביותר</b>; צרורות קולגן עבים; <b>אין perichondrium</b></td><td>pubic symphysis, דיסקים בין-חולייתיים, menisci בברך</td></tr></table></div>\n\n<h3>מבנה עצם ארוכה</h3>\n<ul>\n<li><b>Diaphysis</b> – גוף העצם. <b>Epiphyses</b> – הקצוות. <b>Metaphyses</b> – האזור שביניהם.</li>\n<li>ב-metaphysis של עצם גדלה יש <b>epiphyseal (growth) plate</b> מסחוס. בגיל 14–24 הוא מתעצם ונשאר <b>epiphyseal line</b>.</li>\n<li><b>Articular cartilage</b> מכסה את ה-epiphysis במפרק. <b>Periosteum</b> עוטף את העצם.</li>\n<li><b>Medullary cavity</b> – חלל בגוף העצם עם <b>מח עצם צהוב</b>.</li>\n</ul>\n\n<h3>המטריקס של העצם</h3>\n<div class=\"formula\">15% water · 30% collagen · 55% mineral salts</div>\n<p>המלח העיקרי: <b>calcium phosphate – Ca₃(PO₄)₂</b> (עם Mg, F, K, sulfate). שקיעת המלחים על סיבי הקולגן והתגבשותם = <b>calcification</b>.</p>\n\n<h3>4 תאי העצם</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תא</th><th>תפקיד</th><th>מתחלק?</th></tr>\n<tr><td><b>Osteoprogenitor</b></td><td>תא גזע (מ-mesenchyme) ← osteoblasts</td><td><b>כן, היחיד</b></td></tr>\n<tr><td><b>Osteoblast</b></td><td>בונה: מפריש collagen וחומר אורגני, מתחיל calcification; נלכד במטריקס ← osteocyte</td><td>לא</td></tr>\n<tr><td><b>Osteocyte</b></td><td>תא בוגר, העיקרי ברקמה; מתחזק מטבוליזם וחילוף חומרים עם הדם</td><td>לא</td></tr>\n<tr><td><b>Osteoclast</b></td><td>ענק, מאיחוי של עד <b>50 מונוציטים</b>; מפרק עצם (<b>bone resorption</b>) עם אנזימים וחומצה; בדופן ה-medullary cavity</td><td>—</td></tr></table></div>\n<div class=\"tip\">טריק: <span dir=\"ltr\">blast = <b>B</b>uild</span> (בונה), <span dir=\"ltr\">clast = <b>C</b>ut</span> (מפרק).</div>\n\n<h3>עצם קומפקטית מול ספוגית</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Compact</th><th>Spongy (cancellous / trabecular)</th></tr>\n<tr><td>מיקום</td><td>חיצוני, מתחת ל-periosteum; רוב ה-diaphysis</td><td>פנימי; רוב העצמות הקצרות, השטוחות והלא סדירות; ליבת ה-epiphyses</td></tr>\n<tr><td>יחידה</td><td><b>Osteon (Haversian system)</b>: lamellae סביב <b>central canal</b> עם כלי דם ועצבים</td><td><b>אין osteons</b>; <b>trabeculae</b> (עמודונים)</td></tr>\n<tr><td>עוד</td><td>lacunae עם osteocytes; <b>canaliculi</b> מחברים ביניהם (מזון, חמצן, פסולת); <b>Volkmann’s (perforating) canals</b> מה-periosteum לתעלות המרכזיות</td><td>בין ה-trabeculae: מח אדום (בעצמות שמייצרות תאי דם) או צהוב</td></tr>\n<tr><td>חוזק</td><td>החזקה ביותר</td><td>פחות</td></tr></table></div>\n\n<h3>עצם והומאוסטזיס של סידן</h3>\n<ul>\n<li>Ca²⁺ בפלזמה: <b>9–11 mg/100 mL</b>. גבוה מדי ← <b>דום לב</b>. נמוך מדי ← <b>דום נשימה</b>.</li>\n<li>נחוץ לעצבים, לשרירים, לקרישת דם וכקו-פקטור לאנזימים.</li>\n<li>העצם אוגרת <b>99%</b> מהסידן בגוף.</li>\n<li>Ca²⁺ <b>נמוך</b> ← <b>parathyroid</b> מפרישה <b>PTH</b> ← עלייה בסידן (osteoclasts משחררים מהעצם).</li>\n<li>Ca²⁺ <b>גבוה</b> ← <b>thyroid</b> מפרישה <b>calcitonin</b> ← ירידה בסידן (osteoblasts קולטים לעצם).</li>\n</ul>\n\n<h3>מחלות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה זה</th><th>סיבה / טיפול</th></tr>\n<tr><td>Osteoporosis</td><td>עצמות חלשות, נשברות בקלות</td><td>בעיקר גיל; נשים יותר מגברים; יש תרופות</td></tr>\n<tr><td>Fractures</td><td>שבר: open (compound), closed (simple)</td><td>טראומה; גבס, ניתוח (מוטות), לפעמים כלום</td></tr>\n<tr><td>Osteosarcoma / Chondrosarcoma</td><td>סרטן עצם; אגן ועצמות ארוכות</td><td>גנטיקה (נדיר); ניתוח, כימו, הקרנות</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>55% = מלחים במטריקס; 99% = הסידן בגוף שנמצא בעצם.</li>\n<li>Hyaline הוא הנפוץ אבל החלש. Fibrocartilage הוא החזק, ואין לו perichondrium.</li>\n<li>PTH מגיע מה-<b>para</b>thyroid ומעלה סידן; calcitonin מגיע מה-thyroid ומוריד.</li>\n<li>רק osteoprogenitor מתחלקים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Cartilage</h3>\n<ul>\n<li>Support, strength and flexibility. Makes up almost the entire fetal skeleton; after birth it remains in growth plates and joint surfaces.</li>\n<li>Matrix: collagen + elastic fibers in <b>chondroitin sulfate</b> (a gel that gives flexibility).</li>\n<li>Cells: <b>chondrocytes</b> inside <b>lacunae</b>.</li>\n<li><b>Perichondrium</b> – dense irregular CT with blood vessels and nerves, a source of new cartilage cells.</li>\n<li><b>No blood vessels or nerves in the matrix</b>, so cartilage heals poorly.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Features</th><th>Where</th></tr>\n<tr><td><b>Hyaline</b></td><td>The most common <b>and the weakest</b>; bluish-white; little collagen; has perichondrium</td><td>Ends of long bones, anterior ribs, nose, larynx, trachea, bronchi</td></tr>\n<tr><td><b>Elastic</b></td><td>Network of elastic fibers; has perichondrium</td><td>Epiglottis, auricle, auditory tubes</td></tr>\n<tr><td><b>Fibrocartilage</b></td><td><b>The strongest</b>; thick collagen bundles; <b>no perichondrium</b></td><td>Pubic symphysis, intervertebral discs, knee menisci</td></tr></table></div>\n\n<h3>Structure of a long bone</h3>\n<ul>\n<li><b>Diaphysis</b> – the shaft. <b>Epiphyses</b> – the ends. <b>Metaphyses</b> – the region between them.</li>\n<li>The metaphysis of a growing bone has an <b>epiphyseal (growth) plate</b> of cartilage. At age 14–24 it ossifies, leaving the <b>epiphyseal line</b>.</li>\n<li><b>Articular cartilage</b> covers the epiphysis at the joint. The <b>periosteum</b> wraps the bone.</li>\n<li><b>Medullary cavity</b> – a cavity in the shaft with <b>yellow marrow</b>.</li>\n</ul>\n\n<h3>Bone matrix</h3>\n<div class=\"formula\">15% water · 30% collagen · 55% mineral salts</div>\n<p>The main salt: <b>calcium phosphate – Ca₃(PO₄)₂</b> (with Mg, F, K, sulfate). Deposition and crystallization of salts on collagen fibers = <b>calcification</b>.</p>\n\n<h3>The 4 bone cells</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cell</th><th>Role</th><th>Divides?</th></tr>\n<tr><td><b>Osteoprogenitor</b></td><td>Stem cell (from mesenchyme) → osteoblasts</td><td><b>Yes, the only one</b></td></tr>\n<tr><td><b>Osteoblast</b></td><td>Builder: secretes collagen and organic material, starts calcification; gets trapped in the matrix → osteocyte</td><td>No</td></tr>\n<tr><td><b>Osteocyte</b></td><td>Mature cell, the main cell of the tissue; maintains metabolism and exchange with the blood</td><td>No</td></tr>\n<tr><td><b>Osteoclast</b></td><td>Giant, from fusion of up to <b>50 monocytes</b>; breaks down bone (<b>bone resorption</b>) with enzymes and acid; lines the medullary cavity</td><td>—</td></tr></table></div>\n<div class=\"tip\">Mnemonic: blast = <b>B</b>uild, clast = <b>C</b>ut.</div>\n\n<h3>Compact vs spongy bone</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Compact</th><th>Spongy (cancellous / trabecular)</th></tr>\n<tr><td>Location</td><td>Outer, beneath the periosteum; most of the diaphysis</td><td>Inner; most of short, flat and irregular bones; core of the epiphyses</td></tr>\n<tr><td>Unit</td><td><b>Osteon (Haversian system)</b>: lamellae around a <b>central canal</b> with blood vessels and nerves</td><td><b>No osteons</b>; <b>trabeculae</b> (struts)</td></tr>\n<tr><td>More</td><td>Lacunae with osteocytes; <b>canaliculi</b> connect them (nutrients, oxygen, waste); <b>Volkmann’s (perforating) canals</b> run from the periosteum to the central canals</td><td>Between the trabeculae: red marrow (in blood-forming bones) or yellow</td></tr>\n<tr><td>Strength</td><td>The strongest</td><td>Less</td></tr></table></div>\n\n<h3>Bone and calcium homeostasis</h3>\n<ul>\n<li>Plasma Ca²⁺: <b>9–11 mg/100 mL</b>. Too high → <b>cardiac arrest</b>. Too low → <b>respiratory arrest</b>.</li>\n<li>Needed for nerves, muscles, blood clotting, and as an enzyme cofactor.</li>\n<li>Bone stores <b>99%</b> of the body’s calcium.</li>\n<li><b>Low</b> Ca²⁺ → the <b>parathyroid</b> secretes <b>PTH</b> → calcium rises (osteoclasts release it from bone).</li>\n<li><b>High</b> Ca²⁺ → the <b>thyroid</b> secretes <b>calcitonin</b> → calcium falls (osteoblasts take it into bone).</li>\n</ul>\n\n<h3>Diseases</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>What it is</th><th>Cause / treatment</th></tr>\n<tr><td>Osteoporosis</td><td>Weak bones that break easily</td><td>Mainly age; women more than men; medications exist</td></tr>\n<tr><td>Fractures</td><td>Break: open (compound), closed (simple)</td><td>Trauma; cast, surgery (rods), sometimes nothing</td></tr>\n<tr><td>Osteosarcoma / Chondrosarcoma</td><td>Bone cancer; pelvis and long bones</td><td>Genetics (rare); surgery, chemo, radiation</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>55% = salts in the matrix; 99% = the body’s calcium found in bone.</li>\n<li>Hyaline is the most common but the weakest. Fibrocartilage is the strongest and has no perichondrium.</li>\n<li>PTH comes from the <b>para</b>thyroid and raises calcium; calcitonin comes from the thyroid and lowers it.</li>\n<li>Only osteoprogenitors divide.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Cartilage – matrix",
+   "Collagen + elastic fibers embedded in chondroitin sulfate (gel → resilience)"
+  ],
+  [
+   "Chondrocytes live in…",
+   "Lacunae"
+  ],
+  [
+   "Perichondrium",
+   "Dense irregular CT around cartilage; has vessels & nerves; source of new cartilage cells"
+  ],
+  [
+   "Why does cartilage heal poorly?",
+   "No blood vessels or nerves in its matrix"
+  ],
+  [
+   "Hyaline cartilage",
+   "Most common & WEAKEST; bluish-white\nEnds of long bones, anterior ribs, nose, larynx, trachea, bronchi"
+  ],
+  [
+   "Elastic cartilage",
+   "Elastic fiber network\nEpiglottis, auricle (outer ear), auditory tubes"
+  ],
+  [
+   "Fibrocartilage",
+   "STRONGEST, NO perichondrium\nPubic symphysis, intervertebral discs, knee menisci"
+  ],
+  [
+   "Diaphysis / Epiphysis / Metaphysis",
+   "Shaft / ends / region between them"
+  ],
+  [
+   "Epiphyseal (growth) plate",
+   "Cartilage in the metaphysis → replaced by bone at ages 14–24 → epiphyseal line"
+  ],
+  [
+   "Medullary cavity",
+   "Hollow space in the diaphysis containing yellow marrow"
+  ],
+  [
+   "Bone ECM composition",
+   "15% water, 30% collagen, 55% mineral salts (mainly Ca₃(PO₄)₂)"
+  ],
+  [
+   "Calcification",
+   "Mineral salts deposit on the collagen framework and crystallize → tissue hardens"
+  ],
+  [
+   "Osteoprogenitor cells",
+   "Bone stem cells (from mesenchyme); the ONLY bone cells that divide → osteoblasts"
+  ],
+  [
+   "Osteoblasts",
+   "Build bone: secrete collagen & organic matrix, start calcification; trapped → osteocytes"
+  ],
+  [
+   "Osteocytes",
+   "Mature, main bone cells; maintain metabolism; do not divide"
+  ],
+  [
+   "Osteoclasts",
+   "Huge; fusion of up to 50 monocytes; bone resorption (enzymes + acids)"
+  ],
+  [
+   "Osteon (Haversian system)",
+   "Unit of compact bone: concentric lamellae around a central canal"
+  ],
+  [
+   "Lacunae & canaliculi (bone)",
+   "Lacunae hold osteocytes; canaliculi connect them (nutrients & O₂ in, wastes out)"
+  ],
+  [
+   "Volkmann’s (perforating) canals",
+   "Carry vessels & nerves from the periosteum to the central canals"
+  ],
+  [
+   "Spongy bone",
+   "No osteons; trabeculae; spaces with red or yellow marrow"
+  ],
+  [
+   "Normal blood Ca²⁺",
+   "9–11 mg/100 mL\nToo high → cardiac arrest\nToo low → respiratory arrest"
+  ],
+  [
+   "% of body calcium stored in bone",
+   "99%"
+  ],
+  [
+   "PTH (parathormone)",
+   "From PARATHYROID when Ca²⁺ is LOW → raises blood Ca²⁺"
+  ],
+  [
+   "Calcitonin (CT)",
+   "From THYROID when Ca²⁺ is HIGH → lowers blood Ca²⁺"
+  ],
+  [
+   "Osteoporosis",
+   "Weak, easily broken bones; mostly age; women > men"
+  ],
+  [
+   "Osteosarcoma / Chondrosarcoma",
+   "Bone cancer; pelvis & long bones; surgery ± chemo/radiation"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which type of cartilage is the strongest and lacks a perichondrium?",
+   "o": [
+    "Hyaline",
+    "Elastic",
+    "Fibrocartilage",
+    "Articular"
+   ],
+   "a": 2,
+   "e": "Fibrocartilage: צרורות קולגן עבים. נמצא ב-pubic symphysis, בדיסקים וב-menisci.",
+   "eEn": "Fibrocartilage: thick collagen bundles. Found in the pubic symphysis, discs and menisci."
+  },
+  {
+   "q": "The epiglottis and the auricle (external ear) contain:",
+   "o": [
+    "Elastic cartilage",
+    "Hyaline cartilage",
+    "Fibrocartilage",
+    "Dense regular CT"
+   ],
+   "a": 0,
+   "e": "Elastic cartilage שומר על צורה וגמישות.",
+   "eEn": "Elastic cartilage maintains shape and flexibility."
+  },
+  {
+   "q": "The most common, and weakest, type of cartilage is:",
+   "o": [
+    "Fibrocartilage",
+    "Hyaline cartilage",
+    "Elastic cartilage",
+    "Reticular cartilage"
+   ],
+   "a": 1,
+   "e": "Hyaline: לבן-כחלחל, מעט קולגן. בקצות עצמות ארוכות, בצלעות, באף ובקנה.",
+   "eEn": "Hyaline: bluish-white, little collagen. At the ends of long bones, ribs, nose and trachea."
+  },
+  {
+   "q": "Cartilage heals poorly after injury because:",
+   "o": [
+    "It has no chondrocytes",
+    "Its matrix lacks blood vessels and nerves",
+    "It is covered by periosteum",
+    "It contains too much calcium phosphate"
+   ],
+   "a": 1,
+   "e": "אין כלי דם ועצבים במטריקס של הסחוס.",
+   "eEn": "There are no blood vessels or nerves in the cartilage matrix."
+  },
+  {
+   "q": "Which bone cells are the only ones capable of cell division?",
+   "o": [
+    "Osteoblasts",
+    "Osteocytes",
+    "Osteoclasts",
+    "Osteoprogenitor cells"
+   ],
+   "a": 3,
+   "e": "Osteoprogenitor הם תאי גזע שהופכים ל-osteoblasts.",
+   "eEn": "Osteoprogenitors are stem cells that become osteoblasts."
+  },
+  {
+   "q": "Osteoclasts are formed by:",
+   "o": [
+    "Division of osteocytes",
+    "Fusion of up to 50 monocytes",
+    "Differentiation of chondrocytes",
+    "Trapping of osteoblasts in matrix"
+   ],
+   "a": 1,
+   "e": "תאים ענקיים שמפרקים עצם (bone resorption).",
+   "eEn": "Giant cells that break down bone (bone resorption)."
+  },
+  {
+   "q": "An osteoblast that becomes trapped in the matrix it secreted becomes a(n):",
+   "o": [
+    "Osteoclast",
+    "Osteocyte",
+    "Chondrocyte",
+    "Osteoprogenitor cell"
+   ],
+   "a": 1,
+   "e": "הוא הופך ל-osteocyte, תא עצם בוגר.",
+   "eEn": "It becomes an osteocyte, a mature bone cell."
+  },
+  {
+   "q": "Approximately what percentage of bone extracellular matrix is crystallized mineral salts?",
+   "o": [
+    "15%",
+    "30%",
+    "55%",
+    "99%"
+   ],
+   "a": 2,
+   "e": "15% מים, 30% קולגן, 55% מלחים. מלכודת: 99% הוא אחוז הסידן בגוף שנמצא בעצם.",
+   "eEn": "15% water, 30% collagen, 55% salts. Trap: 99% is the share of body calcium found in bone."
+  },
+  {
+   "q": "The most abundant mineral salt in bone is:",
+   "o": [
+    "Calcium carbonate",
+    "Calcium phosphate",
+    "Sodium chloride",
+    "Magnesium sulfate"
+   ],
+   "a": 1,
+   "e": "Calcium phosphate – Ca₃(PO₄)₂.",
+   "eEn": "Calcium phosphate – Ca₃(PO₄)₂."
+  },
+  {
+   "q": "Which canals carry blood vessels and nerves from the periosteum into compact bone?",
+   "o": [
+    "Central (Haversian) canals",
+    "Canaliculi",
+    "Perforating (Volkmann’s) canals",
+    "Lacunae"
+   ],
+   "a": 2,
+   "e": "ה-Volkmann’s canals מתחברים לתעלות המרכזיות. ה-canaliculi מחברים בין lacunae.",
+   "eEn": "Volkmann’s canals connect to the central canals. Canaliculi connect lacunae."
+  },
+  {
+   "q": "Which structure is NOT found in spongy bone?",
+   "o": [
+    "Trabeculae",
+    "Osteons",
+    "Osteocytes in lacunae",
+    "Canaliculi"
+   ],
+   "a": 1,
+   "e": "בעצם ספוגית אין osteons, יש trabeculae.",
+   "eEn": "Spongy bone has no osteons; it has trabeculae."
+  },
+  {
+   "q": "The epiphyseal (growth) plate is located in the:",
+   "o": [
+    "Diaphysis",
+    "Medullary cavity",
+    "Metaphysis",
+    "Periosteum"
+   ],
+   "a": 2,
+   "e": "בגיל 14–24 הלוחית מתעצמת ונוצר epiphyseal line.",
+   "eEn": "At age 14–24 the plate ossifies and an epiphyseal line forms."
+  },
+  {
+   "q": "When blood Ca²⁺ falls below normal, which hormone is secreted, and from where?",
+   "o": [
+    "Calcitonin, from the thyroid",
+    "PTH, from the parathyroid",
+    "PTH, from the thyroid",
+    "Calcitonin, from the parathyroid"
+   ],
+   "a": 1,
+   "e": "סידן נמוך גורם להפרשת PTH מה-parathyroid, שמעלה את הסידן. סידן גבוה גורם להפרשת calcitonin מה-thyroid.",
+   "eEn": "Low calcium triggers PTH release from the parathyroid, which raises calcium. High calcium triggers calcitonin from the thyroid."
+  },
+  {
+   "q": "What percentage of total body calcium is stored in bone?",
+   "o": [
+    "55%",
+    "75%",
+    "90%",
+    "99%"
+   ],
+   "a": 3,
+   "e": "העצם היא מאגר הסידן העיקרי בגוף.",
+   "eEn": "Bone is the main calcium reservoir of the body."
+  },
+  {
+   "q": "A blood Ca²⁺ level that is too HIGH may cause:",
+   "o": [
+    "Respiratory arrest",
+    "Cardiac arrest",
+    "Osteoporosis",
+    "Tetanus"
+   ],
+   "a": 1,
+   "e": "סידן גבוה מדי גורם לדום לב, ונמוך מדי – לדום נשימה.",
+   "eEn": "Too much calcium causes cardiac arrest, too little – respiratory arrest."
+  },
+  {
+   "q": "The medullary cavity of the diaphysis contains:",
+   "o": [
+    "Red bone marrow",
+    "Yellow bone marrow",
+    "Hyaline cartilage",
+    "Osteons"
+   ],
+   "a": 1,
+   "e": "החלל מכיל מח עצם צהוב (שומני).",
+   "eEn": "The cavity contains yellow (fatty) marrow."
+  },
+  {
+   "q": "The perichondrium is made of:",
+   "o": [
+    "Dense regular CT",
+    "Dense irregular CT",
+    "Elastic CT",
+    "Hyaline cartilage"
+   ],
+   "a": 1,
+   "e": "זו רקמה עם כלי דם ועצבים, שמייצרת תאי סחוס חדשים.",
+   "eEn": "This tissue has blood vessels and nerves and produces new cartilage cells."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "longbone",
+    "t": "מבנה עצם ארוכה"
+   },
+   {
+    "svg": "osteon",
+    "t": "האוסטאון (Haversian system)"
+   }
+  ],
+  "sort": [
+   {
+    "t": "איזה סוג סחוס?",
+    "bins": {
+     "hy": "Hyaline",
+     "el": "Elastic",
+     "fi": "Fibrocartilage"
+    },
+    "items": [
+     [
+      "Ends of long bones (joints)",
+      "hy"
+     ],
+     [
+      "Anterior ends of the ribs",
+      "hy"
+     ],
+     [
+      "Nose",
+      "hy"
+     ],
+     [
+      "Trachea and bronchi",
+      "hy"
+     ],
+     [
+      "Larynx",
+      "hy"
+     ],
+     [
+      "The most common and weakest cartilage",
+      "hy",
+      "הנפוץ והחלש ביותר, לבן-כחלחל."
+     ],
+     [
+      "Epiglottis",
+      "el"
+     ],
+     [
+      "Auricle of the ear",
+      "el"
+     ],
+     [
+      "Auditory tubes",
+      "el"
+     ],
+     [
+      "Pubic symphysis",
+      "fi"
+     ],
+     [
+      "Intervertebral discs",
+      "fi"
+     ],
+     [
+      "Menisci of the knee",
+      "fi"
+     ],
+     [
+      "The strongest cartilage, no perichondrium",
+      "fi",
+      "צרורות קולגן עבים, ואין perichondrium."
+     ]
+    ]
+   },
+   {
+    "t": "איזה תא עצם?",
+    "bins": {
+     "op": "Osteoprogenitor",
+     "ob": "Osteoblast",
+     "oc": "Osteocyte",
+     "ol": "Osteoclast"
+    },
+    "items": [
+     [
+      "Stem cell derived from mesenchyme",
+      "op"
+     ],
+     [
+      "The only bone cell that divides",
+      "op"
+     ],
+     [
+      "Secretes collagen and starts calcification",
+      "ob",
+      "blast = Build."
+     ],
+     [
+      "Gets trapped in the matrix it made",
+      "ob",
+      "כשהוא נלכד הוא הופך ל-osteocyte."
+     ],
+     [
+      "The main, mature cell of bone tissue",
+      "oc"
+     ],
+     [
+      "Maintains metabolism and exchange with the blood",
+      "oc"
+     ],
+     [
+      "Formed by fusion of up to 50 monocytes",
+      "ol"
+     ],
+     [
+      "Breaks down bone (resorption)",
+      "ol",
+      "clast = Cut."
+     ],
+     [
+      "Lines the medullary cavity",
+      "ol"
+     ]
+    ]
+   },
+   {
+    "t": "עצם קומפקטית או ספוגית?",
+    "bins": {
+     "c": "Compact bone",
+     "s": "Spongy bone"
+    },
+    "items": [
+     [
+      "Osteons (Haversian systems)",
+      "c"
+     ],
+     [
+      "Trabeculae",
+      "s"
+     ],
+     [
+      "Most of the diaphysis",
+      "c"
+     ],
+     [
+      "Core of the epiphyses",
+      "s"
+     ],
+     [
+      "Directly under the periosteum",
+      "c"
+     ],
+     [
+      "Red bone marrow between the plates",
+      "s"
+     ],
+     [
+      "Central canal with vessels and nerves",
+      "c"
+     ],
+     [
+      "Most of short, flat and irregular bones",
+      "s"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מתא גזע לתא עצם בוגר",
+    "steps": [
+     "Osteoprogenitor cell",
+     "Osteoblast",
+     "Osteocyte"
+    ],
+    "note": "רק ה-osteoprogenitor מתחלק. ה-osteoblast נלכד במטריקס שהוא מייצר והופך ל-osteocyte."
+   },
+   {
+    "t": "גוף העצם מבחוץ פנימה",
+    "steps": [
+     "Periosteum",
+     "Compact bone",
+     "Medullary cavity (yellow marrow)"
+    ],
+    "note": "ה-osteoclasts נמצאים בדופן ה-medullary cavity."
+   }
+  ]
+ }
+}

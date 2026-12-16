@@ -1,0 +1,445 @@
+{
+ "id": "muscular",
+ "subject": "bio",
+ "group": "anat",
+ "title": "מערכת השרירים",
+ "en": "1.5 The Muscular System",
+ "summary": "\n<h3>מערכת השרירים</h3>\n<ul>\n<li>כ-<b>700</b> שרירים. רובם מייצרים <b>תנועה</b>; מעטים בעיקר <b>מייצבים</b> עצמות כדי ששרירים אחרים יפעלו טוב יותר.</li>\n<li>שריר מפעיל כוח <b>רק כשהוא מתכווץ</b> (מושך, לא דוחף).</li>\n</ul>\n\n<h3>חיבורי השריר</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מונח</th><th>משמעות</th></tr>\n<tr><td><b>Origin</b></td><td>נקודת החיבור ש<b>לא זזה</b> בכיווץ; בדרך כלל <b>proximal</b></td></tr>\n<tr><td><b>Insertion</b></td><td>נקודת החיבור ש<b>זזה</b> בכיווץ; בדרך כלל <b>distal</b></td></tr>\n<tr><td><b>Fascia</b></td><td>שכבה של רקמה סיבית שעוטפת שרירים</td></tr>\n<tr><td><b>Tendon</b></td><td>רקמת חיבור סיבית דמוית חבל שמחברת <b>שריר לעצם</b>; עמידה במתיחה. בעיקר סיבי <b>collagen</b> צפופים, עם <b>elastin</b> לגמישות</td></tr>\n<tr><td><b>Aponeurosis</b></td><td>יריעה רחבה ושטוחה של רקמת חיבור (הרכב כמו גיד); מפזרת מתח על שטח גדול או כמה שרירים</td></tr></table></div>\n<p>רוב שרירי השלד מתחברים לעצם, אבל יש שמתחברים לשרירים אחרים, ל-fascia או לעור.</p>\n\n<h3>תנועות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תנועה</th><th>משמעות</th><th>ההפך</th></tr>\n<tr><td><b>Flexion</b></td><td>הקטנת הזווית במפרק (כיפוף)</td><td><b>Extension</b> – הגדלת הזווית (יישור)</td></tr>\n<tr><td><b>Abduction</b></td><td>הרחקה מקו האמצע</td><td><b>Adduction</b> – קירוב לקו האמצע</td></tr>\n<tr><td><b>Circumduction</b></td><td>תנועה מעגלית של גפה (צירוף של התנועות)</td><td></td></tr>\n<tr><td><b>Medial rotation</b></td><td>סיבוב פנימה לכיוון קו האמצע</td><td><b>Lateral rotation</b> – החוצה</td></tr>\n<tr><td><b>Dorsiflexion</b></td><td>הרמת כף הרגל כלפי מעלה</td><td><b>Plantar flexion</b> – הורדה (עמידה על בהונות)</td></tr>\n<tr><td><b>Inversion</b></td><td>סיבוב הסוליה פנימה</td><td><b>Eversion</b> – החוצה</td></tr>\n<tr><td><b>Supination</b></td><td>כף היד כלפי מעלה / קדימה</td><td><b>Pronation</b> – כלפי מטה / אחורה</td></tr>\n<tr><td><b>Protraction</b></td><td>הזזה קדימה (למשל הלסת)</td><td><b>Retraction</b> – אחורה</td></tr>\n<tr><td><b>Elevation</b></td><td>הרמה (הרמת כתפיים)</td><td><b>Depression</b> – הורדה</td></tr></table></div>\n<div class=\"tip\"><b>Ab</b>duction = <b>ab</b>sent (מתרחקת). <b>Add</b>uction = <b>add</b> (מוסיפים לגוף). <b>Sup</b>ination = מחזיקים <b>סופ</b> (soup) בכף היד.</div>\n\n<h3>קבוצות שרירים בתנועה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תפקיד</th><th>מה עושה</th><th>דוגמה (כיפוף המרפק)</th></tr>\n<tr><td><b>Agonist</b></td><td>מייצר את התנועה <b>העיקרית</b></td><td><b>Biceps brachii</b> בהרמת משקולת</td></tr>\n<tr><td><b>Antagonist</b></td><td><b>מחזיר</b> את הגפה למקום; <b>נרפה</b> בזמן התנועה העיקרית</td><td><b>Triceps brachii</b> ביישור האמה</td></tr>\n<tr><td><b>Synergist</b></td><td>עוזר לאגוניסט ומייצר תנועה דומה</td><td><b>Brachioradialis</b> ו-<b>brachialis</b></td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Origin – לא זז (proximal); insertion – זז (distal).</li>\n<li>Tendon = שריר לעצם (רצועה/ligament = עצם לעצם).</li>\n<li>Abduction = הרחקה; adduction = קירוב.</li>\n<li>Supination = כף יד למעלה; pronation = למטה.</li>\n<li>Dorsiflexion = רגל למעלה; plantar flexion = לעמוד על בהונות.</li>\n<li>בכיפוף המרפק: biceps = agonist, triceps = antagonist.</li>\n<li>שריר רק מושך – לא דוחף.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The muscular system</h3>\n<ul>\n<li>About <b>700</b> muscles. Most produce <b>movement</b>; a few mainly <b>stabilize</b> bones so other muscles work better.</li>\n<li>A muscle exerts force <b>only when contracting</b> (it pulls, it does not push).</li>\n</ul>\n\n<h3>Muscle attachments</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>Meaning</th></tr>\n<tr><td><b>Origin</b></td><td>The attachment that <b>does not move</b> during contraction; usually <b>proximal</b></td></tr>\n<tr><td><b>Insertion</b></td><td>The attachment that <b>moves</b> during contraction; usually <b>distal</b></td></tr>\n<tr><td><b>Fascia</b></td><td>A layer of fibrous tissue surrounding muscles</td></tr>\n<tr><td><b>Tendon</b></td><td>A cord-like fibrous connective tissue joining <b>muscle to bone</b>; withstands tension. Mostly closely packed <b>collagen</b> fibers, with <b>elastin</b> for elasticity</td></tr>\n<tr><td><b>Aponeurosis</b></td><td>A broad, sheet-like layer of connective tissue (tendon-like composition); spreads tension over a wide area or several muscles</td></tr></table></div>\n<p>Most skeletal muscles attach to bone, but some attach to other muscles, fascia or the skin.</p>\n\n<h3>Movements</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Movement</th><th>Meaning</th><th>Opposite</th></tr>\n<tr><td><b>Flexion</b></td><td>Decreasing the angle at a joint (bending)</td><td><b>Extension</b> – increasing the angle (straightening)</td></tr>\n<tr><td><b>Abduction</b></td><td>Moving away from the midline</td><td><b>Adduction</b> – toward the midline</td></tr>\n<tr><td><b>Circumduction</b></td><td>Circular movement of a limb (a combination)</td><td></td></tr>\n<tr><td><b>Medial rotation</b></td><td>Rotating inward toward the midline</td><td><b>Lateral rotation</b> – outward</td></tr>\n<tr><td><b>Dorsiflexion</b></td><td>Lifting the foot upward</td><td><b>Plantar flexion</b> – pointing it down (standing on toes)</td></tr>\n<tr><td><b>Inversion</b></td><td>Turning the sole inward</td><td><b>Eversion</b> – outward</td></tr>\n<tr><td><b>Supination</b></td><td>Palm facing up / forward</td><td><b>Pronation</b> – down / backward</td></tr>\n<tr><td><b>Protraction</b></td><td>Moving forward (e.g. the jaw)</td><td><b>Retraction</b> – backward</td></tr>\n<tr><td><b>Elevation</b></td><td>Raising (shrugging the shoulders)</td><td><b>Depression</b> – lowering</td></tr></table></div>\n<div class=\"tip\"><b>Ab</b>duction = <b>ab</b>sent (moves away). <b>Add</b>uction = <b>add</b> (to the body). <b>Sup</b>ination = holding a bowl of <b>soup</b>.</div>\n\n<h3>Muscle groups in a movement</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Role</th><th>What it does</th><th>Example (elbow flexion)</th></tr>\n<tr><td><b>Agonist</b></td><td>Produces the <b>primary</b> movement</td><td><b>Biceps brachii</b> lifting a weight</td></tr>\n<tr><td><b>Antagonist</b></td><td><b>Returns</b> the limb; <b>relaxes</b> during the primary movement</td><td><b>Triceps brachii</b> extending the forearm</td></tr>\n<tr><td><b>Synergist</b></td><td>Assists the agonist with a similar motion</td><td><b>Brachioradialis</b> and <b>brachialis</b></td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Origin – does not move (proximal); insertion – moves (distal).</li>\n<li>Tendon = muscle to bone (a ligament = bone to bone).</li>\n<li>Abduction = away; adduction = toward.</li>\n<li>Supination = palm up; pronation = palm down.</li>\n<li>Dorsiflexion = foot up; plantar flexion = standing on toes.</li>\n<li>In elbow flexion: biceps = agonist, triceps = antagonist.</li>\n<li>A muscle only pulls – it never pushes.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Number of muscles in the body",
+   "About 700"
+  ],
+  [
+   "When does a muscle exert force?",
+   "Only when contracting (it pulls)"
+  ],
+  [
+   "Origin",
+   "Attachment that does not move during contraction; usually proximal"
+  ],
+  [
+   "Insertion",
+   "Attachment that moves during contraction; usually distal"
+  ],
+  [
+   "Fascia",
+   "Fibrous tissue layer surrounding muscles"
+  ],
+  [
+   "Tendon",
+   "Cord-like collagen connective tissue joining muscle to bone; elastin adds elasticity"
+  ],
+  [
+   "Aponeurosis",
+   "Broad sheet of tendon-like connective tissue that spreads tension"
+  ],
+  [
+   "Flexion vs. extension",
+   "Flexion: decreases the joint angle\nExtension: increases it"
+  ],
+  [
+   "Abduction vs. adduction",
+   "Abduction: away from the midline\nAdduction: toward the midline"
+  ],
+  [
+   "Circumduction",
+   "Circular movement of a limb"
+  ],
+  [
+   "Dorsiflexion vs. plantar flexion",
+   "Dorsiflexion: foot up\nPlantar flexion: foot down (on toes)"
+  ],
+  [
+   "Inversion vs. eversion",
+   "Sole turned inward / outward"
+  ],
+  [
+   "Supination vs. pronation",
+   "Supination: palm up/forward\nPronation: palm down/backward"
+  ],
+  [
+   "Protraction vs. retraction",
+   "Moving forward / backward"
+  ],
+  [
+   "Elevation vs. depression",
+   "Raising / lowering (e.g. shoulders)"
+  ],
+  [
+   "Agonist",
+   "Muscle producing the primary movement (biceps in elbow flexion)"
+  ],
+  [
+   "Antagonist",
+   "Muscle that returns the limb and relaxes during the movement (triceps)"
+  ],
+  [
+   "Synergist",
+   "Muscle assisting the agonist (brachioradialis, brachialis)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The muscular system includes about how many muscles?",
+   "o": [
+    "400",
+    "700",
+    "206",
+    "1,500"
+   ],
+   "a": 1,
+   "e": "כ-700 שרירים.",
+   "eEn": "About 700 muscles."
+  },
+  {
+   "q": "Muscles can exert force only when they:",
+   "o": [
+    "Push",
+    "Contract",
+    "Relax",
+    "Stretch passively"
+   ],
+   "a": 1,
+   "e": "שריר רק מושך בזמן כיווץ.",
+   "eEn": "A muscle only pulls when it contracts."
+  },
+  {
+   "q": "The attachment site that does NOT move during contraction is the:",
+   "o": [
+    "Insertion",
+    "Origin",
+    "Fascia",
+    "Tendon"
+   ],
+   "a": 1,
+   "e": "Origin – קבוע, בדרך כלל proximal.",
+   "eEn": "Origin – fixed, usually proximal."
+  },
+  {
+   "q": "The insertion of a muscle is usually:",
+   "o": [
+    "Distal and movable",
+    "On the fascia only",
+    "On the same bone as the origin",
+    "Proximal and fixed"
+   ],
+   "a": 0,
+   "e": "Insertion – זז, בדרך כלל distal.",
+   "eEn": "Insertion – moves, usually distal."
+  },
+  {
+   "q": "A tendon connects:",
+   "o": [
+    "Muscle to skin only",
+    "Muscle to bone",
+    "Bone to bone",
+    "Nerve to muscle"
+   ],
+   "a": 1,
+   "e": "גיד – שריר לעצם.",
+   "eEn": "A tendon – muscle to bone."
+  },
+  {
+   "q": "Tendons are mainly made of:",
+   "o": [
+    "Keratin",
+    "Closely packed collagen fibers",
+    "Cartilage",
+    "Actin"
+   ],
+   "a": 1,
+   "e": "קולגן צפוף, עם elastin לגמישות.",
+   "eEn": "Dense collagen, with elastin for elasticity."
+  },
+  {
+   "q": "A broad, sheet-like connective tissue layer that spreads tension over several muscles is a(n):",
+   "o": [
+    "Tendon",
+    "Aponeurosis",
+    "Fascia",
+    "Ligament"
+   ],
+   "a": 1,
+   "e": "Aponeurosis – יריעה רחבה.",
+   "eEn": "Aponeurosis – a broad sheet."
+  },
+  {
+   "q": "Bending the elbow so that the angle decreases is:",
+   "o": [
+    "Abduction",
+    "Rotation",
+    "Flexion",
+    "Extension"
+   ],
+   "a": 2,
+   "e": "Flexion – הקטנת הזווית.",
+   "eEn": "Flexion – decreasing the angle."
+  },
+  {
+   "q": "Raising the arm sideways away from the body is:",
+   "o": [
+    "Abduction",
+    "Flexion",
+    "Pronation",
+    "Adduction"
+   ],
+   "a": 0,
+   "e": "Abduction – הרחקה מקו האמצע.",
+   "eEn": "Abduction – away from the midline."
+  },
+  {
+   "q": "Turning the palm to face upward is:",
+   "o": [
+    "Supination",
+    "Eversion",
+    "Inversion",
+    "Pronation"
+   ],
+   "a": 0,
+   "e": "Supination – כף היד למעלה.",
+   "eEn": "Supination – palm up."
+  },
+  {
+   "q": "Standing on your toes involves:",
+   "o": [
+    "Plantar flexion",
+    "Inversion",
+    "Elevation",
+    "Dorsiflexion"
+   ],
+   "a": 0,
+   "e": "Plantar flexion – הורדת כף הרגל.",
+   "eEn": "Plantar flexion – pointing the foot down."
+  },
+  {
+   "q": "Shrugging the shoulders upward is:",
+   "o": [
+    "Depression",
+    "Retraction",
+    "Elevation",
+    "Protraction"
+   ],
+   "a": 2,
+   "e": "Elevation – הרמה.",
+   "eEn": "Elevation – raising."
+  },
+  {
+   "q": "Circular movement of a limb is called:",
+   "o": [
+    "Rotation",
+    "Eversion",
+    "Circumduction",
+    "Protraction"
+   ],
+   "a": 2,
+   "e": "Circumduction – תנועה מעגלית.",
+   "eEn": "Circumduction – circular movement."
+  },
+  {
+   "q": "When flexing the arm to pick up a weight, the biceps brachii acts as the:",
+   "o": [
+    "Synergist",
+    "Agonist",
+    "Fixator",
+    "Antagonist"
+   ],
+   "a": 1,
+   "e": "הביספס מייצר את התנועה העיקרית.",
+   "eEn": "The biceps produces the primary movement."
+  },
+  {
+   "q": "The muscle that returns the limb to its original position and relaxes during the primary movement is the:",
+   "o": [
+    "Antagonist",
+    "Synergist",
+    "Origin",
+    "Agonist"
+   ],
+   "a": 0,
+   "e": "Antagonist – למשל triceps בכיפוף המרפק.",
+   "eEn": "Antagonist – e.g. the triceps in elbow flexion."
+  },
+  {
+   "q": "During forearm flexion, the brachioradialis and brachialis help the biceps. They are:",
+   "o": [
+    "Synergists",
+    "Antagonists",
+    "Agonists",
+    "Tendons"
+   ],
+   "a": 0,
+   "e": "Synergists – עוזרים לאגוניסט.",
+   "eEn": "Synergists – they assist the agonist."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו תנועה?",
+    "bins": {
+     "fl": "Flexion",
+     "ex": "Extension",
+     "ab": "Abduction",
+     "ad": "Adduction",
+     "su": "Supination",
+     "pr": "Pronation"
+    },
+    "items": [
+     [
+      "Bending the elbow",
+      "fl"
+     ],
+     [
+      "Bending the knee",
+      "fl"
+     ],
+     [
+      "Straightening the elbow",
+      "ex"
+     ],
+     [
+      "Straightening the knee",
+      "ex"
+     ],
+     [
+      "Raising the arm sideways",
+      "ab"
+     ],
+     [
+      "Spreading the legs apart",
+      "ab"
+     ],
+     [
+      "Bringing the arm back to the side",
+      "ad"
+     ],
+     [
+      "Palm turned up",
+      "su"
+     ],
+     [
+      "Holding a bowl of soup",
+      "su"
+     ],
+     [
+      "Palm turned down",
+      "pr"
+     ]
+    ]
+   },
+   {
+    "t": "ומה עם התנועות האלה?",
+    "bins": {
+     "df": "Dorsiflexion",
+     "pf": "Plantar flexion",
+     "inv": "Inversion",
+     "ev": "Eversion",
+     "el": "Elevation",
+     "de": "Depression"
+    },
+    "items": [
+     [
+      "Lifting the toes toward the shin",
+      "df"
+     ],
+     [
+      "Standing on tiptoe",
+      "pf"
+     ],
+     [
+      "Sole turned inward",
+      "inv"
+     ],
+     [
+      "Sole turned outward",
+      "ev"
+     ],
+     [
+      "Shrugging the shoulders",
+      "el"
+     ],
+     [
+      "Lowering the shoulders",
+      "de"
+     ]
+    ]
+   },
+   {
+    "t": "מה התפקיד בכיפוף המרפק?",
+    "bins": {
+     "ag": "Agonist",
+     "an": "Antagonist",
+     "sy": "Synergist"
+    },
+    "items": [
+     [
+      "Biceps brachii",
+      "ag"
+     ],
+     [
+      "Produces the primary movement",
+      "ag"
+     ],
+     [
+      "Triceps brachii",
+      "an"
+     ],
+     [
+      "Relaxes during the movement",
+      "an"
+     ],
+     [
+      "Brachialis",
+      "sy"
+     ],
+     [
+      "Brachioradialis",
+      "sy"
+     ]
+    ]
+   },
+   {
+    "t": "מבנה החיבור",
+    "bins": {
+     "ori": "Origin",
+     "ins": "Insertion",
+     "ten": "Tendon",
+     "apo": "Aponeurosis",
+     "fas": "Fascia"
+    },
+    "items": [
+     [
+      "Does not move during contraction",
+      "ori"
+     ],
+     [
+      "Usually proximal",
+      "ori"
+     ],
+     [
+      "Moves during contraction",
+      "ins"
+     ],
+     [
+      "Usually distal",
+      "ins"
+     ],
+     [
+      "Cord of collagen joining muscle to bone",
+      "ten"
+     ],
+     [
+      "Broad sheet spreading tension",
+      "apo"
+     ],
+     [
+      "Fibrous layer surrounding a muscle",
+      "fas"
+     ]
+    ]
+   }
+  ]
+ }
+}

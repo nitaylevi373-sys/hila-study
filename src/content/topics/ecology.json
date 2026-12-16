@@ -1,0 +1,653 @@
+{
+ "id": "ecology",
+ "subject": "bio",
+ "group": "evo",
+ "title": "אקולוגיה",
+ "en": "4.1 Ecology",
+ "summary": "\n<h3>מבוא</h3>\n<ul>\n<li><b>Ecology</b> – חקר האינטראקציות בין אורגניזמים לבין עצמם ולסביבה הפיזית. 5 רמות: <b>אורגניזם</b> (התאמות), <b>אוכלוסייה</b> (גודל ופיזור), <b>קהילה</b> (יחסים בין מינים), <b>מערכת אקולוגית</b> (זרימת אנרגיה וחומרים), <b>ביוספרה</b> (השפעת האדם).</li>\n<li><b>Abiotic</b> – גורמים דוממים: טמפרטורה, חמצן, pH, רוח, חומרי הזנה, מים וגשם, סוג קרקע. <b>Biotic</b> – היצורים החיים בסביבה.</li>\n</ul>\n<h3>Biomes</h3>\n<ul>\n<li><b>Biome</b> = מערכת אקולוגית של צמחים ובעלי חיים שמותאמים לאקלים מסוים. יבשתיים (מושפעים בעיקר מטמפרטורה וגשם) ומימיים.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Biome</th><th>איפה / מאפיין</th></tr>\n<tr><td><b>Tropical forest</b></td><td>סביב קו המשווה (Amazon)</td></tr>\n<tr><td><b>Desert</b></td><td>חם ויבש, בעיקר סביב קו רוחב 30° צפון ודרום</td></tr>\n<tr><td><b>Grassland</b></td><td>למשל הסוואנה האפריקאית</td></tr>\n<tr><td><b>Temperate forest</b></td><td>קווי רוחב 30°–60°</td></tr>\n<tr><td><b>Coniferous (taiga)</b></td><td>50°–60° צפון</td></tr>\n<tr><td><b>Tundra</b></td><td>קר ויבש, קרקע קפואה <b>permafrost</b>, באזור הארקטי</td></tr></table></div>\n<h3>אקולוגיה של פרט</h3>\n<ul>\n<li><b>Physiological</b> – למשל יותר erythrocytes בגובה רב. <b>Morphological</b> – למשל פרווה עבה בחורף. <b>Behavioral</b> – למשל הרגלי foraging לפי זמינות מזון.</li>\n</ul>\n<h3>אקולוגיה של אוכלוסיות</h3>\n<ul>\n<li><b>Population range</b> – האזור שבו מצויה האוכלוסייה (לא סטטי).</li>\n<li><b>Dispersion</b>: <b>random</b>, <b>clumped</b>, <b>uniform</b> – תלוי במשאבים, יכולת התפשטות והתנהגות חברתית.</li>\n<li><b>Territoriality</b> – הגנה על חלק מה-home range ושימוש בלעדי במשאביו; הגנה ע\"י display (למשל שירת ציפור) ואגרסיה. יתרון: גישה למשאבים; חיסרון: <b>יקר באנרגיה</b> ועלול למשוך טורפים.</li>\n<li><b>Demography</b> – גורמים לגודל ומבנה אוכלוסייה. <b>Generation</b> – הזמן הממוצע מלידת פרט ללידת צאצאו הראשון. גדלה ע\"י <b>reproduction ו-immigration</b>, קטנה ע\"י <b>death ו-emigration</b>.</li>\n<li><b>Birth rate (fecundity)</b>, <b>death rate (mortality)</b>, <b>survivorship</b> – אחוז מהאוכלוסייה שמגיע לגיל מסוים.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Survivorship curve</th><th>מאפיין</th></tr>\n<tr><td><b>Type I</b></td><td>הישרדות גבוהה לאורך החיים ואז צניחה בזקנה (בני אדם)</td></tr>\n<tr><td><b>Type II</b></td><td>סיכוי שווה למות בכל גיל</td></tr>\n<tr><td><b>Type III</b></td><td>הרבה צאצאים, מעטים שורדים לרבייה (ואז לרוב חיים לזקנה)</td></tr></table></div>\n<h3>גידול אוכלוסייה</h3>\n<ul>\n<li><b>Carrying capacity</b> – מספר הפרטים שהסביבה יכולה לקיים לאורך זמן.</li>\n<li><b>Exponential</b> (עקומת <b>J</b>): lag phase ← גידול מואץ כל עוד יש משאבים; לא יכול להימשך לנצח.</li>\n<li><b>Logistic</b> (עקומת <b>S</b>), 4 שלבים: lag ← exponential ← <b>logistic</b> (האטה בגלל מגבלות סביבה) ← <b>stable equilibrium</b> (births ≈ deaths, ב-carrying capacity).</li>\n<li><b>Predator–prey cycles</b>: טרף מתרבה ← יותר טורפים ← טרף נעלם ← טורפים רעבים… (דוגמה: snowshoe hare ו-Canada lynx).</li>\n</ul>\n<h3>אקולוגיה של קהילות: יחסי גומלין</h3>\n<ul>\n<li><b>Fitness</b> – יכולת לשרוד ולהתרבות. אינטראקציה חיובית (+), שלילית (–) או ניטרלית (0).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>יחס</th><th>סימן</th><th>תיאור</th></tr>\n<tr><td><b>Commensalism</b></td><td>0/+</td><td>מין אחד נהנה, האחר לא מושפע</td></tr>\n<tr><td><b>Competition</b></td><td>–/–</td><td>שימוש באותו משאב; fitness נמוך לשניהם. <b>Intraspecific</b> (אותו מין; מתגברת עם צפיפות) ו-<b>interspecific</b></td></tr>\n<tr><td><b>Consumption</b></td><td>–/+</td><td><b>Herbivory</b> (צמחים/אצות), <b>parasitism</b> (טפיל קטן, לאורך זמן, לא בהכרח קטלני ל-host), <b>predation</b> (הורג וצורך את רוב הטרף; גם זרעים)</td></tr>\n<tr><td><b>Mutualism</b></td><td>+/+</td><td>חיידקי מעיים ובעל חיים (בית גידול ↔ עזרה בעיכול); clownfish ו-sea anemone. זו לא אלטרואיזם – כל צד מקדם את האינטרס שלו</td></tr></table></div>\n<h3>הגנות טרף</h3>\n<ul>\n<li>חושים חדים, מהירות, שריון, קוצים, זנב שנשבר, הגנה כימית.</li>\n<li><b>Camouflage</b> – הטמעות ברקע. <b>Warning coloration</b> – מסמן סכנה (poison arrow frogs). <b>Mimicry</b> – דמיון למין עם הגנה חזקה (hoverflies מחקים דבורים וצרעות).</li>\n</ul>\n<h3>Keystone species</h3>\n<p>מין שמשפיע על כדאיות הקהילה כולה גם אם מספרו קטן; הכחדתו גוררת הכחדות ואובדן מגוון. דוגמה: עטלפים ביערות הגשם של העולם הישן – מאביקים ומפזרים זרעים.</p>\n<h3>מערכת אקולוגית: שרשראות מזון</h3>\n<ul>\n<li><b>Autotroph (producer)</b> – מייצר חומר אורגני מ-CO₂ (צמחים, חיידקים וארכאות מסוימים). <b>Heterotroph (consumer)</b> – חייב לקבל חומר אורגני מאחרים (כל הפטריות ובעלי החיים): <b>herbivores, carnivores, omnivores</b>.</li>\n<li><b>Decomposers</b> – <b>detritivores</b> (תולעים, חיידקים; אוכלים פסולת אורגנית) ו-<b>saprophytes</b> (עיכול חיצוני, למשל פטריות).</li>\n<li><b>Food chain</b> = מסלול טריפה אחד; <b>food web</b> = רשת של שרשראות.</li>\n<li><b>Trophic level</b>: primary producers (photosynthesis – כך נכנסת האנרגיה) ← primary consumers ← secondary ← tertiary.</li>\n<li><b>Biomass</b> – המסה היבשה הכוללת; מדד עקיף לאנרגיה.</li>\n<li><b>כלל ה-10%</b>: בין רמה טרופית אחת לבאה עוברים בממוצע רק ~10% מהאנרגיה (השאר ל-respiration או לא נצרך). לכן ה-biomass ברמות גבוהות קטן בהרבה. Decomposers ממחזרים מכל הרמות.</li>\n</ul>\n<h3>השפעת האדם על הביוספרה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>נושא</th><th>עיקרי</th></tr>\n<tr><td><b>Biomagnification</b></td><td>כימיקל כמו <b>DDT</b> (קוטל חרקים משנות ה-40, נגד מלריה וטיפוס; נאסר ב-1972) מצטבר ועובר בין רמות ← ריכוז גבוה יותר ברמות גבוהות. פלנקטון ← צדפות ושרימפס (פי 10) … נשרים בראש ירדו בפוריות ובגודל אוכלוסייה</td></tr>\n<tr><td><b>Acid rain</b></td><td>שריפת פחם עם גופרית ← sulfuric acid ← גשם חומצי; פוגע במקורות מים, בעלי חיים ימיים ועצים</td></tr>\n<tr><td><b>Resource depletion</b></td><td>צריכה מהירה מהחידוש: כריתת יערות (אובדן בית גידול, הפרעה למחזור המים, איבוד חומרים; יערות הגשם עלולים להיעלם תוך ~30 שנה), מינרלים (נחושת, אבץ), דלקים מאובנים</td></tr>\n<tr><td><b>Eutrophication</b></td><td>עודף מינרלים (זרחן וחנקן מדשנים) ← צמיחת אצות מוגזמת ← מוות ופירוק ← <b>ירידה בחמצן</b> ← מוות מינים מימיים; מים עכורים חוסמים אור</td></tr>\n<tr><td><b>Zoonotic diseases</b></td><td>זיהומים שעוברים בין בעלי חיים לאדם (חיידקים, וירוסים, טפילים): דבר, צהבת, סלמונלה, שפעת, כולרה, HIV, Ebola, COVID-19, SARS… כ-<b>60%</b> מהפתוגנים האנושיים. סיבות: חוות גדולות (שפעת החזירים), ציד ושחיטה (HIV, COVID, SARS), חיות מחמד (toxoplasmosis מחתולים)</td></tr></table></div>\n<h3>שכבת האוזון</h3>\n<ul>\n<li>שכבה דקה באטמוספרה עם ריכוז גבוה של O₃ (~3 מולקולות לכל 10 מיליון אוויר) שבולעת <b>UV</b>. <b>UVB</b> – כוויות שמש וסרטן עור קל; <b>UVA</b> – חזקה יותר, חודרת עמוק, סרטן קטלני (melanoma).</li>\n<li>אוזון נהרס ונוצר בטבע; זיהום אנושי מפר את האיזון. <b>CFCs</b> (פחמן, כלור, פלואור; בעבר במקררים ובפלסטיק) הורסים אותו. \"חורי אוזון\" – אזורי נזק, השכבה דקה ביותר ליד הקטבים. בשנות ה-70 נאסרו מוצרי CFC ← השכבה מתאוששת לאט.</li>\n</ul>\n<h3>התחממות גלובלית</h3>\n<ul>\n<li><b>Weather</b> – תנאי אטמוספרה קצרי טווח. <b>Climate</b> – דפוס ממוצע ארוך טווח. <b>Global warming</b> – עליית הטמפרטורה הממוצעת; פוגעת בטונדרה, שוניות אלמוג, האמזונס, מנגרוב.</li>\n<li><b>Ocean acidification</b> – האוקיינוס סופג CO₂ ונעשה חומצי ← פוגע בצדפות ובאלמוגים. <b>Coral bleaching</b> – אצות צבעוניות שחיות באלמוגים מזינות אותם; במים חמים האצות מתות והאלמוג הופך לבן ומורעב. ה-Amazon מכיל חצי מיערות הגשם שנותרו; בצורות ארוכות גורמות לאובדן מינים.</li>\n<li><b>Arctic</b> מתחמם פי <b>2</b> מהר יותר. הפשרת קרח הורסת בתי גידול, מאיצה שינוי אקלים (קרח מחזיר אור, מים בולעים) ומעלה את פני הים.</li>\n<li><b>Climate change</b> – שינויים בדפוסי טמפרטורה וגשם; תופעה טבעית, אבל הקצב חסר תקדים ונגרם מפעילות אנושית.</li>\n</ul>\n<h3>אפקט החממה</h3>\n<ul>\n<li>אנרגיית השמש מגיעה כאור נראה; חלק מוחזר כקרינת חום ונלכד ע\"י <b>greenhouse gases</b>: <b>CO₂, CH₄ (methane), nitrous oxides</b>.</li>\n<li>האפקט הטבעי שומר על ~<b>15°C</b> ממוצע. שריפת דלקים מאובנים מגבירה אותו; רמת ה-CO₂ בעלייה מתמדת.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Commensalism 0/+, competition –/–, consumption –/+, mutualism +/+.</li>\n<li>Type I = בני אדם; Type III = הרבה צאצאים ומעטים שורדים.</li>\n<li>Eutrophication ← ירידה בחמצן (לא עלייה); Biomagnification ← ריכוז עולה ברמות גבוהות.</li>\n<li>האנרגיה נכנסת למערכת בפוטוסינתזה; רק ~10% עוברים בין רמות.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Introduction</h3>\n<ul>\n<li><b>Ecology</b> – the study of how organisms interact with each other and their physical environment. 5 levels: <b>organism</b> (adaptations), <b>population</b> (size and distribution), <b>community</b> (species interactions), <b>ecosystem</b> (flow of energy and nutrients), <b>biosphere</b> (human impact).</li>\n<li><b>Abiotic</b> – non-living factors: temperature, oxygen, pH, wind, nutrients, water and precipitation, soil type. <b>Biotic</b> – the living organisms in the environment.</li>\n</ul>\n<h3>Biomes</h3>\n<ul>\n<li>A <b>biome</b> = an ecosystem of plants and animals adapted to a certain climate. Terrestrial (influenced mostly by temperature and rainfall) and aquatic.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Biome</th><th>Where / feature</th></tr>\n<tr><td><b>Tropical forest</b></td><td>Around the equator (Amazon)</td></tr>\n<tr><td><b>Desert</b></td><td>Hot and dry, mainly around latitude 30° N and S</td></tr>\n<tr><td><b>Grassland</b></td><td>e.g. the African savannah</td></tr>\n<tr><td><b>Temperate forest</b></td><td>Latitudes 30°–60°</td></tr>\n<tr><td><b>Coniferous (taiga)</b></td><td>50°–60° N</td></tr>\n<tr><td><b>Tundra</b></td><td>Cold and dry, frozen soil <b>permafrost</b>, Arctic region</td></tr></table></div>\n<h3>Ecology of the individual</h3>\n<ul>\n<li><b>Physiological</b> – e.g. more erythrocytes at high altitude. <b>Morphological</b> – e.g. thicker coat in winter. <b>Behavioral</b> – e.g. foraging habits depending on food availability.</li>\n</ul>\n<h3>Ecology of populations</h3>\n<ul>\n<li><b>Population range</b> – the area where the population is found (not static).</li>\n<li><b>Dispersion</b>: <b>random</b>, <b>clumped</b>, <b>uniform</b> – depends on resources, ability to spread and social behavior.</li>\n<li><b>Territoriality</b> – defending part of the home range and using its resources exclusively; by displays (e.g. a bird singing) and aggression. Benefit: access to resources; cost: <b>energetically expensive</b> and may attract predators.</li>\n<li><b>Demography</b> – factors determining population size and structure. <b>Generation</b> – average time between an individual’s birth and the birth of its first offspring. Population grows by <b>reproduction and immigration</b>, declines by <b>death and emigration</b>.</li>\n<li><b>Birth rate (fecundity)</b>, <b>death rate (mortality)</b>, <b>survivorship</b> – percentage of a population that survives to a given age.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Survivorship curve</th><th>Feature</th></tr>\n<tr><td><b>Type I</b></td><td>High survival throughout life, drops in old age (humans)</td></tr>\n<tr><td><b>Type II</b></td><td>Equal chance of dying at any age</td></tr>\n<tr><td><b>Type III</b></td><td>Many offspring, few survive to reproduce (and those usually live to old age)</td></tr></table></div>\n<h3>Population growth</h3>\n<ul>\n<li><b>Carrying capacity</b> – the number of individuals the environment can sustain indefinitely.</li>\n<li><b>Exponential</b> (<b>J</b> curve): lag phase → accelerating growth while resources last; cannot go on forever.</li>\n<li><b>Logistic</b> (<b>S</b> curve), 4 phases: lag → exponential → <b>logistic</b> (slowing from environmental limits) → <b>stable equilibrium</b> (births ≈ deaths, at carrying capacity).</li>\n<li><b>Predator–prey cycles</b>: prey multiplies → more predators → prey dwindles → predators starve… (snowshoe hare and Canada lynx).</li>\n</ul>\n<h3>Ecology of communities: species interactions</h3>\n<ul>\n<li><b>Fitness</b> – ability to survive and reproduce. Interactions can be positive (+), negative (–) or neutral (0).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Interaction</th><th>Sign</th><th>Description</th></tr>\n<tr><td><b>Commensalism</b></td><td>0/+</td><td>One species benefits, the other is unaffected</td></tr>\n<tr><td><b>Competition</b></td><td>–/–</td><td>Use of the same resource; lower fitness for both. <b>Intraspecific</b> (same species; intensifies with density) and <b>interspecific</b></td></tr>\n<tr><td><b>Consumption</b></td><td>–/+</td><td><b>Herbivory</b> (plants/algae), <b>parasitism</b> (small parasite, long period, not necessarily fatal to the host), <b>predation</b> (kills and eats most of the prey; also seeds)</td></tr>\n<tr><td><b>Mutualism</b></td><td>+/+</td><td>Gut bacteria and animals (habitat ↔ digestive help); clownfish and sea anemones. Not altruism – each side pursues its own self-interest</td></tr></table></div>\n<h3>Prey defenses</h3>\n<ul>\n<li>Sharp senses, speed, armor, spines, detachable tails, chemical defenses.</li>\n<li><b>Camouflage</b> – blending into the background. <b>Warning coloration</b> – signals danger (poison arrow frogs). <b>Mimicry</b> – resembling a species with strong defenses (hoverflies mimic bees and wasps).</li>\n</ul>\n<h3>Keystone species</h3>\n<p>A species that affects the viability of a whole community even if its numbers are small; its extinction can cause other extinctions and loss of biodiversity. Example: bats in Old World tropical forests – pollinators and seed dispersers.</p>\n<h3>Ecosystem: food chains</h3>\n<ul>\n<li><b>Autotroph (producer)</b> – makes organic compounds from CO₂ (most plants, some bacteria and archaea). <b>Heterotroph (consumer)</b> – must obtain organic compounds from others (all fungi and animals): <b>herbivores, carnivores, omnivores</b>.</li>\n<li><b>Decomposers</b> – <b>detritivores</b> (worms, bacteria; eat organic waste) and <b>saprophytes</b> (external digestion, e.g. fungi).</li>\n<li><b>Food chain</b> = one predatory pathway; <b>food web</b> = network of chains.</li>\n<li><b>Trophic level</b>: primary producers (photosynthesis – how energy enters) → primary consumers → secondary → tertiary.</li>\n<li><b>Biomass</b> – total dry mass; an indirect index of energy.</li>\n<li><b>10% rule</b>: only ~10% of energy passes from one trophic level to the next (the rest goes to respiration or is not consumed). So biomass at higher levels is far smaller. Decomposers recycle from all levels.</li>\n</ul>\n<h3>Human impacts on the biosphere</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Topic</th><th>Key points</th></tr>\n<tr><td><b>Biomagnification</b></td><td>A chemical like <b>DDT</b> (1940s pesticide used against malaria and typhus; banned in 1972) accumulates and passes between levels → higher concentration at higher levels. Plankton → clams and shrimp (10×) … eagles at the top declined in fertility and population</td></tr>\n<tr><td><b>Acid rain</b></td><td>Burning sulfur-containing coal → sulfuric acid → acidic rain; harms water sources, aquatic animals and trees</td></tr>\n<tr><td><b>Resource depletion</b></td><td>Consumption faster than replenishment: deforestation (habitat loss, water-cycle disruption, nutrient loss; rainforests may be gone in ~30 years), minerals (copper, zinc), fossil fuels</td></tr>\n<tr><td><b>Eutrophication</b></td><td>Excess minerals (phosphorus and nitrogen from fertilizers) → excess algae growth → death and decomposition → <b>oxygen depletion</b> → death of aquatic species; murky water blocks sunlight</td></tr>\n<tr><td><b>Zoonotic diseases</b></td><td>Spread between animals and humans (bacteria, viruses, parasites): plague, flu, cholera, salmonella, HIV, Ebola, COVID-19, SARS… ~<b>60%</b> of human pathogens. Causes: large farms (swine flu), hunting and butchering (HIV, COVID, SARS), pets (toxoplasmosis from cats)</td></tr></table></div>\n<h3>The ozone layer</h3>\n<ul>\n<li>A thin atmospheric layer with high ozone (O₃) concentration (~3 molecules per 10 million of air) that absorbs <b>UV</b>. <b>UVB</b> – sunburn and mild skin cancers; <b>UVA</b> – more potent, penetrates deeper, deadly melanoma.</li>\n<li>Ozone is constantly destroyed and reformed naturally; human pollution upsets the balance. <b>CFCs</b> (carbon, chlorine, fluorine; formerly in refrigerants and plastics) deplete it. “Ozone holes” – areas of damage; the layer is thinnest near the poles. CFC products were banned from the 1970s → slow recovery.</li>\n</ul>\n<h3>Global warming</h3>\n<ul>\n<li><b>Weather</b> – short-term atmospheric conditions. <b>Climate</b> – long-term average pattern. <b>Global warming</b> – rise in the planet’s average temperature; damages the tundra, coral reefs, the Amazon, mangroves.</li>\n<li><b>Ocean acidification</b> – the ocean absorbs CO₂ and becomes more acidic, harming shellfish and corals. <b>Coral bleaching</b> – colorful algae living in corals feed them; in warmer water the algae die and the coral turns white and starves. The Amazon holds half of the remaining tropical forests; long droughts cause species loss.</li>\n<li>The <b>Arctic</b> is warming <b>twice</b> as fast. Melting ice destroys habitats, speeds climate change (ice reflects sunlight, water absorbs it) and raises sea levels.</li>\n<li><b>Climate change</b> – changes in temperature and precipitation patterns; natural in the past, but the rate is unprecedented and human-caused.</li>\n</ul>\n<h3>The greenhouse effect</h3>\n<ul>\n<li>Solar energy arrives as visible light; some is re-radiated as heat and trapped by <b>greenhouse gases</b>: <b>CO₂, CH₄ (methane), nitrous oxides</b>.</li>\n<li>The natural effect keeps Earth at ~<b>15°C</b> on average. Burning fossil fuels strengthens it; atmospheric CO₂ has been rising steadily.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Commensalism 0/+, competition –/–, consumption –/+, mutualism +/+.</li>\n<li>Type I = humans; Type III = many offspring, few survive.</li>\n<li>Eutrophication → oxygen drops (not rises); biomagnification → concentration rises at higher levels.</li>\n<li>Energy enters by photosynthesis; only ~10% passes between levels.</li>\n</ul></div>",
+ "cards": [
+  [
+   "5 levels of ecology",
+   "Organisms, populations, communities, ecosystems, biosphere"
+  ],
+  [
+   "Abiotic vs. biotic factors",
+   "Abiotic: non-living (temperature, pH, water, soil…)\nBiotic: living organisms"
+  ],
+  [
+   "Biome",
+   "Ecosystem of plants and animals adapted to a certain climate"
+  ],
+  [
+   "What mainly shapes terrestrial biomes?",
+   "Temperature and rainfall"
+  ],
+  [
+   "Tundra",
+   "Cold and dry biome in the Arctic with frozen soil (permafrost)"
+  ],
+  [
+   "Taiga",
+   "Coniferous forest at ~50–60° north"
+  ],
+  [
+   "3 kinds of organismal responses",
+   "Physiological, morphological, behavioral"
+  ],
+  [
+   "3 dispersion patterns",
+   "Random, clumped, uniform"
+  ],
+  [
+   "Territoriality – benefit and cost",
+   "Benefit: exclusive access to resources\nCost: energetically expensive; may attract predators"
+  ],
+  [
+   "What increases a population?",
+   "Reproduction and immigration"
+  ],
+  [
+   "What decreases a population?",
+   "Death and emigration"
+  ],
+  [
+   "Survivorship curve types",
+   "Type I: high survival, drops in old age (humans)\nType II: equal death risk at all ages\nType III: many offspring, few survive to reproduce"
+  ],
+  [
+   "Carrying capacity",
+   "The number of individuals the environment can sustain indefinitely"
+  ],
+  [
+   "J-shaped vs. S-shaped growth",
+   "J: exponential (lag + exponential phases)\nS: logistic (lag, exponential, logistic, stable equilibrium)"
+  ],
+  [
+   "Stable equilibrium phase",
+   "Births ≈ deaths; population at carrying capacity"
+  ],
+  [
+   "Predator–prey cycle example",
+   "Snowshoe hare and Canada lynx"
+  ],
+  [
+   "Commensalism",
+   "0/+ : one species benefits, the other is unaffected"
+  ],
+  [
+   "Competition",
+   "–/– : intraspecific (same species) or interspecific (different species)"
+  ],
+  [
+   "Parasitism vs. predation",
+   "Parasite: small, takes tissue/nutrients over a long time, not necessarily fatal\nPredator: kills and consumes most of the prey"
+  ],
+  [
+   "Mutualism examples",
+   "Gut bacteria and animals; clownfish and sea anemones"
+  ],
+  [
+   "Camouflage, warning coloration, mimicry",
+   "Blend into the background / signal danger (poison arrow frogs) / resemble a dangerous species (hoverflies mimic wasps)"
+  ],
+  [
+   "Keystone species",
+   "Species with a large influence on community viability although few in number (e.g. bats in Old World forests)"
+  ],
+  [
+   "Autotroph vs. heterotroph",
+   "Autotroph: makes organic compounds from CO₂\nHeterotroph: must get organic compounds from other organisms"
+  ],
+  [
+   "Detritivores vs. saprophytes",
+   "Detritivores eat organic waste (worms)\nSaprophytes digest dead matter externally (fungi)"
+  ],
+  [
+   "Food chain vs. food web",
+   "One feeding pathway vs. the network of connected chains"
+  ],
+  [
+   "How does energy enter an ecosystem?",
+   "Primary producers convert solar energy by photosynthesis"
+  ],
+  [
+   "Rule of 10%",
+   "Only ~10% of energy passes to the next trophic level; biomass is far smaller at higher levels"
+  ],
+  [
+   "Biomagnification",
+   "Accumulation of a chemical (e.g. DDT) with higher concentrations at higher trophic levels"
+  ],
+  [
+   "DDT",
+   "Pesticide developed in the 1940s (fought malaria, typhus); banned in 1972; harmed eagles"
+  ],
+  [
+   "Acid rain – cause",
+   "Burning sulfur-containing coal → sulfuric acid in rain"
+  ],
+  [
+   "Eutrophication",
+   "Excess phosphorus/nitrogen → algal bloom → decomposition depletes oxygen → aquatic death"
+  ],
+  [
+   "Zoonotic diseases",
+   "Spread between animals and humans; ~60% of human pathogens"
+  ],
+  [
+   "Ozone layer function",
+   "Absorbs UV radiation (UVB: sunburn, mild cancers; UVA: deeper, melanoma)"
+  ],
+  [
+   "CFCs",
+   "Chlorofluorocarbons – deplete ozone; banned from the 1970s; layer slowly recovering"
+  ],
+  [
+   "Weather vs. climate",
+   "Weather: short-term conditions\nClimate: long-term average pattern"
+  ],
+  [
+   "Ocean acidification",
+   "Ocean absorbs more CO₂ and becomes acidic → harms shellfish and corals"
+  ],
+  [
+   "Coral bleaching",
+   "Warm water kills the algae that feed corals → corals turn white and starve"
+  ],
+  [
+   "Arctic warming rate",
+   "Twice as fast as the rest of the world; melting ice reduces reflection of sunlight"
+  ],
+  [
+   "Greenhouse gases",
+   "CO₂, methane (CH₄), nitrous oxides"
+  ],
+  [
+   "Natural greenhouse effect",
+   "Keeps Earth at ~15°C on average"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of these is an abiotic factor?",
+   "o": [
+    "A parasite population",
+    "Predator density",
+    "Pollinator abundance",
+    "Soil pH"
+   ],
+   "a": 3,
+   "e": "Abiotic – גורמים דוממים: טמפרטורה, pH, רוח, מים…",
+   "eEn": "Abiotic factors are non-living: temperature, pH, wind, water…"
+  },
+  {
+   "q": "The cold, dry biome with permafrost is the:",
+   "o": [
+    "Savannah",
+    "Tundra",
+    "Temperate forest",
+    "Taiga"
+   ],
+   "a": 1,
+   "e": "Taiga – יער מחטני.",
+   "eEn": "Taiga is coniferous forest."
+  },
+  {
+   "q": "Increased erythrocyte production at high altitude is a ___ response.",
+   "o": [
+    "Physiological",
+    "Behavioral",
+    "Genetic",
+    "Morphological"
+   ],
+   "a": 0,
+   "e": "Morphological – מבנה (פרווה עבה); behavioral – התנהגות.",
+   "eEn": "Morphological – structure (thicker coat); behavioral – behavior."
+  },
+  {
+   "q": "Individuals evenly spaced in a population show which pattern?",
+   "o": [
+    "Exponential",
+    "Random",
+    "Uniform",
+    "Clumped"
+   ],
+   "a": 2,
+   "e": "Random, clumped, uniform.",
+   "eEn": "Random, clumped, uniform."
+  },
+  {
+   "q": "A disadvantage of territoriality is that it:",
+   "o": [
+    "Prevents reproduction",
+    "Increases competition for mates only",
+    "Is energetically costly and may attract predators",
+    "Reduces access to resources"
+   ],
+   "a": 2,
+   "e": "היתרון – משאבים בלעדיים.",
+   "eEn": "The advantage is exclusive resources."
+  },
+  {
+   "q": "Population size decreases due to:",
+   "o": [
+    "Immigration only",
+    "Death and emigration",
+    "Birth and immigration",
+    "Reproduction"
+   ],
+   "a": 1,
+   "e": "גדל ע\"י reproduction ו-immigration.",
+   "eEn": "It grows by reproduction and immigration."
+  },
+  {
+   "q": "A species producing many offspring, few of which reach reproductive age, shows survivorship:",
+   "o": [
+    "Type III",
+    "Type II",
+    "Type I",
+    "Type IV"
+   ],
+   "a": 0,
+   "e": "Type I – בני אדם.",
+   "eEn": "Type I – humans."
+  },
+  {
+   "q": "An S-shaped curve levels off at the:",
+   "o": [
+    "Carrying capacity",
+    "Exponential phase",
+    "Lag phase",
+    "Biotic potential"
+   ],
+   "a": 0,
+   "e": "שם births ≈ deaths.",
+   "eEn": "There births ≈ deaths."
+  },
+  {
+   "q": "A relationship in which one species benefits and the other is unaffected is:",
+   "o": [
+    "Commensalism",
+    "Parasitism",
+    "Mutualism",
+    "Competition"
+   ],
+   "a": 0,
+   "e": "0/+.",
+   "eEn": "0/+."
+  },
+  {
+   "q": "Which pair is correctly matched?",
+   "o": [
+    "Predation – –/–",
+    "Mutualism – +/+",
+    "Commensalism – +/+",
+    "Competition – +/–"
+   ],
+   "a": 1,
+   "e": "Competition –/–, consumption –/+.",
+   "eEn": "Competition –/–, consumption –/+."
+  },
+  {
+   "q": "Hoverflies resembling wasps is an example of:",
+   "o": [
+    "Commensalism",
+    "Camouflage",
+    "Warning coloration",
+    "Mimicry"
+   ],
+   "a": 3,
+   "e": "Mimicry – דמיון למין מוגן.",
+   "eEn": "Mimicry – resemblance to a defended species."
+  },
+  {
+   "q": "A keystone species is one that:",
+   "o": [
+    "Is the most abundant species",
+    "Is always a top predator",
+    "Has no effect when removed",
+    "Strongly affects the community despite a small population"
+   ],
+   "a": 3,
+   "e": "למשל עטלפים בעולם הישן.",
+   "eEn": "For example, bats in the Old World."
+  },
+  {
+   "q": "Fungi that digest dead matter externally are:",
+   "o": [
+    "Saprophytes",
+    "Autotrophs",
+    "Herbivores",
+    "Producers"
+   ],
+   "a": 0,
+   "e": "Detritivores – תולעים.",
+   "eEn": "Detritivores – worms."
+  },
+  {
+   "q": "Energy enters most ecosystems through:",
+   "o": [
+    "Detritivores",
+    "Primary consumers",
+    "Decomposers",
+    "Photosynthesis by primary producers"
+   ],
+   "a": 3,
+   "e": "שם נקלטת אנרגיית השמש.",
+   "eEn": "That is where solar energy is captured."
+  },
+  {
+   "q": "If producers contain 10,000 kJ, how much on average reaches the secondary consumers?",
+   "o": [
+    "About 10 kJ",
+    "About 1,000 kJ",
+    "About 5,000 kJ",
+    "About 100 kJ"
+   ],
+   "a": 3,
+   "e": "10% בכל מעבר: 10,000 ← 1,000 ← 100.",
+   "eEn": "10% each step: 10,000 → 1,000 → 100."
+  },
+  {
+   "q": "Higher DDT concentrations in eagles than in plankton illustrate:",
+   "o": [
+    "Acid rain",
+    "Biomagnification",
+    "Ozone depletion",
+    "Eutrophication"
+   ],
+   "a": 1,
+   "e": "הריכוז עולה בכל רמה טרופית.",
+   "eEn": "Concentration rises at each trophic level."
+  },
+  {
+   "q": "Eutrophication kills aquatic animals mainly because of:",
+   "o": [
+    "Lack of nitrogen",
+    "Acid rain",
+    "Oxygen depletion after algae die and decompose",
+    "Increased UV"
+   ],
+   "a": 2,
+   "e": "עודף חנקן וזרחן מדשנים.",
+   "eEn": "Excess nitrogen and phosphorus from fertilizers."
+  },
+  {
+   "q": "Acid rain is mainly caused by:",
+   "o": [
+    "CFCs",
+    "Sulfur from burning coal",
+    "Excess phosphate",
+    "Methane"
+   ],
+   "a": 1,
+   "e": "נוצר sulfuric acid.",
+   "eEn": "Sulfuric acid forms."
+  },
+  {
+   "q": "Approximately what share of human pathogens are zoonotic?",
+   "o": [
+    "95%",
+    "25%",
+    "60%",
+    "6%"
+   ],
+   "a": 2,
+   "e": "למשל HIV, COVID-19, Ebola.",
+   "eEn": "E.g. HIV, COVID-19, Ebola."
+  },
+  {
+   "q": "The ozone layer protects life by absorbing:",
+   "o": [
+    "Infrared radiation",
+    "Ultraviolet radiation",
+    "Carbon dioxide",
+    "Visible light"
+   ],
+   "a": 1,
+   "e": "UVA עמוק יותר ומסוכן יותר.",
+   "eEn": "UVA penetrates deeper."
+  },
+  {
+   "q": "Which chemicals deplete the ozone layer?",
+   "o": [
+    "Phosphates",
+    "CFCs",
+    "Methane",
+    "Sulfates"
+   ],
+   "a": 1,
+   "e": "נאסרו בשנות ה-70.",
+   "eEn": "Banned from the 1970s."
+  },
+  {
+   "q": "Coral bleaching happens because:",
+   "o": [
+    "The algae living in corals die in warmer water",
+    "Corals lose calcium only",
+    "Fish eat the corals",
+    "Corals absorb too much CO₂"
+   ],
+   "a": 0,
+   "e": "האלמוג מורעב.",
+   "eEn": "The coral starves."
+  },
+  {
+   "q": "Which is NOT a greenhouse gas?",
+   "o": [
+    "Methane",
+    "CO₂",
+    "Oxygen (O₂)",
+    "Nitrous oxide"
+   ],
+   "a": 2,
+   "e": "האפקט הטבעי שומר על 15°C.",
+   "eEn": "The natural effect keeps Earth at 15°C."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו רמה אקולוגית?",
+    "bins": {
+     "org": "Organism",
+     "pop": "Population",
+     "com": "Community",
+     "eco": "Ecosystem"
+    },
+    "items": [
+     [
+      "A single wolf",
+      "org"
+     ],
+     [
+      "All the wolves in a park",
+      "pop"
+     ],
+     [
+      "Wolves, deer and plants of the park",
+      "com"
+     ],
+     [
+      "The community plus its abiotic factors",
+      "eco"
+     ],
+     [
+      "Birth rate and death rate",
+      "pop"
+     ],
+     [
+      "Species interactions",
+      "com"
+     ],
+     [
+      "Energy flow and nutrient cycling",
+      "eco"
+     ],
+     [
+      "Adaptation to the environment",
+      "org"
+     ]
+    ]
+   },
+   {
+    "t": "סוג יחסי גומלין?",
+    "bins": {
+     "com": "Competition",
+     "pre": "Predation",
+     "mut": "Mutualism",
+     "par": "Parasitism",
+     "cmm": "Commensalism"
+    },
+    "items": [
+     [
+      "Two species use the same limited resource",
+      "com"
+     ],
+     [
+      "Lions and hyenas for prey",
+      "com"
+     ],
+     [
+      "A hawk eats a mouse",
+      "pre"
+     ],
+     [
+      "A predator and its prey",
+      "pre"
+     ],
+     [
+      "Bees and flowers",
+      "mut"
+     ],
+     [
+      "Mycorrhizae and plant roots",
+      "mut"
+     ],
+     [
+      "Both species benefit",
+      "mut"
+     ],
+     [
+      "A tapeworm in the gut",
+      "par"
+     ],
+     [
+      "A tick on a dog",
+      "par"
+     ],
+     [
+      "Barnacles on a whale",
+      "cmm"
+     ],
+     [
+      "One benefits and the other is unaffected",
+      "cmm"
+     ]
+    ]
+   },
+   {
+    "t": "גורם ביוטי או אביוטי?",
+    "bins": {
+     "bio": "Biotic",
+     "abi": "Abiotic"
+    },
+    "items": [
+     [
+      "Predators",
+      "bio"
+     ],
+     [
+      "Competitors",
+      "bio"
+     ],
+     [
+      "Pathogens",
+      "bio"
+     ],
+     [
+      "Food plants",
+      "bio"
+     ],
+     [
+      "Temperature",
+      "abi"
+     ],
+     [
+      "Rainfall",
+      "abi"
+     ],
+     [
+      "Soil pH",
+      "abi"
+     ],
+     [
+      "Sunlight",
+      "abi"
+     ],
+     [
+      "Salinity",
+      "abi"
+     ]
+    ]
+   },
+   {
+    "t": "איזו רמה טרופית?",
+    "bins": {
+     "pro": "Producer",
+     "pri": "Primary consumer",
+     "sec": "Secondary consumer",
+     "dec": "Decomposer"
+    },
+    "items": [
+     [
+      "Grass",
+      "pro"
+     ],
+     [
+      "Algae",
+      "pro"
+     ],
+     [
+      "Rabbit",
+      "pri"
+     ],
+     [
+      "Grasshopper",
+      "pri"
+     ],
+     [
+      "Fox",
+      "sec"
+     ],
+     [
+      "Frog eating insects",
+      "sec"
+     ],
+     [
+      "Fungi",
+      "dec"
+     ],
+     [
+      "Bacteria of decay",
+      "dec"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "שרשרת מזון",
+    "steps": [
+     "Grass",
+     "Grasshopper",
+     "Frog",
+     "Snake",
+     "Hawk"
+    ],
+    "note": "האנרגיה יורדת בכ-90% בכל רמה."
+   }
+  ]
+ }
+}

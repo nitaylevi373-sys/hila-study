@@ -1,0 +1,631 @@
+{
+ "id": "devbio",
+ "subject": "bio",
+ "group": "repro",
+ "title": "ביולוגיה התפתחותית",
+ "en": "5.3 Developmental Biology",
+ "summary": "\n<h3>מבט כללי</h3>\n<ul>\n<li><b>Embryonic period</b> – מההפריה עד שבוע 8 (embryo). <b>Fetal period</b> – משבוע 9 עד הלידה (fetus). <b>Prenatal</b> = שניהם.</li>\n<li><b>Trimester 1</b> – הקריטי ביותר: כל מערכות האיברים מתחילות להיווצר, ולכן הכי פגיע לתרופות, קרינה ומיקרובים. <b>Trimester 2</b> – התפתחות כמעט מלאה של איברים; מראה אנושי. <b>Trimester 3</b> – גדילה מהירה; משקל העובר מוכפל.</li>\n</ul>\n<h3>שבוע 1</h3>\n<h3>הפריה (Fertilization)</h3>\n<ul>\n<li>לפני ההפריה הזרע עובר <b>capacitation</b> – שינויים כימיים שמחלישים את הממברנה מעל ה-acrosome. רק זרע שעבר capacitation מפרה.</li>\n<li>ממיליוני זרעונים רק כמה מאות מגיעים לחלק העליון של ה-oviduct (שם בדרך כלל ההפריה).</li>\n<li>זרעונים משחררים אנזימי acrosome ופותחים דרך דרך ה-<b>corona radiata</b> ו-<b>zona pellucida</b>.</li>\n<li>זרע אחד נוגע ב-<b>קולטני קשירה</b> בממברנה של ה-oocyte; הממברנות מתמזגות והראש והחלק האמצעי נכנסים.</li>\n<li><b>Cortical reaction</b> מונעת <b>polyspermy</b>: הממברנה עוברת depolarization ← שחרור Ca²⁺ ← התקשחות ה-zona pellucida.</li>\n<li>ההפריה מסיימת את <b>meiosis II</b> ← ovum בשל + <b>second polar body</b>. הגרעינים (23 כרומוזומים כל אחד) מתמזגים ← <b>zygote</b> דיפלואידי (46).</li>\n</ul>\n<h3>תאומים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Dizygotic (fraternal)</th><th>Monozygotic (identical)</th></tr>\n<tr><td>מקור</td><td>2 oocytes, כל אחד מופרה בזרע אחר</td><td>ovum מופרה אחד שמתפצל לשני עוברים (בדרך כלל לפני יום 8)</td></tr>\n<tr><td>גנטיקה</td><td>דומים כמו אחים רגילים</td><td>חומר גנטי זהה, תמיד אותו מין</td></tr></table></div>\n<p>פיצול אחרי יום 8 ← סיכוי ל-<b>conjoined twins</b>.</p>\n<h3>Cleavage → Morula → Blastocyst</h3>\n<ul>\n<li><b>Cleavage</b> – חלוקות מיטוטיות מהירות. הראשונה ~24 שעות אחרי ההפריה (6 שעות); יום 2 – 4 תאים; סוף יום 3 – 16 תאים. התאים הקטנים = <b>blastomeres</b>.</li>\n<li><b>Morula</b> – כדור מוצק, עדיין עטוף ב-zona pellucida, בגודל ה-zygote.</li>\n<li><b>Blastocyst</b> (אחרי יומיים) – כדור חלול עם <b>blastocoele</b>. שכבה חיצונית – <b>trophoblast</b> (מזין); <b>inner cell mass</b> (embryoblast) בקצה אחד ← יהפוך לעובר. כבר לא עטוף ב-zona pellucida.</li>\n<li><b>Implantation</b> – ~7 ימים אחרי ההפריה ה-blastocyst נצמד ל-endometrium, כשה-inner cell mass פונה לרירית.</li>\n</ul>\n<h3>היריון חוץ-רחמי (Ectopic)</h3>\n<ul>\n<li>התפתחות עובר מחוץ לחלל הרחם; הכי שכיח ב-<b>uterine tube</b> (גם שחלה, חלל הבטן, cervix).</li>\n<li>סיבות: תנועת הביצית המופרית נפגעת מצלקות (זיהום קודם), ירידה בתנועת שריר, אנטומיה לא תקינה. <b>עישון</b> מכפיל סיכוי – ניקוטין משתק cilia.</li>\n<li>תסמינים: 1–2 מחזורים שהוחמצו ואז דימום וכאב חריף בבטן. ללא טיפול – קרע בצינור ומוות האם. טיפול: ניתוח או <b>methotrexate</b> (עוצר חלוקת תאים).</li>\n</ul>\n<h3>שבוע 2</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מבנה</th><th>מה קורה</th></tr>\n<tr><td><b>Trophoblast</b> (יום 8)</td><td>2 שכבות: <b>cytotrophoblast</b> (פנימית) ו-<b>syncytiotrophoblast</b> (חיצונית). האחרונה משרישה את ה-blastocyst ב-<b>chorionic villi</b> – גבול דם אם-עובר ואתר חילופי גזים ומזון. מפרישה <b>hCG</b> (מונע וסת; מזוהה בבדיקת היריון)</td></tr>\n<tr><td><b>Bilaminar disc</b></td><td>ה-embryoblast ← <b>hypoblast</b> + <b>epiblast</b></td></tr>\n<tr><td><b>Amnion</b></td><td>שכבת תאים מה-epiblast; <b>amniotic cavity</b> עם נוזל מדם האם ובהמשך משתן העובר. מגן כ-shock absorber, מווסת טמפרטורה, מונע התייבשות והידבקויות</td></tr>\n<tr><td><b>Yolk sac</b></td><td>תאי hypoblast מכסים את ה-blastocyst. מספק מזון בשבועות 2–3, <b>תאי דם בשבועות 3–6</b>, תאי הגונדות הראשונים, ומהווה חלק מה-GI</td></tr>\n<tr><td><b>Chorion</b> (יום ~12)</td><td>extraembryonic mesoderm + 2 שכבות ה-trophoblast. ← החלק העוברי של ה-<b>placenta</b>, מגן מתגובה חיסונית של האם, מפריש hCG. ה-<b>connecting stalk</b> ← umbilical cord</td></tr></table></div>\n<h3>שבוע 3</h3>\n<ul>\n<li><b>Gastrulation</b> (יום ~15): נוצר <b>primitive streak</b> על ה-epiblast (קובע ראש וזנב); תאי epiblast נעים פנימה (<b>invagination</b>), מחליפים את ה-hypoblast ← 3 שכבות (<b>trilaminar disc</b>):</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>שכבה</th><th>נגזרות</th></tr>\n<tr><td><b>Ectoderm</b></td><td>מערכת העצבים ואפידרמיס העור</td></tr>\n<tr><td><b>Mesoderm</b></td><td>שרירים, עצמות ורקמות חיבור</td></tr>\n<tr><td><b>Endoderm</b></td><td>רירית מערכת העיכול והנשימה, auditory tube</td></tr></table></div>\n<ul>\n<li><b>Neurulation</b>: <b>primitive node</b> ← (יום 16) תאי mesoderm יוצרים <b>notochord</b> ← מעורר <b>neural plate</b> ← <b>neural folds</b> ו-<b>neural groove</b> ← מתמזגים ל-<b>neural tube</b> ← מוח וחוט שדרה.</li>\n<li><b>Somites</b> (יום ~20), 42–44 זוגות עד שבוע 5: <b>dermatome</b> (דרמיס וחיבור), <b>myotome</b> (שרירי שלד), <b>sclerotome</b> (חוליות וצלעות).</li>\n<li>ה-mesoderm מתפצל: <b>splanchnic</b> (לב, חלקים של נשימה ועיכול, השכבה הוויסצרלית של pericardium ו-pleura) ו-<b>somatic</b> (עצמות, רצועות, כלי דם ורקמות חיבור של הגפיים, שכבה פריטלית).</li>\n<li><b>Allantois</b> (יום ~16) – בליטה כלי-דמית של ה-yolk sac אל ה-connecting stalk; קשורה לשלפוחית השתן ולכלי דם של חבל הטבור. עד סוף השבוע נימים ב-chorionic villi מתחברים ללב דרך <b>umbilical arteries ו-vein</b>.</li>\n</ul>\n<h3>שבועות 4–8 ותקופת העובר</h3>\n<ul>\n<li>שבוע 4: גודל כמעט משולש; <b>organogenesis</b>; <b>embryonic folding</b> – מדיסק שטוח לגליל תלת-ממדי; <b>upper limb buds</b> באמצע השבוע ו-<b>lower limb buds</b> בסופו. עד שבוע 8 כל המערכות התחילו להתפתח.</li>\n<li>Fetal period: גדילה מרשימה בעיקר במחצית השנייה; ב-2.5 החודשים האחרונים המשקל מוכפל. הראש: מחצית מאורך הגוף ← רבע; גפיים: 1/8 ← 1/2. העובר פחות פגיע מהעובר המוקדם.</li>\n</ul>\n<h3>פיתוח איברי המין</h3>\n<ul>\n<li>בשבועות הראשונים אי אפשר להבדיל מין. הגונדות מתחילות להתפתח בשבוע 7 מרקמה <b>indifferent</b>.</li>\n<li>עד שבוע 7: <b>Müllerian ducts</b> ← איברי רבייה נשיים; <b>Wolffian ducts</b> ← איברי רבייה זכריים.</li>\n<li>הגן <b>SRY</b> על כרומוזום Y ← <b>testis-determining factor</b> ← testes. ה-testes מפרישים <b>testosterone</b> (← Wolffian) ו-<b>anti-Müllerian hormone</b> (← Müllerian נסוגים).</li>\n<li>בלי SRY: שחלות; Wolffian נסוגים, ובלי testosterone ה-Müllerian ← איברים נשיים.</li>\n</ul>\n<h3>Placenta</h3>\n<ul>\n<li>מספק O₂ וחומרי הזנה ומסלק פסולת. איבר ייחודי: <b>מתפתח גם מהאם וגם מהעובר</b>. החיבור דרך <b>umbilical arteries ו-vein</b>. <b>דם העובר לא מתערבב עם דם האם</b> – רק חילוף חומרים.</li>\n<li>מחסום נגד מיקרואורגניזמים, אך וירוסים כמו HIV וחצבת עוברים; תרופות, אלכוהול וחומרים שגורמים למומים עוברים בקלות.</li>\n<li>איבר אנדוקריני: <b>hCG</b> (שומר על corpus luteum בטרימסטר הראשון ← progesterone), <b>progesterone</b> (מונע התכווצויות רחם והפלה), <b>estrogen</b> (הגדלת שדיים ורחם, ייצור חלב).</li>\n</ul>\n<h3>שינויים אצל האם</h3>\n<ul>\n<li>בסוף החודש השלישי הרחם ממלא את האגן ועולה לבטן. עלייה במשקל, הגדלת שדיים, כאבי גב תחתון, <b>cardiac output ↑ 20%</b>, <b>tidal volume ↑ 30–40%</b>, תיאבון ותכיפות מתן שתן.</li>\n</ul>\n<h3>לידה</h3>\n<ul>\n<li>היריון ~<b>38 שבועות</b> מההפריה (~40 מה-LMP). מתיחת שריר הרחם + <b>estrogen</b> ו-<b>oxytocin</b> מתחילים את הלידה.</li>\n<li><b>Dilation</b> (8–10 שעות): ה-cervix נפתח עד <b>10 ס\"מ</b>; ה-amnion נקרע ונשפך כליטר נוזל.</li>\n<li><b>Expulsion</b> (20 דקות עד שעה): הלידה; חבל הטבור נקשר ונחתך.</li>\n<li><b>Placental</b> (5–30 דקות): ה-placenta (afterbirth) נפרד ויוצא.</li>\n<li><b>Cesarean section</b>: תינוק גדול מאוד או אגן צר, לידה שלא מתקדמת, מצוקת עובר, מנח לא תקין, תאומים ויותר.</li>\n</ul>\n<h3>הנקה (Lactation)</h3>\n<ul>\n<li><b>ייצור חלב</b> – <b>prolactin</b> מה-anterior pituitary. בהיריון <b>progesterone מעכב</b> את השפעתו; אחרי הלידה progesterone יורד. יניקה ← קולטי מתיחה בפטמות ← hypothalamus ← פחות <b>PIH</b> ויותר <b>PRH</b> ← עוד prolactin.</li>\n<li><b>הפרשת חלב</b> – <b>oxytocin</b> מה-posterior pituitary (רפלקס <b>milk ejection</b>): מגע בפטמה ← hypothalamus ← oxytocin ← התכווצות תאי myoepithelial ← חלב נשפך לצינורות.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Embryo עד שבוע 8; fetus מ-9.</li>\n<li>Hypoblast/epiblast ← bilaminar; 3 שכבות רק אחרי gastrulation (שבוע 3).</li>\n<li>hCG מה-syncytiotrophoblast (וה-chorion); progesterone מעכב prolactin בהיריון; oxytocin ← פליטת חלב ולידה, prolactin ← ייצור.</li>\n<li>Müllerian = נשי; Wolffian = זכרי; SRY ← זכר.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Overview</h3>\n<ul>\n<li><b>Embryonic period</b> – fertilization to week 8 (embryo). <b>Fetal period</b> – week 9 to birth (fetus). <b>Prenatal</b> = both.</li>\n<li><b>Trimester 1</b> – most critical: all major organ systems begin forming, so most vulnerable to drugs, radiation and microbes. <b>Trimester 2</b> – near-complete organ development; human features. <b>Trimester 3</b> – rapid growth; fetal weight doubles.</li>\n</ul>\n<h3>Week 1: Fertilization</h3>\n<ul>\n<li>Before fertilizing, sperm undergo <b>capacitation</b> – chemical changes that weaken the membrane over the acrosome. Only capacitated sperm can fertilize.</li>\n<li>Of millions of sperm only several hundred reach the upper oviduct (where fertilization usually happens).</li>\n<li>Sperm release acrosomal enzymes, clearing a path through the <b>corona radiata</b> and <b>zona pellucida</b>.</li>\n<li>One sperm touches <b>sperm-binding receptors</b> on the oocyte membrane; membranes fuse and the head and mid-piece enter.</li>\n<li>The <b>cortical reaction</b> blocks <b>polyspermy</b>: membrane depolarizes → Ca²⁺ release → hardening of the zona pellucida.</li>\n<li>Fertilization completes <b>meiosis II</b> → mature ovum + <b>second polar body</b>. The nuclei (23 chromosomes each) fuse → diploid <b>zygote</b> (46).</li>\n</ul>\n<h3>Twins</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Dizygotic (fraternal)</th><th>Monozygotic (identical)</th></tr>\n<tr><td>Origin</td><td>2 oocytes, each fertilized by a different sperm</td><td>One fertilized ovum splits into two embryos (typically before day 8)</td></tr>\n<tr><td>Genetics</td><td>As different as any siblings</td><td>Identical genetic material, always the same sex</td></tr></table></div>\n<p>Splitting after day 8 → likely <b>conjoined twins</b>.</p>\n<h3>Cleavage → morula → blastocyst</h3>\n<ul>\n<li><b>Cleavage</b> – rapid mitotic divisions. The first begins ~24 h after fertilization (takes ~6 h); day 2 – 4 cells; end of day 3 – 16 cells. The smaller cells = <b>blastomeres</b>.</li>\n<li><b>Morula</b> – solid ball, still within the zona pellucida, same size as the zygote.</li>\n<li><b>Blastocyst</b> (two days later) – hollow ball with a <b>blastocoele</b>. Outer layer – <b>trophoblast</b> (nourishes); <b>inner cell mass</b> (embryoblast) at one end → becomes the embryo. No longer surrounded by the zona pellucida.</li>\n<li><b>Implantation</b> – ~7 days after fertilization the blastocyst attaches to the endometrium, with the inner cell mass facing it.</li>\n</ul>\n<h3>Ectopic pregnancy</h3>\n<ul>\n<li>Embryo develops outside the uterine cavity; most commonly in the <b>uterine tube</b> (also ovary, abdominal cavity, cervix).</li>\n<li>Causes: movement of the fertilized ovum impaired by scarring (prior infection), reduced smooth-muscle movement, abnormal anatomy. <b>Smoking</b> doubles the risk – nicotine paralyzes cilia.</li>\n<li>Signs: 1–2 missed periods then bleeding and acute abdominal pain. Unless removed, the tube can rupture → maternal death. Treatment: surgery or <b>methotrexate</b> (stops cell division).</li>\n</ul>\n<h3>Week 2</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Structure</th><th>What happens</th></tr>\n<tr><td><b>Trophoblast</b> (day 8)</td><td>2 layers: <b>cytotrophoblast</b> (inner) and <b>syncytiotrophoblast</b> (outer). The latter implants the blastocyst with <b>chorionic villi</b> – the maternal/fetal blood border and exchange site. Secretes <b>hCG</b> (prevents menstruation; detected by pregnancy tests)</td></tr>\n<tr><td><b>Bilaminar disc</b></td><td>The embryoblast → <b>hypoblast</b> + <b>epiblast</b></td></tr>\n<tr><td><b>Amnion</b></td><td>Cell layer from the epiblast; <b>amniotic cavity</b> with fluid from maternal blood and later fetal urine. Shock absorber, regulates temperature, prevents drying and adhesions</td></tr>\n<tr><td><b>Yolk sac</b></td><td>Hypoblast cells cover the blastocyst wall. Supplies nutrients in weeks 2–3, <b>blood cells in weeks 3–6</b>, first gonad cells, and forms part of the GI tract</td></tr>\n<tr><td><b>Chorion</b> (day ~12)</td><td>Extraembryonic mesoderm + the 2 trophoblast layers. → embryonic part of the <b>placenta</b>, protects from the mother’s immune response, makes hCG. The <b>connecting stalk</b> → umbilical cord</td></tr></table></div>\n<h3>Week 3</h3>\n<ul>\n<li><b>Gastrulation</b> (day ~15): the <b>primitive streak</b> forms on the epiblast (defines head and tail); epiblast cells move inward (<b>invagination</b>), displace the hypoblast → 3 layers (<b>trilaminar disc</b>):</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Layer</th><th>Derivatives</th></tr>\n<tr><td><b>Ectoderm</b></td><td>Nervous system and skin epidermis</td></tr>\n<tr><td><b>Mesoderm</b></td><td>Muscles, bones and connective tissues</td></tr>\n<tr><td><b>Endoderm</b></td><td>Lining of the GI and respiratory tracts, auditory tube</td></tr></table></div>\n<ul>\n<li><b>Neurulation</b>: <b>primitive node</b> → (day 16) mesoderm cells form the <b>notochord</b> → induces the <b>neural plate</b> → <b>neural folds</b> and <b>neural groove</b> → fuse into the <b>neural tube</b> → brain and spinal cord.</li>\n<li><b>Somites</b> (day ~20), 42–44 pairs by week 5: <b>dermatome</b> (dermis and connective tissue), <b>myotome</b> (skeletal muscle), <b>sclerotome</b> (vertebrae and ribs).</li>\n<li>The mesoderm splits: <b>splanchnic</b> (heart, parts of respiratory and digestive organs, visceral layer of pericardium and pleura) and <b>somatic</b> (bones, ligaments, vessels and connective tissue of the limbs, parietal layers).</li>\n<li><b>Allantois</b> (day ~16) – vascularized outpouching of the yolk sac into the connecting stalk; related to the urinary bladder and umbilical vessels. By week’s end capillaries in the chorionic villi connect to the heart via the <b>umbilical arteries and vein</b>.</li>\n</ul>\n<h3>Weeks 4–8 and the fetal period</h3>\n<ul>\n<li>Week 4: size nearly triples; <b>organogenesis</b>; <b>embryonic folding</b> – flat disc → 3D cylinder; <b>upper limb buds</b> mid-week and <b>lower limb buds</b> by the end. By week 8 all major systems have begun to develop.</li>\n<li>Fetal period: growth is remarkable especially in the second half; in the last 2.5 months weight doubles. Head: half of body length → one quarter; limbs: 1/8 → 1/2. The fetus is less vulnerable than the early embryo.</li>\n</ul>\n<h3>Development of sex organs</h3>\n<ul>\n<li>In the first weeks sex cannot be told externally. Gonads start developing at week 7 from <b>indifferent</b> tissue.</li>\n<li>Until week 7: <b>Müllerian ducts</b> → female reproductive organs; <b>Wolffian ducts</b> → male reproductive organs.</li>\n<li>The <b>SRY</b> gene on the Y chromosome → <b>testis-determining factor</b> → testes. Testes secrete <b>testosterone</b> (→ Wolffian) and <b>anti-Müllerian hormone</b> (→ Müllerian ducts regress).</li>\n<li>Without SRY: ovaries; Wolffian ducts regress, and with no testosterone the Müllerian ducts form female organs.</li>\n</ul>\n<h3>Placenta</h3>\n<ul>\n<li>Supplies O₂ and nutrients, removes wastes. Unique organ: <b>develops from both mother and fetus</b>. Connected via the <b>umbilical arteries and vein</b>. <b>Fetal blood does not mix with maternal blood</b> – only exchange.</li>\n<li>Barrier against microbes, but viruses such as HIV and measles cross; many drugs, alcohol and teratogens cross freely.</li>\n<li>Endocrine organ: <b>hCG</b> (maintains the corpus luteum in trimester 1 → progesterone), <b>progesterone</b> (prevents uterine contractions and miscarriage), <b>estrogen</b> (enlargement of breasts and uterus, milk production).</li>\n</ul>\n<h3>Maternal changes</h3>\n<ul>\n<li>By the end of month 3 the uterus fills the pelvic cavity and then rises into the abdomen. Weight gain, breast enlargement, lower back pain, <b>cardiac output ↑ 20%</b>, <b>tidal volume ↑ 30–40%</b>, appetite and urinary frequency.</li>\n</ul>\n<h3>Labor and birth</h3>\n<ul>\n<li>Pregnancy lasts ~<b>38 weeks</b> from fertilization (~40 from the last menstrual period). Stretch of uterine muscle + <b>estrogen</b> and <b>oxytocin</b> start labor.</li>\n<li><b>Dilation</b> (8–10 h): the cervix opens to <b>10 cm</b>; the amnion ruptures releasing ~1 L of fluid.</li>\n<li><b>Expulsion</b> (20 min–1 h): birth; the umbilical cord is tied and cut.</li>\n<li><b>Placental</b> (5–30 min): the placenta (afterbirth) detaches and is expelled.</li>\n<li><b>Cesarean section</b>: very large baby or small pelvic opening, labor not progressing, fetal distress, abnormal position, multiples.</li>\n</ul>\n<h3>Lactation</h3>\n<ul>\n<li><b>Milk production</b> – <b>prolactin</b> from the anterior pituitary. In pregnancy <b>progesterone inhibits</b> its effect; after birth progesterone falls. Suckling → stretch receptors in nipples → hypothalamus → less <b>PIH</b> and more <b>PRH</b> → more prolactin.</li>\n<li><b>Milk secretion</b> – <b>oxytocin</b> from the posterior pituitary (<b>milk ejection</b> reflex): nipple touch → hypothalamus → oxytocin → myoepithelial cells contract → milk released into ducts.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Embryo until week 8; fetus from week 9.</li>\n<li>Hypoblast/epiblast = bilaminar; 3 layers only after gastrulation (week 3).</li>\n<li>hCG from the syncytiotrophoblast (and chorion); progesterone inhibits prolactin in pregnancy; oxytocin → milk ejection and labor, prolactin → milk production.</li>\n<li>Müllerian = female; Wolffian = male; SRY → male.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Embryonic vs. fetal period",
+   "Embryonic: fertilization to week 8\nFetal: week 9 to birth"
+  ],
+  [
+   "Why is trimester 1 critical?",
+   "All major organ systems begin to form → most vulnerable to drugs, radiation and microbes"
+  ],
+  [
+   "Trimester 3",
+   "Rapid fetal growth; weight doubles"
+  ],
+  [
+   "Capacitation",
+   "Chemical changes weakening the membrane over the sperm acrosome; required for fertilization"
+  ],
+  [
+   "Where does fertilization usually occur?",
+   "Upper part of the oviduct (uterine tube)"
+  ],
+  [
+   "How do sperm penetrate the oocyte coats?",
+   "Acrosomal enzymes clear a path through the corona radiata and zona pellucida"
+  ],
+  [
+   "Cortical reaction",
+   "Oocyte depolarizes → Ca²⁺ release → zona pellucida hardens → blocks polyspermy"
+  ],
+  [
+   "What does fertilization complete?",
+   "Meiosis II of the oocyte → ovum + second polar body; zygote has 46 chromosomes"
+  ],
+  [
+   "Dizygotic vs. monozygotic twins",
+   "Dizygotic: 2 oocytes fertilized by 2 sperm; genetically different\nMonozygotic: one zygote splits (before day 8); identical, same sex"
+  ],
+  [
+   "Conjoined twins",
+   "Result of splitting later than ~day 8"
+  ],
+  [
+   "Cleavage",
+   "Rapid mitotic divisions of the zygote into blastomeres (no growth)"
+  ],
+  [
+   "Cell numbers during cleavage",
+   "Day 2: 4 cells; end of day 3: 16 cells"
+  ],
+  [
+   "Morula",
+   "Solid sphere of cells, still enclosed by the zona pellucida"
+  ],
+  [
+   "Blastocyst – parts",
+   "Blastocoele (cavity), trophoblast (outer, nourishes), inner cell mass/embryoblast (forms the embryo)"
+  ],
+  [
+   "When does implantation occur?",
+   "~7 days after fertilization, into the endometrium"
+  ],
+  [
+   "Ectopic pregnancy",
+   "Embryo develops outside the uterine cavity, most commonly in the uterine tube"
+  ],
+  [
+   "Risk factors for ectopic pregnancy",
+   "Tubal scarring after infection, reduced tube motility, smoking (nicotine paralyzes cilia)"
+  ],
+  [
+   "Ectopic pregnancy treatment",
+   "Surgery or methotrexate"
+  ],
+  [
+   "Two layers of the trophoblast",
+   "Cytotrophoblast (inner) and syncytiotrophoblast (outer)"
+  ],
+  [
+   "hCG",
+   "From syncytiotrophoblast/chorion; prevents menstruation; detected by pregnancy tests"
+  ],
+  [
+   "Chorionic villi",
+   "Finger-like projections implanting the blastocyst; site of maternal-fetal exchange"
+  ],
+  [
+   "Bilaminar embryonic disc",
+   "Hypoblast + epiblast"
+  ],
+  [
+   "Amniotic fluid functions",
+   "Shock absorber, temperature regulation, prevents drying and adhesions"
+  ],
+  [
+   "Yolk sac functions",
+   "Nutrients (weeks 2–3), blood cells (weeks 3–6), first gonad cells, part of the GI tract"
+  ],
+  [
+   "Chorion",
+   "Extraembryonic mesoderm + trophoblast layers; forms embryonic part of the placenta, makes hCG, protects from maternal immunity"
+  ],
+  [
+   "Connecting stalk",
+   "Becomes the umbilical cord"
+  ],
+  [
+   "Gastrulation",
+   "~Day 15: primitive streak forms and epiblast cells invaginate → 3 germ layers"
+  ],
+  [
+   "Derivatives of the 3 germ layers",
+   "Ectoderm: nervous system, epidermis\nMesoderm: muscles, bones, connective tissue\nEndoderm: epithelial lining of GI and respiratory tracts"
+  ],
+  [
+   "Neurulation order",
+   "Notochord → neural plate → neural folds/groove → neural tube (brain and spinal cord)"
+  ],
+  [
+   "Somite derivatives",
+   "Dermatome (dermis), myotome (skeletal muscle), sclerotome (vertebrae and ribs)"
+  ],
+  [
+   "Splanchnic vs. somatic mesoderm",
+   "Splanchnic: heart, parts of respiratory/digestive organs, visceral serous layers\nSomatic: bones, ligaments, limb vessels and connective tissue, parietal layers"
+  ],
+  [
+   "Allantois",
+   "Outpouching of the yolk sac; related to the bladder and umbilical vessels"
+  ],
+  [
+   "Organogenesis and embryonic folding",
+   "Formation of organs; folding converts the flat disc into a cylinder (week 4)"
+  ],
+  [
+   "Body proportions in the fetal period",
+   "Head: half → one quarter of body length; limbs: 1/8 → 1/2"
+  ],
+  [
+   "SRY gene",
+   "On the Y chromosome; produces testis-determining factor → testes develop"
+  ],
+  [
+   "Müllerian vs. Wolffian ducts",
+   "Müllerian → female organs\nWolffian → male organs"
+  ],
+  [
+   "Testes hormones in development",
+   "Testosterone (Wolffian duct development) and anti-Müllerian hormone (Müllerian regression)"
+  ],
+  [
+   "Placenta – origin",
+   "Develops from both mother and fetus; fetal and maternal blood do not mix"
+  ],
+  [
+   "Placenta hormones",
+   "hCG, progesterone, estrogen"
+  ],
+  [
+   "Progesterone in pregnancy",
+   "Prevents uterine contractions (miscarriage) and inhibits prolactin effect"
+  ],
+  [
+   "Maternal changes",
+   "Cardiac output ↑ 20%, tidal volume ↑ 30–40%, weight gain, urinary frequency"
+  ],
+  [
+   "Length of pregnancy",
+   "~38 weeks from fertilization (~40 from last menstrual period)"
+  ],
+  [
+   "3 stages of labor",
+   "Dilation (8–10 h, cervix to 10 cm) → expulsion (birth) → placental (afterbirth)"
+  ],
+  [
+   "Hormones that start labor",
+   "Uterine stretch, increased estrogen and oxytocin"
+  ],
+  [
+   "Reasons for C-section",
+   "Very large baby/small pelvis, stalled labor, fetal distress, abnormal position, multiples"
+  ],
+  [
+   "Prolactin",
+   "From anterior pituitary; stimulates milk production"
+  ],
+  [
+   "Why no milk during pregnancy?",
+   "Progesterone inhibits the effect of prolactin"
+  ],
+  [
+   "Oxytocin in lactation",
+   "From posterior pituitary; causes myoepithelial cells to contract → milk ejection reflex"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The embryonic period ends at the end of week:",
+   "o": [
+    "20",
+    "12",
+    "8",
+    "4"
+   ],
+   "a": 2,
+   "e": "משבוע 9 – fetal period.",
+   "eEn": "From week 9 – fetal period."
+  },
+  {
+   "q": "Which trimester is most critical for the formation of organ systems?",
+   "o": [
+    "First",
+    "All equally",
+    "Second",
+    "Third"
+   ],
+   "a": 0,
+   "e": "ולכן הכי פגיע לגורמים מזיקים.",
+   "eEn": "Therefore the most vulnerable to harmful agents."
+  },
+  {
+   "q": "Capacitation of sperm involves:",
+   "o": [
+    "Meiosis II",
+    "Hardening of the zona pellucida",
+    "Chemical changes weakening the membrane over the acrosome",
+    "Fusion with the oocyte"
+   ],
+   "a": 2,
+   "e": "רק זרע capacitated יכול להפרות.",
+   "eEn": "Only capacitated sperm can fertilize."
+  },
+  {
+   "q": "The block to polyspermy involves:",
+   "o": [
+    "Destruction of the sperm acrosome",
+    "Loss of the corona radiata",
+    "Increased FSH",
+    "Oocyte depolarization, Ca²⁺ release and hardening of the zona pellucida"
+   ],
+   "a": 3,
+   "e": "Cortical reaction.",
+   "eEn": "The cortical reaction."
+  },
+  {
+   "q": "Meiosis II of the oocyte is completed:",
+   "o": [
+    "During cleavage",
+    "After sperm entry",
+    "Before ovulation",
+    "At birth"
+   ],
+   "a": 1,
+   "e": "בהפריה נוצר ovum + second polar body.",
+   "eEn": "Fertilization gives an ovum + second polar body."
+  },
+  {
+   "q": "Monozygotic twins arise from:",
+   "o": [
+    "Two zygotes fusing",
+    "One zygote that splits into two embryos",
+    "Parthenogenesis",
+    "Two oocytes, two sperm"
+   ],
+   "a": 1,
+   "e": "הם תמיד מאותו מין.",
+   "eEn": "They are always the same sex."
+  },
+  {
+   "q": "A solid sphere of cells enclosed by the zona pellucida is the:",
+   "o": [
+    "Gastrula",
+    "Blastocyst",
+    "Morula",
+    "Neurula"
+   ],
+   "a": 2,
+   "e": "Morula ← blastocyst.",
+   "eEn": "Morula → blastocyst."
+  },
+  {
+   "q": "Which part of the blastocyst forms the embryo?",
+   "o": [
+    "Zona pellucida",
+    "Trophoblast",
+    "Inner cell mass",
+    "Blastocoele"
+   ],
+   "a": 2,
+   "e": "ה-trophoblast מזין ומהווה את ה-placenta.",
+   "eEn": "The trophoblast nourishes and forms the placenta."
+  },
+  {
+   "q": "The blastocyst implants about ___ days after fertilization.",
+   "o": [
+    "1",
+    "21",
+    "7",
+    "14"
+   ],
+   "a": 2,
+   "e": "ה-inner cell mass פונה ל-endometrium.",
+   "eEn": "The inner cell mass faces the endometrium."
+  },
+  {
+   "q": "The most common site of ectopic pregnancy is the:",
+   "o": [
+    "Uterine tube",
+    "Ovary",
+    "Cervix",
+    "Abdominal cavity"
+   ],
+   "a": 0,
+   "e": "עישון מכפיל את הסיכון.",
+   "eEn": "Smoking doubles the risk."
+  },
+  {
+   "q": "hCG is secreted by the:",
+   "o": [
+    "Corpus luteum",
+    "Syncytiotrophoblast",
+    "Amnion",
+    "Anterior pituitary"
+   ],
+   "a": 1,
+   "e": "הוא שומר על ה-corpus luteum.",
+   "eEn": "It maintains the corpus luteum."
+  },
+  {
+   "q": "The bilaminar embryonic disc consists of:",
+   "o": [
+    "Ectoderm and endoderm",
+    "Trophoblast and embryoblast",
+    "Amnion and chorion",
+    "Epiblast and hypoblast"
+   ],
+   "a": 3,
+   "e": "שלוש שכבות רק אחרי gastrulation.",
+   "eEn": "Three layers only after gastrulation."
+  },
+  {
+   "q": "Which structure provides blood cells to the embryo in weeks 3–6?",
+   "o": [
+    "Yolk sac",
+    "Allantois",
+    "Amnion",
+    "Chorion"
+   ],
+   "a": 0,
+   "e": "וגם תאי הגונדות הראשונים.",
+   "eEn": "It also holds the first gonad cells."
+  },
+  {
+   "q": "Amniotic fluid functions as:",
+   "o": [
+    "A shock absorber",
+    "An oxygen carrier",
+    "A source of blood cells",
+    "A source of hCG"
+   ],
+   "a": 0,
+   "e": "וגם מווסת טמפרטורה.",
+   "eEn": "It also regulates temperature."
+  },
+  {
+   "q": "The connecting stalk later becomes the:",
+   "o": [
+    "Umbilical cord",
+    "Amnion",
+    "Placenta",
+    "Neural tube"
+   ],
+   "a": 0,
+   "e": "דרכו עוברים כלי הטבור.",
+   "eEn": "The umbilical vessels pass through it."
+  },
+  {
+   "q": "Gastrulation produces:",
+   "o": [
+    "The three germ layers",
+    "The neural tube",
+    "The amnion",
+    "The blastocyst"
+   ],
+   "a": 0,
+   "e": "Ectoderm, mesoderm, endoderm.",
+   "eEn": "Ectoderm, mesoderm, endoderm."
+  },
+  {
+   "q": "The nervous system and epidermis come from:",
+   "o": [
+    "Mesoderm",
+    "Trophoblast",
+    "Ectoderm",
+    "Endoderm"
+   ],
+   "a": 2,
+   "e": "Mesoderm – שרירים ועצמות. Endoderm – רירית מעיים.",
+   "eEn": "Mesoderm – muscles, bones. Endoderm – gut lining."
+  },
+  {
+   "q": "The notochord induces ectoderm to form the:",
+   "o": [
+    "Somites",
+    "Allantois",
+    "Yolk sac",
+    "Neural plate"
+   ],
+   "a": 3,
+   "e": "ואז neural folds ← neural tube.",
+   "eEn": "Then neural folds → neural tube."
+  },
+  {
+   "q": "Skeletal muscles of the trunk and limbs derive from the:",
+   "o": [
+    "Sclerotome",
+    "Myotome",
+    "Allantois",
+    "Dermatome"
+   ],
+   "a": 1,
+   "e": "Sclerotome – חוליות וצלעות.",
+   "eEn": "Sclerotome – vertebrae and ribs."
+  },
+  {
+   "q": "The SRY gene is located on the:",
+   "o": [
+    "Chromosome 21",
+    "Y chromosome",
+    "X chromosome",
+    "Mitochondrial DNA"
+   ],
+   "a": 1,
+   "e": "הוא מוביל להתפתחות testes.",
+   "eEn": "It leads to testis development."
+  },
+  {
+   "q": "In a male embryo, anti-Müllerian hormone causes:",
+   "o": [
+    "Regression of the Müllerian ducts",
+    "Ovary formation",
+    "Cervix formation",
+    "Development of the Wolffian ducts"
+   ],
+   "a": 0,
+   "e": "Testosterone ← Wolffian.",
+   "eEn": "Testosterone → Wolffian ducts."
+  },
+  {
+   "q": "Which statement about the placenta is correct?",
+   "o": [
+    "It develops only from maternal tissue",
+    "Blood mixes freely",
+    "It blocks all viruses",
+    "Fetal and maternal blood do not mix; materials are exchanged"
+   ],
+   "a": 3,
+   "e": "HIV וחצבת עוברים.",
+   "eEn": "HIV and measles cross it."
+  },
+  {
+   "q": "Progesterone during pregnancy:",
+   "o": [
+    "Prevents uterine contractions and inhibits prolactin action",
+    "Stimulates menstruation",
+    "Causes milk ejection",
+    "Triggers labor"
+   ],
+   "a": 0,
+   "e": "אחרי הלידה הוא יורד.",
+   "eEn": "After birth it falls."
+  },
+  {
+   "q": "During pregnancy cardiac output increases by about:",
+   "o": [
+    "5%",
+    "100%",
+    "20%",
+    "50%"
+   ],
+   "a": 2,
+   "e": "ו-tidal volume עולה 30–40%.",
+   "eEn": "Tidal volume rises 30–40%."
+  },
+  {
+   "q": "Which stage of labor ends with the delivery of the placenta?",
+   "o": [
+    "Placental stage",
+    "Dilation",
+    "Gastrulation",
+    "Expulsion"
+   ],
+   "a": 0,
+   "e": "לוקח 5–30 דקות.",
+   "eEn": "Takes 5–30 minutes."
+  },
+  {
+   "q": "The hormone causing milk ejection is:",
+   "o": [
+    "Oxytocin",
+    "Prolactin",
+    "Estrogen",
+    "hCG"
+   ],
+   "a": 0,
+   "e": "Prolactin – ייצור חלב.",
+   "eEn": "Prolactin – milk production."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מאיזו שכבה נוצרת?",
+    "bins": {
+     "ect": "Ectoderm",
+     "mes": "Mesoderm",
+     "end": "Endoderm"
+    },
+    "items": [
+     [
+      "Skin epidermis",
+      "ect"
+     ],
+     [
+      "Nervous system",
+      "ect"
+     ],
+     [
+      "Hair and nails",
+      "ect"
+     ],
+     [
+      "Muscle",
+      "mes"
+     ],
+     [
+      "Bone",
+      "mes"
+     ],
+     [
+      "Heart and blood",
+      "mes"
+     ],
+     [
+      "Kidneys",
+      "mes"
+     ],
+     [
+      "Lining of the gut",
+      "end"
+     ],
+     [
+      "Liver",
+      "end"
+     ],
+     [
+      "Pancreas",
+      "end"
+     ],
+     [
+      "Lining of the lungs",
+      "end"
+     ]
+    ]
+   },
+   {
+    "t": "פוטנטיות התא",
+    "bins": {
+     "tot": "Totipotent",
+     "plu": "Pluripotent",
+     "mul": "Multipotent"
+    },
+    "items": [
+     [
+      "Zygote",
+      "tot"
+     ],
+     [
+      "Cells of the early morula",
+      "tot"
+     ],
+     [
+      "Embryonic stem cells",
+      "plu"
+     ],
+     [
+      "Inner cell mass",
+      "plu"
+     ],
+     [
+      "Induced pluripotent cells",
+      "plu"
+     ],
+     [
+      "Hematopoietic stem cell",
+      "mul"
+     ],
+     [
+      "Adult stem cells",
+      "mul"
+     ],
+     [
+      "Neural stem cell",
+      "mul"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "שלבי ההתפתחות העוברית המוקדמת",
+    "steps": [
+     "Zygote",
+     "Cleavage",
+     "Morula",
+     "Blastula (blastocyst)",
+     "Gastrula",
+     "Organogenesis"
+    ],
+    "note": "בגסטרולציה נוצרות שלוש שכבות הנבט."
+   }
+  ]
+ }
+}

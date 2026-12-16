@@ -1,0 +1,345 @@
+{
+ "id": "gen_bonds",
+ "subject": "chem",
+ "group": "bond",
+ "title": "קשרים כימיים",
+ "en": "C2.1 Chemical Bonds",
+ "summary": "\n<h3>סוגי קשרים</h3>\n<ul>\n<li><b>קשר כימי</b> = כוח משיכה שמחזיק שני אטומים יחד. לפי <b>כלל האוקטט</b>, אטומים נקשרים כדי שבכל אחד יהיו 8 אלקטרונים בשכבת הערכיות.</li>\n<li><b>קשר יוני</b>: <b>העברת</b> אלקטרונים מאטום לאטום. התוצאה: תרכובת יונית.</li>\n<li><b>קשר קוולנטי</b>: <b>שיתוף</b> זוגות אלקטרונים. התוצאה: תרכובת מולקולרית.</li>\n</ul>\n\n<h3>אלקטרושליליות (Electronegativity)</h3>\n<ul>\n<li>היכולת של אטום למשוך אלקטרונים משותפים בקשר. סקאלה 0–4: <b>פלואור 4.0</b> (הגבוה ביותר), <b>צזיום 0.7</b> (הנמוך ביותר). אין ערכים לגזים אצילים.</li>\n<li>אל-מתכות בעלות אלקטרושליליות גבוהה ממתכות. האלקטרושליליות עולה לכיוון <b>ימין-למעלה</b>.</li>\n</ul>\n\n<h3>קוטביות קשר</h3>\n<ul>\n<li>קשר בין <b>אטומים זהים</b> = לא קוטבי. ככל שהפרש האלקטרושליליות גדול יותר, הקשר קוטבי יותר. הקוטביות היא <b>רצף</b>, ולא כן/לא.</li>\n<li>הקצה של האטום האלקטרושלילי יותר הוא חלקית שלילי (δ⁻).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>כלל אצבע</th><th>סוג הקשר</th><th>דוגמה</th></tr>\n<tr><td>שתי אל-מתכות זהות</td><td>קוולנטי <b>לא קוטבי</b></td><td>O₂</td></tr>\n<tr><td>שתי אל-מתכות שונות</td><td>קוולנטי <b>קוטבי</b></td><td>HF, NH₃</td></tr>\n<tr><td>מתכת ואל-מתכת</td><td><b>יוני</b></td><td>NaCl, NaH</td></tr></table></div>\n\n<h3>קשרים בודדים, כפולים ומשולשים</h3>\n<ul>\n<li>בודד: זוג משותף אחד (F₂). כפול: שני זוגות (O₂). משולש: שלושה זוגות (N₂).</li>\n<li><b>אורך קשר</b>: משולש &lt; כפול &lt; בודד. <b>עוצמת קשר / אנרגיית קשר</b>: משולש &gt; כפול &gt; בודד.</li>\n</ul>\n\n<h3>קשר קואורדינטיבי (dative)</h3>\n<p>קשר קוולנטי שבו <b>שני האלקטרונים מגיעים מאטום אחד</b>. דוגמאות: NH₄⁺ (ה-N תורם זוג) ו-H₃O⁺. אחרי שנוצר, הוא כמו כל קשר קוולנטי רגיל.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>NaH ו-NaCl הם יוניים (מתכת + אל-מתכת). NH₃ קוולנטי קוטבי.</li>\n<li>הקשר הקצר ביותר הוא גם החזק ביותר (משולש).</li>\n<li>בקשר C–F האלקטרונים קרובים יותר ל-F, כי הוא אלקטרושלילי יותר.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Types of bonds</h3>\n<ul>\n<li>A <b>chemical bond</b> is the attractive force holding two atoms together. By the <b>octet rule</b>, atoms bond so that each has 8 valence electrons.</li>\n<li><b>Ionic bond</b>: electrons are <b>transferred</b> from one atom to another. Result: an ionic compound.</li>\n<li><b>Covalent bond</b>: electron pairs are <b>shared</b>. Result: a molecular compound.</li>\n</ul>\n\n<h3>Electronegativity</h3>\n<ul>\n<li>An atom's ability to pull shared electrons in a bond. Scale 0–4: <b>fluorine 4.0</b> (highest), <b>cesium 0.7</b> (lowest). No values for noble gases.</li>\n<li>Nonmetals have higher electronegativity than metals. It increases toward the <b>upper right</b>.</li>\n</ul>\n\n<h3>Bond polarity</h3>\n<ul>\n<li>A bond between <b>identical atoms</b> is nonpolar. The larger the electronegativity difference, the more polar the bond. Polarity is a <b>continuum</b>, not yes/no.</li>\n<li>The more electronegative end is partially negative (δ⁻).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Rule of thumb</th><th>Bond type</th><th>Example</th></tr>\n<tr><td>Two identical nonmetals</td><td><b>Nonpolar</b> covalent</td><td>O₂</td></tr>\n<tr><td>Two different nonmetals</td><td><b>Polar</b> covalent</td><td>HF, NH₃</td></tr>\n<tr><td>Metal and nonmetal</td><td><b>Ionic</b></td><td>NaCl, NaH</td></tr></table></div>\n\n<h3>Single, double and triple bonds</h3>\n<ul>\n<li>Single: one shared pair (F₂). Double: two pairs (O₂). Triple: three pairs (N₂).</li>\n<li><b>Bond length</b>: triple &lt; double &lt; single. <b>Bond strength / bond energy</b>: triple &gt; double &gt; single.</li>\n</ul>\n\n<h3>Coordinate (dative) bond</h3>\n<p>A covalent bond in which <b>both electrons come from one atom</b>. Examples: NH₄⁺ (N donates a pair) and H₃O⁺. Once formed, it is like any regular covalent bond.</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>NaH and NaCl are ionic (metal + nonmetal). NH₃ is polar covalent.</li>\n<li>The shortest bond is also the strongest (triple).</li>\n<li>In a C–F bond the electrons are closer to F, because it is more electronegative.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Ionic vs. covalent bond",
+   "Ionic: transfer of electrons\nCovalent: sharing of electron pairs"
+  ],
+  [
+   "Electronegativity",
+   "Ability of an atom to pull shared electrons; F = 4.0 (highest), Cs = 0.7 (lowest)"
+  ],
+  [
+   "Trend of electronegativity",
+   "Increases toward the upper right of the periodic table"
+  ],
+  [
+   "Identical nonmetals",
+   "Nonpolar covalent bond (O₂)"
+  ],
+  [
+   "Two different nonmetals",
+   "Polar covalent bond (HF)"
+  ],
+  [
+   "Metal + nonmetal",
+   "Ionic bond (NaCl)"
+  ],
+  [
+   "Bond polarity",
+   "A continuum; larger electronegativity difference = more polar"
+  ],
+  [
+   "Bond length order",
+   "Triple < double < single"
+  ],
+  [
+   "Bond energy order",
+   "Triple > double > single"
+  ],
+  [
+   "Coordinate (dative) bond",
+   "Both electrons come from one atom (NH₄⁺, H₃O⁺)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which element has the lowest electronegativity?",
+   "o": [
+    "Li",
+    "H",
+    "Na",
+    "Cs"
+   ],
+   "a": 3,
+   "e": "צזיום נמצא בתחתית קבוצה 1A ובעל האלקטרושליליות הנמוכה ביותר (0.7).",
+   "eEn": "Cesium is at the bottom of group 1A and has the lowest electronegativity (0.7)."
+  },
+  {
+   "q": "Electronegativities: F = 4.0, Cl = 3.0, Br = 2.8, I = 2.5. Which bond is most polar?",
+   "o": [
+    "F–Cl",
+    "F–F",
+    "F–I",
+    "F–Br"
+   ],
+   "a": 2,
+   "e": "F–I בעל ההפרש הגדול ביותר (1.5).",
+   "eEn": "F–I has the largest difference (1.5)."
+  },
+  {
+   "q": "Which bond is most polar?",
+   "o": [
+    "Br–Br",
+    "B–O",
+    "C–O",
+    "N–O"
+   ],
+   "a": 1,
+   "e": "ל-B אלקטרושליליות נמוכה מאוד לעומת O, ולכן ההפרש ב-B–O הוא הגדול ביותר.",
+   "eEn": "Boron has a much lower electronegativity than oxygen, so the B–O difference is the largest."
+  },
+  {
+   "q": "Which substance has a polar covalent bond?",
+   "o": [
+    "NaH",
+    "NaCl",
+    "F₂",
+    "NH₃"
+   ],
+   "a": 3,
+   "e": "NH₃ היא שתי אל-מתכות שונות. NaH ו-NaCl יוניים, ו-F₂ לא קוטבי.",
+   "eEn": "NH₃ has two different nonmetals. NaH and NaCl are ionic and F₂ is nonpolar."
+  },
+  {
+   "q": "The shared pair in a C–F bond is:",
+   "o": [
+    "Completely transferred to C",
+    "Closer to C because C is larger",
+    "Closer to F because F is more electronegative",
+    "Centered between the atoms"
+   ],
+   "a": 2,
+   "e": "F אלקטרושלילי יותר ולכן מושך את הזוג המשותף.",
+   "eEn": "F is more electronegative so it pulls the shared pair."
+  },
+  {
+   "q": "Which statement about N–N, N=N and N≡N is true?",
+   "o": [
+    "N–N is longest and has the highest bond energy",
+    "N=N is shorter and weaker than N–N",
+    "N≡N is shortest and has the highest bond energy",
+    "N≡N is shortest and has the lowest bond energy"
+   ],
+   "a": 2,
+   "e": "קשר משולש הוא הקצר והחזק ביותר.",
+   "eEn": "The triple bond is the shortest and strongest."
+  },
+  {
+   "q": "In the formation of NH₄⁺ from NH₃ and H⁺, the new N–H bond is:",
+   "o": [
+    "Metallic",
+    "Ionic",
+    "Coordinate covalent",
+    "Hydrogen bond"
+   ],
+   "a": 2,
+   "e": "זוג האלקטרונים הלא קושר של ה-N נתרם, ולכן זה קשר קואורדינטיבי.",
+   "eEn": "The lone pair of N is donated, so it is a coordinate covalent bond."
+  },
+  {
+   "q": "Which pair forms a nonpolar covalent bond?",
+   "o": [
+    "C and O",
+    "Two oxygen atoms",
+    "H and Cl",
+    "Na and Cl"
+   ],
+   "a": 1,
+   "e": "אטומים זהים מושכים את האלקטרונים באותה עוצמה.",
+   "eEn": "Identical atoms pull electrons with the same strength."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג קשר?",
+    "bins": {
+     "ion": "Ionic",
+     "pc": "Polar covalent",
+     "np": "Nonpolar covalent"
+    },
+    "items": [
+     [
+      "NaCl",
+      "ion",
+      "מתכת + אל-מתכת: מעבר אלקטרונים."
+     ],
+     [
+      "KBr",
+      "ion"
+     ],
+     [
+      "MgO",
+      "ion"
+     ],
+     [
+      "CaF₂",
+      "ion"
+     ],
+     [
+      "O₂",
+      "np",
+      "אטומים זהים חולקים את האלקטרונים שווה בשווה."
+     ],
+     [
+      "N₂",
+      "np"
+     ],
+     [
+      "Cl₂",
+      "np"
+     ],
+     [
+      "H₂",
+      "np"
+     ],
+     [
+      "HF",
+      "pc",
+      "שני אל-מתכות שונות: הפרש אלקטרושליליות."
+     ],
+     [
+      "HCl",
+      "pc"
+     ],
+     [
+      "The O–H bond in water",
+      "pc"
+     ],
+     [
+      "The C–O bond in CO₂",
+      "pc"
+     ]
+    ]
+   },
+   {
+    "t": "קשר יחיד, כפול או משולש?",
+    "bins": {
+     "s": "Single",
+     "d": "Double",
+     "t": "Triple"
+    },
+    "items": [
+     [
+      "The shortest bond",
+      "t"
+     ],
+     [
+      "The longest bond",
+      "s"
+     ],
+     [
+      "The highest bond energy",
+      "t"
+     ],
+     [
+      "The lowest bond energy",
+      "s"
+     ],
+     [
+      "N≡N",
+      "t"
+     ],
+     [
+      "O=O",
+      "d"
+     ],
+     [
+      "C–C",
+      "s"
+     ],
+     [
+      "C=O",
+      "d"
+     ],
+     [
+      "H–H",
+      "s"
+     ],
+     [
+      "C≡C",
+      "t"
+     ],
+     [
+      "1 σ + 2 π bonds",
+      "t"
+     ],
+     [
+      "1 σ + 1 π bond",
+      "d"
+     ]
+    ]
+   },
+   {
+    "t": "תרכובת יונית או קוולנטית?",
+    "bins": {
+     "ion": "Ionic (electron transfer)",
+     "cov": "Covalent (electron sharing)"
+    },
+    "items": [
+     [
+      "Metal + nonmetal",
+      "ion"
+     ],
+     [
+      "Two nonmetals",
+      "cov"
+     ],
+     [
+      "NaCl",
+      "ion"
+     ],
+     [
+      "MgCl₂",
+      "ion"
+     ],
+     [
+      "K₂O",
+      "ion"
+     ],
+     [
+      "CaS",
+      "ion"
+     ],
+     [
+      "CO₂",
+      "cov"
+     ],
+     [
+      "H₂O",
+      "cov"
+     ],
+     [
+      "CH₄",
+      "cov"
+     ],
+     [
+      "NH₃",
+      "cov"
+     ],
+     [
+      "HCl",
+      "cov"
+     ],
+     [
+      "NH₄⁺ (the bond formed with H⁺)",
+      "cov",
+      "קשר קואורדינטיבי: שני האלקטרונים מגיעים מאטום אחד, אבל זה עדיין קשר קוולנטי."
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "לפי אלקטרושליליות עולה",
+    "steps": [
+     "Cs",
+     "Na",
+     "H",
+     "C",
+     "N",
+     "O",
+     "F"
+    ],
+    "note": "האלקטרושליליות עולה לכיוון הפינה הימנית-עליונה. פלואור הוא הגבוה ביותר (4.0)."
+   }
+  ]
+ }
+}

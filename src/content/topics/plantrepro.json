@@ -1,0 +1,458 @@
+{
+ "id": "plantrepro",
+ "subject": "bio",
+ "group": "plant",
+ "title": "רבייה ואבולוציה של צמחים",
+ "en": "7.2 Plant Reproduction and Evolution",
+ "summary": "\n<h3>הפרח</h3>\n<ul>\n<li>איבר הרבייה של <b>angiosperms</b>. עלי כותרת (petals) ועלי גביע (sepals).</li>\n<li><b>נקבי: pistil / carpel</b> במרכז – <b>ovary</b>, <b>stigma</b> (מקבל), על <b>style</b>. <b>זכרי: stamens</b> – filament ו-<b>anther</b>.</li>\n<li>פרח זכרי (stamens בלבד), נקבי (carpels בלבד) או <b>bisexual</b> (שניהם).</li>\n</ul>\n<h3>רבייה מינית באנג'יוספרמים</h3>\n<ul>\n<li><b>Spores</b> – תאים הפלואידיים מ-meiosis. <b>Megaspores</b> (ב-ovary) ← <b>ovule</b> עם ביצית ו-embryo sac. <b>Microspores</b> (ב-anther) ← חלוקה אחת ← <b>pollen grain</b>.</li>\n<li><b>Pollination</b> – העברת אבקה מ-anther ל-stigma. לרוב <b>outcrossing</b> (בין פרטים) ולצמחים מנגנונים נגד <b>selfing</b>.\n<ul><li><b>רוח</b> – הרבה אבקה, ללא צבעים/ריח; <b>מים</b>; <b>מאביקים</b> (חרקים וציפורים) – הנפוץ ביותר, צבעים, ריח ו-nectar; <b>Self-pollination</b> – זולה אך מגוון מוגבל.</li></ul></li>\n<li><b>Fertilization</b>: צינורית אבקה (pollen tube) חודרת דרך ה-style ל-ovary. נוצרים שני תאי זרע: אחד מפרה את הביצית ← <b>zygote</b>, השני יוצר את ה-<b>endosperm</b> (מזון). זה <b>double fertilization</b>.</li>\n<li>הזיגוטה ← <b>embryo</b>; סביבו <b>seed</b>; ה-ovary הופך ל-<b>fruit</b>.</li>\n<li><b>זרע בוגר</b>: embryo, מזון ו-seed coat; מתייבש כדי לא לנבוט לפני פיזור. <b>פרי</b>: הגנה על הזרעים ו<b>פיזור</b> (רוח, מים, בעלי חיים) למניעת תחרות עם צמח האם.</li>\n<li><b>Germination</b> – נביטה; דורשת <b>מים</b> (הפעלת חילוף חומרים) ולעיתים סימנים נוספים: חום (אביב), גשם משמעותי (צמחי מדבר), חום עז (אחרי שריפות).</li>\n<li><b>Alternation of generations</b>: <b>sporophyte</b> – שלב דיפלואידי רב-תאי; <b>gametophyte</b> – אורגניזם הפלואידי רב-תאי שמתפתח מ-spore.</li>\n</ul>\n<h3>רבייה לא מינית (vegetative)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מבנה</th><th>תיאור</th></tr>\n<tr><td><b>Runners / stolons</b></td><td>גבעולים ארוכים מעל הקרקע שמצמיחים שורשים וגבעול חדש (תות גינה)</td></tr>\n<tr><td><b>Rhizomes</b></td><td>גבעולים אופקיים תת-קרקעיים (דשאים, עשבים)</td></tr>\n<tr><td><b>Tubers</b></td><td>קני שורש/גבעול עבים שמהם צומח צמח חדש (תפוח אדמה)</td></tr>\n<tr><td><b>Suckers</b></td><td>צמח חדש צומח משורש הצמח המקורי (פטל שחור)</td></tr></table></div>\n<h3>מינית מול לא מינית</h3>\n<ul>\n<li>מינית יתרון בתנאים משתנים (ייתכן שלחלק מהצאצאים יתרון ברירה).</li>\n<li>עלות אנרגטית גבוהה (משיכת מאביקים, הרבה spores) ונקודות כשל רבות (האבקה, נביטה, שתילים עדינים).</li>\n</ul>\n<h3>אבולוציה של צמחים</h3>\n<ul>\n<li>התפתחו מ-<b>chlorophytes</b> (אצות ירוקות; protists) לפני ~470 mya. מגמות: שיטת רבייה ומערכות הולכה.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>שלב</th><th>מאפיין</th><th>דוגמה</th></tr>\n<tr><td><b>Bryophytes</b></td><td>ראשונים ביבשה, <b>avascular</b> (ללא xylem/phloem)</td><td>מוסים</td></tr>\n<tr><td><b>Seedless vascular</b></td><td>יש הולכה ← גבוהים יותר</td><td>שרכים (ferns)</td></tr>\n<tr><td><b>Gymnosperms</b></td><td>זרעים, ללא פרחים</td><td>אורן וחרוטיים</td></tr>\n<tr><td><b>Angiosperms</b></td><td>פרחים; הנפוצים ביותר</td><td>צמחים פורחים</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Megaspore – ב-ovary; microspore – ב-anther ← pollen.</li>\n<li>Double fertilization: zygote + endosperm.</li>\n<li>הפרי נוצר מה-ovary.</li>\n<li>Sporophyte דיפלואידי; gametophyte הפלואידי.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The flower</h3>\n<ul>\n<li>The reproductive organ of <b>angiosperms</b>. Petals and sepals.</li>\n<li><b>Female: pistil / carpel</b> in the center – <b>ovary</b>, <b>stigma</b> (receptive) on a <b>style</b>. <b>Male: stamens</b> – filament and <b>anther</b>.</li>\n<li>Male flower (stamens only), female (carpels only) or <b>bisexual</b> (both).</li>\n</ul>\n<h3>Sexual reproduction in angiosperms</h3>\n<ul>\n<li><b>Spores</b> – haploid cells from meiosis. <b>Megaspores</b> (in the ovary) → <b>ovule</b> with egg and embryo sac. <b>Microspores</b> (in the anther) → a single division → <b>pollen grain</b>.</li>\n<li><b>Pollination</b> – transfer of pollen from anther to stigma. Mostly <b>outcrossing</b> (between individuals), and plants have mechanisms against <b>selfing</b>.\n<ul><li><b>Wind</b> – lots of pollen, no colors/scent; <b>water</b>; <b>pollinators</b> (insects and birds) – the most common, colors, scent and <b>nectar</b>; <b>self-pollination</b> – cheap but limited diversity.</li></ul></li>\n<li><b>Fertilization</b>: the pollen tube pierces the style to reach the ovary. Two sperm form: one fertilizes the egg → <b>zygote</b>, the other forms the <b>endosperm</b> (food). This is <b>double fertilization</b>.</li>\n<li>The zygote → <b>embryo</b>; the <b>seed</b> forms around it; the ovary becomes the <b>fruit</b>.</li>\n<li><b>Mature seed</b>: embryo, food supply and seed coat; dries out to prevent premature germination. <b>Fruit</b>: protects seeds and aids <b>dispersal</b> (wind, water, animals) to avoid competition with the parent.</li>\n<li><b>Germination</b> – requires <b>water</b> (turns on metabolism) and sometimes other cues: warmth (spring), substantial rain (desert plants), intense heat (after fires).</li>\n<li><b>Alternation of generations</b>: <b>sporophyte</b> – diploid multicellular stage; <b>gametophyte</b> – haploid multicellular organism developing from a spore.</li>\n</ul>\n<h3>Asexual (vegetative) reproduction</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Structure</th><th>Description</th></tr>\n<tr><td><b>Runners / stolons</b></td><td>Long stems above ground that root and form a new shoot (garden strawberry)</td></tr>\n<tr><td><b>Rhizomes</b></td><td>Horizontal underground stems (grasses, weeds)</td></tr>\n<tr><td><b>Tubers</b></td><td>Thick rhizomes/stolons/roots from which a new plant grows (potato)</td></tr>\n<tr><td><b>Suckers</b></td><td>New plant grows from the original plant’s root (blackberry)</td></tr></table></div>\n<h3>Sexual vs. asexual</h3>\n<ul>\n<li>Sexual is advantageous in changing conditions (some offspring may have a selective advantage).</li>\n<li>High energetic cost (attracting pollinators, many spores) and many points of failure (pollination, germination, fragile seedlings).</li>\n</ul>\n<h3>Plant evolution</h3>\n<ul>\n<li>Evolved from <b>chlorophytes</b> (green algae; protists) ~470 mya. Main trends: reproduction method and transport systems.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Stage</th><th>Feature</th><th>Example</th></tr>\n<tr><td><b>Bryophytes</b></td><td>First on land, <b>avascular</b> (no xylem/phloem)</td><td>Mosses</td></tr>\n<tr><td><b>Seedless vascular</b></td><td>Have transport → grow taller</td><td>Ferns</td></tr>\n<tr><td><b>Gymnosperms</b></td><td>Seeds, no flowers</td><td>Pine and conifers</td></tr>\n<tr><td><b>Angiosperms</b></td><td>Flowers; the most common</td><td>Flowering plants</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Megaspore – in the ovary; microspore – in the anther → pollen.</li>\n<li>Double fertilization: zygote + endosperm.</li>\n<li>The fruit develops from the ovary.</li>\n<li>Sporophyte is diploid; gametophyte is haploid.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Female parts of a flower",
+   "Pistil/carpel: ovary, style, stigma"
+  ],
+  [
+   "Male parts of a flower",
+   "Stamen: filament and anther"
+  ],
+  [
+   "Bisexual flower",
+   "Has both stamens and carpels"
+  ],
+  [
+   "Megaspores vs. microspores",
+   "Megaspores: in ovary → ovule (egg + embryo sac)\nMicrospores: in anther → pollen grain"
+  ],
+  [
+   "Pollination",
+   "Transfer of pollen from anther to stigma"
+  ],
+  [
+   "Outcrossing vs. selfing",
+   "Outcrossing: pollination between individuals (common)\nSelfing: same plant; cheap but low genetic diversity"
+  ],
+  [
+   "Pollination methods",
+   "Wind, water, pollinators (insects/birds – most common), self"
+  ],
+  [
+   "Wind-pollinated flowers",
+   "Produce huge amounts of pollen; no colors, scent or nectar"
+  ],
+  [
+   "Pollen tube",
+   "Grows from the pollen grain through the style to the ovary"
+  ],
+  [
+   "Double fertilization",
+   "One sperm → zygote; the other → endosperm (food supply)"
+  ],
+  [
+   "Fruit origin",
+   "The ovary becomes the fruit; seed forms around the embryo"
+  ],
+  [
+   "Mature seed contents",
+   "Embryo, food supply, seed coat"
+  ],
+  [
+   "Functions of fruit",
+   "Protect seeds and aid dispersal (wind, water, animals)"
+  ],
+  [
+   "Germination requirements",
+   "Water; sometimes warmth, heavy rain or intense heat (fires)"
+  ],
+  [
+   "Sporophyte vs. gametophyte",
+   "Sporophyte: diploid multicellular stage\nGametophyte: haploid multicellular stage from a spore"
+  ],
+  [
+   "Vegetative reproduction",
+   "Asexual cloning from plant parts: runners, rhizomes, tubers, suckers"
+  ],
+  [
+   "Runner (stolon) example",
+   "Garden strawberry"
+  ],
+  [
+   "Tuber example",
+   "Potato"
+  ],
+  [
+   "Sucker example",
+   "Blackberry"
+  ],
+  [
+   "Downsides of sexual reproduction in plants",
+   "High energy cost and many points of failure"
+  ],
+  [
+   "Plant ancestors",
+   "Chlorophytes (green algae), ~470 mya"
+  ],
+  [
+   "Bryophytes",
+   "Avascular first land plants (mosses)"
+  ],
+  [
+   "Seedless vascular plants",
+   "Ferns; transport tissue allows taller growth"
+  ],
+  [
+   "Gymnosperms vs. angiosperms",
+   "Gymnosperms: seeds, no flowers (conifers)\nAngiosperms: flowering plants; most common"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The stigma is part of the:",
+   "o": [
+    "Anther",
+    "Stamen",
+    "Carpel (female part)",
+    "Petal"
+   ],
+   "a": 2,
+   "e": "יושב על ה-style.",
+   "eEn": "Sits on top of the style."
+  },
+  {
+   "q": "Microspores form in the:",
+   "o": [
+    "Ovary",
+    "Style",
+    "Stigma",
+    "Anther"
+   ],
+   "a": 3,
+   "e": "ומתפתחים לאבקה.",
+   "eEn": "And develop into pollen."
+  },
+  {
+   "q": "Megaspores are produced in the:",
+   "o": [
+    "Anther",
+    "Ovary",
+    "Sepal",
+    "Filament"
+   ],
+   "a": 1,
+   "e": "יוצרים ovule.",
+   "eEn": "Form the ovule."
+  },
+  {
+   "q": "A flower with both stamens and carpels is:",
+   "o": [
+    "Female",
+    "Sterile",
+    "Male",
+    "Bisexual"
+   ],
+   "a": 3,
+   "e": "—",
+   "eEn": "—"
+  },
+  {
+   "q": "Wind-pollinated plants typically:",
+   "o": [
+    "Produce large amounts of pollen and lack nectar",
+    "Self-fertilize only",
+    "Have bright flowers and nectar",
+    "Rely on birds"
+   ],
+   "a": 0,
+   "e": "מאביקים – צבעים וריח.",
+   "eEn": "Animal pollination – color and scent."
+  },
+  {
+   "q": "Self-pollination is disadvantageous because it:",
+   "o": [
+    "Limits genetic diversity",
+    "Needs pollinators",
+    "Requires wind",
+    "Is energetically costly"
+   ],
+   "a": 0,
+   "e": "זול אך מגוון מוגבל.",
+   "eEn": "Cheap but limited diversity."
+  },
+  {
+   "q": "In double fertilization one sperm forms the zygote and the other forms:",
+   "o": [
+    "The seed coat",
+    "The pollen tube",
+    "The fruit",
+    "The endosperm"
+   ],
+   "a": 3,
+   "e": "מזון לזיגוטה.",
+   "eEn": "Food for the zygote."
+  },
+  {
+   "q": "The fruit develops from the:",
+   "o": [
+    "Pollen grain",
+    "Ovary",
+    "Stigma",
+    "Anther"
+   ],
+   "a": 1,
+   "e": "הזרע – סביב העובר.",
+   "eEn": "The seed forms around the embryo."
+  },
+  {
+   "q": "Fruits help plants mainly by:",
+   "o": [
+    "Producing pollen",
+    "Storing water only",
+    "Performing photosynthesis",
+    "Protecting seeds and dispersing them"
+   ],
+   "a": 3,
+   "e": "מניעת תחרות עם צמח האם.",
+   "eEn": "Prevents competition with the parent."
+  },
+  {
+   "q": "Germination always requires:",
+   "o": [
+    "Pollinators",
+    "Water",
+    "Frost",
+    "Fire"
+   ],
+   "a": 1,
+   "e": "לפעמים גם חום או גשם.",
+   "eEn": "Sometimes also heat or rain."
+  },
+  {
+   "q": "The haploid multicellular stage of a plant is the:",
+   "o": [
+    "Gametophyte",
+    "Endosperm",
+    "Sporophyte",
+    "Zygote"
+   ],
+   "a": 0,
+   "e": "Sporophyte דיפלואידי.",
+   "eEn": "Sporophyte is diploid."
+  },
+  {
+   "q": "A potato is an example of a:",
+   "o": [
+    "Tuber",
+    "Rhizome of grass",
+    "Sucker",
+    "Runner"
+   ],
+   "a": 0,
+   "e": "רבייה וגטטיבית.",
+   "eEn": "Vegetative reproduction."
+  },
+  {
+   "q": "Garden strawberries spread by:",
+   "o": [
+    "Suckers",
+    "Runners (stolons)",
+    "Tubers",
+    "Seeds only"
+   ],
+   "a": 1,
+   "e": "גבעולים מעל הקרקע.",
+   "eEn": "Stems above ground."
+  },
+  {
+   "q": "Which is a disadvantage of sexual reproduction?",
+   "o": [
+    "No genetic variation",
+    "High energy cost and many points of failure",
+    "Cloning",
+    "Lower adaptability"
+   ],
+   "a": 1,
+   "e": "אך יתרון בסביבה משתנה.",
+   "eEn": "But an advantage in a changing environment."
+  },
+  {
+   "q": "Plants evolved from:",
+   "o": [
+    "Mosses",
+    "Cyanobacteria",
+    "Green algae (chlorophytes)",
+    "Fungi"
+   ],
+   "a": 2,
+   "e": "לפני ~470 mya.",
+   "eEn": "~470 mya."
+  },
+  {
+   "q": "Mosses are:",
+   "o": [
+    "Avascular bryophytes",
+    "Angiosperms",
+    "Gymnosperms",
+    "Ferns"
+   ],
+   "a": 0,
+   "e": "ללא xylem/phloem.",
+   "eEn": "No xylem/phloem."
+  },
+  {
+   "q": "Which group has seeds but no flowers?",
+   "o": [
+    "Gymnosperms",
+    "Angiosperms",
+    "Ferns",
+    "Bryophytes"
+   ],
+   "a": 0,
+   "e": "אורן וחרוטיים.",
+   "eEn": "Pine and conifers."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה חלק בפרח?",
+    "bins": {
+     "mal": "Male (stamen)",
+     "fem": "Female (carpel)",
+     "oth": "Other parts"
+    },
+    "items": [
+     [
+      "Anther",
+      "mal"
+     ],
+     [
+      "Filament",
+      "mal"
+     ],
+     [
+      "Stigma",
+      "fem"
+     ],
+     [
+      "Style",
+      "fem"
+     ],
+     [
+      "Ovary",
+      "fem"
+     ],
+     [
+      "Ovule",
+      "fem"
+     ],
+     [
+      "Petal",
+      "oth"
+     ],
+     [
+      "Sepal",
+      "oth"
+     ]
+    ]
+   },
+   {
+    "t": "גמטופיט או ספורופיט?",
+    "bins": {
+     "gam": "Gametophyte (n)",
+     "spo": "Sporophyte (2n)"
+    },
+    "items": [
+     [
+      "Haploid",
+      "gam"
+     ],
+     [
+      "Makes gametes by mitosis",
+      "gam"
+     ],
+     [
+      "Pollen grain",
+      "gam"
+     ],
+     [
+      "Embryo sac",
+      "gam"
+     ],
+     [
+      "Dominant in mosses",
+      "gam"
+     ],
+     [
+      "Diploid",
+      "spo"
+     ],
+     [
+      "Makes spores by meiosis",
+      "spo"
+     ],
+     [
+      "The flowering plant itself",
+      "spo"
+     ],
+     [
+      "Dominant in flowering plants",
+      "spo"
+     ]
+    ]
+   },
+   {
+    "t": "מה מתפתח ממה?",
+    "bins": {
+     "sed": "Seed",
+     "fru": "Fruit"
+    },
+    "items": [
+     [
+      "Develops from the fertilized ovule",
+      "sed"
+     ],
+     [
+      "Contains the embryo",
+      "sed"
+     ],
+     [
+      "Has a seed coat",
+      "sed"
+     ],
+     [
+      "Stores food in the endosperm or cotyledons",
+      "sed"
+     ],
+     [
+      "Develops from the ovary",
+      "fru"
+     ],
+     [
+      "Helps seed dispersal",
+      "fru"
+     ],
+     [
+      "Surrounds the seeds",
+      "fru"
+     ],
+     [
+      "Attracts animals that eat it",
+      "fru"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מהאבקה לזרע",
+    "steps": [
+     "Pollen lands on the stigma",
+     "The pollen tube grows down the style",
+     "Sperm cells reach the ovule",
+     "Double fertilization",
+     "The ovule becomes a seed and the ovary a fruit"
+    ],
+    "note": "בהפריה כפולה נוצרים זיגוטה ואנדוספרם."
+   }
+  ]
+ }
+}

@@ -1,0 +1,453 @@
+{
+ "id": "senses",
+ "subject": "bio",
+ "group": "neuro",
+ "title": "החושים – מבוא",
+ "en": "4.2A The Senses – Introduction",
+ "summary": "\n<h3>קליטה, העברה ותפיסה</h3>\n<ol>\n<li><b>Sensory reception</b> – זיהוי הגירוי ע\"י תאי חישה (בודדים או באיברי חישה).</li>\n<li><b>Transmission</b> – פוטנציאלי פעולה עוברים למוח בנוירונים תחושתיים.</li>\n<li><b>Perception</b> – המוח מעבד ובונה את התחושה. צבעים, ריחות, צלילים וטעמים <b>קיימים רק במוח</b>.</li>\n</ol>\n<ul>\n<li>קולטן שהוא <b>נוירון</b> – מייצר בעצמו AP שעובר באקסון ל-CNS.</li>\n<li>קולטן <b>לא נוירוני</b> – מעביר מידע לנוירון תחושתי דרך <b>סינפסה כימית</b>.</li>\n</ul>\n\n<h3>סוגי קולטנים</h3>\n<p>לפי מקור הגירוי: <b>Exteroceptors</b> (מבחוץ) ו-<b>Interoceptors</b> (מבפנים: אורך ומתח שריר, מיקום גפיים, כאב, כימיה של הדם, לחץ דם, טמפרטורה).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>לפי סוג האנרגיה</th><th>מגיב ל-</th></tr>\n<tr><td><b>Thermoreceptors</b></td><td>חום וקור</td></tr>\n<tr><td><b>Electroreceptors</b></td><td>הפרשי פוטנציאל חשמלי</td></tr>\n<tr><td><b>Nociceptors</b></td><td>גירויים מזיקים (כאב)</td></tr>\n<tr><td><b>Mechanoreceptors</b></td><td>מגע, לחץ, כבידה, מתיחה, תנועה, קול</td></tr>\n<tr><td><b>Chemoreceptors</b></td><td>תרכובות כימיות</td></tr>\n<tr><td><b>Photoreceptors</b></td><td>אור</td></tr></table></div>\n\n<h3>קולטני מגע (Tactile)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>קולטן</th><th>מיקום</th><th>רגיש ל-</th></tr>\n<tr><td><b>Free nerve endings</b></td><td>בעור</td><td>מגע, לחץ, רטט (הפשוטים ביותר)</td></tr>\n<tr><td><b>Root hair plexus</b></td><td>בבסיס זקיקי השיער</td><td>כיפוף או תזוזה של השערה</td></tr>\n<tr><td><b>Meissner corpuscles</b></td><td><b>Upper dermis</b></td><td>מגע <b>קל</b> ורטט</td></tr>\n<tr><td><b>Merkel cells/discs</b></td><td>שכבות עמוקות של ה-<b>epidermis</b></td><td>מגע <b>קל</b></td></tr>\n<tr><td><b>Ruffini endings</b></td><td>Dermis</td><td>לחץ <b>כבד ומתמשך</b> ומתיחת עור</td></tr>\n<tr><td><b>Pacinian corpuscles</b></td><td><b>Deep dermis</b></td><td>לחץ <b>עמוק</b>, ובמיוחד <b>רטט</b></td></tr></table></div>\n<div class=\"tip\">טריק: <b>P</b>acinian = <b>P</b>rofound (עמוק). <b>M</b>eissner ו-<b>M</b>erkel = <b>M</b>ild touch (מגע קל).</div>\n\n<h3>Proprioceptors – תחושת מיקום הגוף</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>קולטן</th><th>איפה</th><th>מה הוא עושה</th></tr>\n<tr><td><b>Muscle spindles</b></td><td>בתוך סיבי השריר</td><td>שריר רפוי מדי ← הציר נמתח ← השריר <b>מתכווץ</b> מעט</td></tr>\n<tr><td><b>Golgi tendon organ</b></td><td>שריר וגיד</td><td>כיווץ חזק מדי ← השריר <b>נרפה</b></td></tr>\n<tr><td><b>Joint receptors</b></td><td>רצועות (ligaments)</td><td>זיהוי תנועה ברצועות</td></tr></table></div>\n<p>בלי proprioceptors, פעולות מורכבות ומיומנות היו בלתי אפשריות.</p>\n\n<h3>Chemoreceptors</h3>\n<ul>\n<li>ריכוז מומסים כולל: <b>osmoreceptors</b> במוח – אוסמולריות עולה ← <b>צמא</b>.</li>\n<li>מולקולות ספציפיות (גלוקוז, O₂, CO₂, חומצות אמינו): <b>aortic body</b> בקשת אבי העורקים מודד CO₂ ו-O₂.</li>\n</ul>\n\n<h3>Thermoreceptors</h3>\n<ul>\n<li>Free nerve endings בעור וב-<b>anterior hypothalamus</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Cold receptors</th><th>Warm receptors</th></tr>\n<tr><td>מיקום</td><td><b>Epidermis</b></td><td><b>Dermis</b></td></tr>\n<tr><td>טווח</td><td><b>10–35°C</b></td><td><b>30–45°C</b></td></tr>\n<tr><td>כמות</td><td>יותר</td><td>פחות</td></tr></table></div>\n<p>מתחת ל-10°C ומעל 45°C מגורים בעיקר <b>קולטני כאב</b>.</p>\n\n<h3>Nociceptors – כאב</h3>\n<ul>\n<li>Free nerve endings כמעט בכל רקמה.</li>\n<li><b>Mechanical</b> – חיתוך, ריסוק, צביטה. <b>Thermal</b> – טמפרטורות קיצוניות. <b>Polymodal</b> – גירויים מזיקים מסוגים שונים.</li>\n<li><b>Prostaglandins</b> מרקמה פגועה מגבירים את רגישות ה-polymodal ← יותר כאב.</li>\n<li><b>Aspirin ו-ibuprofen</b> מעכבים את <b>ייצור</b> הפרוסטגלנדינים.</li>\n<li><b>Referred pain</b> – כאב מאיבר פנימי שמורגש בעור. לדוגמה: כאב מהלב מורגש ב<b>כתף ובזרוע השמאלית</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Pacinian = לחץ עמוק ורטט; Ruffini = לחץ כבד ומתמשך ומתיחה.</li>\n<li>Meissner ב-dermis העליון; Merkel ב-epidermis העמוק.</li>\n<li>Muscle spindle גורם <b>לכיווץ</b>; Golgi tendon organ גורם <b>להרפיה</b>.</li>\n<li>קולטני קור ב-epidermis ונפוצים יותר; קולטני חום ב-dermis.</li>\n<li>Aspirin לא חוסם את הקולטן – הוא מעכב ייצור prostaglandins.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Reception, transmission and perception</h3>\n<ol>\n<li><b>Sensory reception</b> – detection of the stimulus by sensory cells (single or in sense organs).</li>\n<li><b>Transmission</b> – action potentials travel to the brain in sensory neurons.</li>\n<li><b>Perception</b> – the brain processes and constructs the sensation. Colors, smells, sounds and tastes <b>exist only in the brain</b>.</li>\n</ol>\n<ul>\n<li>A receptor that is a <b>neuron</b> – generates its own AP that travels along its axon to the CNS.</li>\n<li>A <b>non-neuronal</b> receptor – passes information to a sensory neuron through a <b>chemical synapse</b>.</li>\n</ul>\n\n<h3>Receptor types</h3>\n<p>By stimulus source: <b>Exteroceptors</b> (outside) and <b>Interoceptors</b> (inside: muscle length and tension, limb position, pain, blood chemistry, blood pressure, temperature).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>By energy type</th><th>Responds to</th></tr>\n<tr><td><b>Thermoreceptors</b></td><td>Heat and cold</td></tr>\n<tr><td><b>Electroreceptors</b></td><td>Electrical potential differences</td></tr>\n<tr><td><b>Nociceptors</b></td><td>Harmful stimuli (pain)</td></tr>\n<tr><td><b>Mechanoreceptors</b></td><td>Touch, pressure, gravity, stretch, movement, sound</td></tr>\n<tr><td><b>Chemoreceptors</b></td><td>Chemical compounds</td></tr>\n<tr><td><b>Photoreceptors</b></td><td>Light</td></tr></table></div>\n\n<h3>Tactile receptors</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Receptor</th><th>Location</th><th>Sensitive to</th></tr>\n<tr><td><b>Free nerve endings</b></td><td>In the skin</td><td>Touch, pressure, vibration (the simplest)</td></tr>\n<tr><td><b>Root hair plexus</b></td><td>At the base of hair follicles</td><td>Bending or movement of the hair</td></tr>\n<tr><td><b>Meissner corpuscles</b></td><td><b>Upper dermis</b></td><td><b>Light</b> touch and vibration</td></tr>\n<tr><td><b>Merkel cells/discs</b></td><td>Deep layers of the <b>epidermis</b></td><td><b>Light</b> touch</td></tr>\n<tr><td><b>Ruffini endings</b></td><td>Dermis</td><td><b>Heavy, sustained</b> pressure and skin stretch</td></tr>\n<tr><td><b>Pacinian corpuscles</b></td><td><b>Deep dermis</b></td><td><b>Deep</b> pressure, and especially <b>vibration</b></td></tr></table></div>\n<div class=\"tip\">Mnemonic: <b>P</b>acinian = <b>P</b>rofound. <b>M</b>eissner and <b>M</b>erkel = <b>M</b>ild touch.</div>\n\n<h3>Proprioceptors – sense of body position</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Receptor</th><th>Where</th><th>What it does</th></tr>\n<tr><td><b>Muscle spindles</b></td><td>Inside muscle fibers</td><td>Muscle too relaxed → the spindle stretches → the muscle <b>contracts</b> slightly</td></tr>\n<tr><td><b>Golgi tendon organ</b></td><td>Muscle and tendon</td><td>Contraction too strong → the muscle <b>relaxes</b></td></tr>\n<tr><td><b>Joint receptors</b></td><td>Ligaments</td><td>Detect movement in the ligaments</td></tr></table></div>\n<p>Without proprioceptors, complex skilled actions would be impossible.</p>\n\n<h3>Chemoreceptors</h3>\n<ul>\n<li>Total solute concentration: <b>osmoreceptors</b> in the brain – rising osmolarity → <b>thirst</b>.</li>\n<li>Specific molecules (glucose, O₂, CO₂, amino acids): the <b>aortic body</b> in the aortic arch measures CO₂ and O₂.</li>\n</ul>\n\n<h3>Thermoreceptors</h3>\n<ul>\n<li>Free nerve endings in the skin and in the <b>anterior hypothalamus</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Cold receptors</th><th>Warm receptors</th></tr>\n<tr><td>Location</td><td><b>Epidermis</b></td><td><b>Dermis</b></td></tr>\n<tr><td>Range</td><td><b>10–35°C</b></td><td><b>30–45°C</b></td></tr>\n<tr><td>Number</td><td>More</td><td>Fewer</td></tr></table></div>\n<p>Below 10°C and above 45°C mainly <b>pain receptors</b> are stimulated.</p>\n\n<h3>Nociceptors – pain</h3>\n<ul>\n<li>Free nerve endings in almost every tissue.</li>\n<li><b>Mechanical</b> – cutting, crushing, pinching. <b>Thermal</b> – extreme temperatures. <b>Polymodal</b> – harmful stimuli of various kinds.</li>\n<li><b>Prostaglandins</b> from damaged tissue increase the sensitivity of polymodal nociceptors → more pain.</li>\n<li><b>Aspirin and ibuprofen</b> inhibit the <b>production</b> of prostaglandins.</li>\n<li><b>Referred pain</b> – pain from an internal organ felt in the skin. Example: pain from the heart is felt in the <b>left shoulder and arm</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Pacinian = deep pressure and vibration; Ruffini = heavy sustained pressure and stretch.</li>\n<li>Meissner in the upper dermis; Merkel in the deep epidermis.</li>\n<li>Muscle spindle causes <b>contraction</b>; Golgi tendon organ causes <b>relaxation</b>.</li>\n<li>Cold receptors are in the epidermis and more common; warm receptors in the dermis.</li>\n<li>Aspirin doesn’t block the receptor – it inhibits prostaglandin production.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Reception → Transmission → Perception",
+   "Detection by sensory cells → APs to the brain → brain constructs the sensation"
+  ],
+  [
+   "Neuronal vs. non-neuronal receptor",
+   "Neuronal: fires APs itself\nNon-neuronal: signals a sensory neuron via a chemical synapse"
+  ],
+  [
+   "Exteroceptors vs. Interoceptors",
+   "External stimuli / internal stimuli (muscle tension, BP, blood chemistry…)"
+  ],
+  [
+   "6 receptor types by energy",
+   "Thermo-, electro-, noci-, mechano-, chemo-, photoreceptors"
+  ],
+  [
+   "Simplest tactile receptors",
+   "Free nerve endings (touch, pressure, vibration)"
+  ],
+  [
+   "Root hair plexus",
+   "At the base of hair follicles; stimulated when the hair bends"
+  ],
+  [
+   "Meissner corpuscles",
+   "Upper dermis; light touch & vibration"
+  ],
+  [
+   "Merkel cells/discs",
+   "Deep epidermis; light touch"
+  ],
+  [
+   "Ruffini endings",
+   "Dermis; heavy continuous pressure & skin stretch"
+  ],
+  [
+   "Pacinian corpuscles",
+   "Deep dermis; deep pressure, especially vibration"
+  ],
+  [
+   "Proprioceptors",
+   "In muscles, tendons, joints; sense of body position"
+  ],
+  [
+   "Muscle spindle",
+   "Senses stretch; if muscle relaxes too much → slight contraction"
+  ],
+  [
+   "Golgi tendon organ",
+   "Senses tension; if contraction too forceful → muscle relaxes"
+  ],
+  [
+   "Joint receptors",
+   "Detect movement in ligaments"
+  ],
+  [
+   "Osmoreceptors",
+   "In the brain; ↑ blood osmolarity → thirst"
+  ],
+  [
+   "Aortic body",
+   "Chemoreceptors on the aortic arch measuring CO₂ and O₂"
+  ],
+  [
+   "Thermoreceptors – location",
+   "Free nerve endings in the skin and anterior hypothalamus"
+  ],
+  [
+   "Cold vs. Warm receptors",
+   "Cold: epidermis, 10–35°C, more abundant\nWarm: dermis, 30–45°C"
+  ],
+  [
+   "Below 10°C / above 45°C",
+   "Mainly pain receptors are stimulated"
+  ],
+  [
+   "3 types of nociceptors",
+   "Mechanical, thermal, polymodal"
+  ],
+  [
+   "Prostaglandins & pain",
+   "Secreted by damaged tissue → sensitize polymodal nociceptors; aspirin/ibuprofen block their synthesis"
+  ],
+  [
+   "Referred pain",
+   "Internal pain felt in the skin; heart → left shoulder & arm"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Colors, smells and sounds as we experience them:",
+   "o": [
+    "Exist in the environment exactly as perceived",
+    "Are generated by the sensory receptors themselves",
+    "Are stored in the spinal cord",
+    "Are constructions formed in the brain"
+   ],
+   "a": 3,
+   "e": "התפיסה (perception) נוצרת במוח ולא קיימת מחוצה לו.",
+   "eEn": "Perception is created in the brain and does not exist outside it."
+  },
+  {
+   "q": "A non-neuronal sensory receptor transmits information to a sensory neuron through:",
+   "o": [
+    "Its own axon",
+    "Gap junctions only",
+    "A chemical synapse",
+    "The bloodstream"
+   ],
+   "a": 2,
+   "e": "קולטן שהוא נוירון מייצר AP בעצמו.",
+   "eEn": "A receptor that is a neuron generates an AP itself."
+  },
+  {
+   "q": "Receptors that sense blood pressure and blood chemistry are classified as:",
+   "o": [
+    "Exteroceptors",
+    "Photoreceptors",
+    "Electroreceptors",
+    "Interoceptors"
+   ],
+   "a": 3,
+   "e": "הם חשים גירויים מתוך הגוף.",
+   "eEn": "They sense stimuli from inside the body."
+  },
+  {
+   "q": "Which receptors are especially sensitive to vibration and deep pressure, and lie deep in the dermis?",
+   "o": [
+    "Pacinian corpuscles",
+    "Meissner corpuscles",
+    "Ruffini endings",
+    "Merkel discs"
+   ],
+   "a": 0,
+   "e": "Meissner ו-Merkel רגישים למגע קל.",
+   "eEn": "Meissner and Merkel are sensitive to light touch."
+  },
+  {
+   "q": "Heavy, continuous pressure and stretching of the skin are sensed by:",
+   "o": [
+    "Root hair plexus",
+    "Muscle spindles",
+    "Ruffini endings",
+    "Merkel discs"
+   ],
+   "a": 2,
+   "e": "הם נמצאים ב-dermis.",
+   "eEn": "They are located in the dermis."
+  },
+  {
+   "q": "Merkel discs are found in the ___ and sense ___.",
+   "o": [
+    "deep epidermis; light touch",
+    "deep dermis; deep pressure",
+    "hair follicles; hair movement",
+    "upper dermis; vibration only"
+   ],
+   "a": 0,
+   "e": "Meissner נמצאים ב-dermis העליון ורגישים למגע קל ורטט.",
+   "eEn": "Meissner corpuscles are in the upper dermis and sense light touch and vibration."
+  },
+  {
+   "q": "If a muscle relaxes too much, the muscle spindle:",
+   "o": [
+    "Has no effect",
+    "Causes the muscle to relax further",
+    "Stretches and generates impulses that cause slight contraction",
+    "Inhibits the Golgi tendon organ"
+   ],
+   "a": 2,
+   "e": "ה-Golgi tendon organ עושה את ההפך: מרפה שריר שמתכווץ חזק מדי.",
+   "eEn": "The Golgi tendon organ does the opposite: it relaxes a muscle that contracts too strongly."
+  },
+  {
+   "q": "The Golgi tendon organ responds to:",
+   "o": [
+    "Temperature changes",
+    "Light touch",
+    "Excessive tension, causing the muscle to relax",
+    "Muscle stretch, causing contraction"
+   ],
+   "a": 2,
+   "e": "הוא מגן על השריר ועל הגיד.",
+   "eEn": "It protects the muscle and the tendon."
+  },
+  {
+   "q": "Osmoreceptors in the brain stimulate thirst when:",
+   "o": [
+    "Body temperature drops",
+    "Blood osmolarity increases",
+    "Blood CO₂ falls",
+    "Blood osmolarity decreases"
+   ],
+   "a": 1,
+   "e": "הם מודדים את ריכוז המומסים הכולל בדם.",
+   "eEn": "They measure the total solute concentration in the blood."
+  },
+  {
+   "q": "The aortic body contains chemoreceptors that measure:",
+   "o": [
+    "Blood pressure only",
+    "Osmolarity",
+    "CO₂ and O₂ levels in the blood",
+    "Glucose and amino acids"
+   ],
+   "a": 2,
+   "e": "הוא נמצא לאורך קשת אבי העורקים.",
+   "eEn": "It lies along the arch of the aorta."
+  },
+  {
+   "q": "Cold receptors are located in the ___ and respond to ___.",
+   "o": [
+    "hypothalamus; above 45°C",
+    "dermis; 30–45°C",
+    "epidermis; 10–35°C",
+    "epidermis; below 10°C"
+   ],
+   "a": 2,
+   "e": "קולטני חום נמצאים ב-dermis ומגיבים ל-30–45°C. הם פחות נפוצים.",
+   "eEn": "Warm receptors are in the dermis and respond to 30–45°C. They are less common."
+  },
+  {
+   "q": "A temperature of 50°C on the skin mainly stimulates:",
+   "o": [
+    "Pain receptors",
+    "Pacinian corpuscles",
+    "Warm receptors",
+    "Cold receptors"
+   ],
+   "a": 0,
+   "e": "מתחת ל-10°C ומעל 45°C מגורים בעיקר קולטני כאב.",
+   "eEn": "Below 10°C and above 45°C mainly pain receptors are stimulated."
+  },
+  {
+   "q": "Aspirin and ibuprofen reduce pain by:",
+   "o": [
+    "Inhibiting the synthesis of prostaglandins",
+    "Stimulating thermoreceptors",
+    "Destroying free nerve endings",
+    "Blocking nociceptors directly"
+   ],
+   "a": 0,
+   "e": "פרוסטגלנדינים מגבירים את רגישות ה-polymodal nociceptors.",
+   "eEn": "Prostaglandins increase the sensitivity of polymodal nociceptors."
+  },
+  {
+   "q": "Pain from the heart felt in the left shoulder and arm is an example of:",
+   "o": [
+    "Phantom pain",
+    "Polymodal pain",
+    "Proprioception",
+    "Referred pain"
+   ],
+   "a": 3,
+   "e": "לאיברים פנימיים יש קשר לאזורים מסוימים בעור.",
+   "eEn": "Internal organs are linked to specific areas of the skin."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "skin",
+    "t": "קולטני המגע בעור",
+    "ask": [
+     "free",
+     "merkel",
+     "meissner",
+     "ruffini",
+     "pacinian",
+     "rhp",
+     "epi",
+     "dermis",
+     "hypo"
+    ]
+   }
+  ],
+  "sort": [
+   {
+    "t": "איזה סוג קולטן?",
+    "bins": {
+     "th": "Thermoreceptor",
+     "no": "Nociceptor",
+     "me": "Mechanoreceptor",
+     "ch": "Chemoreceptor",
+     "ph": "Photoreceptor"
+    },
+    "items": [
+     [
+      "Heat and cold",
+      "th"
+     ],
+     [
+      "Harmful stimuli (pain)",
+      "no"
+     ],
+     [
+      "Touch and pressure",
+      "me"
+     ],
+     [
+      "Sound",
+      "me"
+     ],
+     [
+      "Gravity, stretch and movement",
+      "me"
+     ],
+     [
+      "Chemical compounds",
+      "ch"
+     ],
+     [
+      "Osmoreceptors in the brain",
+      "ch"
+     ],
+     [
+      "Aortic body (CO₂ and O₂)",
+      "ch"
+     ],
+     [
+      "Light",
+      "ph"
+     ]
+    ]
+   },
+   {
+    "t": "מבחוץ או מבפנים?",
+    "bins": {
+     "ex": "Exteroceptor",
+     "in": "Interoceptor"
+    },
+    "items": [
+     [
+      "Light hitting the eye",
+      "ex"
+     ],
+     [
+      "Sound waves",
+      "ex"
+     ],
+     [
+      "Touch on the skin",
+      "ex"
+     ],
+     [
+      "Smell of food",
+      "ex"
+     ],
+     [
+      "Blood pressure",
+      "in"
+     ],
+     [
+      "Blood chemistry",
+      "in"
+     ],
+     [
+      "Muscle length and tension",
+      "in"
+     ],
+     [
+      "Position of the limbs",
+      "in"
+     ]
+    ]
+   },
+   {
+    "t": "Proprioceptors",
+    "bins": {
+     "ms": "Muscle spindle",
+     "gt": "Golgi tendon organ",
+     "jr": "Joint receptors"
+    },
+    "items": [
+     [
+      "Inside the muscle fibers",
+      "ms"
+     ],
+     [
+      "Muscle too relaxed → it contracts slightly",
+      "ms"
+     ],
+     [
+      "In the muscle and tendon",
+      "gt"
+     ],
+     [
+      "Contraction too strong → the muscle relaxes",
+      "gt"
+     ],
+     [
+      "In the ligaments",
+      "jr"
+     ],
+     [
+      "Detect movement in the ligaments",
+      "jr"
+     ]
+    ]
+   },
+   {
+    "t": "קולטני קור או חום?",
+    "bins": {
+     "c": "Cold receptors",
+     "w": "Warm receptors"
+    },
+    "items": [
+     [
+      "Located in the epidermis",
+      "c"
+     ],
+     [
+      "Located in the dermis",
+      "w"
+     ],
+     [
+      "10–35°C",
+      "c"
+     ],
+     [
+      "30–45°C",
+      "w"
+     ],
+     [
+      "The more numerous type",
+      "c"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מהגירוי ועד התחושה",
+    "steps": [
+     "Sensory reception",
+     "Transmission",
+     "Perception"
+    ],
+    "note": "צבעים, ריחות, צלילים וטעמים קיימים רק במוח – בשלב ה-perception."
+   }
+  ]
+ }
+}

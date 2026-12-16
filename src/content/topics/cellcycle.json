@@ -1,0 +1,485 @@
+{
+ "id": "cellcycle",
+ "subject": "bio",
+ "group": "cell",
+ "title": "מחזור התא ומיטוזה",
+ "en": "2.10 Cell Cycle and Mitosis",
+ "summary": "\n<h3>מבני DNA שחשוב להכיר</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מבנה</th><th>מה זה</th></tr>\n<tr><td><b>Chromatid</b></td><td>עותק אחד של DNA דו-גדילי עם החלבונים שלו</td></tr>\n<tr><td><b>Sister chromatids</b></td><td>שני עותקים <b>זהים</b> ומחוברים של כרומוזום שהוכפל</td></tr>\n<tr><td><b>Centromere</b></td><td>האזור שבו הכרומטידות האחיות מחוברות, בעזרת חלבוני <b>cohesin</b></td></tr>\n<tr><td><b>Centrosome</b></td><td>מרכז ארגון המיקרוטובולים (בתאי בעלי חיים, וחלק מהצמחים והפטריות)</td></tr>\n<tr><td><b>Centrioles</b></td><td>גלילים של <b>שלשות</b> מיקרוטובולים בתוך הצנטרוזום</td></tr>\n<tr><td><b>Mitotic spindle</b></td><td>מבנה מיקרוטובולים שגדל מהצנטרוזומים, מסדר ומפריד את הכרומוזומים</td></tr>\n<tr><td><b>Kinetochore</b></td><td>מבנה על כל כרומטידה (ליד הצנטרומר) שאליו נקשרים המיקרוטובולים</td></tr></table></div>\n\n<h3>Interphase – רוב זמן מחזור התא</h3>\n<ul>\n<li><b>G1</b> – לפני שכפול ה-DNA: התא גדל, מכפיל אברונים (מיטוכונדריה, ריבוזומים) ואוגר חומרים לשכפול.</li>\n<li><b>S</b> – שכפול ה-DNA. בסוף לכל כרומוזום יש שתי כרומטידות אחיות שמחוברות בצנטרומר.</li>\n<li><b>G2</b> – אחרי השכפול: התא מייצר חלבוני מיקרוטובולים לחלוקה.</li>\n<li><b>G0</b> – תאים כמו <b>שריר ועצב</b> נשארים באינטרפאזה והחלוקה שלהם נעצרת לצמיתות.</li>\n</ul>\n\n<h3>שלב M = מיטוזה + ציטוקינזה</h3>\n<ul>\n<li><b>Mitosis</b> – חלוקת הגרעין לשני גרעינים <b>זהים גנטית</b>. הכרומטידות האחיות נפרדות ונקראות מעכשיו <b>daughter chromosomes</b>.</li>\n<li><b>Cytokinesis</b> – חלוקת הציטופלזמה לשני תאים.</li>\n</ul>\n<p>לפני המיטוזה (סוף G2): יש מעטפת גרעין, יש גרעינון, הכרומוזומים עוד לא מעובים, ויש כבר <b>שני צנטרוזומים</b>.</p>\n\n<h3>שלבי המיטוזה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>שלב</th><th>גרעין</th><th>כרומוזומים</th><th>כישור</th></tr>\n<tr><td><b>Prophase</b></td><td>הגרעינון נעלם</td><td>מתעבים ונראים במיקרוסקופ אור</td><td>מתחיל להיווצר</td></tr>\n<tr><td><b>Prometaphase</b></td><td><b>מעטפת הגרעין מתפרקת</b></td><td>מתעבים עוד; נוצרים kinetochores</td><td>kinetochore microtubules נקשרים; האחרים מאריכים את התא</td></tr>\n<tr><td><b>Metaphase</b></td><td>—</td><td>מסודרים על <b>metaphase plate</b></td><td>מוכן; כל אחות קשורה לקוטב אחר</td></tr>\n<tr><td><b>Anaphase</b></td><td>—</td><td>cohesin נחתך ← האחיות נפרדות ונמשכות לקטבים</td><td>kinetochore MTs מתקצרים; non-kinetochore MTs מאריכים את התא</td></tr>\n<tr><td><b>Telophase</b></td><td>מעטפת נבנית מחדש, הגרעינון חוזר</td><td>מתחילים להשתחרר (פחות מעובים)</td><td>מתפרק (depolymerization)</td></tr></table></div>\n<div class=\"tip\">Anaphase הוא השלב <b>הקצר ביותר</b> במיטוזה – רק כמה דקות.<br>טריק לסדר: <b>P</b>lease <b>P</b>ass <b>M</b>e <b>A</b>n <b>T</b>omato (Pro, Prometa, Meta, Ana, Telo).</div>\n\n<h3>ציטוקינזה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>תא בעל חיים</th><th>תא צמח</th></tr>\n<tr><td>מנגנון</td><td><b>Contractile ring</b> של <b>actin</b> מתכווץ סביב מרכז התא</td><td><b>Cell plate</b> – שורת שלפוחיות מה-<b>Golgi</b></td></tr>\n<tr><td>תוצאה</td><td>נוצר <b>cleavage furrow</b> והתא נחצה</td><td>נבנים דופן ראשונית לכל תא + <b>middle lamella</b> שמדביקה ביניהן</td></tr>\n<tr><td>למה?</td><td>—</td><td>דופן התא קשיחה מכדי שאקטין ילחץ אותה</td></tr></table></div>\n\n<h3>נקודות בקרה (Checkpoints)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>נקודה</th><th>מה בודקים</th><th>אם יש בעיה</th></tr>\n<tr><td><b>G1</b></td><td>יש אותות גדילה (growth factors)? ה-DNA שלם?</td><td>תיקון DNA; אם אי אפשר ← <b>apoptosis</b>. בלי אישור ← <b>G0</b>. אם עבר – התא <b>מחויב להתחלק</b></td></tr>\n<tr><td><b>G2</b></td><td>ה-DNA שוכפל כמו שצריך?</td><td>ניסיון תיקון כדי שלא יעבור לתאי הבת</td></tr>\n<tr><td><b>M</b></td><td>בין metaphase ל-anaphase: הכרומוזומים מחוברים נכון לכישור?</td><td>עצירה עד שהחיבור תקין</td></tr></table></div>\n\n<h3>מולקולות הבקרה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מולקולה</th><th>תפקיד</th></tr>\n<tr><td><b>Cyclins</b></td><td>\"שעונים\" של התא; הרמה שלהם <b>עולה ויורדת</b> לאורך המחזור; יש סוג לכל שלב</td></tr>\n<tr><td><b>CDK</b></td><td>קינאזות שמזרחנות חלבונים אחרים; ריכוז <b>קבוע</b>; פעילות רק כשקשורות ל-cyclin</td></tr>\n<tr><td><b>MPF</b></td><td>קומפלקס cyclin-CDK שמעביר את התא דרך <b>G2</b> לשלב <b>M</b></td></tr>\n<tr><td><b>SPF</b></td><td>קומפלקס cyclin-CDK שמעביר את התא דרך <b>G1</b> לשלב <b>S</b></td></tr>\n<tr><td><b>p53</b></td><td>\"Guardian of the Genome\": מפעיל תיקון DNA, ואם הנזק בלתי הפיך ← apoptosis. הגן שעובר מוטציה הכי הרבה בסרטן</td></tr></table></div>\n<p><b>אותות חיצוניים</b>: growth factors והורמונים (מעודדים חלוקה), ו-<b>contact inhibition</b> – מגע צפוף עם תאים אחרים עוצר את המחזור.</p>\n\n<h3>אפופטוזיס מול נקרוזיס</h3>\n<ol>\n<li>התא מתעגל ומאבד מגע עם שכניו.</li>\n<li>הגרעין מתפרק, ועל הממברנה נוצרות \"בועות\" – <b>blebs</b>.</li>\n<li>התא מתפרק לשברים שנבלעים ע\"י תאי דם לבנים ו/או תאים שכנים.</li>\n</ol>\n<ul>\n<li>האנזימים: <b>caspases</b>. הם קיימים גם בתאים בריאים, אבל מעוכבים.</li>\n<li>למה? הסרת תאים פגומים (נזק DNA, טרום-סרטניים, נגועים בנגיף), התפתחות עוברית (הפרדת אצבעות), הסרת לימפוציטים שלא מזהים \"עצמי\".</li>\n<li><b>Necrosis</b> – מוות \"מבולגן\" מפגיעה כימית או פיזיקלית, <b>גורם לדלקת</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>מעטפת הגרעין מתפרקת ב-<b>prometaphase</b>, לא ב-prophase. ב-prophase נעלם הגרעינון.</li>\n<li>CDK בריכוז קבוע; מה שעולה ויורד זה ה-cyclins.</li>\n<li>MPF ← כניסה ל-M (אחרי G2). SPF ← כניסה ל-S (אחרי G1).</li>\n<li>Apoptosis לא גורם לדלקת; necrosis כן.</li>\n<li>תאי עצב ושריר נמצאים ב-G0.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>DNA structures to know</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Structure</th><th>What it is</th></tr>\n<tr><td><b>Chromatid</b></td><td>One copy of double-stranded DNA with its proteins</td></tr>\n<tr><td><b>Sister chromatids</b></td><td>Two <b>identical</b>, attached copies of a duplicated chromosome</td></tr>\n<tr><td><b>Centromere</b></td><td>The region where sister chromatids are joined, by <b>cohesin</b> proteins</td></tr>\n<tr><td><b>Centrosome</b></td><td>Microtubule organizing center (in animal cells, and some plants and fungi)</td></tr>\n<tr><td><b>Centrioles</b></td><td>Cylinders of microtubule <b>triplets</b> inside the centrosome</td></tr>\n<tr><td><b>Mitotic spindle</b></td><td>Microtubule structure that grows from the centrosomes and arranges and separates the chromosomes</td></tr>\n<tr><td><b>Kinetochore</b></td><td>A structure on each chromatid (near the centromere) that microtubules attach to</td></tr></table></div>\n\n<h3>Interphase – most of the cell cycle</h3>\n<ul>\n<li><b>G1</b> – before DNA replication: the cell grows, duplicates organelles (mitochondria, ribosomes) and stores materials for replication.</li>\n<li><b>S</b> – DNA replication. At the end each chromosome has two sister chromatids joined at the centromere.</li>\n<li><b>G2</b> – after replication: the cell makes microtubule proteins for division.</li>\n<li><b>G0</b> – cells like <b>muscle and nerve</b> stay in interphase and stop dividing permanently.</li>\n</ul>\n\n<h3>M phase = mitosis + cytokinesis</h3>\n<ul>\n<li><b>Mitosis</b> – division of the nucleus into two <b>genetically identical</b> nuclei. The sister chromatids separate and are now called <b>daughter chromosomes</b>.</li>\n<li><b>Cytokinesis</b> – division of the cytoplasm into two cells.</li>\n</ul>\n<p>Before mitosis (end of G2): the nuclear envelope and nucleolus are present, chromosomes are not yet condensed, and there are already <b>two centrosomes</b>.</p>\n\n<h3>Phases of mitosis</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Phase</th><th>Nucleus</th><th>Chromosomes</th><th>Spindle</th></tr>\n<tr><td><b>Prophase</b></td><td>Nucleolus disappears</td><td>Condense and become visible under a light microscope</td><td>Starts to form</td></tr>\n<tr><td><b>Prometaphase</b></td><td><b>Nuclear envelope breaks apart</b></td><td>Condense further; kinetochores form</td><td>Kinetochore microtubules attach; the others elongate the cell</td></tr>\n<tr><td><b>Metaphase</b></td><td>—</td><td>Lined up on the <b>metaphase plate</b></td><td>Complete; each sister attached to a different pole</td></tr>\n<tr><td><b>Anaphase</b></td><td>—</td><td>Cohesin is cut → sisters separate and are pulled to the poles</td><td>Kinetochore MTs shorten; non-kinetochore MTs elongate the cell</td></tr>\n<tr><td><b>Telophase</b></td><td>Envelope re-forms, nucleolus returns</td><td>Begin to decondense</td><td>Breaks down (depolymerization)</td></tr></table></div>\n<div class=\"tip\">Anaphase is the <b>shortest</b> phase of mitosis – only a few minutes.<br>Order mnemonic: <b>P</b>lease <b>P</b>ass <b>M</b>e <b>A</b>n <b>T</b>omato (Pro, Prometa, Meta, Ana, Telo).</div>\n\n<h3>Cytokinesis</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Animal cell</th><th>Plant cell</th></tr>\n<tr><td>Mechanism</td><td>A <b>contractile ring</b> of <b>actin</b> tightens around the middle of the cell</td><td><b>Cell plate</b> – a row of vesicles from the <b>Golgi</b></td></tr>\n<tr><td>Result</td><td>A <b>cleavage furrow</b> forms and the cell splits</td><td>A primary wall forms for each cell + a <b>middle lamella</b> that glues them</td></tr>\n<tr><td>Why?</td><td>—</td><td>The cell wall is too rigid for actin to pinch</td></tr></table></div>\n\n<h3>Checkpoints</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Checkpoint</th><th>What is checked</th><th>If there is a problem</th></tr>\n<tr><td><b>G1</b></td><td>Are there growth signals (growth factors)? Is the DNA intact?</td><td>DNA repair; if impossible → <b>apoptosis</b>. No approval → <b>G0</b>. If passed – the cell is <b>committed to divide</b></td></tr>\n<tr><td><b>G2</b></td><td>Was the DNA replicated correctly?</td><td>Attempted repair so errors are not passed to daughter cells</td></tr>\n<tr><td><b>M</b></td><td>Between metaphase and anaphase: are chromosomes correctly attached to the spindle?</td><td>Arrest until attachment is correct</td></tr></table></div>\n\n<h3>Regulatory molecules</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Molecule</th><th>Role</th></tr>\n<tr><td><b>Cyclins</b></td><td>The cell’s “clocks”; their level <b>rises and falls</b> through the cycle; a type for each phase</td></tr>\n<tr><td><b>CDK</b></td><td>Kinases that phosphorylate other proteins; <b>constant</b> concentration; active only when bound to a cyclin</td></tr>\n<tr><td><b>MPF</b></td><td>Cyclin–CDK complex that moves the cell past <b>G2</b> into <b>M</b></td></tr>\n<tr><td><b>SPF</b></td><td>Cyclin–CDK complex that moves the cell past <b>G1</b> into <b>S</b></td></tr>\n<tr><td><b>p53</b></td><td>“Guardian of the Genome”: triggers DNA repair, and if the damage is irreversible → apoptosis. The most frequently mutated gene in cancer</td></tr></table></div>\n<p><b>External signals</b>: growth factors and hormones (promote division), and <b>contact inhibition</b> – crowded contact with other cells stops the cycle.</p>\n\n<h3>Apoptosis vs necrosis</h3>\n<ol>\n<li>The cell rounds up and loses contact with its neighbors.</li>\n<li>The nucleus breaks apart, and bubbles – <b>blebs</b> – form on the membrane.</li>\n<li>The cell breaks into fragments that are engulfed by white blood cells and/or neighboring cells.</li>\n</ol>\n<ul>\n<li>The enzymes: <b>caspases</b>. They also exist in healthy cells, but are inhibited.</li>\n<li>Why? Removing damaged cells (DNA damage, precancerous, virus-infected), embryonic development (separating fingers), removing lymphocytes that don’t recognize “self”.</li>\n<li><b>Necrosis</b> – “messy” death from chemical or physical injury, <b>causes inflammation</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>The nuclear envelope breaks down in <b>prometaphase</b>, not prophase. In prophase the nucleolus disappears.</li>\n<li>CDK is at constant concentration; it’s the cyclins that rise and fall.</li>\n<li>MPF → entry into M (after G2). SPF → entry into S (after G1).</li>\n<li>Apoptosis does not cause inflammation; necrosis does.</li>\n<li>Nerve and muscle cells are in G0.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Sister chromatids",
+   "Two attached, identical double-stranded DNA copies of a replicated chromosome"
+  ],
+  [
+   "Centromere",
+   "Region where sister chromatids are joined (held by cohesin proteins)"
+  ],
+  [
+   "Centrosome vs. Centrioles",
+   "Centrosome = microtubule-organizing center\nCentrioles = cylinders of microtubule triplets inside it"
+  ],
+  [
+   "Kinetochore",
+   "Structure on each sister chromatid (near the centromere) where spindle microtubules attach"
+  ],
+  [
+   "G1 phase",
+   "Before DNA replication: cell grows, doubles organelles, gathers materials for replication"
+  ],
+  [
+   "S phase",
+   "DNA synthesis → each chromosome = 2 sister chromatids"
+  ],
+  [
+   "G2 phase",
+   "After replication: synthesizes microtubule proteins for division"
+  ],
+  [
+   "G0 phase",
+   "Division permanently inhibited (e.g., muscle & nerve cells)"
+  ],
+  [
+   "Mitosis vs. Cytokinesis",
+   "Mitosis = division of the nucleus (2 identical nuclei)\nCytokinesis = division of the cytoplasm"
+  ],
+  [
+   "Prophase",
+   "Chromosomes condense, nucleoli disappear, spindle begins to form"
+  ],
+  [
+   "Prometaphase",
+   "Nuclear envelope fragments, kinetochores form, microtubules attach"
+  ],
+  [
+   "Metaphase",
+   "Chromosomes line up on the metaphase plate; sisters attached to opposite poles"
+  ],
+  [
+   "Anaphase",
+   "Shortest stage; cohesin cleaved → sister chromatids pulled to opposite poles"
+  ],
+  [
+   "Telophase",
+   "Nuclear envelopes & nucleoli reform, chromosomes decondense, spindle depolymerizes"
+  ],
+  [
+   "Cytokinesis – animal cell",
+   "Actin contractile ring → cleavage furrow"
+  ],
+  [
+   "Cytokinesis – plant cell",
+   "Cell plate from Golgi vesicles → new primary cell walls + middle lamella"
+  ],
+  [
+   "G1 checkpoint",
+   "Growth signals + intact DNA → committed to divide\nOtherwise: repair, G0 or apoptosis"
+  ],
+  [
+   "G2 checkpoint",
+   "Was DNA replicated properly? Repair if damaged"
+  ],
+  [
+   "M checkpoint",
+   "Between metaphase & anaphase: are chromosomes attached to the spindle correctly?"
+  ],
+  [
+   "Cyclins",
+   "Timekeeper proteins; levels rise and fall through the cycle"
+  ],
+  [
+   "CDK",
+   "Kinases (phosphorylate proteins); constant concentration; active only when bound to a cyclin"
+  ],
+  [
+   "MPF vs. SPF",
+   "MPF: cyclin-CDK that triggers M phase (past G2)\nSPF: cyclin-CDK that triggers S phase (past G1)"
+  ],
+  [
+   "p53",
+   "\"Guardian of the Genome\": activates DNA repair or apoptosis; most frequently mutated gene in cancer"
+  ],
+  [
+   "Contact inhibition",
+   "Close contact with other cells stops the cell cycle"
+  ],
+  [
+   "Apoptosis – 3 steps",
+   "1) Cell rounds up, loses contact\n2) Nucleus fragments, blebs form\n3) Fragments engulfed by WBCs / neighbors"
+  ],
+  [
+   "Caspases",
+   "Enzymes that carry out apoptosis; present but inhibited in healthy cells"
+  ],
+  [
+   "Apoptosis vs. Necrosis",
+   "Apoptosis: programmed, no inflammation\nNecrosis: \"messy\" death from injury → inflammation"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "During which phase of the cell cycle is DNA replicated?",
+   "o": [
+    "M",
+    "G1",
+    "S",
+    "G2"
+   ],
+   "a": 2,
+   "e": "שלב S = DNA Synthesis. בסופו לכל כרומוזום יש שתי כרומטידות אחיות.",
+   "eEn": "S phase = DNA Synthesis. At its end each chromosome has two sister chromatids."
+  },
+  {
+   "q": "Mature nerve and muscle cells that no longer divide are in:",
+   "o": [
+    "S",
+    "G2",
+    "G0",
+    "G1"
+   ],
+   "a": 2,
+   "e": "ב-G0 החלוקה נעצרת לצמיתות.",
+   "eEn": "In G0 division stops permanently."
+  },
+  {
+   "q": "In which phase does the cell synthesize microtubule proteins for division?",
+   "o": [
+    "G2",
+    "G1",
+    "Telophase",
+    "S"
+   ],
+   "a": 0,
+   "e": "G2 בא אחרי שכפול ה-DNA ומכין את התא לחלוקה.",
+   "eEn": "G2 comes after DNA replication and prepares the cell for division."
+  },
+  {
+   "q": "Sister chromatids are held together at the centromere by:",
+   "o": [
+    "Cohesin proteins",
+    "Cyclins",
+    "Kinetochores",
+    "Actin filaments"
+   ],
+   "a": 0,
+   "e": "ב-anaphase ה-cohesin נחתך, וזה מה שמאפשר לאחיות להיפרד.",
+   "eEn": "In anaphase cohesin is cut, which is what lets the sisters separate."
+  },
+  {
+   "q": "The nuclear envelope fragments during:",
+   "o": [
+    "Telophase",
+    "Prometaphase",
+    "Metaphase",
+    "Prophase"
+   ],
+   "a": 1,
+   "e": "ב-prophase הגרעינון נעלם. המעטפת עצמה מתפרקת ב-prometaphase.",
+   "eEn": "In prophase the nucleolus disappears. The envelope itself breaks apart in prometaphase."
+  },
+  {
+   "q": "Kinetochores first form and attach to microtubules during:",
+   "o": [
+    "Telophase",
+    "Anaphase",
+    "Prophase",
+    "Prometaphase"
+   ],
+   "a": 3,
+   "e": "ב-prometaphase נוצר kinetochore על כל כרומטידה, וחלק מהמיקרוטובולים נקשרים אליו.",
+   "eEn": "In prometaphase a kinetochore forms on each chromatid, and some microtubules attach to it."
+  },
+  {
+   "q": "Which is the shortest stage of mitosis?",
+   "o": [
+    "Metaphase",
+    "Anaphase",
+    "Telophase",
+    "Prophase"
+   ],
+   "a": 1,
+   "e": "Anaphase נמשך רק כמה דקות.",
+   "eEn": "Anaphase lasts only a few minutes."
+  },
+  {
+   "q": "Chromosomes aligned in the middle of the cell, with sister kinetochores attached to opposite poles, describes:",
+   "o": [
+    "Telophase",
+    "Anaphase",
+    "Prometaphase",
+    "Metaphase"
+   ],
+   "a": 3,
+   "e": "זה ה-metaphase plate.",
+   "eEn": "This is the metaphase plate."
+  },
+  {
+   "q": "During telophase:",
+   "o": [
+    "The nuclear envelope and nucleoli reappear",
+    "Chromosomes condense maximally",
+    "The spindle begins to form",
+    "Sister chromatids separate"
+   ],
+   "a": 0,
+   "e": "בטלופאזה נבנים שני גרעינים, הכרומוזומים משתחררים והכישור מתפרק.",
+   "eEn": "In telophase two nuclei form, the chromosomes decondense and the spindle breaks down."
+  },
+  {
+   "q": "In plant cells, cytokinesis occurs by:",
+   "o": [
+    "A cleavage furrow",
+    "A cell plate formed from Golgi vesicles",
+    "Apoptosis",
+    "A contractile ring of actin"
+   ],
+   "a": 1,
+   "e": "דופן התא קשיחה מדי, אז שלפוחיות מה-Golgi בונות דופן חדשה ו-middle lamella.",
+   "eEn": "The cell wall is too rigid, so vesicles from the Golgi build a new wall and middle lamella."
+  },
+  {
+   "q": "The cleavage furrow in animal cells is produced by a contractile ring made of:",
+   "o": [
+    "Keratin",
+    "Cohesin",
+    "Actin filaments",
+    "Microtubules"
+   ],
+   "a": 2,
+   "e": "טבעת האקטין מתכווצת ולוחצת על מרכז התא.",
+   "eEn": "The actin ring contracts and pinches the middle of the cell."
+  },
+  {
+   "q": "The checkpoint that verifies that chromosomes are properly attached to the spindle occurs:",
+   "o": [
+    "Between metaphase and anaphase (M checkpoint)",
+    "In G1",
+    "In G2",
+    "In S phase"
+   ],
+   "a": 0,
+   "e": "זו נקודת הבקרה M.",
+   "eEn": "This is the M checkpoint."
+  },
+  {
+   "q": "A cell that passes the G1 checkpoint:",
+   "o": [
+    "Skips the S phase",
+    "Undergoes apoptosis",
+    "Enters G0",
+    "Is committed to divide"
+   ],
+   "a": 3,
+   "e": "בתנאי שיש אותות גדילה וה-DNA תקין.",
+   "eEn": "Provided there are growth signals and the DNA is intact."
+  },
+  {
+   "q": "Which statement about CDKs is correct?",
+   "o": [
+    "They are active without cyclins",
+    "Their concentration rises and falls during the cycle",
+    "They trigger apoptosis directly",
+    "They stay at a constant concentration and must bind a cyclin to be active"
+   ],
+   "a": 3,
+   "e": "ה-cyclins הם אלה שהרמה שלהם משתנה.",
+   "eEn": "It is the cyclins whose levels change."
+  },
+  {
+   "q": "The cyclin-CDK complex that triggers entry into M phase, past the G2 checkpoint, is:",
+   "o": [
+    "SPF",
+    "MPF",
+    "p53",
+    "Caspase"
+   ],
+   "a": 1,
+   "e": "MPF = Maturation Promoting Factor. ‏SPF מעביר מ-G1 ל-S.",
+   "eEn": "MPF = Maturation Promoting Factor. SPF moves the cell from G1 to S."
+  },
+  {
+   "q": "p53 is called the \"Guardian of the Genome\" because it:",
+   "o": [
+    "Builds the mitotic spindle",
+    "Forms the cell plate",
+    "Separates sister chromatids",
+    "Activates DNA repair, or apoptosis if damage is irreparable"
+   ],
+   "a": 3,
+   "e": "p53 הוא הגן שעובר מוטציה הכי הרבה בסרטן.",
+   "eEn": "p53 is the gene most often mutated in cancer."
+  },
+  {
+   "q": "Which statement about apoptosis is correct?",
+   "o": [
+    "It is the same as necrosis",
+    "It always causes inflammation",
+    "It is carried out by caspases",
+    "It only happens in diseased tissue"
+   ],
+   "a": 2,
+   "e": "אפופטוזיס מתוכנת ולא גורם לדלקת. נקרוזיס גורם לדלקת. אפופטוזיס גם מפריד את האצבעות בעובר.",
+   "eEn": "Apoptosis is programmed and causes no inflammation. Necrosis causes inflammation. Apoptosis also separates the fingers in the embryo."
+  },
+  {
+   "q": "Contact inhibition is an example of:",
+   "o": [
+    "An internal signal",
+    "An external signal that inhibits the cell cycle",
+    "A checkpoint in S phase",
+    "A type of necrosis"
+   ],
+   "a": 1,
+   "e": "מגע עם תאים אחרים עוצר את החלוקה ומונע גדילת יתר.",
+   "eEn": "Contact with other cells stops division and prevents overgrowth."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "באיזה שלב של מחזור התא?",
+    "bins": {
+     "g1": "G1",
+     "s": "S",
+     "g2": "G2",
+     "g0": "G0"
+    },
+    "items": [
+     [
+      "The cell grows and duplicates organelles",
+      "g1"
+     ],
+     [
+      "DNA replication",
+      "s"
+     ],
+     [
+      "Sister chromatids are formed",
+      "s"
+     ],
+     [
+      "Microtubule proteins are made for division",
+      "g2"
+     ],
+     [
+      "Nerve and muscle cells stop here",
+      "g0"
+     ],
+     [
+      "SPF pushes the cell from here into S",
+      "g1"
+     ],
+     [
+      "MPF pushes the cell from here into M",
+      "g2"
+     ]
+    ]
+   },
+   {
+    "t": "באיזה שלב של המיטוזה?",
+    "bins": {
+     "pr": "Prophase",
+     "pm": "Prometaphase",
+     "me": "Metaphase",
+     "an": "Anaphase",
+     "te": "Telophase"
+    },
+    "items": [
+     [
+      "The nucleolus disappears",
+      "pr"
+     ],
+     [
+      "Chromosomes become visible in a light microscope",
+      "pr"
+     ],
+     [
+      "The nuclear envelope breaks down",
+      "pm"
+     ],
+     [
+      "Kinetochore microtubules attach",
+      "pm"
+     ],
+     [
+      "Chromosomes line up on the metaphase plate",
+      "me"
+     ],
+     [
+      "Cohesin is cut and sisters move to the poles",
+      "an"
+     ],
+     [
+      "The shortest phase",
+      "an"
+     ],
+     [
+      "The nuclear envelope re-forms",
+      "te"
+     ],
+     [
+      "The spindle disassembles",
+      "te"
+     ]
+    ]
+   },
+   {
+    "t": "Apoptosis או Necrosis?",
+    "bins": {
+     "ap": "Apoptosis",
+     "ne": "Necrosis"
+    },
+    "items": [
+     [
+      "Caspases",
+      "ap"
+     ],
+     [
+      "Blebs on the membrane",
+      "ap"
+     ],
+     [
+      "No inflammation",
+      "ap"
+     ],
+     [
+      "Separating fingers in the embryo",
+      "ap"
+     ],
+     [
+      "Messy death from chemical or physical injury",
+      "ne"
+     ],
+     [
+      "Causes inflammation",
+      "ne"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מחזור התא",
+    "steps": [
+     "G1",
+     "S",
+     "G2",
+     "Mitosis",
+     "Cytokinesis"
+    ],
+    "note": "G1, S ו-G2 יחד הם האינטרפאזה – רוב זמן המחזור."
+   },
+   {
+    "t": "שלבי המיטוזה",
+    "steps": [
+     "Prophase",
+     "Prometaphase",
+     "Metaphase",
+     "Anaphase",
+     "Telophase"
+    ],
+    "note": "Please Pass Me An Tomato."
+   }
+  ]
+ }
+}

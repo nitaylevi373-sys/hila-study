@@ -1,0 +1,338 @@
+{
+ "id": "animphys",
+ "subject": "bio",
+ "group": "sys",
+ "title": "פיזיולוגיה של בעלי חיים: איזון נוזלים והפרשה (רשות)",
+ "en": "2.x Animal Physiology (optional)",
+ "summary": "\n<h3>מושגים</h3>\n<ul><li><b>Electrolytes</b> – מלחים אי-אורגניים, חומצות ובסיסים שיוצרים יונים בתמיסה</li><li><b>Osmosis</b> – דיפוזיה של מים דרך ממברנה סלקטיבית – מריכוז מומסים נמוך לגבוה</li><li><b>Osmolarity</b> – הריכוז הכולל של מומסים בתמיסה</li><li><b>Osmotic stress</b> – ריכוז מומסים בתא או ברקמה מחוץ לטווח הנכון</li><li><b>Osmoregulation</b> – ויסות כמות המים וריכוז המלחים בגוף</li><li><b>Excretion</b> – סילוק עודפי מים ויונים, פסולת מטבולית וחומרים מזיקים</li></ul>\n<h3>Conformers מול Regulators</h3>\n<ul>\n<li><b>Osmoconformers</b> – חסרי חוליות ימיים פשוטים; ריכוז האלקטרוליטים שלהם דומה לים, כמעט לא צריכים לווסת.</li>\n<li><b>Osmoregulators</b> – דגים ויבשתיים; מווסתים אקטיבית את ה-osmolarity.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>בעל חיים</th><th>המצב</th><th>הפתרון</th></tr>\n<tr><td><b>דג ימי</b></td><td>Osmolarity <b>נמוך</b> מהים; מאבד מים באוסמוזה (בעיקר דרך זימים)</td><td>שותה הרבה מי ים; מסלק את עודף האלקטרוליטים בהובלה פעילה</td></tr>\n<tr><td><b>דג מים מתוקים</b></td><td>Osmolarity <b>גבוה</b> מהסביבה; מים נכנסים באוסמוזה</td><td>מוציא עודף מים בשתן; מאבד מלחים בדיפוזיה ומפצה בהובלה פעילה</td></tr>\n<tr><td><b>יבשתי</b></td><td>מאבד מים באידוי, בשתן, בהזעה והתנשפות</td><td>שותה וגם מקבל <b>metabolic water</b> מנשימה אירובית (בעיקר בעלי חיי מדבר); אלקטרוליטים מופרשים בשתן ומתקבלים מהמזון</td></tr></table></div>\n<h3>סילוק פסולת מטבולית</h3>\n<ul>\n<li>פסולת עיקרית: <b>CO₂</b> (נשיפה), <b>מים</b> (כליות ומשטחי נשימה), <b>פסולת חנקנית</b> (מערכות הפרשה ייעודיות).</li>\n<li>פסולת חנקנית: <b>ammonia, uric acid, urea</b>. בפירוק חומצות אמינו מוסרים את קבוצת האמינו (deamination) ← <b>ammonia</b>, <b>רעילה</b> לתאים כי מעלה pH.</li>\n<li>קיים <b>trade-off</b> בין רעילות, אנרגיה ואובדן מים.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>בעל חיים</th><th>הפסולת</th><th>מדוע</th></tr>\n<tr><td><b>דגי מים מתוקים</b></td><td><b>Ammonia</b></td><td>מתמוססת בהרבה מים ויוצאת בשתן</td></tr>\n<tr><td><b>יונקים</b></td><td><b>Urea</b></td><td>נוצרת בכבד, עוברת לכליות ומופרשת</td></tr>\n<tr><td><b>ציפורים, חרקים, עכבישים, זוחלים רבים</b></td><td><b>Uric acid</b></td><td>לא רעיל, דורש מעט מאוד מים; מופרש עם הצואה</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>דג ימי <b>שותה</b> ודג מים מתוקים <b>לא שותה</b> אלא מוציא שתן מדולל.</li>\n<li>Ammonia – הרעילה ביותר וצריכה הכי הרבה מים; uric acid – הפחות רעילה והכי חסכונית במים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Concepts</h3>\n<ul><li><b>Electrolytes</b> – Inorganic salts, acids and bases that form ions in solution</li><li><b>Osmosis</b> – Diffusion of water through a selectively permeable membrane – from low to high solute concentration</li><li><b>Osmolarity</b> – Total concentration of solutes in a solution</li><li><b>Osmotic stress</b> – Solute concentration in a cell or tissue outside the proper range</li><li><b>Osmoregulation</b> – Regulating the amount of water and salt concentration in the body</li><li><b>Excretion</b> – Discharging excess water and ions, metabolic wastes and harmful substances</li></ul>\n<h3>Osmoconformers vs. osmoregulators</h3>\n<ul>\n<li><b>Osmoconformers</b> – simple marine invertebrates; electrolyte concentration similar to the sea, hardly any regulation needed.</li>\n<li><b>Osmoregulators</b> – fishes and land animals; actively regulate osmolarity.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Animal</th><th>Situation</th><th>Solution</th></tr>\n<tr><td><b>Marine fish</b></td><td>Osmolarity <b>lower</b> than seawater; loses water by osmosis (mostly through gills)</td><td>Drinks a lot of seawater; removes excess electrolytes by active transport</td></tr>\n<tr><td><b>Freshwater fish</b></td><td>Osmolarity <b>higher</b> than surroundings; water flows in by osmosis</td><td>Gets rid of excess water by urinating; loses salts by diffusion and compensates by active transport</td></tr>\n<tr><td><b>Land animal</b></td><td>Loses water by evaporation, urine, sweating and panting</td><td>Drinks and gains <b>metabolic water</b> from aerobic respiration (mainly desert animals); electrolytes excreted in urine and regained from food</td></tr></table></div>\n<h3>Metabolic waste disposal</h3>\n<ul>\n<li>Main wastes: <b>CO₂</b> (exhaled), <b>water</b> (kidneys and respiratory surfaces), <b>nitrogenous waste</b> (dedicated excretory systems).</li>\n<li>Nitrogenous waste: <b>ammonia, uric acid, urea</b>. In amino acid metabolism the amino group is removed (deamination) → <b>ammonia</b>, <b>toxic</b> to cells because it raises pH.</li>\n<li>There is a <b>trade-off</b> between toxicity, energy use and water loss.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Animal</th><th>Waste</th><th>Why</th></tr>\n<tr><td><b>Freshwater fish</b></td><td><b>Ammonia</b></td><td>Dissolved in lots of water and urinated</td></tr>\n<tr><td><b>Mammals</b></td><td><b>Urea</b></td><td>Made in the liver, carried to the kidneys and excreted</td></tr>\n<tr><td><b>Birds, insects, spiders, many reptiles</b></td><td><b>Uric acid</b></td><td>Non-toxic, needs very little water; excreted with feces</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>A marine fish <b>drinks</b>; a freshwater fish does <b>not</b> drink but excretes dilute urine.</li>\n<li>Ammonia – most toxic and needs the most water; uric acid – least toxic and most water-saving.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Electrolytes",
+   "Inorganic salts, acids and bases that form ions in solution"
+  ],
+  [
+   "Osmosis – direction",
+   "Water moves through a selectively permeable membrane from low to high solute concentration"
+  ],
+  [
+   "Osmolarity",
+   "Total concentration of solutes in a solution"
+  ],
+  [
+   "Osmoregulation",
+   "Process by which animals regulate water amount and salt concentration in the body"
+  ],
+  [
+   "Excretion",
+   "Discharging excess water and ions, metabolic wastes and harmful substances"
+  ],
+  [
+   "Osmoconformers",
+   "Simple marine animals whose electrolyte concentration equals the sea; hardly need osmoregulation"
+  ],
+  [
+   "Osmoregulators",
+   "Fishes and land animals that actively regulate their osmolarity"
+  ],
+  [
+   "Marine fish – problem and solution",
+   "Lose water by osmosis (gills) → drink lots of seawater → excrete excess electrolytes by active transport"
+  ],
+  [
+   "Freshwater fish – problem and solution",
+   "Water flows in by osmosis → excrete excess water in urine; lost salts replaced by active transport"
+  ],
+  [
+   "How do land animals lose water?",
+   "Evaporation, urination, sweating and panting"
+  ],
+  [
+   "Metabolic water",
+   "Water produced by aerobic respiration (important in desert animals)"
+  ],
+  [
+   "Main metabolic wastes",
+   "CO₂, water and nitrogenous waste"
+  ],
+  [
+   "Nitrogenous wastes",
+   "Ammonia, uric acid and urea"
+  ],
+  [
+   "Why is ammonia toxic?",
+   "It raises pH in cells (formed by deamination of amino acids)"
+  ],
+  [
+   "Trade-off in nitrogenous waste",
+   "Toxicity vs. energy use vs. water loss"
+  ],
+  [
+   "Freshwater fish excrete…",
+   "Ammonia, dissolved in a lot of water and urinated"
+  ],
+  [
+   "Mammals excrete…",
+   "Urea – made in the liver from ammonia, excreted by the kidneys"
+  ],
+  [
+   "Birds, insects, many reptiles excrete…",
+   "Uric acid – non-toxic, needs very little water, excreted with feces"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Animals whose body fluids match the osmolarity of their environment are called:",
+   "o": [
+    "Osmoconformers",
+    "Osmoregulators",
+    "Ectotherms",
+    "Osmoeffectors"
+   ],
+   "a": 0,
+   "e": "Osmoconformers – חסרי חוליות ימיים פשוטים.",
+   "eEn": "Osmoconformers – simple marine invertebrates."
+  },
+  {
+   "q": "A marine fish compensates for water loss by:",
+   "o": [
+    "Drinking seawater and actively excreting excess salts",
+    "Storing water in the gills",
+    "Absorbing water through the skin",
+    "Producing large volumes of dilute urine"
+   ],
+   "a": 0,
+   "e": "דג ימי: osmolarity נמוך מהים ← שותה ומפרק מלחים בהובלה פעילה.",
+   "eEn": "Marine fish: osmolarity lower than the sea → drink and actively excrete salts."
+  },
+  {
+   "q": "Which of these describes a freshwater fish?",
+   "o": [
+    "It loses water through the gills",
+    "Water enters by osmosis and it excretes dilute urine",
+    "It drinks a lot and excretes salts",
+    "Its osmolarity is lower than the water"
+   ],
+   "a": 1,
+   "e": "דג מים מתוקים: osmolarity גבוה מהסביבה.",
+   "eEn": "Freshwater fish: osmolarity higher than surroundings."
+  },
+  {
+   "q": "Water produced by aerobic respiration is called:",
+   "o": [
+    "Transpiration water",
+    "Bound water",
+    "Interstitial water",
+    "Metabolic water"
+   ],
+   "a": 3,
+   "e": "חשוב בעיקר לבעלי חיי מדבר.",
+   "eEn": "Important mainly for desert animals."
+  },
+  {
+   "q": "Ammonia is toxic to cells mainly because it:",
+   "o": [
+    "Lowers osmolarity",
+    "Breaks DNA",
+    "Raises the pH level",
+    "Blocks ribosomes"
+   ],
+   "a": 2,
+   "e": "Ammonia נוצר ב-deamination.",
+   "eEn": "Ammonia forms during deamination."
+  },
+  {
+   "q": "Which animals excrete uric acid?",
+   "o": [
+    "Mammals",
+    "Freshwater fish",
+    "Birds and many reptiles",
+    "Sharks only"
+   ],
+   "a": 2,
+   "e": "Uric acid דורש מעט מים ויוצא עם הצואה.",
+   "eEn": "Uric acid needs little water and leaves with the feces."
+  },
+  {
+   "q": "Mammals convert ammonia to urea in the:",
+   "o": [
+    "Kidney",
+    "Stomach",
+    "Liver",
+    "Pancreas"
+   ],
+   "a": 2,
+   "e": "הכבד יוצר urea והכליה מפרישה.",
+   "eEn": "The liver makes urea and the kidney excretes it."
+  },
+  {
+   "q": "Which waste requires the greatest amount of water to excrete?",
+   "o": [
+    "Uric acid",
+    "Urea",
+    "Creatinine",
+    "Ammonia"
+   ],
+   "a": 3,
+   "e": "Ammonia – הכי רעיל והכי \"יקר\" במים.",
+   "eEn": "Ammonia – most toxic and most water-demanding."
+  },
+  {
+   "q": "Freshwater fish usually excrete nitrogenous waste as:",
+   "o": [
+    "Nitrates stored in bone",
+    "Ammonia",
+    "Uric acid",
+    "Urea"
+   ],
+   "a": 1,
+   "e": "יש להם הרבה מים זמינים.",
+   "eEn": "They have plenty of water available."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג רקמה?",
+    "bins": {
+     "epi": "Epithelial",
+     "con": "Connective",
+     "mus": "Muscle",
+     "ner": "Nervous"
+    },
+    "items": [
+     [
+      "Lines the surfaces of the body",
+      "epi"
+     ],
+     [
+      "Forms glands",
+      "epi"
+     ],
+     [
+      "Tightly packed cells",
+      "epi"
+     ],
+     [
+      "Bone",
+      "con"
+     ],
+     [
+      "Blood",
+      "con"
+     ],
+     [
+      "Cartilage",
+      "con"
+     ],
+     [
+      "Cells in an extracellular matrix",
+      "con"
+     ],
+     [
+      "Skeletal muscle",
+      "mus"
+     ],
+     [
+      "Contracts to produce movement",
+      "mus"
+     ],
+     [
+      "Cardiac muscle",
+      "mus"
+     ],
+     [
+      "Neurons",
+      "ner"
+     ],
+     [
+      "Conducts electrical signals",
+      "ner"
+     ]
+    ]
+   },
+   {
+    "t": "מווסת או מתאים?",
+    "bins": {
+     "reg": "Regulator",
+     "con": "Conformer"
+    },
+    "items": [
+     [
+      "Keeps internal conditions stable",
+      "reg"
+     ],
+     [
+      "Uses energy to maintain homeostasis",
+      "reg"
+     ],
+     [
+      "Mammals regulating body temperature",
+      "reg"
+     ],
+     [
+      "Birds maintaining a constant temperature",
+      "reg"
+     ],
+     [
+      "Internal conditions follow the environment",
+      "con"
+     ],
+     [
+      "Spends less energy",
+      "con"
+     ],
+     [
+      "Many marine invertebrates in a stable sea",
+      "con"
+     ],
+     [
+      "A fish whose body temperature follows the water",
+      "con"
+     ]
+    ]
+   },
+   {
+    "t": "משוב שלילי או חיובי?",
+    "bins": {
+     "neg": "Negative feedback",
+     "pos": "Positive feedback"
+    },
+    "items": [
+     [
+      "Body temperature regulation",
+      "neg"
+     ],
+     [
+      "Blood glucose regulation",
+      "neg"
+     ],
+     [
+      "The response reverses the change",
+      "neg"
+     ],
+     [
+      "Blood pressure regulation",
+      "neg"
+     ],
+     [
+      "Oxytocin during labor",
+      "pos"
+     ],
+     [
+      "Blood clotting cascade",
+      "pos"
+     ],
+     [
+      "The response amplifies the change",
+      "pos"
+     ],
+     [
+      "Contractions that get stronger",
+      "pos"
+     ]
+    ]
+   }
+  ]
+ }
+}

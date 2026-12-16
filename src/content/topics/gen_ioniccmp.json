@@ -1,0 +1,341 @@
+{
+ "id": "gen_ioniccmp",
+ "subject": "chem",
+ "group": "bond",
+ "title": "תרכובות יוניות",
+ "en": "C2.2 Ionic Compounds",
+ "summary": "\n<h3>נוסחאות של תרכובות יוניות</h3>\n<ul>\n<li>סכום המטענים בנוסחה הוא <b>אפס</b>: המטען החיובי הכולל שווה לשלילי הכולל.</li>\n<li>דוגמאות: Na⁺ + Cl⁻ → <b>NaCl</b>; Mg²⁺ + 2Cl⁻ → <b>MgCl₂</b>; 3Li⁺ + N³⁻ → <b>Li₃N</b>; 3Mg²⁺ + 2P³⁻ → <b>Mg₃P₂</b>.</li>\n<li>עם יונים רב-אטומיים משתמשים באותו עיקרון, ועוטפים בסוגריים: Mg²⁺ + 2OH⁻ → <b>Mg(OH)₂</b>; 2NH₄⁺ + O²⁻ → <b>(NH₄)₂O</b>; Ca²⁺ + 2NO₃⁻ → <b>Ca(NO₃)₂</b>.</li>\n<li>למצוא מטען של מתכת מהנוסחה: ב-CrCl₃ ‏Cr הוא <b>+3</b>; ב-Fe₂O₃ ‏Fe הוא <b>+3</b> (שני אטומים × 3 = 6 = 3 × 2).</li>\n</ul>\n\n<h3>Formula unit</h3>\n<p>היחידה הקטנה ביותר של תרכובת יונית, ביחס שלם קטן ביותר בין היונים. NaCl הוא formula unit; Na₂Cl₂ לא. תרכובות יוניות נקראות גם <b>מלחים</b> ובמצב מוצק יוצרות <b>סריג גבישי</b>.</p>\n\n<h3>מתן שמות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>כלל</th><th>דוגמה</th></tr>\n<tr><td>פשוט</td><td>שם המתכת + אניון ב-ide. בלי מקדמים או קידומות</td><td>KI potassium iodide; Al₂O₃ aluminum oxide</td></tr>\n<tr><td>מתכת עם כמה יונים</td><td>מספר רומי למטען</td><td>FeCl₂ iron(II) chloride; Fe₂O₃ iron(III) oxide; Hg₂Cl₂ mercury(I) chloride</td></tr>\n<tr><td>עם יון רב-אטומי</td><td>קטיון ואז שם האניון</td><td>CaCO₃ calcium carbonate; Ba(NO₃)₂ barium nitrate; NH₄Cl ammonium chloride</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li><b>לא</b> כותבים dinitrate, ולא מספר רומי כשלמתכת יש מטען יחיד (Ba, Na, Al).</li>\n<li>NaCl₃ לא קיים. HI אינו תרכובת יונית (שתי אל-מתכות).</li>\n<li>חלודה Fe₂O₃ = iron(III) oxide.</li>\n<li>תרכובת יונית: מתכת + אל-מתכת, או NH₄⁺ עם אניון.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Formulas of ionic compounds</h3>\n<ul>\n<li>The sum of charges in the formula is <b>zero</b>: total positive charge equals total negative charge.</li>\n<li>Examples: Na⁺ + Cl⁻ → <b>NaCl</b>; Mg²⁺ + 2Cl⁻ → <b>MgCl₂</b>; 3Li⁺ + N³⁻ → <b>Li₃N</b>; 3Mg²⁺ + 2P³⁻ → <b>Mg₃P₂</b>.</li>\n<li>With polyatomic ions the same principle applies, using parentheses: Mg²⁺ + 2OH⁻ → <b>Mg(OH)₂</b>; 2NH₄⁺ + O²⁻ → <b>(NH₄)₂O</b>; Ca²⁺ + 2NO₃⁻ → <b>Ca(NO₃)₂</b>.</li>\n<li>Finding a metal's charge from the formula: in CrCl₃, Cr is <b>+3</b>; in Fe₂O₃, Fe is <b>+3</b> (two atoms × 3 = 6 = 3 × 2).</li>\n</ul>\n\n<h3>Formula unit</h3>\n<p>The smallest unit of an ionic compound, in the smallest whole-number ratio of ions. NaCl is a formula unit; Na₂Cl₂ is not. Ionic compounds are also called <b>salts</b> and form a <b>crystal lattice</b> in the solid state.</p>\n\n<h3>Naming</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Rule</th><th>Example</th></tr>\n<tr><td>Simple</td><td>Metal name + anion in -ide. No prefixes or numbers</td><td>KI potassium iodide; Al₂O₃ aluminum oxide</td></tr>\n<tr><td>Metal with several ions</td><td>Roman numeral for the charge</td><td>FeCl₂ iron(II) chloride; Fe₂O₃ iron(III) oxide; Hg₂Cl₂ mercury(I) chloride</td></tr>\n<tr><td>With a polyatomic ion</td><td>Cation, then anion name</td><td>CaCO₃ calcium carbonate; Ba(NO₃)₂ barium nitrate; NH₄Cl ammonium chloride</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Do <b>not</b> write dinitrate, and no Roman numeral when the metal has a single charge (Ba, Na, Al).</li>\n<li>NaCl₃ does not exist. HI is not an ionic compound (two nonmetals).</li>\n<li>Rust Fe₂O₃ = iron(III) oxide.</li>\n<li>Ionic compound: metal + nonmetal, or NH₄⁺ with an anion.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Charge balance in ionic formulas",
+   "Total positive charge = total negative charge (sum = 0)"
+  ],
+  [
+   "Formula of magnesium phosphide",
+   "Mg₃P₂ (3 × 2+ = 2 × 3−)"
+  ],
+  [
+   "Formula of calcium nitrate",
+   "Ca(NO₃)₂"
+  ],
+  [
+   "Formula unit",
+   "Smallest whole-number ratio of ions in an ionic compound (NaCl, not Na₂Cl₂)"
+  ],
+  [
+   "Ionic compounds are also called",
+   "Salts; they form a crystal lattice"
+  ],
+  [
+   "Naming simple ionic compounds",
+   "Metal name + nonmetal stem with “-ide”; no prefixes (KI potassium iodide)"
+  ],
+  [
+   "Fe₂O₃",
+   "Iron(III) oxide (rust)"
+  ],
+  [
+   "Hg₂Cl₂",
+   "Mercury(I) chloride"
+  ],
+  [
+   "Ba(NO₃)₂",
+   "Barium nitrate (no numeral, no “di”)"
+  ],
+  [
+   "Metals that need no Roman numeral",
+   "Those with only one common charge (group 1A, 2A, Al, Zn, Ag)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What is the charge on chromium in CrCl₃?",
+   "o": [
+    "+3",
+    "+2",
+    "+6",
+    "−3"
+   ],
+   "a": 0,
+   "e": "שלושה Cl⁻ מאזנים מטען של 3+ ב-Cr.",
+   "eEn": "Three Cl⁻ ions balance a +3 charge on Cr."
+  },
+  {
+   "q": "What is the charge on iron in Fe₂O₃?",
+   "o": [
+    "+3",
+    "+4",
+    "+2",
+    "+1"
+   ],
+   "a": 0,
+   "e": "שלושה O²⁻ = ‏6−. שני אטומי Fe = ‏6+, כלומר 3+ לכל אחד.",
+   "eEn": "Three O²⁻ = 6−. Two Fe atoms = 6+, so 3+ each."
+  },
+  {
+   "q": "Which of the following is NOT an ionic compound?",
+   "o": [
+    "NH₄Br",
+    "Al(ClO₄)₃",
+    "LiI",
+    "HI"
+   ],
+   "a": 3,
+   "e": "HI בנוי משתי אל-מתכות ולכן קוולנטי.",
+   "eEn": "HI consists of two nonmetals, so it is covalent."
+  },
+  {
+   "q": "The most likely formula for the compound of magnesium and phosphorus is:",
+   "o": [
+    "Mg₃P₂",
+    "MgP₂",
+    "MgP",
+    "Mg₂P"
+   ],
+   "a": 0,
+   "e": "‏Mg²⁺ ו-P³⁻: ‏3×2 = 2×3, ולכן Mg₃P₂.",
+   "eEn": "Mg²⁺ and P³⁻: 3×2 = 2×3, so Mg₃P₂."
+  },
+  {
+   "q": "The formula of the compound from calcium ions and nitrate ions is:",
+   "o": [
+    "Ca₃N₂",
+    "Ca(NO₃)₂",
+    "Ca₃(NO₃)₂",
+    "Ca₂NO₃"
+   ],
+   "a": 1,
+   "e": "‏Ca²⁺ ושני NO₃⁻, עם סוגריים סביב היון הרב-אטומי.",
+   "eEn": "Ca²⁺ with two NO₃⁻, using parentheses around the polyatomic ion."
+  },
+  {
+   "q": "The name of Ba(NO₃)₂ is:",
+   "o": [
+    "Barium nitrate",
+    "Barium dinitrite",
+    "Barium(II) nitrate",
+    "Barium dinitrate"
+   ],
+   "a": 0,
+   "e": "לבריום מטען יחיד ולכן אין מספר רומי ואין קידומת di.",
+   "eEn": "Barium has a single charge, so no Roman numeral and no “di”."
+  },
+  {
+   "q": "The correct name of Hg₂Cl₂ is:",
+   "o": [
+    "Mercuric chloride",
+    "Dimercury dichloride",
+    "Mercury(II) dichloride",
+    "Mercury(I) chloride"
+   ],
+   "a": 3,
+   "e": "היון Hg₂²⁺ הוא mercury(I).",
+   "eEn": "The Hg₂²⁺ ion is mercury(I)."
+  },
+  {
+   "q": "Iodine is most likely to form an ionic compound with:",
+   "o": [
+    "B",
+    "Cl",
+    "N",
+    "Mg"
+   ],
+   "a": 3,
+   "e": "יוד אל-מתכת, ולכן תרכובת יונית נוצרת עם מתכת (Mg).",
+   "eEn": "Iodine is a nonmetal, so an ionic compound forms with a metal (Mg)."
+  },
+  {
+   "q": "Which of the following is the formula unit of table salt?",
+   "o": [
+    "Na₂Cl₂",
+    "NaCl",
+    "Na₂Cl",
+    "NaCl₂"
+   ],
+   "a": 1,
+   "e": "‏Na⁺ ו-Cl⁻ ביחס הקטן ביותר 1:1.",
+   "eEn": "Na⁺ and Cl⁻ in the smallest ratio, 1:1."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה יחס היונים בנוסחה?",
+    "bins": {
+     "a": "1 cation : 1 anion",
+     "b": "1 cation : 2 anions",
+     "c": "2 cations : 1 anion",
+     "d": "Other (2:3, 3:2 or 1:3)"
+    },
+    "items": [
+     [
+      "Sodium chloride",
+      "a",
+      "NaCl"
+     ],
+     [
+      "Magnesium oxide",
+      "a",
+      "MgO (2+ and 2−)"
+     ],
+     [
+      "Calcium chloride",
+      "b",
+      "CaCl₂"
+     ],
+     [
+      "Barium nitrate",
+      "b",
+      "Ba(NO₃)₂"
+     ],
+     [
+      "Potassium oxide",
+      "c",
+      "K₂O"
+     ],
+     [
+      "Sodium sulfide",
+      "c",
+      "Na₂S"
+     ],
+     [
+      "Aluminum oxide",
+      "d",
+      "Al₂O₃ (2·3+ = 3·2−)"
+     ],
+     [
+      "Magnesium phosphide",
+      "d",
+      "Mg₃P₂"
+     ],
+     [
+      "Aluminum chloride",
+      "d",
+      "AlCl₃"
+     ],
+     [
+      "Calcium phosphate",
+      "d",
+      "Ca₃(PO₄)₂"
+     ]
+    ]
+   },
+   {
+    "t": "האם צריך ספרה רומית בשם?",
+    "bins": {
+     "yes": "Needs a Roman numeral",
+     "no": "No Roman numeral"
+    },
+    "items": [
+     [
+      "Iron chloride (FeCl₃)",
+      "yes"
+     ],
+     [
+      "Copper oxide (CuO)",
+      "yes"
+     ],
+     [
+      "Lead iodide (PbI₂)",
+      "yes"
+     ],
+     [
+      "Tin chloride (SnCl₄)",
+      "yes"
+     ],
+     [
+      "Mercury chloride (Hg₂Cl₂)",
+      "yes"
+     ],
+     [
+      "Sodium chloride",
+      "no"
+     ],
+     [
+      "Zinc sulfide",
+      "no",
+      "לאבץ מטען אחד נפוץ בלבד."
+     ],
+     [
+      "Calcium bromide",
+      "no"
+     ],
+     [
+      "Aluminum oxide",
+      "no"
+     ],
+     [
+      "Silver nitrate",
+      "no"
+     ]
+    ]
+   },
+   {
+    "t": "האם השם נכון?",
+    "bins": {
+     "ok": "Correct name",
+     "no": "Incorrect name"
+    },
+    "items": [
+     [
+      "MgCl₂ = magnesium chloride",
+      "ok"
+     ],
+     [
+      "MgCl₂ = magnesium dichloride",
+      "no",
+      "בתרכובות יוניות לא משתמשים בקידומות כמו di."
+     ],
+     [
+      "Fe₂O₃ = iron(III) oxide",
+      "ok"
+     ],
+     [
+      "Fe₂O₃ = iron(II) oxide",
+      "no",
+      "2 אטומי ברזל × 3+ = 3 אטומי חמצן × 2−."
+     ],
+     [
+      "Ca(NO₃)₂ = calcium nitrate",
+      "ok"
+     ],
+     [
+      "Ba(NO₃)₂ = barium di-nitrate",
+      "no"
+     ],
+     [
+      "KI = potassium iodide",
+      "ok"
+     ],
+     [
+      "NaCl = sodium chlorine",
+      "no",
+      "האניון מקבל -ide: chloride."
+     ],
+     [
+      "Cu₂O = copper(I) oxide",
+      "ok"
+     ],
+     [
+      "Hg₂Cl₂ = mercury(I) chloride",
+      "ok"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "כתיבת נוסחה של תרכובת יונית מתוך השם",
+    "steps": [
+     "Write the cation and the anion with their charges",
+     "Find the smallest numbers that make the total charge zero",
+     "Write those numbers as subscripts",
+     "Put a polyatomic ion in parentheses if its subscript is above 1",
+     "Check that the ratio is the smallest whole-number ratio"
+    ],
+    "note": "סכום המטענים החיוביים שווה לסכום המטענים השליליים."
+   }
+  ]
+ }
+}

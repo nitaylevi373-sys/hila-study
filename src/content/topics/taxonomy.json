@@ -1,0 +1,258 @@
+{
+ "id": "taxonomy",
+ "subject": "bio",
+ "group": "basic",
+ "title": "טקסונומיה – מיון היצורים",
+ "en": "1.3 Taxonomy",
+ "summary": "\n<h3>טקסונומיה</h3>\n<p><b>Taxonomy</b> – מתן שמות ומיון של יצורים חיים. הקטגוריות, מהכוללת <b>פחות</b> לכוללת <b>יותר</b>:</p>\n<div class=\"formula\">Species → Genus → Family → Order → Class → Phylum → Kingdom → Domain</div>\n<div class=\"tip\">טריק (מהגדול לקטן): <b>D</b>ear <b>K</b>ing <b>P</b>hilip <b>C</b>ame <b>O</b>ver <b>F</b>or <b>G</b>ood <b>S</b>oup.</div>\n<ul>\n<li><b>Species</b> – קבוצה של פרטים שמזדווגים ביניהם.</li>\n<li><b>Genus</b> – קבוצת מינים קרובים.</li>\n</ul>\n\n<h3>שם בינומי</h3>\n<ul>\n<li>לכל יצור שם ייחודי <b>בן שני חלקים</b>: <b>genus</b> + <b>species</b>.</li>\n<li>אדם: הסוג <b>Homo</b>, המין <b>sapiens</b> ← <b>Homo sapiens</b>.</li>\n</ul>\n\n<h3>שלוש מערכות (Domains)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Domain</th><th>מאפיינים</th><th>תזונה</th></tr>\n<tr><td><b>Bacteria</b></td><td>חיים כמעט בכל מקום: מים, אדמה, אוויר, עור, פה, מעי גס</td><td>ספיגה, פוטוסינתזה או כימוסינתזה</td></tr>\n<tr><td><b>Archaea</b></td><td>חד-תאיים; חיים ב<b>סביבות קיצוניות</b></td><td>ספיגה או כימוסינתזה</td></tr>\n<tr><td><b>Eukarya</b></td><td>כולל <b>4 ממלכות</b></td><td></td></tr></table></div>\n\n<h3>ארבע הממלכות של Eukarya</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>ממלכה</th><th>מאפיינים</th><th>דוגמאות</th></tr>\n<tr><td><b>Protists</b></td><td>קבוצה מגוונת, רובם חד-תאיים; חלק פוטוסינתטיים, חלק סופגים. <b>צמחים, פטריות ובעלי חיים כנראה התפתחו מהם</b></td><td>אצות, protozoa, water molds</td></tr>\n<tr><td><b>Plantae</b></td><td>רב-תאיים, <b>פוטוסינתטיים</b></td><td>אצות, טחבים, שרכים, צמחים פורחים</td></tr>\n<tr><td><b>Fungi</b></td><td><b>סופגים</b> את המזון</td><td>עובשים, פטריות, שמרים, ringworm (גזזת)</td></tr>\n<tr><td><b>Animalia</b></td><td>רב-תאיים, <b>בולעים ומעבדים</b> את המזון</td><td>בעלי חיים</td></tr></table></div>\n<p>עץ אבולוציוני מוביל את כל החיים על כדור הארץ ל<b>אב קדמון משותף</b>.</p>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Domain היא הקטגוריה <b>הכוללת ביותר</b>; species הכי פחות כוללת.</li>\n<li>בשם הבינומי: קודם genus (באות גדולה) ואז species.</li>\n<li>Archaea – חיים בתנאים קיצוניים; הם <b>לא</b> בקטריה.</li>\n<li>פטריות <b>סופגות</b> מזון; בעלי חיים <b>בולעים</b> מזון; צמחים <b>מייצרים</b> בפוטוסינתזה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Taxonomy</h3>\n<p><b>Taxonomy</b> – naming and classifying organisms. The categories, from <b>least</b> to <b>most</b> inclusive:</p>\n<div class=\"formula\">Species → Genus → Family → Order → Class → Phylum → Kingdom → Domain</div>\n<div class=\"tip\">Trick (largest to smallest): <b>D</b>ear <b>K</b>ing <b>P</b>hilip <b>C</b>ame <b>O</b>ver <b>F</b>or <b>G</b>ood <b>S</b>oup.</div>\n<ul>\n<li><b>Species</b> – a group of interbreeding individuals.</li>\n<li><b>Genus</b> – a group of closely related species.</li>\n</ul>\n\n<h3>Binomial name</h3>\n<ul>\n<li>Each organism has a unique <b>two-part</b> name: <b>genus</b> + <b>species</b>.</li>\n<li>Humans: genus <b>Homo</b>, species <b>sapiens</b> → <b>Homo sapiens</b>.</li>\n</ul>\n\n<h3>The three domains</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Domain</th><th>Features</th><th>Nutrition</th></tr>\n<tr><td><b>Bacteria</b></td><td>Live almost anywhere: water, soil, air, skin, mouth, large intestine</td><td>Absorb, photosynthesize or chemosynthesize</td></tr>\n<tr><td><b>Archaea</b></td><td>Unicellular; live in <b>extreme environments</b></td><td>Absorb or chemosynthesize</td></tr>\n<tr><td><b>Eukarya</b></td><td>Contains <b>4 kingdoms</b></td><td></td></tr></table></div>\n\n<h3>The four kingdoms of Eukarya</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Kingdom</th><th>Features</th><th>Examples</th></tr>\n<tr><td><b>Protists</b></td><td>Diverse, mostly single-celled; some photosynthesize, some absorb food. <b>Plants, fungi and animals probably evolved from them</b></td><td>Algae, protozoa, water molds</td></tr>\n<tr><td><b>Plantae</b></td><td>Multicellular, <b>photosynthetic</b></td><td>Algae, mosses, ferns, flowering plants</td></tr>\n<tr><td><b>Fungi</b></td><td><b>Absorb</b> their food</td><td>Molds, mushrooms, yeasts, ringworm</td></tr>\n<tr><td><b>Animalia</b></td><td>Multicellular, <b>ingest and process</b> their food</td><td>Animals</td></tr></table></div>\n<p>An evolutionary tree traces all life on Earth back to a <b>common ancestor</b>.</p>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Domain is the <b>most inclusive</b> category; species the least.</li>\n<li>In the binomial name: genus first (capitalized), then species.</li>\n<li>Archaea live in extreme conditions; they are <b>not</b> bacteria.</li>\n<li>Fungi <b>absorb</b> food; animals <b>ingest</b> food; plants <b>make</b> it by photosynthesis.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Taxonomy",
+   "The effort to name and classify organisms"
+  ],
+  [
+   "Taxonomic categories (least → most inclusive)",
+   "Species, genus, family, order, class, phylum, kingdom, domain"
+  ],
+  [
+   "Species",
+   "A group of interbreeding individuals"
+  ],
+  [
+   "Genus",
+   "A group of closely related species"
+  ],
+  [
+   "Binomial name",
+   "Two-part name: genus + species (e.g. Homo sapiens)"
+  ],
+  [
+   "Most inclusive category",
+   "Domain"
+  ],
+  [
+   "The three domains",
+   "Bacteria, Archaea, Eukarya"
+  ],
+  [
+   "Archaea",
+   "Unicellular organisms that live in extreme environments"
+  ],
+  [
+   "Bacteria – nutrition",
+   "Absorb, photosynthesize or chemosynthesize"
+  ],
+  [
+   "The 4 kingdoms of Eukarya",
+   "Protists, plants, fungi, animals"
+  ],
+  [
+   "Protists",
+   "Diverse, mostly single-celled; algae, protozoa, water molds; ancestors of plants, fungi and animals"
+  ],
+  [
+   "Fungi – nutrition and examples",
+   "Absorb food; molds, mushrooms, yeasts, ringworm"
+  ],
+  [
+   "Animals – nutrition",
+   "Multicellular; ingest and process food"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which taxonomic category is the most inclusive?",
+   "o": [
+    "Domain",
+    "Phylum",
+    "Kingdom",
+    "Species"
+   ],
+   "a": 0,
+   "e": "Domain – הקטגוריה הגדולה ביותר.",
+   "eEn": "Domain – the largest category."
+  },
+  {
+   "q": "Which is the correct order from least to most inclusive?",
+   "o": [
+    "Species, genus, family, order, class, phylum, kingdom, domain",
+    "Genus, species, family, order, class, kingdom, phylum, domain",
+    "Domain, kingdom, phylum, class, order, family, genus, species",
+    "Species, family, genus, class, order, phylum, kingdom, domain"
+   ],
+   "a": 0,
+   "e": "מהמין ועד המערכה.",
+   "eEn": "From species up to domain."
+  },
+  {
+   "q": "In the name Homo sapiens, \"Homo\" is the:",
+   "o": [
+    "Kingdom",
+    "Family",
+    "Genus",
+    "Species"
+   ],
+   "a": 2,
+   "e": "החלק הראשון = genus, השני = species.",
+   "eEn": "The first part = genus, the second = species."
+  },
+  {
+   "q": "A species is defined as:",
+   "o": [
+    "A group of related genera",
+    "A group of interbreeding individuals",
+    "All organisms in one area",
+    "All organisms that photosynthesize"
+   ],
+   "a": 1,
+   "e": "מין = פרטים שמזדווגים ביניהם.",
+   "eEn": "Species = individuals that interbreed."
+  },
+  {
+   "q": "Unicellular organisms that can live in very extreme environments belong to the domain:",
+   "o": [
+    "Bacteria",
+    "Archaea",
+    "Eukarya",
+    "Protista"
+   ],
+   "a": 1,
+   "e": "Archaea – סביבות קיצוניות.",
+   "eEn": "Archaea – extreme environments."
+  },
+  {
+   "q": "Which domain contains the four kingdoms of protists, plants, fungi and animals?",
+   "o": [
+    "Bacteria",
+    "Monera",
+    "Eukarya",
+    "Archaea"
+   ],
+   "a": 2,
+   "e": "Eukarya כוללת 4 ממלכות.",
+   "eEn": "Eukarya contains 4 kingdoms."
+  },
+  {
+   "q": "Mushrooms, yeasts and molds belong to the kingdom:",
+   "o": [
+    "Fungi",
+    "Plantae",
+    "Animalia",
+    "Protista"
+   ],
+   "a": 0,
+   "e": "Fungi – סופגים את המזון.",
+   "eEn": "Fungi – absorb their food."
+  },
+  {
+   "q": "Organisms that are multicellular and must ingest and process their food are:",
+   "o": [
+    "Archaea",
+    "Fungi",
+    "Animals",
+    "Plants"
+   ],
+   "a": 2,
+   "e": "בעלי חיים בולעים ומעבדים מזון.",
+   "eEn": "Animals ingest and process food."
+  },
+  {
+   "q": "Plants, fungi and animals most likely evolved from:",
+   "o": [
+    "Bacteria",
+    "Viruses",
+    "Protists",
+    "Archaea"
+   ],
+   "a": 2,
+   "e": "לפי המצגת – מפרוטיסטים.",
+   "eEn": "According to the slides – from protists."
+  },
+  {
+   "q": "Algae, protozoans and water molds are examples of:",
+   "o": [
+    "Fungi",
+    "Protists",
+    "Bacteria",
+    "Plants only"
+   ],
+   "a": 1,
+   "e": "כולם פרוטיסטים.",
+   "eEn": "All are protists."
+  }
+ ],
+ "lab": {
+  "order": [
+   {
+    "t": "הקטגוריות הטקסונומיות: מהכוללת פחות לכוללת יותר",
+    "steps": [
+     "Species",
+     "Genus",
+     "Family",
+     "Order",
+     "Class",
+     "Phylum",
+     "Kingdom",
+     "Domain"
+    ],
+    "note": "Dear King Philip Came Over For Good Soup – מהגדול לקטן."
+   }
+  ],
+  "sort": [
+   {
+    "t": "לאיזו קבוצה זה שייך?",
+    "bins": {
+     "ba": "Bacteria",
+     "ar": "Archaea",
+     "pr": "Protists",
+     "pl": "Plants",
+     "fu": "Fungi",
+     "an": "Animals"
+    },
+    "items": [
+     [
+      "Live on our skin and in the large intestine",
+      "ba"
+     ],
+     [
+      "Unicellular, in extreme environments",
+      "ar"
+     ],
+     [
+      "Protozoa",
+      "pr"
+     ],
+     [
+      "Water molds",
+      "pr"
+     ],
+     [
+      "Ferns and mosses",
+      "pl"
+     ],
+     [
+      "Flowering plants",
+      "pl"
+     ],
+     [
+      "Yeasts",
+      "fu"
+     ],
+     [
+      "Ringworm",
+      "fu"
+     ],
+     [
+      "Mushrooms",
+      "fu"
+     ],
+     [
+      "Multicellular, ingest food",
+      "an"
+     ]
+    ]
+   }
+  ]
+ }
+}

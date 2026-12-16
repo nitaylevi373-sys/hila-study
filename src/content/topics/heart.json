@@ -1,0 +1,554 @@
+{
+ "id": "heart",
+ "subject": "bio",
+ "group": "cardio",
+ "title": "הלב",
+ "en": "2.1B The Heart",
+ "summary": "\n<h3>מבנה כללי</h3>\n<ul>\n<li>גודל אגרוף, מתחת ל-<b>sternum</b>, פועם כ-<b>2.5 מיליארד פעמים</b> במהלך חיים ממוצעים.</li>\n<li><b>דופן הלב</b> (מבפנים החוצה): <b>Endocardium</b> (מצפה את החדרים) ← <b>Myocardium</b> (שריר הלב) ← <b>Epicardium</b> (השכבה החיצונית).</li>\n<li><b>Pericardium</b> = שק שעוטף את הלב, 3 שכבות: <b>visceral serous</b> (= epicardium), <b>parietal serous</b>, <b>fibrous</b>. בין שתי השכבות הסרוזיות יש <b>pericardial cavity</b> עם נוזל שמפחית חיכוך.</li>\n<li><b>Coronary arteries</b> עוטפות את הלב ומספקות לשריר הלב דם עשיר בחמצן.</li>\n</ul>\n\n<h3>החדרים</h3>\n<ul>\n<li>4 חדרים: <b>2 atria</b> עליונים (מקבלים דם מ<b>ורידים</b>) ו-<b>2 ventricles</b> תחתונים (שואבים דם אל <b>עורקים</b>).</li>\n<li><b>Interatrial septum</b> בין העליות; <b>interventricular septum</b> בין החדרים.</li>\n<li>דפנות החדרים שריריות יותר מהעליות, ודפנות <b>הצד השמאלי</b> שריריות יותר מהימני (שואב לכל הגוף).</li>\n<li><b>Auricle</b> = בליטה מקומטת בחזית כל atrium.</li>\n</ul>\n\n<h3>כלי הדם של הלב</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>כלי</th><th>תפקיד</th></tr>\n<tr><td><b>Aorta</b></td><td>עורק ראשי; דם עשיר בחמצן מהחדר השמאלי לכל הגוף</td></tr>\n<tr><td><b>Pulmonary artery</b></td><td>דם <b>דל</b> בחמצן מהחדר הימני לריאות</td></tr>\n<tr><td><b>Superior vena cava</b></td><td>דם דל בחמצן מהגוף העליון לעלייה ימין</td></tr>\n<tr><td><b>Inferior vena cava</b></td><td>דם דל בחמצן מהגוף התחתון לעלייה ימין</td></tr>\n<tr><td><b>Pulmonary vein</b></td><td>דם <b>עשיר</b> בחמצן מהריאות לעלייה שמאל</td></tr></table></div>\n<div class=\"formula\">Vena cava → RA → tricuspid → RV → pulmonary valve → pulmonary artery → ריאות → pulmonary vein → LA → mitral → LV → aortic valve → aorta</div>\n<p>מלכודת: ה-pulmonary artery נושא דם דל חמצן והווריד הריאתי נושא דם עשיר – הפוך מהכלל \"עורק = חמצן\".</p>\n\n<h3>מסתמים (Valves)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מסתם</th><th>מיקום</th></tr>\n<tr><td rowspan=\"2\"><b>AV valves</b></td><td><b>Tricuspid</b></td><td>בין עלייה ימין לחדר ימין</td></tr>\n<tr><td><b>Mitral</b> (bicuspid)</td><td>בין עלייה שמאל לחדר שמאל</td></tr>\n<tr><td rowspan=\"2\"><b>Semilunar</b></td><td><b>Aortic</b></td><td>בין החדר השמאלי ל-aorta</td></tr>\n<tr><td><b>Pulmonary</b></td><td>בין החדר הימני ל-pulmonary artery</td></tr></table></div>\n<p>המסתמים כמו דלתות שנפתחות לכיוון אחד ומונעים זרימה לאחור.</p>\n\n<h3>המחזור הלבבי (Cardiac Cycle)</h3>\n<ul>\n<li>~70 פעימות בדקה; מחזור שלם ≈ <b>0.8 שנייה</b>.</li>\n<li><b>Systole</b> = התכווצות · <b>Diastole</b> = רפיון.</li>\n<li>צלילי הלב \"lub-dub\" נוצרים מסגירת מסתמים: <b>Lub</b> – סגירת מסתמי AV, תחילת ventricular systole. <b>Dub</b> – סגירת מסתמי semilunar, תחילת ventricular diastole.</li>\n</ul>\n\n<h3>מערכת ההולכה החשמלית</h3>\n<p>הלב מתכווץ מעצמו, בלי עצב חיצוני (תכונה של השריר עצמו).</p>\n<div class=\"formula\">SA node → AV node → Bundle of His → Right/Left bundle branches → Purkinje fibers</div>\n<ul>\n<li><b>SA node</b> = ה-<b>pacemaker</b>, בדופן האחורית של העלייה הימנית; מייצר דחפים חשמליים.</li>\n<li><b>AV node</b> – בעלייה הימנית ליד המחיצה; <b>מעכב</b> קצרות את האות כדי שהעליות יסיימו להתכווץ לפני החדרים.</li>\n</ul>\n\n<h3>ECG (EKG)</h3>\n<ul>\n<li>אלקטרודות על פני הגוף מתעדות את הפעילות החשמלית של הלב.</li>\n<li><b>P wave</b> = depolarization של העליות · <b>QRS complex</b> = depolarization של החדרים · <b>T wave</b> = repolarization של החדרים.</li>\n<li>בשריר הלב: depolarization = התכווצות; repolarization = רפיון.</li>\n</ul>\n\n<h3>ויסות קצב הלב</h3>\n<ul>\n<li>הלב פועם עצמאית, אבל הקצב מווסת על ידי מערכת העצבים וההורמונים. קולטים בדפנות כלי דם וחדרים רגישים ללחץ דם ← <b>cardiac centers ב-medulla</b> ← עצבים אוטונומיים ל-SA node.</li>\n<li><b>Parasympathetic</b> – <b>acetylcholine</b> ← מאט.</li>\n<li><b>Sympathetic</b> – <b>norepinephrine</b> ← מאיץ ומגביר את כוח ההתכווצות.</li>\n<li>בלוטות <b>adrenal</b> משחררות epinephrine ו-norepinephrine במצבי לחץ ← האצת הלב.</li>\n</ul>\n\n<h3>הפרעות לב</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מצב</th><th>מה זה</th></tr>\n<tr><td><b>Arrhythmia</b></td><td>כל קצב לא תקין (מהיר, איטי או לא סדיר)</td></tr>\n<tr><td><b>Tachycardia</b></td><td>דופק במנוחה מעל <b>100</b> לדקה</td></tr>\n<tr><td><b>Bradycardia</b></td><td>דופק במנוחה מתחת ל-<b>60</b> לדקה</td></tr>\n<tr><td><b>Atrial fibrillation</b></td><td>העליות פועמות לא סדיר, לא מסונכרנות עם החדרים; דפיקות, קוצר נשימה, חולשה</td></tr>\n<tr><td><b>Ventricular fibrillation</b></td><td>החדרים מתכווצים מהר וללא תיאום ← אין שאיבת דם. מצב חירום מסכן חיים</td></tr>\n<tr><td><b>Congenital heart disease</b></td><td>פגם מבני מלידה; גנטי או בגלל אלכוהול/סמים בהיריון. Hypoplastic left heart מטופל ב-3 ניתוחים</td></tr>\n<tr><td><b>Heart failure</b></td><td>השריר לא שואב מספיק; עורקים צרים או לחץ דם גבוה. קוצר נשימה, עייפות, נפיחות ברגליים</td></tr>\n<tr><td><b>Myocardial infarction</b></td><td>חסימת זרימת דם לשריר הלב (שומן/כולסטרול בעורקי ה-coronary); רקמה עלולה למות. טיפול: בלון ו-<b>stent</b></td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Lub = מסתמי AV נסגרים; Dub = מסתמי semilunar נסגרים.</li>\n<li>Mitral = bicuspid = שמאל; Tricuspid = ימין.</li>\n<li>האות מתעכב ב-<b>AV node</b>, ולא ב-SA node.</li>\n<li>QRS = החדרים מתכווצים (ו-atrial repolarization \"נבלע\" בתוכו); T = repolarization חדרים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>General structure</h3>\n<ul>\n<li>Fist-sized, below the <b>sternum</b>, beats ~<b>2.5 billion times</b> in an average lifetime.</li>\n<li><b>Heart wall</b> (inside out): <b>Endocardium</b> (lines the chambers) → <b>Myocardium</b> (cardiac muscle) → <b>Epicardium</b> (outer layer).</li>\n<li><b>Pericardium</b> = sac around the heart, 3 layers: <b>visceral serous</b> (= epicardium), <b>parietal serous</b>, <b>fibrous</b>. Between the serous layers is the <b>pericardial cavity</b> with fluid that reduces friction.</li>\n<li><b>Coronary arteries</b> wrap around the heart and supply the heart muscle with oxygenated blood.</li>\n</ul>\n\n<h3>Chambers</h3>\n<ul>\n<li>4 chambers: <b>2 atria</b> on top (receive blood from <b>veins</b>) and <b>2 ventricles</b> below (pump blood into <b>arteries</b>).</li>\n<li><b>Interatrial septum</b> between the atria; <b>interventricular septum</b> between the ventricles.</li>\n<li>Ventricle walls are more muscular than atrial walls, and the <b>left side</b> is more muscular than the right (it pumps to the whole body).</li>\n<li><b>Auricle</b> = wrinkled pouch on the front of each atrium.</li>\n</ul>\n\n<h3>Vessels entering and leaving the heart</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Vessel</th><th>Role</th></tr>\n<tr><td><b>Aorta</b></td><td>Main artery; oxygenated blood from the left ventricle to the body</td></tr>\n<tr><td><b>Pulmonary artery</b></td><td><b>Deoxygenated</b> blood from the right ventricle to the lungs</td></tr>\n<tr><td><b>Superior vena cava</b></td><td>Deoxygenated blood from the upper body to the right atrium</td></tr>\n<tr><td><b>Inferior vena cava</b></td><td>Deoxygenated blood from the lower body to the right atrium</td></tr>\n<tr><td><b>Pulmonary vein</b></td><td><b>Oxygenated</b> blood from the lungs to the left atrium</td></tr></table></div>\n<div class=\"formula\">Vena cava → RA → tricuspid → RV → pulmonary valve → pulmonary artery → lungs → pulmonary vein → LA → mitral → LV → aortic valve → aorta</div>\n<p>Trap: the pulmonary artery carries deoxygenated blood and the pulmonary vein oxygenated blood – the opposite of the “arteries = oxygen” rule.</p>\n\n<h3>Valves</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Valve</th><th>Location</th></tr>\n<tr><td rowspan=\"2\"><b>AV valves</b></td><td><b>Tricuspid</b></td><td>Right atrium ↔ right ventricle</td></tr>\n<tr><td><b>Mitral</b> (bicuspid)</td><td>Left atrium ↔ left ventricle</td></tr>\n<tr><td rowspan=\"2\"><b>Semilunar</b></td><td><b>Aortic</b></td><td>Left ventricle ↔ aorta</td></tr>\n<tr><td><b>Pulmonary</b></td><td>Right ventricle ↔ pulmonary artery</td></tr></table></div>\n<p>Valves work like swinging doors that open one way only, preventing backflow.</p>\n\n<h3>The cardiac cycle</h3>\n<ul>\n<li>~70 beats per minute; one cycle ≈ <b>0.8 s</b>.</li>\n<li><b>Systole</b> = contraction · <b>Diastole</b> = relaxation.</li>\n<li>The “lub-dub” sounds come from valves closing: <b>Lub</b> – AV valves close, start of ventricular systole. <b>Dub</b> – semilunar valves close, start of ventricular diastole.</li>\n</ul>\n\n<h3>Electrical conduction system</h3>\n<p>The heart contracts on its own, without external nerve supply (a property of the muscle itself).</p>\n<div class=\"formula\">SA node → AV node → Bundle of His → Right/Left bundle branches → Purkinje fibers</div>\n<ul>\n<li><b>SA node</b> = the <b>pacemaker</b>, in the posterior wall of the right atrium; generates electrical pulses.</li>\n<li><b>AV node</b> – in the right atrium near the septum; briefly <b>delays</b> the signal so the atria finish contracting before the ventricles start.</li>\n</ul>\n\n<h3>ECG (EKG)</h3>\n<ul>\n<li>Electrodes on the body surface record the heart’s electrical activity.</li>\n<li><b>P wave</b> = atrial depolarization · <b>QRS complex</b> = ventricular depolarization · <b>T wave</b> = ventricular repolarization.</li>\n<li>In heart muscle: depolarization = contraction; repolarization = relaxation.</li>\n</ul>\n\n<h3>Regulation of heart rate</h3>\n<ul>\n<li>The heart beats on its own, but the rate is regulated by the nervous and endocrine systems. Receptors in vessel walls and chambers sense blood pressure → <b>cardiac centers in the medulla</b> → autonomic nerves to the SA node.</li>\n<li><b>Parasympathetic</b> – <b>acetylcholine</b> → slows the heart.</li>\n<li><b>Sympathetic</b> – <b>norepinephrine</b> → speeds the heart and strengthens contraction.</li>\n<li>The <b>adrenal</b> glands release epinephrine and norepinephrine under stress → faster heart rate.</li>\n</ul>\n\n<h3>Cardiac disorders</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Condition</th><th>What it is</th></tr>\n<tr><td><b>Arrhythmia</b></td><td>Any abnormal rhythm (too fast, too slow or irregular)</td></tr>\n<tr><td><b>Tachycardia</b></td><td>Resting heart rate over <b>100</b> bpm</td></tr>\n<tr><td><b>Bradycardia</b></td><td>Resting heart rate below <b>60</b> bpm</td></tr>\n<tr><td><b>Atrial fibrillation</b></td><td>Atria beat irregularly, out of sync with the ventricles; pounding heartbeat, breathlessness, weakness</td></tr>\n<tr><td><b>Ventricular fibrillation</b></td><td>Ventricles contract rapidly and uncoordinated → no blood pumped. Life-threatening emergency</td></tr>\n<tr><td><b>Congenital heart disease</b></td><td>Structural defect from birth; genetic or caused by alcohol/drugs in pregnancy. Hypoplastic left heart is treated with 3 surgeries</td></tr>\n<tr><td><b>Heart failure</b></td><td>Muscle pumps less well than it should; narrowed arteries or high blood pressure. Breathlessness, fatigue, swollen legs</td></tr>\n<tr><td><b>Myocardial infarction</b></td><td>Blood flow to the heart muscle is blocked (fat/cholesterol buildup in the coronary arteries); tissue can die. Treated with a balloon and a <b>stent</b></td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Lub = AV valves close; Dub = semilunar valves close.</li>\n<li>Mitral = bicuspid = left; Tricuspid = right.</li>\n<li>The signal is delayed at the <b>AV node</b>, not the SA node.</li>\n<li>QRS = ventricular depolarization; T = ventricular repolarization.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Heart wall layers (inside → out)",
+   "Endocardium → Myocardium (cardiac muscle) → Epicardium"
+  ],
+  [
+   "Pericardium – 3 layers",
+   "Visceral serous (= epicardium), parietal serous, fibrous pericardium"
+  ],
+  [
+   "Pericardial cavity",
+   "Space between the two serous layers, filled with fluid that reduces friction"
+  ],
+  [
+   "Coronary arteries – function",
+   "Supply the heart muscle itself with oxygenated blood"
+  ],
+  [
+   "Atria vs. ventricles",
+   "Atria: receiving chambers (blood from veins)\nVentricles: pumping chambers (blood into arteries)"
+  ],
+  [
+   "Which side of the heart has thicker walls?",
+   "The left side (pumps to the whole body); ventricles are thicker than atria"
+  ],
+  [
+   "Interatrial vs. interventricular septum",
+   "Interatrial: between the atria\nInterventricular: between the ventricles"
+  ],
+  [
+   "Auricle",
+   "Wrinkled pouch on the anterior surface of each atrium"
+  ],
+  [
+   "Aorta",
+   "Carries oxygenated blood from the left ventricle to the body"
+  ],
+  [
+   "Pulmonary artery",
+   "Carries deoxygenated blood from the right ventricle to the lungs"
+  ],
+  [
+   "Pulmonary vein",
+   "Carries oxygenated blood from the lungs to the left atrium"
+  ],
+  [
+   "Superior vs. inferior vena cava",
+   "Both return deoxygenated blood to the right atrium: superior from upper body, inferior from lower body"
+  ],
+  [
+   "Tricuspid valve",
+   "AV valve between the right atrium and right ventricle"
+  ],
+  [
+   "Mitral (bicuspid) valve",
+   "AV valve between the left atrium and left ventricle"
+  ],
+  [
+   "Aortic valve",
+   "Semilunar valve between the left ventricle and the aorta"
+  ],
+  [
+   "Pulmonary valve",
+   "Semilunar valve between the right ventricle and the pulmonary artery"
+  ],
+  [
+   "Path of blood through the heart",
+   "Vena cava → RA → tricuspid → RV → pulmonary valve → pulmonary artery → lungs → pulmonary vein → LA → mitral → LV → aortic valve → aorta"
+  ],
+  [
+   "Length of one cardiac cycle",
+   "~0.8 s (about 70 beats per minute)"
+  ],
+  [
+   "Systole vs. diastole",
+   "Systole = contraction\nDiastole = relaxation"
+  ],
+  [
+   "\"Lub\" – cause",
+   "Closing of the AV valves (tricuspid + mitral); start of ventricular systole"
+  ],
+  [
+   "\"Dub\" – cause",
+   "Closing of the semilunar valves; start of ventricular diastole"
+  ],
+  [
+   "The heart pacemaker",
+   "SA node (sinoatrial) – posterior wall of the right atrium"
+  ],
+  [
+   "Role of the AV node",
+   "Delays the signal briefly so the atria finish contracting before the ventricles"
+  ],
+  [
+   "Conduction pathway",
+   "SA node → AV node → Bundle of His → left/right bundle branches → Purkinje fibers"
+  ],
+  [
+   "ECG – P wave, QRS, T wave",
+   "P = atrial depolarization\nQRS = ventricular depolarization\nT = ventricular repolarization"
+  ],
+  [
+   "Depolarization vs. repolarization in heart muscle",
+   "Depolarization = contraction; repolarization = relaxation"
+  ],
+  [
+   "Where are the cardiac centers?",
+   "In the medulla of the brain"
+  ],
+  [
+   "Parasympathetic effect on the heart",
+   "Releases acetylcholine → slows the heart rate"
+  ],
+  [
+   "Sympathetic effect on the heart",
+   "Releases norepinephrine → faster rate and stronger contraction"
+  ],
+  [
+   "Hormones that speed up the heart in stress",
+   "Epinephrine and norepinephrine from the adrenal glands"
+  ],
+  [
+   "Tachycardia vs. bradycardia",
+   "Tachycardia: resting rate > 100 bpm\nBradycardia: resting rate < 60 bpm"
+  ],
+  [
+   "Atrial fibrillation",
+   "Atria beat irregularly, out of sync with the ventricles"
+  ],
+  [
+   "Ventricular fibrillation",
+   "Rapid uncoordinated ventricular contraction – no pumping; life-threatening emergency"
+  ],
+  [
+   "Heart attack (myocardial infarction)",
+   "Blood flow to part of the heart muscle blocked (fat/cholesterol in coronary arteries); treated with balloon + stent"
+  ],
+  [
+   "Heart failure",
+   "Heart muscle does not pump blood as well as it should; breathlessness, fatigue, leg swelling"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The innermost layer of the heart wall, lining the chambers, is the:",
+   "o": [
+    "Epicardium",
+    "Fibrous pericardium",
+    "Myocardium",
+    "Endocardium"
+   ],
+   "a": 3,
+   "e": "Endocardium מצפה את החדרים. Myocardium הוא השריר; epicardium הוא השכבה החיצונית.",
+   "eEn": "The endocardium lines the chambers. The myocardium is the muscle; the epicardium is the outer layer."
+  },
+  {
+   "q": "The visceral layer of the serous pericardium is the same as the:",
+   "o": [
+    "Myocardium",
+    "Fibrous pericardium",
+    "Epicardium",
+    "Endocardium"
+   ],
+   "a": 2,
+   "e": "השכבה הוויסצרלית של ה-serous pericardium זהה ל-epicardium.",
+   "eEn": "The visceral serous pericardium is the epicardium."
+  },
+  {
+   "q": "Which vessels supply oxygenated blood to the heart muscle itself?",
+   "o": [
+    "Pulmonary arteries",
+    "Coronary arteries",
+    "Vena cava",
+    "Aorta only"
+   ],
+   "a": 1,
+   "e": "עורקי ה-coronary עוטפים את הלב ומזינים את ה-myocardium.",
+   "eEn": "Coronary arteries wrap around the heart and feed the myocardium."
+  },
+  {
+   "q": "Which vessel carries deoxygenated blood from the right ventricle to the lungs?",
+   "o": [
+    "Pulmonary artery",
+    "Pulmonary vein",
+    "Inferior vena cava",
+    "Aorta"
+   ],
+   "a": 0,
+   "e": "Pulmonary artery נושא דם דל חמצן. הווריד הריאתי נושא עשיר בחמצן.",
+   "eEn": "The pulmonary artery carries deoxygenated blood; the pulmonary vein carries oxygenated blood."
+  },
+  {
+   "q": "Oxygenated blood from the lungs enters the heart at the:",
+   "o": [
+    "Left atrium",
+    "Right ventricle",
+    "Right atrium",
+    "Left ventricle"
+   ],
+   "a": 0,
+   "e": "ה-pulmonary veins נכנסים לעלייה השמאלית.",
+   "eEn": "The pulmonary veins enter the left atrium."
+  },
+  {
+   "q": "The valve between the left atrium and left ventricle is the:",
+   "o": [
+    "Aortic valve",
+    "Mitral (bicuspid) valve",
+    "Pulmonary valve",
+    "Tricuspid valve"
+   ],
+   "a": 1,
+   "e": "Mitral = bicuspid, בצד שמאל. Tricuspid בצד ימין.",
+   "eEn": "Mitral = bicuspid, on the left. Tricuspid is on the right."
+  },
+  {
+   "q": "Which of these is a semilunar valve?",
+   "o": [
+    "Bicuspid valve",
+    "Mitral valve",
+    "Tricuspid valve",
+    "Aortic valve"
+   ],
+   "a": 3,
+   "e": "מסתמי semilunar שומרים על היציאות: aortic ו-pulmonary.",
+   "eEn": "Semilunar valves guard the exits: aortic and pulmonary."
+  },
+  {
+   "q": "Why is the left ventricle wall thicker than the right?",
+   "o": [
+    "It pumps blood to the whole body, not just the lungs",
+    "It contains the SA node",
+    "It receives blood from the veins",
+    "It pumps deoxygenated blood"
+   ],
+   "a": 0,
+   "e": "הצד השמאלי שואב נגד התנגדות גבוהה של מחזור הדם הסיסטמי.",
+   "eEn": "The left side pumps against the high resistance of the systemic circulation."
+  },
+  {
+   "q": "The \"lub\" heart sound is produced by:",
+   "o": [
+    "Closure of the AV valves",
+    "Opening of the aortic valve",
+    "Blood entering the atria",
+    "Closure of the semilunar valves"
+   ],
+   "a": 0,
+   "e": "Lub = סגירת מסתמי AV, תחילת ventricular systole.",
+   "eEn": "Lub = AV valves close, start of ventricular systole."
+  },
+  {
+   "q": "The heart pacemaker is the:",
+   "o": [
+    "Purkinje fibers",
+    "AV node",
+    "Bundle of His",
+    "SA node"
+   ],
+   "a": 3,
+   "e": "ה-SA node בעלייה הימנית מייצר את הדחפים.",
+   "eEn": "The SA node in the right atrium generates the impulses."
+  },
+  {
+   "q": "The impulse is briefly delayed at the AV node so that:",
+   "o": [
+    "The ventricles contract before the atria",
+    "The SA node can recharge",
+    "The atria finish contracting before the ventricles begin",
+    "The valves stay open longer"
+   ],
+   "a": 2,
+   "e": "העיכוב מבטיח שהעליות ימלאו את החדרים לפני ההתכווצות שלהם.",
+   "eEn": "The delay lets the atria empty into the ventricles before the ventricles contract."
+  },
+  {
+   "q": "Correct order of the conduction system:",
+   "o": [
+    "AV node → SA node → Purkinje fibers → bundle of His",
+    "SA node → Purkinje fibers → AV node → bundle of His",
+    "Bundle of His → SA node → AV node → Purkinje fibers",
+    "SA node → AV node → bundle of His → Purkinje fibers"
+   ],
+   "a": 3,
+   "e": "סדר ההולכה: SA ← AV ← Bundle of His ← bundle branches ← Purkinje.",
+   "eEn": "Order: SA → AV → bundle of His → bundle branches → Purkinje fibers."
+  },
+  {
+   "q": "In an ECG, the QRS complex represents:",
+   "o": [
+    "Ventricular depolarization",
+    "Atrial repolarization only",
+    "Atrial depolarization",
+    "Ventricular repolarization"
+   ],
+   "a": 0,
+   "e": "P = עליות; QRS = depolarization של החדרים; T = repolarization של החדרים.",
+   "eEn": "P = atria; QRS = ventricular depolarization; T = ventricular repolarization."
+  },
+  {
+   "q": "Which neurotransmitter slows the heart rate?",
+   "o": [
+    "Dopamine",
+    "Norepinephrine",
+    "Acetylcholine",
+    "Epinephrine"
+   ],
+   "a": 2,
+   "e": "עצבים פרסימפתטיים משחררים acetylcholine ומאטים את הלב.",
+   "eEn": "Parasympathetic nerves release acetylcholine and slow the heart."
+  },
+  {
+   "q": "Sympathetic stimulation of the heart causes:",
+   "o": [
+    "Slower rate and weaker contractions",
+    "Faster rate and stronger contractions",
+    "No change in rate",
+    "Only a slower rate"
+   ],
+   "a": 1,
+   "e": "Norepinephrine מאיץ ומחזק את ההתכווצות.",
+   "eEn": "Norepinephrine speeds the rate and strengthens contraction."
+  },
+  {
+   "q": "A resting heart rate of 45 bpm is called:",
+   "o": [
+    "Bradycardia",
+    "Tachycardia",
+    "Atrial fibrillation",
+    "Ventricular fibrillation"
+   ],
+   "a": 0,
+   "e": "Bradycardia = מתחת ל-60; tachycardia = מעל 100.",
+   "eEn": "Bradycardia = below 60; tachycardia = above 100."
+  },
+  {
+   "q": "Which condition is an immediate life-threatening emergency because the heart stops pumping blood effectively?",
+   "o": [
+    "Atrial fibrillation",
+    "Bradycardia",
+    "Ventricular fibrillation",
+    "Mild arrhythmia"
+   ],
+   "a": 2,
+   "e": "ב-ventricular fibrillation החדרים רועדים ולא שואבים דם.",
+   "eEn": "In ventricular fibrillation the ventricles quiver and do not pump blood."
+  },
+  {
+   "q": "A myocardial infarction is caused by:",
+   "o": [
+    "Failure of the SA node",
+    "A leaking mitral valve",
+    "Infection of the pericardium",
+    "Blocked blood flow in the coronary arteries"
+   ],
+   "a": 3,
+   "e": "חסימה ← מוות של רקמת שריר. טיפול: בלון ו-stent.",
+   "eEn": "Blockage → heart muscle tissue dies. Treated with balloon and stent."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה מבנה בלב?",
+    "bins": {
+     "val": "Valve",
+     "ves": "Vessel",
+     "cha": "Chamber",
+     "lay": "Wall layer"
+    },
+    "items": [
+     [
+      "Tricuspid",
+      "val"
+     ],
+     [
+      "Mitral",
+      "val"
+     ],
+     [
+      "Aortic",
+      "val"
+     ],
+     [
+      "Pulmonary valve",
+      "val"
+     ],
+     [
+      "Aorta",
+      "ves"
+     ],
+     [
+      "Pulmonary artery",
+      "ves"
+     ],
+     [
+      "Pulmonary vein",
+      "ves"
+     ],
+     [
+      "Superior vena cava",
+      "ves"
+     ],
+     [
+      "Right atrium",
+      "cha"
+     ],
+     [
+      "Left ventricle",
+      "cha"
+     ],
+     [
+      "Right ventricle",
+      "cha"
+     ],
+     [
+      "Left atrium",
+      "cha"
+     ],
+     [
+      "Endocardium",
+      "lay"
+     ],
+     [
+      "Myocardium",
+      "lay"
+     ],
+     [
+      "Epicardium",
+      "lay"
+     ]
+    ]
+   },
+   {
+    "t": "דם עשיר או דל בחמצן?",
+    "bins": {
+     "r": "Oxygen-rich",
+     "p": "Oxygen-poor"
+    },
+    "items": [
+     [
+      "Left atrium",
+      "r"
+     ],
+     [
+      "Left ventricle",
+      "r"
+     ],
+     [
+      "Aorta",
+      "r"
+     ],
+     [
+      "Pulmonary vein",
+      "r"
+     ],
+     [
+      "Coronary arteries",
+      "r"
+     ],
+     [
+      "Right atrium",
+      "p"
+     ],
+     [
+      "Right ventricle",
+      "p"
+     ],
+     [
+      "Pulmonary artery",
+      "p"
+     ],
+     [
+      "Superior vena cava",
+      "p"
+     ],
+     [
+      "Inferior vena cava",
+      "p"
+     ]
+    ]
+   },
+   {
+    "t": "שסתום פרקדי (AV) או סהרוני?",
+    "bins": {
+     "av": "AV valve",
+     "sl": "Semilunar valve"
+    },
+    "items": [
+     [
+      "Tricuspid valve",
+      "av"
+     ],
+     [
+      "Mitral (bicuspid) valve",
+      "av"
+     ],
+     [
+      "Between atrium and ventricle",
+      "av"
+     ],
+     [
+      "Held by chordae tendineae",
+      "av"
+     ],
+     [
+      "Aortic valve",
+      "sl"
+     ],
+     [
+      "Pulmonary valve",
+      "sl"
+     ],
+     [
+      "Between ventricle and artery",
+      "sl"
+     ],
+     [
+      "Has three crescent-shaped cusps",
+      "sl"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול הדם בלב",
+    "steps": [
+     "Vena cava",
+     "Right atrium",
+     "Tricuspid valve",
+     "Right ventricle",
+     "Pulmonary valve",
+     "Pulmonary artery and lungs",
+     "Pulmonary vein",
+     "Left atrium",
+     "Mitral valve",
+     "Left ventricle",
+     "Aortic valve",
+     "Aorta"
+    ],
+    "note": "מהצד הימני לריאות ואז מהצד השמאלי לגוף."
+   }
+  ]
+ }
+}

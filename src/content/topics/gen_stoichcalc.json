@@ -1,0 +1,205 @@
+{
+ "id": "gen_stoichcalc",
+ "subject": "chem",
+ "group": "stoich",
+ "title": "חישובים סטויכיומטריים (מול למול ומסה למסה)",
+ "en": "C4.6 Mole-to-Mole and Mass-to-Mass",
+ "summary": "\n<h3>שיטה: ארבעה שלבים</h3>\n<ol>\n<li>משוואה <b>מאוזנת</b>.</li>\n<li>ממירים את הנתון למולים: <b>n = m / M</b>.</li>\n<li>יחס מולים לפי המקדמים: n₁/מקדם₁ = n₂/מקדם₂.</li>\n<li>ממירים את התוצאה בחזרה למסה: <b>m = n × M</b>.</li>\n</ol>\n\n<h3>דוגמאות</h3>\n<div class=\"tip\"><b>מול ← מסה</b>: N₂ + 3H₂ → 2NH₃. מ-20 mol N₂ מתקבלים 40 mol NH₃. M = 17 → m = 40×17 = <b>680 g</b>.</div>\n<div class=\"tip\"><b>מסה ← מול</b>: 3NH₄OH + AlCl₃ → Al(OH)₃ + 3NH₄Cl. מ-3.5 g NH₄OH (M = 35): n = 0.1 mol. יחס 3:3 → <b>0.1 mol NH₄Cl</b>.</div>\n<div class=\"tip\"><b>מסה ← מסה</b>: 4NH₃ + 3O₂ → 2N₂ + 6H₂O. 34 g NH₃ (M = 17) = 2 mol. מים: 2 × 6/4 = 3 mol → 3 × 18 = <b>54 g</b>.</div>\n\n<h3>תמורה (Yield)</h3>\n<ul>\n<li><b>Theoretical yield</b>: הכמות המחושבת. <b>Actual yield</b>: מה שהתקבל בפועל. אחוז תמורה = actual / theoretical × 100%.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות</b> לא מחשבים יחס מסות ישירות לפי המקדמים. המקדמים הם יחס <b>מולים</b>.</div>",
+ "summaryEn": "\n<h3>Method: four steps</h3>\n<ol>\n<li>A <b>balanced</b> equation.</li>\n<li>Convert the given amount to moles: <b>n = m / M</b>.</li>\n<li>Use the coefficient ratio: n₁/coeff₁ = n₂/coeff₂.</li>\n<li>Convert the result back to mass: <b>m = n × M</b>.</li>\n</ol>\n\n<h3>Examples</h3>\n<div class=\"tip\"><b>Mole → mass</b>: N₂ + 3H₂ → 2NH₃. From 20 mol N₂ you get 40 mol NH₃. M = 17 → m = 40×17 = <b>680 g</b>.</div>\n<div class=\"tip\"><b>Mass → mole</b>: 3NH₄OH + AlCl₃ → Al(OH)₃ + 3NH₄Cl. From 3.5 g NH₄OH (M = 35): n = 0.1 mol. Ratio 3:3 → <b>0.1 mol NH₄Cl</b>.</div>\n<div class=\"tip\"><b>Mass → mass</b>: 4NH₃ + 3O₂ → 2N₂ + 6H₂O. 34 g NH₃ (M = 17) = 2 mol. Water: 2 × 6/4 = 3 mol → 3 × 18 = <b>54 g</b>.</div>\n\n<h3>Yield</h3>\n<ul>\n<li><b>Theoretical yield</b>: the calculated amount. <b>Actual yield</b>: what is really obtained. Percent yield = actual / theoretical × 100%.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Trap</b> Do not apply the coefficient ratio directly to masses. The coefficients are a <b>mole</b> ratio.</div>",
+ "cards": [
+  [
+   "Steps of a mass-to-mass calculation",
+   "Mass → moles (m/M) → mole ratio from coefficients → moles → mass (n×M)"
+  ],
+  [
+   "What do the coefficients give?",
+   "The ratio of moles (not of masses)"
+  ],
+  [
+   "N₂ + 3H₂ → 2NH₃: 20 mol N₂ gives…",
+   "40 mol NH₃ (680 g)"
+  ],
+  [
+   "Theoretical vs. actual yield",
+   "Theoretical: calculated; actual: obtained in the experiment"
+  ],
+  [
+   "Percent yield",
+   "(actual / theoretical) × 100%"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "N₂ + 3H₂ → 2NH₃. What mass of NH₃ (M = 17) forms from 20 mol N₂?",
+   "o": [
+    "1360 g",
+    "34 g",
+    "340 g",
+    "680 g"
+   ],
+   "a": 3,
+   "e": "‏20 mol N₂ → 40 mol NH₃ → 40×17 = 680 g.",
+   "eEn": "20 mol N₂ → 40 mol NH₃ → 40×17 = 680 g."
+  },
+  {
+   "q": "4NH₃ + 3O₂ → 2N₂ + 6H₂O. How many grams of H₂O (M = 18) form from 34 g NH₃ (M = 17)?",
+   "o": [
+    "36 g",
+    "54 g",
+    "108 g",
+    "18 g"
+   ],
+   "a": 1,
+   "e": "‏2 mol NH₃ → 3 mol H₂O → 54 g.",
+   "eEn": "2 mol NH₃ → 3 mol H₂O → 54 g."
+  },
+  {
+   "q": "3NH₄OH + AlCl₃ → Al(OH)₃ + 3NH₄Cl. 3.5 g NH₄OH (M = 35) gives how many mol NH₄Cl?",
+   "o": [
+    "0.1",
+    "0.3",
+    "3.5",
+    "1"
+   ],
+   "a": 0,
+   "e": "‏n = 0.1 mol, יחס 3:3 → 0.1 mol.",
+   "eEn": "n = 0.1 mol, ratio 3:3 → 0.1 mol."
+  },
+  {
+   "q": "2H₂ + O₂ → 2H₂O. How many moles of H₂O form from 3 mol O₂ (excess H₂)?",
+   "o": [
+    "3",
+    "9",
+    "6",
+    "1.5"
+   ],
+   "a": 2,
+   "e": "יחס 1:2, לכן 3 × 2 = 6 mol.",
+   "eEn": "Ratio 1:2, so 3 × 2 = 6 mol."
+  },
+  {
+   "q": "Theoretical yield is 20 g and 15 g is obtained. The percent yield is:",
+   "o": [
+    "25%",
+    "15%",
+    "75%",
+    "133%"
+   ],
+   "a": 2,
+   "e": "‏15/20 × 100 = 75%.",
+   "eEn": "15/20 × 100 = 75%."
+  },
+  {
+   "q": "The coefficients in a balanced equation give the ratio of:",
+   "o": [
+    "Moles",
+    "Masses",
+    "Volumes of any substance",
+    "Densities"
+   ],
+   "a": 0,
+   "e": "המקדמים הם יחס מולים (ובגזים באותם תנאים גם יחס נפחים).",
+   "eEn": "The coefficients are a mole ratio (and for gases at the same conditions also a volume ratio)."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "האם אפשר לקרוא זאת ישר מהמשוואה המאוזנת?",
+    "bins": {
+     "yes": "Yes, from the coefficients",
+     "no": "No"
+    },
+    "items": [
+     [
+      "The mole ratio of reactants and products",
+      "yes"
+     ],
+     [
+      "The ratio of molecules",
+      "yes"
+     ],
+     [
+      "The volume ratio of gases at the same P and T",
+      "yes"
+     ],
+     [
+      "The number of atoms of each element on each side",
+      "yes"
+     ],
+     [
+      "The ratio of the masses in grams",
+      "no",
+      "המקדמים נותנים יחס מולים, לא יחס מסות."
+     ],
+     [
+      "How fast the reaction is",
+      "no"
+     ],
+     [
+      "The percent yield",
+      "no"
+     ],
+     [
+      "The reaction temperature",
+      "no"
+     ]
+    ]
+   },
+   {
+    "t": "תפוקה תאורטית, בפועל או באחוזים?",
+    "bins": {
+     "th": "Theoretical yield",
+     "ac": "Actual yield",
+     "pc": "Percent yield"
+    },
+    "items": [
+     [
+      "Calculated from the stoichiometry",
+      "th"
+     ],
+     [
+      "The maximum possible amount of product",
+      "th"
+     ],
+     [
+      "Assumes the reaction goes to completion",
+      "th"
+     ],
+     [
+      "Measured in the experiment",
+      "ac"
+     ],
+     [
+      "The amount of product you really weighed",
+      "ac"
+     ],
+     [
+      "Usually smaller than the calculated amount",
+      "ac"
+     ],
+     [
+      "(actual / theoretical) × 100%",
+      "pc"
+     ],
+     [
+      "At most 100% in a correct experiment",
+      "pc"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "חישוב ממסה למסה",
+    "steps": [
+     "Write the balanced equation",
+     "Convert the given mass to moles (n = m / M)",
+     "Use the mole ratio from the coefficients",
+     "Convert the moles of the wanted substance to mass (m = n × M)"
+    ],
+    "note": "עוברים תמיד דרך מולים."
+   }
+  ]
+ }
+}

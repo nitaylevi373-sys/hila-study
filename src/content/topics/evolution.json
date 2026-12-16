@@ -1,0 +1,533 @@
+{
+ "id": "evolution",
+ "subject": "bio",
+ "group": "evo",
+ "title": "אבולוציה",
+ "en": "6.1 Evolution",
+ "summary": "\n<h3>רקע</h3>\n<ul>\n<li>תורת האבולוציה היא התיאוריה המאחדת של הביולוגיה: כל האורגניזמים קשורים בשושלת משותפת, השתנו וממשיכים להשתנות ע\"י <b>natural selection</b> ותהליכים נוספים.</li>\n<li>לפני כן שלטה <b>Special creation</b>: המינים בלתי תלויים זה בזה, החיים צעירים (~6000 שנה) והמינים <b>immutable</b> (לא משתנים).</li>\n</ul>\n<h3>Lamarck מול Darwin</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Lamarck (1809)</th><th>Darwin & Wallace (1858)</th></tr>\n<tr><td>מנגנון</td><td><b>Inheritance of acquired characteristics</b> – use / disuse של איבר (צוואר הג'ירפה)</td><td><b>Natural selection</b> – תכונות מועילות נוצרות באקראי, בעלי התכונה משאירים יותר צאצאים</td></tr>\n<tr><td>כיוון</td><td>מכוון לשלמות</td><td>ללא כיוון, תלוי בסביבה</td></tr></table></div>\n<ul>\n<li>מסכימים: החיים השתנו בהדרגה, יצורים מותאמים לסביבה, כל היצורים קשורים, התכונות המועילות עוברות בתורשה.</li>\n</ul>\n<h3>התצפיות של Darwin</h3>\n<ul>\n<li>תכונות <b>תורשתיות</b>; נולדים יותר צאצאים ממה שהסביבה יכולה לתמוך ← <b>תחרות</b> על משאבים; <b>שונות</b> בתכונות בין הצאצאים.</li>\n<li>מסקנה: בעלי תכונות מועילות ישרדו וירבו יותר ← התכונות נפוצות בדור הבא ← האוכלוסייה מותאמת לסביבה.</li>\n</ul>\n<h3>Fitness, adaptation, trade-off</h3>\n<ul>\n<li><b>Fitness</b> – היכולת לייצר צאצאים <b>viable ופוריים</b>; fitness יחסי נמדד לפי מספר הצאצאים שורדים.</li>\n<li><b>Adaptation</b> – תכונה תורשתית שמעלה fitness בסביבה מסוימת.</li>\n<li><b>Fitness trade-off</b> – פשרה בין תכונות סותרות (צבע בולט למשיכת בן זוג ↔ הסוואה מטורפים).</li>\n</ul>\n<h3>ראיות לאבולוציה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>ראיה</th><th>עיקרי</th></tr>\n<tr><td><b>Fossil records</b></td><td>שרידי יצורים קדומים. <b>Extant</b> – חיים היום; <b>extinct</b> – נכחדו</td></tr>\n<tr><td><b>Comparative anatomy</b></td><td><b>Homology</b> – דמיון עקב מוצא משותף (עצמות גפיים של יונקים). מאפשר בניית <b>phylogenetic trees</b></td></tr>\n<tr><td><b>Vestigial traits</b></td><td>מבנה לא מפותח עם שימוש מועט או ללא: אגן ורגליים בחלק מהלווייתנים והנחשים, כנפיים מוקטנות בבת היענה וקיווי, עיניים בדגי מערות עיוורים, עצם הזנב (coccyx), צמרמורת (goose bumps)</td></tr>\n<tr><td><b>Biogeography</b></td><td>תפוצה גיאוגרפית. פינקי <b>Darwin's finches</b> בגלפגוס (HMS Beagle 1831–1836) – מקורות שונים התפתחו ממין יבשתי אחד = <b>Divergent evolution</b></td></tr>\n<tr><td><b>Convergent evolution</b></td><td>יצורים לא קרובים מפתחים תכונות דומות בסביבות דומות: <b>marsupials</b> באוסטרליה (נולדים לא בשלים ומסיימים התפתחות בכיס; קנגורו) ו-<b>placentals</b> בשאר העולם</td></tr>\n<tr><td><b>Molecular biology</b></td><td>קוד גנטי אוניברסלי; רצפים משומרים של חומצות אמינו ונוקלאוטידים</td></tr>\n<tr><td><b>Developmental biology</b></td><td>שלבי עובר מוקדמים דומים בדגים, דו-חיים, זוחלים, ציפורים ויונקים (developmental homology)</td></tr></table></div>\n<h3>גורמים לשינוי אבולוציוני (שינוי בתדירויות אללים)</h3>\n<ul>\n<li><b>Mutation</b> – התהליך היחיד שיוצר <b>אללים חדשים</b>; אקראית; מועילה, ניטרלית או מזיקה; נדירה.</li>\n<li><b>Gene flow</b> – תנועת אללים בין אוכלוסיות (אבקה, הגירה).</li>\n<li><b>Nonrandom mating</b>: <b>assortative</b> (דומים מזדווגים) ← יותר הומוזיגוטים; <b>disassortative</b> (שונים מזדווגים) ← עודף הטרוזיגוטים.</li>\n<li><b>Genetic drift</b> – שינוי אקראי בתדירויות אללים, חזק <b>באוכלוסיות קטנות</b>, יכול להוביל ל-fixation ואיבוד אללים. דוגמה: 8 ארנבות, 0.5 ← 0.75 ← אובדן אלל b.\n<ul><li><b>Founder effect</b> – אוכלוסייה חדשה מקבוצה קטנה לא מייצגת (Amish – polydactyly).</li>\n<li><b>Bottleneck effect</b> – צמצום פתאומי בגודל אוכלוסייה ← אובדן גיוון (northern elephant seal).</li></ul></li>\n<li><b>Selection</b> – פנוטיפ עם fitness גבוה יותר עולה בתדירות. <b>Artificial</b> (מגדל בוחר; כלבים), <b>natural</b> (הסביבה קובעת; עש כהה בבריטניה התעשייתית).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג ברירה</th><th>מה מועדף</th></tr>\n<tr><td><b>Stabilizing</b></td><td>פנוטיפ ביניים – הנפוצה ביותר</td></tr>\n<tr><td><b>Directional</b></td><td>פנוטיפ קיצוני אחד; ההתפלגות זזה (סביבה משתנה)</td></tr>\n<tr><td><b>Disruptive</b></td><td>שני קצוות על חשבון הביניים ← <b>polymorphism</b></td></tr></table></div>\n<h3>Speciation והכחדה</h3>\n<ul>\n<li><b>Speciation</b> – היווצרות מין חדש. <b>Allopatric</b> – בידוד ע\"י מחסום פיזי (ים, נהר, הר; פינקי Darwin). <b>Sympatric</b> – בלי הפרדה פיזית (איגואנות בגלפגוס – יבשתיות וימיות).</li>\n<li><b>Reproductive isolation</b> – חוסר יכולת להתרבות עם מינים קרובים (הבדלים התנהגותיים, פיזיולוגיים או גנטיים).</li>\n<li>סיבות להכחדה: שינוי אקלים (אלמוגים), אובדן בית גידול (יערות האמזונס), האדם (dodo), תחרות.</li>\n</ul>\n<h3>עמידות לאנטיביוטיקה</h3>\n<ul>\n<li>דוגמת <b>M. tuberculosis</b>: במקרה מעט חיידקים היו עמידים; האנטיביוטיקה הורגת את השאר; ללא תחרות הנותרים מתרבים ← זן עמיד. ב-1993 ארגון הבריאות העולמי הכריז על TB כמצב חירום עולמי.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Lamarck = שימוש/אי-שימוש; Darwin = ברירה טבעית. אצל Darwin התכונות נוצרות באקראי.</li>\n<li>רק <b>mutation</b> יוצרת אללים חדשים; gene flow רק מעביר.</li>\n<li>Divergent = אותו מוצא, הבדלים; Convergent = מוצא שונה, דמיון.</li>\n<li>Allopatric = מחסום פיזי; sympatric = בלי.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Background</h3>\n<ul>\n<li>The theory of evolution is biology’s unifying theory: all organisms are related by common ancestry, have changed and keep changing through <b>natural selection</b> and other processes.</li>\n<li>Earlier, <b>special creation</b> dominated: species are unrelated, life is young (~6000 years) and species are <b>immutable</b>.</li>\n</ul>\n<h3>Lamarck vs. Darwin</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Lamarck (1809)</th><th>Darwin & Wallace (1858)</th></tr>\n<tr><td>Mechanism</td><td><b>Inheritance of acquired characteristics</b> – use / disuse of a part (giraffe neck)</td><td><b>Natural selection</b> – useful traits arise by chance, carriers leave more offspring</td></tr>\n<tr><td>Direction</td><td>Directional, toward perfection</td><td>Undirected, depends on environment</td></tr></table></div>\n<ul>\n<li>They agree: life changed gradually, organisms are adapted, all are related, useful traits are inherited.</li>\n</ul>\n<h3>Darwin’s observations</h3>\n<ul>\n<li>Traits are <b>heritable</b>; more offspring are born than the environment supports → <b>competition</b>; offspring <b>vary</b> in traits.</li>\n<li>Conclusion: individuals with helpful traits survive and reproduce more → traits become common → population becomes adapted.</li>\n</ul>\n<h3>Fitness, adaptation, trade-offs</h3>\n<ul>\n<li><b>Fitness</b> – ability to produce <b>viable, fertile</b> offspring; relative fitness is measured by surviving offspring.</li>\n<li><b>Adaptation</b> – a heritable trait that increases fitness in a given environment.</li>\n<li><b>Fitness trade-off</b> – compromise between conflicting traits (bright color to attract mates ↔ camouflage from predators).</li>\n</ul>\n<h3>Evidence for evolution</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Evidence</th><th>Key points</th></tr>\n<tr><td><b>Fossil records</b></td><td>Traces of ancient organisms. <b>Extant</b> – living today; <b>extinct</b> – gone</td></tr>\n<tr><td><b>Comparative anatomy</b></td><td><b>Homology</b> – similarity due to common ancestry (mammalian limb bones). Allows building <b>phylogenetic trees</b></td></tr>\n<tr><td><b>Vestigial traits</b></td><td>Undeveloped structures with little or no use: hip and leg bones in some whales and snakes, reduced wings in ostriches and kiwis, eyes in blind cave fish, the coccyx, goose bumps</td></tr>\n<tr><td><b>Biogeography</b></td><td>Geographic distribution. <b>Darwin’s finches</b> in the Galapagos (HMS Beagle 1831–1836) – different beaks evolved from one mainland species = <b>divergent evolution</b></td></tr>\n<tr><td><b>Convergent evolution</b></td><td>Unrelated organisms develop similar traits in similar environments: <b>marsupials</b> in Australia (born immature, finish developing in a pouch; kangaroo) and <b>placentals</b> elsewhere</td></tr>\n<tr><td><b>Molecular biology</b></td><td>Universal genetic code; conserved amino acid and nucleotide sequences</td></tr>\n<tr><td><b>Developmental biology</b></td><td>Early embryos of fish, amphibians, reptiles, birds and mammals look alike (developmental homology)</td></tr></table></div>\n<h3>Drivers of evolutionary change (changes in allele frequencies)</h3>\n<ul>\n<li><b>Mutation</b> – the only process that creates <b>new alleles</b>; random; beneficial, neutral or harmful; rare.</li>\n<li><b>Gene flow</b> – movement of alleles between populations (pollen, migration).</li>\n<li><b>Nonrandom mating</b>: <b>assortative</b> (similar mate) → more homozygotes; <b>disassortative</b> (different mate) → excess heterozygotes.</li>\n<li><b>Genetic drift</b> – random change in allele frequencies, strongest in <b>small populations</b>, can lead to fixation and loss of alleles. Example: 8 rabbits, 0.5 → 0.75 → loss of the b allele.\n<ul><li><b>Founder effect</b> – new population from a small non-representative group (Amish – polydactyly).</li>\n<li><b>Bottleneck effect</b> – sudden reduction in population size → loss of variation (northern elephant seal).</li></ul></li>\n<li><b>Selection</b> – a phenotype with higher fitness increases in frequency. <b>Artificial</b> (breeder chooses; dogs), <b>natural</b> (environment decides; dark moths in industrial Britain).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Selection type</th><th>What is favored</th></tr>\n<tr><td><b>Stabilizing</b></td><td>Intermediate phenotype – the most common</td></tr>\n<tr><td><b>Directional</b></td><td>One extreme; distribution shifts (changing environment)</td></tr>\n<tr><td><b>Disruptive</b></td><td>Both extremes over the intermediate → <b>polymorphism</b></td></tr></table></div>\n<h3>Speciation and extinction</h3>\n<ul>\n<li><b>Speciation</b> – formation of a new species. <b>Allopatric</b> – isolation by a physical barrier (sea, river, mountain; Darwin’s finches). <b>Sympatric</b> – without physical separation (Galapagos iguanas – land and marine).</li>\n<li><b>Reproductive isolation</b> – inability to breed with related species (behavioral, physiological or genetic differences).</li>\n<li>Causes of extinction: climate change (corals), habitat loss (Amazon), humans (dodo), competition.</li>\n</ul>\n<h3>Antibiotic resistance</h3>\n<ul>\n<li>Example <b>M. tuberculosis</b>: by chance a few bacteria were resistant; antibiotics kill the rest; with no competition survivors multiply → resistant strain. In 1993 the WHO declared TB a global health emergency.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Lamarck = use/disuse; Darwin = natural selection. In Darwin’s view traits arise by chance.</li>\n<li>Only <b>mutation</b> creates new alleles; gene flow only moves them.</li>\n<li>Divergent = same ancestry, differences; convergent = different ancestry, similarity.</li>\n<li>Allopatric = physical barrier; sympatric = none.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Special creation (pre-Darwin view)",
+   "Species are unrelated, life is young (~6000 years), species cannot change"
+  ],
+  [
+   "Lamarck’s theory",
+   "Inheritance of acquired characteristics (use and disuse of parts); directional toward perfection"
+  ],
+  [
+   "Darwin & Wallace’s theory (1858)",
+   "Natural selection: individuals with helpful heritable traits leave more surviving offspring"
+  ],
+  [
+   "Darwin’s 3 observations",
+   "Traits are heritable; more offspring than resources support (competition); offspring vary"
+  ],
+  [
+   "Fitness",
+   "Ability to produce viable, fertile offspring"
+  ],
+  [
+   "Adaptation",
+   "Heritable trait that increases fitness in a given environment"
+  ],
+  [
+   "Fitness trade-off",
+   "Compromise between conflicting traits (e.g. bright colors for mates vs. camouflage)"
+  ],
+  [
+   "6 lines of evidence for evolution",
+   "Fossils, comparative anatomy, vestigial traits, biogeography, molecular biology, developmental biology"
+  ],
+  [
+   "Extant vs. extinct",
+   "Extant: living today; extinct: no longer exists"
+  ],
+  [
+   "Homology",
+   "Similarity due to common ancestry (e.g. mammalian limb bones)"
+  ],
+  [
+   "Phylogenetic tree",
+   "Diagram of ancestor–descendant relationships among species"
+  ],
+  [
+   "Vestigial trait",
+   "Undeveloped structure with little/no use, similar to functional ones in ancestors (coccyx, goose bumps, whale hip bones)"
+  ],
+  [
+   "Biogeography",
+   "Study of past and present geographic distribution of organisms (Darwin’s finches)"
+  ],
+  [
+   "Divergent evolution",
+   "Related populations develop differences (finches’ beaks)"
+  ],
+  [
+   "Convergent evolution",
+   "Unrelated organisms evolve similar traits under similar environments (marsupials vs. placentals)"
+  ],
+  [
+   "Marsupials vs. placentals",
+   "Marsupials: young born immature, develop in pouch (Australia)\nPlacentals: young born able to survive outside"
+  ],
+  [
+   "Developmental homology",
+   "Early embryos of vertebrate classes look alike"
+  ],
+  [
+   "5 drivers of allele frequency change",
+   "Mutation, gene flow, nonrandom mating, genetic drift, selection"
+  ],
+  [
+   "Only source of new alleles",
+   "Mutation"
+  ],
+  [
+   "Gene flow",
+   "Movement of alleles between populations (migration, pollen)"
+  ],
+  [
+   "Assortative vs. disassortative mating",
+   "Assortative: similar phenotypes mate → more homozygotes\nDisassortative: different phenotypes mate → excess heterozygotes"
+  ],
+  [
+   "Genetic drift",
+   "Chance changes in allele frequency; strongest in small populations; can fix or lose alleles"
+  ],
+  [
+   "Founder effect",
+   "New population from a small non-representative group (Amish and polydactyly)"
+  ],
+  [
+   "Bottleneck effect",
+   "Sudden drop in population size reduces variability (northern elephant seal)"
+  ],
+  [
+   "Artificial vs. natural selection",
+   "Artificial: breeder chooses traits\nNatural: environment determines who reproduces most"
+  ],
+  [
+   "Stabilizing selection",
+   "Favors the intermediate phenotype; most common"
+  ],
+  [
+   "Directional selection",
+   "Favors one extreme; curve shifts"
+  ],
+  [
+   "Disruptive selection",
+   "Favors both extremes; leads to polymorphism"
+  ],
+  [
+   "Allopatric speciation",
+   "New species from isolation by a physical barrier"
+  ],
+  [
+   "Sympatric speciation",
+   "New species without physical separation (Galapagos iguanas)"
+  ],
+  [
+   "Reproductive isolation",
+   "Inability to breed successfully with related species due to behavioral, physiological or genetic differences"
+  ],
+  [
+   "Causes of extinction",
+   "Climate change, habitat loss, humans, competition"
+  ],
+  [
+   "Antibiotic resistance – how it evolves",
+   "A few resistant bacteria survive treatment and multiply without competition (M. tuberculosis)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "According to Lamarck, long necks in giraffes evolved because:",
+   "o": [
+    "Giraffes migrated",
+    "Mutations created long necks on purpose",
+    "Long-necked giraffes survived better by chance",
+    "Stretching to reach leaves was passed to offspring"
+   ],
+   "a": 3,
+   "e": "Lamarck – use/disuse ותורשת תכונות נרכשות.",
+   "eEn": "Lamarck – use/disuse and inheritance of acquired traits."
+  },
+  {
+   "q": "Which is NOT one of Darwin’s observations?",
+   "o": [
+    "Offspring vary in traits",
+    "Traits are heritable",
+    "Individuals acquire traits that they pass on after use",
+    "More offspring are born than resources allow"
+   ],
+   "a": 2,
+   "e": "זו עמדת Lamarck.",
+   "eEn": "That is Lamarck’s view."
+  },
+  {
+   "q": "Fitness is best defined as:",
+   "o": [
+    "Lifespan",
+    "Physical strength",
+    "Body size",
+    "The ability to produce viable, fertile offspring"
+   ],
+   "a": 3,
+   "e": "נמדד במספר הצאצאים שורדים.",
+   "eEn": "Measured by the number of surviving offspring."
+  },
+  {
+   "q": "Goose bumps in humans are an example of:",
+   "o": [
+    "Founder effect",
+    "Convergent evolution",
+    "Gene flow",
+    "A vestigial trait"
+   ],
+   "a": 3,
+   "e": "שרידי תגובה של יונקים עם פרווה.",
+   "eEn": "A remnant of fur-erecting response in mammals."
+  },
+  {
+   "q": "Similar bone structure in a bat wing and a human arm shows:",
+   "o": [
+    "Convergence",
+    "Homology",
+    "Mutation",
+    "Genetic drift"
+   ],
+   "a": 1,
+   "e": "מוצא משותף.",
+   "eEn": "Common ancestry."
+  },
+  {
+   "q": "Similarity between Australian marsupials and placental mammals is due to:",
+   "o": [
+    "Gene flow",
+    "Convergent evolution",
+    "Divergent evolution",
+    "Common recent ancestry"
+   ],
+   "a": 1,
+   "e": "סביבות דומות.",
+   "eEn": "Similar environments."
+  },
+  {
+   "q": "Darwin’s finches of the Galapagos are an example of:",
+   "o": [
+    "Artificial selection",
+    "Divergent evolution",
+    "Convergent evolution",
+    "Genetic drift only"
+   ],
+   "a": 1,
+   "e": "מין יבשתי אחד ← מינים רבים.",
+   "eEn": "One mainland species → many species."
+  },
+  {
+   "q": "The only process that creates new alleles is:",
+   "o": [
+    "Mutation",
+    "Selection",
+    "Gene flow",
+    "Genetic drift"
+   ],
+   "a": 0,
+   "e": "Gene flow רק מעביר אללים.",
+   "eEn": "Gene flow only moves existing alleles."
+  },
+  {
+   "q": "Assortative mating mainly causes:",
+   "o": [
+    "An increase in homozygotes",
+    "Gene flow",
+    "New alleles",
+    "An excess of heterozygotes"
+   ],
+   "a": 0,
+   "e": "Disassortative – עודף הטרוזיגוטים.",
+   "eEn": "Disassortative – excess heterozygotes."
+  },
+  {
+   "q": "Genetic drift has the greatest effect in:",
+   "o": [
+    "Populations under no mutation",
+    "Populations with high gene flow",
+    "Small populations",
+    "Large populations"
+   ],
+   "a": 2,
+   "e": "דוגמת 8 הארנבות.",
+   "eEn": "The 8-rabbit example."
+  },
+  {
+   "q": "A small group of Amish colonists causing high rates of polydactyly illustrates:",
+   "o": [
+    "Gene flow",
+    "Directional selection",
+    "Founder effect",
+    "Bottleneck effect"
+   ],
+   "a": 2,
+   "e": "Bottleneck – צמצום פתאומי באוכלוסייה גדולה.",
+   "eEn": "Bottleneck – sudden shrinkage of a large population."
+  },
+  {
+   "q": "The northern elephant seal’s low genetic variation illustrates:",
+   "o": [
+    "Sympatric speciation",
+    "Founder effect",
+    "Disruptive selection",
+    "Bottleneck effect"
+   ],
+   "a": 3,
+   "e": "הציד כמעט הכחיד אותם.",
+   "eEn": "Hunting nearly wiped them out."
+  },
+  {
+   "q": "The most common type of natural selection is:",
+   "o": [
+    "Disruptive",
+    "Directional",
+    "Stabilizing",
+    "Artificial"
+   ],
+   "a": 2,
+   "e": "הפנוטיפ הממוצע מותאם.",
+   "eEn": "The average phenotype is well adapted."
+  },
+  {
+   "q": "Selection favoring both extreme phenotypes is:",
+   "o": [
+    "Disruptive",
+    "Stabilizing",
+    "Sympatric",
+    "Directional"
+   ],
+   "a": 0,
+   "e": "מוביל ל-polymorphism.",
+   "eEn": "Leads to polymorphism."
+  },
+  {
+   "q": "Dark moths becoming common in sooty industrial Britain is an example of:",
+   "o": [
+    "Genetic drift",
+    "Natural selection",
+    "Founder effect",
+    "Artificial selection"
+   ],
+   "a": 1,
+   "e": "העצים הכהים הסוו את העש הכהה.",
+   "eEn": "Dark trees camouflaged dark moths."
+  },
+  {
+   "q": "Speciation after a river splits a population is:",
+   "o": [
+    "Disruptive",
+    "Allopatric",
+    "Assortative",
+    "Sympatric"
+   ],
+   "a": 1,
+   "e": "מחסום פיזי.",
+   "eEn": "Physical barrier."
+  },
+  {
+   "q": "Land and marine iguanas of the Galapagos probably arose by:",
+   "o": [
+    "Founder effect only",
+    "Allopatric speciation",
+    "Sympatric speciation",
+    "Artificial selection"
+   ],
+   "a": 2,
+   "e": "ללא הפרדה פיזית.",
+   "eEn": "Without physical separation."
+  },
+  {
+   "q": "Why did drug-resistant TB arise in the patient?",
+   "o": [
+    "The patient became immune",
+    "Antibiotics created mutations on demand",
+    "All bacteria adapted at once",
+    "Rare resistant bacteria survived and multiplied"
+   ],
+   "a": 3,
+   "e": "ברירה טבעית.",
+   "eEn": "Natural selection."
+  },
+  {
+   "q": "Which is NOT a reason for species extinction?",
+   "o": [
+    "Climate change",
+    "Competition",
+    "Increased genetic variation",
+    "Habitat loss"
+   ],
+   "a": 2,
+   "e": "יתר: האדם (dodo).",
+   "eEn": "Also: humans (dodo)."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה מנגנון אבולוציוני?",
+    "bins": {
+     "nat": "Natural selection",
+     "dri": "Genetic drift",
+     "flo": "Gene flow",
+     "mut": "Mutation"
+    },
+    "items": [
+     [
+      "Better-adapted individuals leave more offspring",
+      "nat"
+     ],
+     [
+      "Antibiotic resistance spreading",
+      "nat"
+     ],
+     [
+      "Differential survival and reproduction",
+      "nat"
+     ],
+     [
+      "Random change in allele frequencies",
+      "dri"
+     ],
+     [
+      "Strongest in small populations",
+      "dri"
+     ],
+     [
+      "The bottleneck effect",
+      "dri"
+     ],
+     [
+      "The founder effect",
+      "dri"
+     ],
+     [
+      "Migration of individuals between populations",
+      "flo"
+     ],
+     [
+      "Alleles move between populations",
+      "flo"
+     ],
+     [
+      "The source of new alleles",
+      "mut"
+     ],
+     [
+      "A change in the DNA sequence",
+      "mut"
+     ]
+    ]
+   },
+   {
+    "t": "הומולוגי, אנלוגי או שריד?",
+    "bins": {
+     "hom": "Homologous",
+     "ana": "Analogous",
+     "ves": "Vestigial"
+    },
+    "items": [
+     [
+      "Human arm and bat wing bones",
+      "hom"
+     ],
+     [
+      "Same structure, different function",
+      "hom"
+     ],
+     [
+      "Shared ancestry",
+      "hom"
+     ],
+     [
+      "Bird wing and insect wing",
+      "ana"
+     ],
+     [
+      "Same function, different origin",
+      "ana"
+     ],
+     [
+      "Convergent evolution",
+      "ana"
+     ],
+     [
+      "Human appendix",
+      "ves"
+     ],
+     [
+      "Pelvic bones in whales",
+      "ves"
+     ],
+     [
+      "Reduced and almost without function",
+      "ves"
+     ]
+    ]
+   },
+   {
+    "t": "סוג ברירה?",
+    "bins": {
+     "dir": "Directional",
+     "sta": "Stabilizing",
+     "dis": "Disruptive"
+    },
+    "items": [
+     [
+      "One extreme is favored",
+      "dir"
+     ],
+     [
+      "The mean shifts",
+      "dir"
+     ],
+     [
+      "Antibiotic resistance",
+      "dir"
+     ],
+     [
+      "The intermediate phenotype is favored",
+      "sta"
+     ],
+     [
+      "Human birth weight",
+      "sta"
+     ],
+     [
+      "Variation decreases",
+      "sta"
+     ],
+     [
+      "Both extremes are favored",
+      "dis"
+     ],
+     [
+      "Can lead to two populations",
+      "dis"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "ברירה טבעית",
+    "steps": [
+     "Variation exists in the population",
+     "More offspring are produced than can survive",
+     "Individuals with favorable traits survive and reproduce more",
+     "The traits are inherited",
+     "The allele frequency changes over generations"
+    ],
+    "note": "האבולוציה מתרחשת ברמת האוכלוסייה, לא הפרט."
+   }
+  ]
+ }
+}

@@ -1,0 +1,1767 @@
+{
+ "neuron": {
+  "vb": "0 0 400 200",
+  "body": "\n<g data-p=\"dend\"><path d=\"M58,88 L34,62 L16,52 M34,62 L30,40 M66,80 L52,46 L40,26 M52,46 L64,24 M58,112 L30,128 L12,124 M30,128 L24,152 M70,122 L60,156 L46,176 M60,156 L70,180 M84,72 L88,40 L80,20 M88,40 L104,26\" fill=\"none\" class=\"ax\" style=\"stroke-width:5\" stroke-linecap=\"round\"/><path d=\"M58,88 L34,62 L16,52 M34,62 L30,40 M66,80 L52,46 L40,26 M52,46 L64,24 M58,112 L30,128 L12,124 M30,128 L24,152 M70,122 L60,156 L46,176 M60,156 L70,180 M84,72 L88,40 L80,20 M88,40 L104,26\" class=\"hz\" fill=\"none\" style=\"stroke-width:14\"/></g>\n<g data-p=\"soma\"><circle class=\"f1 s\" cx=\"80\" cy=\"100\" r=\"30\"/></g>\n<g data-p=\"hill\"><path class=\"f5 s\" d=\"M104,88 L138,96 L138,104 L104,112 Z\"/></g>\n<g data-p=\"axon\"><line class=\"ax\" x1=\"136\" y1=\"100\" x2=\"346\" y2=\"100\" style=\"stroke-width:5\"/><rect class=\"hz\" x=\"136\" y=\"88\" width=\"16\" height=\"24\"/><rect class=\"hz\" x=\"324\" y=\"86\" width=\"24\" height=\"28\"/></g>\n<g data-p=\"myelin\"><rect class=\"f2 s\" x=\"150\" y=\"89\" width=\"38\" height=\"22\" rx=\"10\"/><rect class=\"f2 s\" x=\"196\" y=\"89\" width=\"38\" height=\"22\" rx=\"10\"/><rect class=\"f2 s\" x=\"242\" y=\"89\" width=\"38\" height=\"22\" rx=\"10\"/><rect class=\"f2 s\" x=\"288\" y=\"89\" width=\"38\" height=\"22\" rx=\"10\"/></g>\n<g data-p=\"node\"><rect class=\"hz\" x=\"186\" y=\"82\" width=\"12\" height=\"36\"/><line class=\"s\" x1=\"192\" y1=\"94\" x2=\"192\" y2=\"106\" style=\"stroke-width:2\"/><rect class=\"hz\" x=\"232\" y=\"82\" width=\"12\" height=\"36\"/><line class=\"s\" x1=\"238\" y1=\"94\" x2=\"238\" y2=\"106\" style=\"stroke-width:2\"/><rect class=\"hz\" x=\"278\" y=\"82\" width=\"12\" height=\"36\"/><line class=\"s\" x1=\"284\" y1=\"94\" x2=\"284\" y2=\"106\" style=\"stroke-width:2\"/></g>\n<g data-p=\"term\"><path class=\"ax\" fill=\"none\" style=\"stroke-width:3.5\" d=\"M344,100 L370,76 M344,100 L382,100 M344,100 L370,124\"/><circle class=\"f3 s\" cx=\"372\" cy=\"74\" r=\"6\"/><circle class=\"f3 s\" cx=\"385\" cy=\"100\" r=\"6\"/><circle class=\"f3 s\" cx=\"372\" cy=\"126\" r=\"6\"/><rect class=\"hz\" x=\"348\" y=\"62\" width=\"48\" height=\"76\"/></g>\n<g data-p=\"nuc\"><circle class=\"f3 s\" cx=\"80\" cy=\"100\" r=\"11\"/></g>",
+  "parts": {
+   "dend": {
+    "n": "Dendrites",
+    "h": "קצרים ומסועפים. קולטים גירויים ומעבירים אותם לגוף התא.",
+    "l": [
+     34,
+     16
+    ]
+   },
+   "soma": {
+    "n": "Cell body (soma)",
+    "h": "מכיל את הגרעין ואת רוב האברונים.",
+    "l": [
+     80,
+     150
+    ]
+   },
+   "nuc": {
+    "n": "Nucleus",
+    "h": "הגרעין, בתוך גוף התא.",
+    "l": [
+     124,
+     58,
+     86,
+     92
+    ]
+   },
+   "hill": {
+    "n": "Axon hillock",
+    "h": "כאן מסוכמים ה-EPSP וה-IPSP, וכאן מתחיל פוטנציאל הפעולה.",
+    "l": [
+     128,
+     140,
+     120,
+     108
+    ]
+   },
+   "axon": {
+    "n": "Axon",
+    "h": "אחד וארוך (עד מטר ויותר). מוליך את האות מגוף התא והלאה.",
+    "l": [
+     336,
+     140,
+     336,
+     108
+    ]
+   },
+   "myelin": {
+    "n": "Myelin sheath",
+    "h": "בידוד שומני סביב האקסון. מאפשר saltatory conduction, עד פי 50 מהר יותר.",
+    "l": [
+     215,
+     74
+    ]
+   },
+   "node": {
+    "n": "Node of Ranvier",
+    "h": "רווח במיאלין. רק כאן זזים יונים, והפוטנציאל \"קופץ\" מצומת לצומת.",
+    "l": [
+     240,
+     140,
+     238,
+     114
+    ]
+   },
+   "term": {
+    "n": "Axon terminals",
+    "h": "משחררים neurotransmitters לסדק הסינפטי.",
+    "l": [
+     398,
+     164,
+     374,
+     134,
+     "end"
+    ]
+   }
+  }
+ },
+ "sarc": {
+  "vb": "0 0 400 236",
+  "body": "\n<g data-p=\"iband\"><path class=\"brk act-l\" d=\"M26,40 V34 H97 V40 M303,40 V34 H374 V40\" fill=\"none\"/><rect class=\"hz\" x=\"24\" y=\"20\" width=\"76\" height=\"22\"/><rect class=\"hz\" x=\"300\" y=\"20\" width=\"76\" height=\"22\"/></g>\n<g data-p=\"aband\"><path class=\"brk myo-l\" d=\"M103,40 V34 H297 V40\" fill=\"none\"/><rect class=\"hz\" x=\"100\" y=\"20\" width=\"200\" height=\"22\"/></g>\n<g data-p=\"overlap\"><path class=\"brk ttn-l\" d=\"M102,194 V200 H162 V194 M238,194 V200 H298 V194\" fill=\"none\"/><rect class=\"hz\" x=\"100\" y=\"192\" width=\"64\" height=\"20\"/><rect class=\"hz\" x=\"236\" y=\"192\" width=\"64\" height=\"20\"/></g>\n<g data-p=\"hband\"><path class=\"brk ttn-l\" d=\"M167,194 V200 H233 V194\" fill=\"none\"/><rect class=\"hz\" x=\"166\" y=\"192\" width=\"68\" height=\"20\"/></g>\n<g data-p=\"thin\"><rect class=\"act\" x=\"24\" y=\"67.5\" width=\"141\" height=\"5\" rx=\"2.5\"/><rect class=\"act\" x=\"235\" y=\"67.5\" width=\"141\" height=\"5\" rx=\"2.5\"/><rect class=\"act\" x=\"24\" y=\"97.5\" width=\"141\" height=\"5\" rx=\"2.5\"/><rect class=\"act\" x=\"235\" y=\"97.5\" width=\"141\" height=\"5\" rx=\"2.5\"/><rect class=\"act\" x=\"24\" y=\"127.5\" width=\"141\" height=\"5\" rx=\"2.5\"/><rect class=\"act\" x=\"235\" y=\"127.5\" width=\"141\" height=\"5\" rx=\"2.5\"/><rect class=\"act\" x=\"24\" y=\"157.5\" width=\"141\" height=\"5\" rx=\"2.5\"/><rect class=\"act\" x=\"235\" y=\"157.5\" width=\"141\" height=\"5\" rx=\"2.5\"/></g>\n<g data-p=\"titin\"><path d=\"M24,176 L30,172 L36,180 L42,172 L48,180 L54,172 L60,180 L66,172 L72,180 L78,172 L84,180 L90,172 L92,176 L100,150 M300,150 L308,176 L314,172 L320,180 L326,172 L332,180 L338,172 L344,180 L350,172 L356,180 L362,172 L368,180 L374,172 L376,176\" fill=\"none\" class=\"ttn-l\" style=\"stroke-width:2.5\" stroke-linejoin=\"round\"/><path d=\"M24,176 H96 M304,176 H376\" class=\"hz\" style=\"stroke-width:14\"/></g>\n<g data-p=\"thick\"><rect class=\"myo\" x=\"100\" y=\"80\" width=\"200\" height=\"10\" rx=\"5\"/><rect class=\"myo\" x=\"100\" y=\"110\" width=\"200\" height=\"10\" rx=\"5\"/><rect class=\"myo\" x=\"100\" y=\"140\" width=\"200\" height=\"10\" rx=\"5\"/><path d=\"M108,80 l-5,-5 M108,90 l-5,5 M120,80 l-5,-5 M120,90 l-5,5 M132,80 l-5,-5 M132,90 l-5,5 M144,80 l-5,-5 M144,90 l-5,5 M156,80 l-5,-5 M156,90 l-5,5 M168,80 l-5,-5 M168,90 l-5,5 M180,80 l-5,-5 M180,90 l-5,5 M216,80 l5,-5 M216,90 l5,5 M228,80 l5,-5 M228,90 l5,5 M240,80 l5,-5 M240,90 l5,5 M252,80 l5,-5 M252,90 l5,5 M264,80 l5,-5 M264,90 l5,5 M276,80 l5,-5 M276,90 l5,5 M288,80 l5,-5 M288,90 l5,5 M108,110 l-5,-5 M108,120 l-5,5 M120,110 l-5,-5 M120,120 l-5,5 M132,110 l-5,-5 M132,120 l-5,5 M144,110 l-5,-5 M144,120 l-5,5 M156,110 l-5,-5 M156,120 l-5,5 M168,110 l-5,-5 M168,120 l-5,5 M180,110 l-5,-5 M180,120 l-5,5 M216,110 l5,-5 M216,120 l5,5 M228,110 l5,-5 M228,120 l5,5 M240,110 l5,-5 M240,120 l5,5 M252,110 l5,-5 M252,120 l5,5 M264,110 l5,-5 M264,120 l5,5 M276,110 l5,-5 M276,120 l5,5 M288,110 l5,-5 M288,120 l5,5 M108,140 l-5,-5 M108,150 l-5,5 M120,140 l-5,-5 M120,150 l-5,5 M132,140 l-5,-5 M132,150 l-5,5 M144,140 l-5,-5 M144,150 l-5,5 M156,140 l-5,-5 M156,150 l-5,5 M168,140 l-5,-5 M168,150 l-5,5 M180,140 l-5,-5 M180,150 l-5,5 M216,140 l5,-5 M216,150 l5,5 M228,140 l5,-5 M228,150 l5,5 M240,140 l5,-5 M240,150 l5,5 M252,140 l5,-5 M252,150 l5,5 M264,140 l5,-5 M264,150 l5,5 M276,140 l5,-5 M276,150 l5,5 M288,140 l5,-5 M288,150 l5,5 \" class=\"myo-l\" fill=\"none\" style=\"stroke-width:2\"/></g>\n<g data-p=\"m\"><rect class=\"zl\" x=\"198\" y=\"56\" width=\"4\" height=\"124\" rx=\"2\"/><rect class=\"hz\" x=\"192\" y=\"56\" width=\"16\" height=\"124\"/></g>\n<g data-p=\"z\"><rect class=\"zl\" x=\"18\" y=\"48\" width=\"6\" height=\"140\" rx=\"2\"/><rect class=\"zl\" x=\"376\" y=\"48\" width=\"6\" height=\"140\" rx=\"2\"/><rect class=\"hz\" x=\"12\" y=\"48\" width=\"16\" height=\"140\"/><rect class=\"hz\" x=\"372\" y=\"48\" width=\"16\" height=\"140\"/></g>",
+  "parts": {
+   "z": {
+    "n": "Z line",
+    "h": "הגבול בין סרקומרים. החוטים הדקים מעוגנים בו.",
+    "l": [
+     21,
+     206
+    ]
+   },
+   "m": {
+    "n": "M line",
+    "h": "מרכז ה-A band. מחבר בין החוטים העבים.",
+    "l": [
+     200,
+     52
+    ]
+   },
+   "thin": {
+    "n": "Thin filament (actin)",
+    "h": "אקטין. יוצא מה-Z line לכיוון המרכז.",
+    "l": [
+     62,
+     60
+    ]
+   },
+   "thick": {
+    "n": "Thick filament (myosin)",
+    "h": "מיוזין. במרכז הסרקומר; הראשים שלו \"הולכים\" על האקטין.",
+    "l": [
+     256,
+     170
+    ]
+   },
+   "titin": {
+    "n": "Titin",
+    "h": "חלבון אלסטי מה-Z line לקצות החוטים העבים. מחזיר את הסרקומר לאורך מנוחה.",
+    "l": [
+     60,
+     198
+    ]
+   },
+   "aband": {
+    "n": "A band",
+    "h": "האזור הכהה (dArk): כל אורך החוטים העבים, כולל החפיפה עם הדקים.",
+    "l": [
+     200,
+     22
+    ]
+   },
+   "iband": {
+    "n": "I band",
+    "h": "האזור הבהיר (lIght): רק חוטים דקים. ה-Z line במרכזו.",
+    "l": [
+     62,
+     22
+    ]
+   },
+   "hband": {
+    "n": "H band",
+    "h": "סביב ה-M line: רק חוטים עבים (Heavy). מתקצר בהתכווצות.",
+    "l": [
+     206,
+     226
+    ]
+   },
+   "overlap": {
+    "n": "Zone of overlap",
+    "h": "חפיפה של חוטים עבים ודקים: האזור הכהה ביותר.",
+    "l": [
+     96,
+     226
+    ]
+   }
+  }
+ },
+ "spinal": {
+  "vb": "0 -6 420 324",
+  "body": "\n<g data-p=\"droot\"><path d=\"M214,70 C190,44 150,40 126,52\" fill=\"none\" class=\"rt\" style=\"stroke-width:8\"/><path d=\"M98,66 C80,84 72,118 70,150\" fill=\"none\" class=\"rt\" style=\"stroke-width:8\"/><path d=\"M214,70 C190,44 150,40 126,52 M98,66 C80,84 72,118 70,150\" class=\"hz\" fill=\"none\" style=\"stroke-width:18\"/></g>\n<g data-p=\"vroot\"><path d=\"M222,230 C196,256 150,258 116,244 C92,232 74,196 70,152\" fill=\"none\" class=\"rt2\" style=\"stroke-width:8\"/><path d=\"M222,230 C196,256 150,258 116,244 C92,232 74,196 70,152\" class=\"hz\" fill=\"none\" style=\"stroke-width:18\"/></g>\n<g data-p=\"drg\"><ellipse class=\"f5 s\" cx=\"112\" cy=\"58\" rx=\"17\" ry=\"12\" transform=\"rotate(-20 112 58)\"/></g>\n<g data-p=\"nerve\"><path d=\"M72,151 H8\" class=\"rt\" style=\"stroke-width:12\" stroke-linecap=\"round\"/><rect class=\"hz\" x=\"4\" y=\"138\" width=\"62\" height=\"26\"/></g>\n<g data-p=\"white\"><ellipse class=\"wm s\" cx=\"255\" cy=\"150\" rx=\"120\" ry=\"100\"/></g>\n<g data-p=\"pcol\" data-a=\"white\"><ellipse class=\"hz\" cx=\"255\" cy=\"88\" rx=\"26\" ry=\"34\"/></g>\n<g data-p=\"lcol\" data-a=\"white\"><ellipse class=\"hz\" cx=\"166\" cy=\"150\" rx=\"28\" ry=\"48\"/><ellipse class=\"hz\" cx=\"344\" cy=\"150\" rx=\"28\" ry=\"48\"/></g>\n<g data-p=\"acol\" data-a=\"white\"><ellipse class=\"hz\" cx=\"255\" cy=\"224\" rx=\"30\" ry=\"18\"/></g>\n<g data-p=\"gray\"><ellipse class=\"gm s\" cx=\"232\" cy=\"150\" rx=\"24\" ry=\"20\"/><ellipse class=\"gm s\" cx=\"278\" cy=\"150\" rx=\"24\" ry=\"20\"/></g>\n<g data-p=\"dhorn\" data-a=\"gray\"><ellipse class=\"gm s\" cx=\"226\" cy=\"100\" rx=\"13\" ry=\"40\" transform=\"rotate(-22 226 100)\"/><ellipse class=\"gm s\" cx=\"284\" cy=\"100\" rx=\"13\" ry=\"40\" transform=\"rotate(22 284 100)\"/></g>\n<g data-p=\"vhorn\" data-a=\"gray\"><ellipse class=\"gm s\" cx=\"226\" cy=\"186\" rx=\"30\" ry=\"26\"/><ellipse class=\"gm s\" cx=\"284\" cy=\"186\" rx=\"30\" ry=\"26\"/></g>\n<g data-p=\"lhorn\" data-a=\"gray\"><path class=\"gm s\" d=\"M214,138 L186,150 L214,164 Z\"/><path class=\"gm s\" d=\"M296,138 L324,150 L296,164 Z\"/></g>\n<g data-p=\"comm\" data-a=\"gray\"><rect class=\"gm\" x=\"236\" y=\"141\" width=\"38\" height=\"18\"/><rect class=\"hz\" x=\"236\" y=\"138\" width=\"38\" height=\"24\"/></g>\n<g data-p=\"canal\"><circle class=\"f2 s\" cx=\"255\" cy=\"150\" r=\"6\"/><circle class=\"hz\" cx=\"255\" cy=\"150\" r=\"11\"/></g>\n<g data-p=\"sulcus\"><path d=\"M255,50 V82\" class=\"s\" style=\"stroke-width:2.5\"/><rect class=\"hz\" x=\"247\" y=\"48\" width=\"16\" height=\"34\"/></g>\n<g data-p=\"fissure\"><path class=\"bgf s\" d=\"M244,251 L255,212 L266,251 Z\"/><rect class=\"hz\" x=\"242\" y=\"210\" width=\"26\" height=\"42\"/></g>\n<g class=\"orient\"><text x=\"236\" y=\"298\" text-anchor=\"middle\">↓ Anterior (ventral)</text></g>",
+  "parts": {
+   "white": {
+    "n": "White matter",
+    "h": "בחוץ: אקסונים ממוילנים, מסודרים ב-columns ובתוכם tracts. הפוך מהמוח!",
+    "l": [
+     412,
+     54,
+     350,
+     92,
+     "end"
+    ]
+   },
+   "pcol": {
+    "n": "Posterior column",
+    "h": "עמודת החומר הלבן האחורית, בין הקרניים האחוריות.",
+    "l": [
+     412,
+     34,
+     270,
+     76,
+     "end"
+    ]
+   },
+   "lcol": {
+    "n": "Lateral column",
+    "h": "עמודת החומר הלבן בצדדים.",
+    "l": [
+     418,
+     150,
+     0,
+     0,
+     "end"
+    ]
+   },
+   "acol": {
+    "n": "Anterior column",
+    "h": "עמודת החומר הלבן הקדמית, בין הקרניים הקדמיות.",
+    "l": [
+     412,
+     282,
+     272,
+     228,
+     "end"
+    ]
+   },
+   "gray": {
+    "n": "Gray matter",
+    "h": "בפנים, בצורת H או פרפר: גופי תאים, דנדריטים, אקסונים לא ממוילנים ו-glia.",
+    "l": [
+     140,
+     236,
+     212,
+     176
+    ]
+   },
+   "dhorn": {
+    "n": "Posterior (dorsal) horn",
+    "h": "אקסונים של נוירונים תחושתיים נכנסים + interneurons. Dorsal = Detect.",
+    "l": [
+     178,
+     92
+    ]
+   },
+   "vhorn": {
+    "n": "Anterior (ventral) horn",
+    "h": "גרעינים מוטוריים סומטיים לשרירי השלד. Ventral = Volunteer to move.",
+    "l": [
+     412,
+     264,
+     302,
+     200,
+     "end"
+    ]
+   },
+   "lhorn": {
+    "n": "Lateral horn",
+    "h": "רק ב-thoracic וב-upper lumbar: גרעינים אוטונומיים (סימפתטיים).",
+    "l": [
+     350,
+     112,
+     318,
+     146
+    ]
+   },
+   "comm": {
+    "n": "Gray commissure",
+    "h": "הקו של ה-H. כאן אקסונים חוצים מצד לצד.",
+    "l": [
+     205,
+     124,
+     244,
+     148
+    ]
+   },
+   "canal": {
+    "n": "Central canal",
+    "h": "לכל אורך חוט השדרה, מלא CSF. בקצה העליון ממשיך ל-fourth ventricle.",
+    "l": [
+     300,
+     124,
+     260,
+     146
+    ]
+   },
+   "sulcus": {
+    "n": "Posterior median sulcus",
+    "h": "חריץ צר בצד האחורי (למעלה בשרטוט).",
+    "l": [
+     412,
+     14,
+     258,
+     56,
+     "end"
+    ]
+   },
+   "fissure": {
+    "n": "Anterior median fissure",
+    "h": "חריץ רחב בצד הקדמי.",
+    "l": [
+     412,
+     312,
+     258,
+     246,
+     "end"
+    ]
+   },
+   "droot": {
+    "n": "Posterior (dorsal) root",
+    "h": "רק אקסונים תחושתיים, נכנסים לחוט השדרה.",
+    "l": [
+     4,
+     32,
+     150,
+     46,
+     "start"
+    ]
+   },
+   "drg": {
+    "n": "Dorsal root ganglion",
+    "h": "גופי התאים של הנוירונים התחושתיים.",
+    "l": [
+     4,
+     14,
+     100,
+     50,
+     "start"
+    ]
+   },
+   "vroot": {
+    "n": "Anterior (ventral) root",
+    "h": "אקסונים מוטוריים, יוצאים לשרירים ולבלוטות.",
+    "l": [
+     4,
+     312,
+     122,
+     248,
+     "start"
+    ]
+   },
+   "nerve": {
+    "n": "Spinal nerve",
+    "h": "mixed: גם תחושה וגם תנועה. 31 זוגות.",
+    "l": [
+     36,
+     178
+    ]
+   }
+  }
+ },
+ "brainLat": {
+  "vb": "0 -22 400 322",
+  "body": "\n<defs><clipPath id=\"clipCb\"><path d=\"M62,150 C55,88 112,38 200,36 C288,34 352,72 354,136 C356,178 332,200 300,204 L262,206 C246,238 198,252 158,240 C116,230 70,206 62,150 Z\"/></clipPath></defs>\n<g data-p=\"cord\"><rect class=\"f4 s\" x=\"237\" y=\"276\" width=\"14\" height=\"26\"/></g>\n<g data-p=\"medulla\" data-a=\"bs\"><path class=\"f4 s\" d=\"M230,244 L256,244 L252,280 L236,280 Z\"/></g>\n<g data-p=\"pons\" data-a=\"bs\"><rect class=\"f4 s\" x=\"224\" y=\"212\" width=\"34\" height=\"36\" rx=\"12\"/></g>\n<g data-p=\"cereb\"><ellipse class=\"f3 s\" cx=\"302\" cy=\"228\" rx=\"46\" ry=\"27\"/><path d=\"M262,224 Q300,220 340,214\" fill=\"none\" class=\"s\" style=\"stroke-width:1\"/><path d=\"M276,220 Q300,225 336,221\" fill=\"none\" class=\"s\" style=\"stroke-width:1\"/><path d=\"M290,216 Q300,230 332,228\" fill=\"none\" class=\"s\" style=\"stroke-width:1\"/><path d=\"M304,212 Q300,235 328,235\" fill=\"none\" class=\"s\" style=\"stroke-width:1\"/><path d=\"M318,216 Q300,240 324,242\" fill=\"none\" class=\"s\" style=\"stroke-width:1\"/><path d=\"M332,220 Q300,245 320,249\" fill=\"none\" class=\"s\" style=\"stroke-width:1\"/></g>\n<g clip-path=\"url(#clipCb)\">\n <g data-p=\"frontal\"><path class=\"f1\" d=\"M0,0 H218 V36 Q206,92 195,152 Q150,160 108,178 L108,300 H0 Z\"/></g>\n <g data-p=\"parietal\"><path class=\"f5\" d=\"M218,0 H300 V150 L262,150 Q235,146 195,152 Q206,92 218,36 Z\"/></g>\n <g data-p=\"temporal\"><path class=\"f4\" d=\"M108,178 Q150,160 195,152 Q235,146 262,150 L300,150 L278,206 L278,300 L108,300 Z\"/></g>\n <g data-p=\"occipital\"><path class=\"f2\" d=\"M300,0 H400 V300 H278 L278,206 L300,150 Z\"/></g>\n <g data-p=\"prefrontal\" data-a=\"frontal\"><ellipse class=\"zone1\" cx=\"96\" cy=\"104\" rx=\"30\" ry=\"40\"/></g>\n <g data-p=\"motor\" data-a=\"frontal\"><path class=\"zone2\" d=\"M204,36 Q192,92 182,154 L195,152 Q206,92 218,36 Z\"/></g>\n <g data-p=\"somato\" data-a=\"parietal\"><path class=\"zone3\" d=\"M218,36 Q206,92 195,152 L209,150 Q220,92 233,37 Z\"/></g>\n <g data-p=\"visual\" data-a=\"occipital\"><ellipse class=\"zone2\" cx=\"346\" cy=\"140\" rx=\"12\" ry=\"30\"/></g>\n</g>\n<g data-p=\"broca\" data-a=\"frontal\"><ellipse class=\"zone4 s\" cx=\"146\" cy=\"150\" rx=\"15\" ry=\"9\"/></g>\n<g data-p=\"auditory\" data-a=\"temporal\"><ellipse class=\"zone4 s\" cx=\"208\" cy=\"167\" rx=\"18\" ry=\"7\"/></g>\n<g data-p=\"wernicke\" data-a=\"temporal\"><ellipse class=\"zone4 s\" cx=\"262\" cy=\"167\" rx=\"17\" ry=\"9\"/></g>\n<path d=\"M62,150 C55,88 112,38 200,36 C288,34 352,72 354,136 C356,178 332,200 300,204 L262,206 C246,238 198,252 158,240 C116,230 70,206 62,150 Z\" fill=\"none\" class=\"s\" style=\"stroke-width:2;pointer-events:none\"/>\n<g data-p=\"ls\"><path d=\"M108,178 Q150,160 195,152 Q235,146 262,150\" fill=\"none\" class=\"sul\"/><path d=\"M108,178 Q150,160 195,152 Q235,146 262,150\" fill=\"none\" class=\"hz\" style=\"stroke-width:12\"/></g>\n<g data-p=\"cs\"><path d=\"M218,36 Q206,92 195,152\" fill=\"none\" class=\"sul\"/><path d=\"M218,36 Q206,92 195,152\" fill=\"none\" class=\"hz\" style=\"stroke-width:12\"/></g>\n<g class=\"orient\"><text x=\"40\" y=\"292\" text-anchor=\"start\">← Front</text></g>",
+  "parts": {
+   "frontal": {
+    "n": "Frontal lobe",
+    "h": "קדמי. כולל את ה-primary motor cortex, ה-prefrontal cortex ו-Broca.",
+    "l": [
+     150,
+     96
+    ]
+   },
+   "parietal": {
+    "n": "Parietal lobe",
+    "h": "מאחורי ה-central sulcus. כולל את ה-primary somatosensory cortex.",
+    "l": [
+     266,
+     84
+    ]
+   },
+   "temporal": {
+    "n": "Temporal lobe",
+    "h": "מתחת ל-lateral sulcus. שמיעה, ריח ו-Wernicke.",
+    "l": [
+     160,
+     212
+    ]
+   },
+   "occipital": {
+    "n": "Occipital lobe",
+    "h": "אחורי. ראייה (primary visual cortex).",
+    "l": [
+     318,
+     108
+    ]
+   },
+   "cs": {
+    "n": "Central sulcus",
+    "h": "מפריד בין ה-frontal ל-parietal. לפניו motor, אחריו somatosensory.",
+    "l": [
+     214,
+     -8,
+     213,
+     40
+    ]
+   },
+   "ls": {
+    "n": "Lateral sulcus",
+    "h": "מפריד את ה-temporal מה-frontal וה-parietal.",
+    "l": [
+     74,
+     238,
+     118,
+     174
+    ]
+   },
+   "prefrontal": {
+    "n": "Prefrontal cortex",
+    "h": "Executive function: טוב ורע, השלכות עתידיות, מטרות, שליטה חברתית.",
+    "l": [
+     96,
+     108
+    ]
+   },
+   "motor": {
+    "n": "Primary motor cortex",
+    "h": "Frontal, ממש לפני ה-central sulcus. תנועה רצונית; גירוי מכווץ שריר בצד הנגדי.",
+    "l": [
+     108,
+     18,
+     198,
+     62
+    ]
+   },
+   "somato": {
+    "n": "Primary somatosensory cortex",
+    "h": "Parietal, ממש אחרי ה-central sulcus. מגע, לחץ, חום, קור, כאב, proprioception.",
+    "l": [
+     398,
+     18,
+     224,
+     62,
+     "end"
+    ]
+   },
+   "broca": {
+    "n": "Broca's area",
+    "h": "Frontal שמאל. היכולת לדבר (Build speech).",
+    "l": [
+     116,
+     136,
+     140,
+     146
+    ]
+   },
+   "auditory": {
+    "n": "Primary auditory cortex",
+    "h": "Temporal. שמיעה.",
+    "l": [
+     206,
+     190
+    ]
+   },
+   "wernicke": {
+    "n": "Wernicke's area",
+    "h": "Temporal. הבנת שפה (Words understood).",
+    "l": [
+     330,
+     190,
+     272,
+     172
+    ]
+   },
+   "visual": {
+    "n": "Primary visual cortex",
+    "h": "בקצה האחורי של ה-occipital. ראייה.",
+    "l": [
+     398,
+     58,
+     348,
+     114,
+     "end"
+    ]
+   },
+   "cereb": {
+    "n": "Cerebellum",
+    "h": "לא מתחיל תנועה: תיאום, דיוק ותזמון. פגיעה ← בעיות בשיווי משקל ובתנועה עדינה.",
+    "l": [
+     318,
+     272
+    ]
+   },
+   "pons": {
+    "n": "Pons",
+    "h": "חלק מגזע המוח. מסלולים בין ה-cerebrum, ה-medulla וה-cerebellum.",
+    "l": [
+     190,
+     262,
+     226,
+     236
+    ]
+   },
+   "medulla": {
+    "n": "Medulla oblongata",
+    "h": "התחתון בגזע המוח. מרכזי לב, נשימה, הקאה ולחץ דם.",
+    "l": [
+     180,
+     284,
+     232,
+     266
+    ]
+   },
+   "cord": {
+    "n": "Spinal cord",
+    "h": "ממשיך את ה-medulla כלפי מטה.",
+    "l": [
+     300,
+     296,
+     252,
+     290
+    ]
+   }
+  }
+ },
+ "brainSag": {
+  "vb": "0 0 400 300",
+  "body": "\n<g data-p=\"cereb\"><ellipse class=\"f3 s\" cx=\"304\" cy=\"226\" rx=\"44\" ry=\"27\"/><path d=\"M304,226 L276,214 M304,226 L282,236 M304,226 L320,206 M304,226 L330,232 M304,226 L300,246\" class=\"s\" fill=\"none\" style=\"stroke-width:1.5\"/></g>\n<g data-p=\"cerebrum\"><path class=\"f1 s\" d=\"M62,150 C55,88 112,38 200,36 C288,34 352,72 354,136 C356,178 332,200 300,204 L262,206 C246,238 198,252 158,240 C116,230 70,206 62,150 Z\"/></g>\n<g data-p=\"cc\"><path class=\"wm s\" d=\"M150,128 C170,96 252,90 280,118 C287,127 281,138 270,134 C248,112 182,112 162,138 C154,148 144,139 150,128 Z\"/></g>\n<g data-p=\"thal\"><ellipse class=\"f3 s\" cx=\"226\" cy=\"152\" rx=\"24\" ry=\"15\"/></g>\n<g data-p=\"fornix\"><path d=\"M268,130 C246,134 210,140 194,168\" fill=\"none\" class=\"wml\" style=\"stroke-width:5\"/><path d=\"M268,130 C246,134 210,140 194,168\" fill=\"none\" class=\"hz\" style=\"stroke-width:13\"/></g>\n<g data-p=\"hypo\"><ellipse class=\"f5 s\" cx=\"190\" cy=\"180\" rx=\"16\" ry=\"10\"/></g>\n<g data-p=\"pineal\"><ellipse class=\"f5 s\" cx=\"258\" cy=\"166\" rx=\"7\" ry=\"5\"/><circle class=\"hz\" cx=\"258\" cy=\"166\" r=\"10\"/></g>\n<g data-p=\"midbrain\" data-a=\"bs\"><rect class=\"f4 s\" x=\"222\" y=\"170\" width=\"34\" height=\"30\" rx=\"6\"/></g>\n<g data-p=\"pons\" data-a=\"bs\"><path class=\"f4 s\" d=\"M222,200 C204,206 204,236 222,242 L256,242 L256,200 Z\"/></g>\n<g data-p=\"medulla\" data-a=\"bs\"><path class=\"f4 s\" d=\"M224,242 L254,242 L250,280 L232,280 Z\"/></g>\n<g data-p=\"cord\"><rect class=\"f4 s\" x=\"234\" y=\"280\" width=\"15\" height=\"22\"/></g>\n<g data-p=\"v4\"><path class=\"f2 s\" d=\"M256,206 L274,222 L256,236 Z\"/></g>\n<g data-p=\"pit\"><path d=\"M184,189 L178,200\" class=\"s\" style=\"stroke-width:3\"/><circle class=\"f2 s\" cx=\"176\" cy=\"207\" r=\"8\"/><circle class=\"hz\" cx=\"176\" cy=\"205\" r=\"12\"/></g>\n<g data-p=\"chiasm\"><ellipse class=\"wm s\" cx=\"158\" cy=\"192\" rx=\"10\" ry=\"5\"/><ellipse class=\"hz\" cx=\"158\" cy=\"192\" rx=\"14\" ry=\"9\"/></g>\n<g class=\"orient\"><text x=\"40\" y=\"292\" text-anchor=\"start\">← Front</text></g>",
+  "parts": {
+   "cerebrum": {
+    "n": "Cerebrum",
+    "h": "רוב המוח: הקורטקס והחומר הלבן שמתחתיו.",
+    "l": [
+     110,
+     76
+    ]
+   },
+   "cc": {
+    "n": "Corpus callosum",
+    "h": "רצועת חומר לבן שמחברת את שתי ההמיספרות.",
+    "l": [
+     214,
+     84
+    ]
+   },
+   "thal": {
+    "n": "Thalamus",
+    "h": "חלק מה-diencephalon. ממסר אותות תחושה ותנועה לקורטקס; שינה וערנות.",
+    "l": [
+     228,
+     155
+    ]
+   },
+   "hypo": {
+    "n": "Hypothalamus",
+    "h": "הורמונים, טמפרטורה, מחזורים יומיים, תיאבון, רגש. חלק מה-diencephalon.",
+    "l": [
+     138,
+     166,
+     178,
+     176
+    ]
+   },
+   "fornix": {
+    "n": "Fornix",
+    "h": "סיבים לבנים בצורת C: מה-hippocampus ל-hypothalamus.",
+    "l": [
+     300,
+     140,
+     262,
+     134
+    ]
+   },
+   "pit": {
+    "n": "Pituitary gland",
+    "h": "בגודל אפונה, מחובר ל-hypothalamus. \"master gland\".",
+    "l": [
+     124,
+     228,
+     170,
+     210
+    ]
+   },
+   "chiasm": {
+    "n": "Optic chiasma",
+    "h": "הצטלבות עצבי הראייה, מול ה-pituitary.",
+    "l": [
+     110,
+     204,
+     148,
+     194
+    ]
+   },
+   "pineal": {
+    "n": "Pineal gland",
+    "h": "מפריש melatonin (שינה).",
+    "l": [
+     310,
+     164,
+     266,
+     166
+    ]
+   },
+   "midbrain": {
+    "n": "Midbrain",
+    "h": "החלק העליון של גזע המוח. ראייה, שמיעה, תנועה, שינה-ערות.",
+    "l": [
+     300,
+     192,
+     256,
+     186,
+     "start"
+    ]
+   },
+   "pons": {
+    "n": "Pons",
+    "h": "חלק מגזע המוח, מתחת ל-midbrain.",
+    "l": [
+     188,
+     252,
+     214,
+     228
+    ]
+   },
+   "medulla": {
+    "n": "Medulla oblongata",
+    "h": "התחתון בגזע המוח: מרכזי לב, נשימה, הקאה ולחץ דם.",
+    "l": [
+     180,
+     276,
+     232,
+     264
+    ]
+   },
+   "cord": {
+    "n": "Spinal cord",
+    "h": "ממשיך את ה-medulla.",
+    "l": [
+     290,
+     296,
+     250,
+     292
+    ]
+   },
+   "v4": {
+    "n": "Fourth ventricle",
+    "h": "בין ה-pons ל-cerebellum. ה-CSF מגיע אליו דרך ה-cerebral aqueduct וממשיך ל-central canal.",
+    "l": [
+     310,
+     272,
+     268,
+     224
+    ]
+   },
+   "cereb": {
+    "n": "Cerebellum",
+    "h": "תיאום, דיוק ותזמון תנועה.",
+    "l": [
+     350,
+     206
+    ]
+   }
+  }
+ },
+ "eye": {
+  "vb": "0 0 400 300",
+  "body": "\n<defs><clipPath id=\"clipEye\"><rect x=\"116\" y=\"0\" width=\"300\" height=\"300\"/></clipPath></defs>\n<g clip-path=\"url(#clipEye)\">\n <g data-p=\"sclera\"><circle class=\"wm s\" cx=\"225\" cy=\"150\" r=\"118\"/></g>\n <g data-p=\"choroid\"><circle class=\"chor\" cx=\"225\" cy=\"150\" r=\"106\"/></g>\n <g data-p=\"retina\"><circle class=\"f5\" cx=\"225\" cy=\"150\" r=\"97\"/></g>\n <g data-p=\"vit\"><circle class=\"f2\" cx=\"225\" cy=\"150\" r=\"88\"/></g>\n</g>\n<g data-p=\"nerve\"><path class=\"f3 s\" d=\"M304,174 L400,186 L400,214 L300,200 Z\"/></g>\n<g data-p=\"disc\"><ellipse class=\"disc s\" cx=\"305\" cy=\"187\" rx=\"5\" ry=\"11\"/><ellipse class=\"hz\" cx=\"305\" cy=\"187\" rx=\"9\" ry=\"14\"/></g>\n<g data-p=\"macula\"><ellipse class=\"mac\" cx=\"312\" cy=\"146\" rx=\"5\" ry=\"15\"/><ellipse class=\"hz\" cx=\"310\" cy=\"146\" rx=\"9\" ry=\"17\"/></g>\n<g data-p=\"fovea\" data-a=\"macula\"><circle class=\"zl\" cx=\"314\" cy=\"146\" r=\"3.5\"/><circle class=\"hz\" cx=\"314\" cy=\"146\" r=\"6\"/></g>\n<g data-p=\"ant\"><path class=\"f2\" d=\"M116,112 C96,122 96,178 116,188 L121,188 L121,112 Z\"/></g>\n<g data-p=\"cornea\"><path class=\"wm s\" d=\"M116,104 C84,118 84,182 116,196 L116,189 C93,178 93,122 116,111 Z\"/></g>\n<g data-p=\"cil\"><path class=\"chor s\" d=\"M118,104 L142,110 L132,122 L120,118 Z\"/><path class=\"chor s\" d=\"M118,196 L142,190 L132,178 L120,182 Z\"/></g>\n<g data-p=\"zon\"><path d=\"M134,118 L146,124 M138,114 L150,121 M134,182 L146,176 M138,186 L150,179\" class=\"s\" fill=\"none\" style=\"stroke-width:1.2\"/><rect class=\"hz\" x=\"134\" y=\"112\" width=\"16\" height=\"14\"/><rect class=\"hz\" x=\"134\" y=\"174\" width=\"16\" height=\"14\"/></g>\n<g data-p=\"lens\"><ellipse class=\"lens s\" cx=\"152\" cy=\"150\" rx=\"13\" ry=\"31\"/></g>\n<g data-p=\"iris\"><rect class=\"iris\" x=\"121\" y=\"112\" width=\"6\" height=\"26\" rx=\"2\"/><rect class=\"iris\" x=\"121\" y=\"162\" width=\"6\" height=\"26\" rx=\"2\"/></g>\n<g data-p=\"pupil\"><rect class=\"hz\" x=\"117\" y=\"139\" width=\"14\" height=\"22\"/></g>\n<g data-p=\"schlemm\"><circle class=\"ves\" cx=\"116\" cy=\"105\" r=\"3\"/><circle class=\"ves\" cx=\"116\" cy=\"195\" r=\"3\"/><circle class=\"hz\" cx=\"116\" cy=\"105\" r=\"8\"/><circle class=\"hz\" cx=\"116\" cy=\"195\" r=\"8\"/></g>\n<g class=\"orient\"><text x=\"16\" y=\"290\" text-anchor=\"start\">← Front</text></g>",
+  "parts": {
+   "cornea": {
+    "n": "Cornea",
+    "h": "שקופה ומעוקלת, מכסה את הקשתית ועוזרת למקד את האור. חלק מה-fibrous tunic.",
+    "l": [
+     60,
+     96,
+     92,
+     122
+    ]
+   },
+   "sclera": {
+    "n": "Sclera",
+    "h": "ה\"לבן\" של העין: נותן צורה וקשיחות, מגן, ומעגן את שרירי העין. Fibrous tunic.",
+    "l": [
+     225,
+     22,
+     225,
+     33
+    ]
+   },
+   "choroid": {
+    "n": "Choroid",
+    "h": "עשיר בכלי דם, מזין את הרשתית מאחור. חלק מה-vascular tunic (uvea).",
+    "l": [
+     340,
+     40,
+     279,
+     64
+    ]
+   },
+   "retina": {
+    "n": "Retina",
+    "h": "השכבה הפנימית: photoreceptors ← bipolar ← ganglion. תחילת מסלול הראייה.",
+    "l": [
+     340,
+     272,
+     287,
+     218
+    ]
+   },
+   "vit": {
+    "n": "Vitreous body",
+    "h": "ג׳לי שקוף בחלל האחורי. מצמיד את הרשתית ל-choroid.",
+    "l": [
+     232,
+     150
+    ]
+   },
+   "iris": {
+    "n": "Iris",
+    "h": "החלק הצבעוני. כמות המלנין קובעת את צבע העיניים; מווסתת את כמות האור.",
+    "l": [
+     60,
+     38,
+     123,
+     110
+    ]
+   },
+   "pupil": {
+    "n": "Pupil",
+    "h": "החור במרכז הקשתית. מצטמצם באור חזק (פאראסימפתטי) ומתרחב באור חלש (סימפתטי).",
+    "l": [
+     40,
+     154,
+     116,
+     150
+    ]
+   },
+   "lens": {
+    "n": "Lens",
+    "h": "ממקדת את התמונה על הרשתית. מתעגלת לראייה קרובה (accommodation).",
+    "l": [
+     160,
+     212,
+     154,
+     182
+    ]
+   },
+   "cil": {
+    "n": "Ciliary body",
+    "h": "Ciliary processes מפרישים aqueous humor; ה-ciliary muscle משנה את צורת העדשה.",
+    "l": [
+     180,
+     52,
+     136,
+     108
+    ]
+   },
+   "zon": {
+    "n": "Zonular fibers",
+    "h": "רצועות שמחזיקות את העדשה. מתוחות בראייה רחוקה, רפויות בראייה קרובה.",
+    "l": [
+     214,
+     80,
+     148,
+     120
+    ]
+   },
+   "ant": {
+    "n": "Anterior chamber",
+    "h": "בין הקרנית לקשתית. מלא aqueous humor שמזין את העדשה והקרנית.",
+    "l": [
+     52,
+     214,
+     108,
+     172
+    ]
+   },
+   "schlemm": {
+    "n": "Canal of Schlemm",
+    "h": "דרכו ה-aqueous humor מתנקז לדם.",
+    "l": [
+     52,
+     60,
+     112,
+     102
+    ]
+   },
+   "macula": {
+    "n": "Macula lutea",
+    "h": "מרכז החלק האחורי של הרשתית.",
+    "l": [
+     398,
+     96,
+     314,
+     134,
+     "end"
+    ]
+   },
+   "fovea": {
+    "n": "Fovea centralis",
+    "h": "שקע במרכז המקולה: רק cones, החדות הגבוהה ביותר.",
+    "l": [
+     398,
+     118,
+     318,
+     146,
+     "end"
+    ]
+   },
+   "disc": {
+    "n": "Optic disc (blind spot)",
+    "h": "כאן עצב הראייה יוצא. אין rods או cones, ולכן זה הכתם העיוור.",
+    "l": [
+     232,
+     252,
+     302,
+     198
+    ]
+   },
+   "nerve": {
+    "n": "Optic nerve",
+    "h": "האקסונים של תאי ה-ganglion שיוצאים מהעין.",
+    "l": [
+     398,
+     238,
+     0,
+     0,
+     "end"
+    ]
+   }
+  }
+ },
+ "ear": {
+  "vb": "0 0 400 260",
+  "body": "\n<g data-p=\"eust\"><path d=\"M206,170 C214,200 236,226 262,252\" fill=\"none\" class=\"tube\" style=\"stroke-width:13\" stroke-linecap=\"round\"/><path d=\"M206,170 C214,200 236,226 262,252\" fill=\"none\" class=\"hz\" style=\"stroke-width:20\"/></g>\n<g data-p=\"nerve\"><path d=\"M276,130 C310,118 350,104 398,96\" fill=\"none\" class=\"rt\" style=\"stroke-width:9\" stroke-linecap=\"round\"/><path d=\"M276,130 C310,118 350,104 398,96\" fill=\"none\" class=\"hz\" style=\"stroke-width:18\"/></g>\n<g data-p=\"auricle\"><path class=\"f1 s\" d=\"M50,48 C6,60 4,176 40,206 C54,216 66,196 58,180 C40,152 42,100 62,88 C74,80 70,50 50,48 Z\"/></g>\n<g data-p=\"canal\"><path class=\"skin s\" d=\"M54,116 H172 V146 H54 Z\"/></g>\n<g data-p=\"middle\"><rect class=\"f2 s\" x=\"178\" y=\"88\" width=\"62\" height=\"86\" rx=\"12\"/></g>\n<g data-p=\"tm\"><path d=\"M171,108 L178,154\" class=\"tmc\" style=\"stroke-width:5\" stroke-linecap=\"round\"/><path d=\"M171,108 L178,154\" class=\"hz\" style=\"stroke-width:14\"/></g>\n<g data-p=\"malleus\"><path d=\"M178,134 L190,110\" class=\"bone\" style=\"stroke-width:5\" stroke-linecap=\"round\"/><ellipse class=\"bonef s\" cx=\"193\" cy=\"105\" rx=\"8\" ry=\"7\"/><rect class=\"hz\" x=\"176\" y=\"96\" width=\"24\" height=\"42\"/></g>\n<g data-p=\"incus\"><ellipse class=\"bonef s\" cx=\"210\" cy=\"104\" rx=\"8\" ry=\"7\"/><path d=\"M212,108 L216,126\" class=\"bone\" style=\"stroke-width:5\" stroke-linecap=\"round\"/><rect class=\"hz\" x=\"202\" y=\"96\" width=\"18\" height=\"34\"/></g>\n<g data-p=\"stapes\"><path d=\"M216,124 L234,118 M216,128 L234,138 M234,116 V140\" class=\"bone\" style=\"stroke-width:3.5\" fill=\"none\" stroke-linecap=\"round\"/><rect class=\"hz\" x=\"214\" y=\"112\" width=\"20\" height=\"32\"/></g>\n<g data-p=\"oval\"><ellipse class=\"zl\" cx=\"238\" cy=\"128\" rx=\"3\" ry=\"10\"/><rect class=\"hz\" x=\"233\" y=\"114\" width=\"10\" height=\"28\"/></g>\n<g data-p=\"scc\"><circle cx=\"270\" cy=\"78\" r=\"18\" fill=\"none\" class=\"tube\" style=\"stroke-width:6\"/><circle cx=\"294\" cy=\"96\" r=\"15\" fill=\"none\" class=\"tube\" style=\"stroke-width:6\"/><ellipse cx=\"252\" cy=\"92\" rx=\"10\" ry=\"17\" fill=\"none\" class=\"tube\" style=\"stroke-width:6\"/><circle class=\"hz\" cx=\"272\" cy=\"86\" r=\"30\"/></g>\n<g data-p=\"vest\"><ellipse class=\"f3 s\" cx=\"262\" cy=\"132\" rx=\"19\" ry=\"16\"/></g>\n<g data-p=\"cochlea\"><path d=\"M272,146 L286,158\" class=\"tube\" style=\"stroke-width:8\"/><path d=\"M334.0,176.0 L333.4,180.7 L332.0,185.2 L329.8,189.3 L327.1,193.0 L323.8,196.1 L320.0,198.6 L315.9,200.4 L311.6,201.5 L307.2,201.8 L302.8,201.4 L298.7,200.3 L294.8,198.5 L291.3,196.1 L288.3,193.2 L285.8,189.8 L284.0,186.1 L282.8,182.2 L282.3,178.2 L282.6,174.2 L283.4,170.3 L284.9,166.7 L287.0,163.4 L289.6,160.5 L292.6,158.2 L295.9,156.4 L299.4,155.2 L303.0,154.6 L306.7,154.6 L310.2,155.3 L313.6,156.5 L316.6,158.3 L319.3,160.5 L321.6,163.1 L323.3,166.0 L324.5,169.2 L325.2,172.4 L325.3,175.7 L324.8,178.9 L323.8,182.0 L322.3,184.8 L320.4,187.3 L318.2,189.4 L315.6,191.0 L312.8,192.2 L310.0,192.9 L307.0,193.1 L304.2,192.8 L301.4,192.0 L298.9,190.8 L296.6,189.2 L294.7,187.3 L293.1,185.1 L292.0,182.7 L291.3,180.1 L291.1,177.6 L291.2,175.1 L291.8,172.6 L292.8,170.4 L294.2,168.4 L295.8,166.7 L297.7,165.3 L299.7,164.2 L301.9,163.5 L304.0,163.2 L306.2,163.3 L308.3,163.8 L310.3,164.6 L312.0,165.7 L313.5,167.0 L314.7,168.6 L315.7,170.3 L316.3,172.0 L316.6,173.9 L316.5,175.7 L316.2,177.4 L315.6,179.1 L314.7,180.5 L313.6,181.8 L312.4,182.8 L311.0,183.6 L309.6,184.1 L308.1,184.4 L306.6,184.4 L305.2,184.1 L303.9,183.7 L302.8,183.0 L301.8,182.2 L300.9,181.2 L300.3,180.1\" fill=\"none\" class=\"tube\" style=\"stroke-width:7\" stroke-linejoin=\"round\"/><circle class=\"hz\" cx=\"306\" cy=\"176\" r=\"32\"/></g>\n<g class=\"orient\"><text x=\"10\" y=\"252\" text-anchor=\"start\">Outside ←</text></g>",
+  "parts": {
+   "auricle": {
+    "n": "Auricle (pinna)",
+    "h": "אוזן חיצונית: אוספת גלי קול ונותנת רגישות לכיוון.",
+    "l": [
+     6,
+     20,
+     0,
+     0,
+     "start"
+    ]
+   },
+   "canal": {
+    "n": "External acoustic meatus",
+    "h": "תעלת השמע. ceruminous glands מפרישים בה cerumen (שעווה).",
+    "l": [
+     108,
+     170,
+     108,
+     146
+    ]
+   },
+   "tm": {
+    "n": "Tympanic membrane",
+    "h": "עור התוף: מפריד בין האוזן החיצונית לתיכונה.",
+    "l": [
+     130,
+     48,
+     172,
+     106
+    ]
+   },
+   "middle": {
+    "n": "Middle ear (tympanic cavity)",
+    "h": "חלל מלא אוויר עם שלוש העצמות.",
+    "l": [
+     150,
+     212,
+     190,
+     172
+    ]
+   },
+   "malleus": {
+    "n": "Malleus",
+    "h": "\"פטיש\": מחובר לעור התוף. Malleus ← Incus ← Stapes.",
+    "l": [
+     166,
+     22,
+     190,
+     96
+    ]
+   },
+   "incus": {
+    "n": "Incus",
+    "h": "\"סדן\": העצם האמצעית.",
+    "l": [
+     222,
+     22,
+     210,
+     96
+    ]
+   },
+   "stapes": {
+    "n": "Stapes",
+    "h": "\"ארכוף\": מחובר ל-oval window ומעביר אליו את הרטט.",
+    "l": [
+     244,
+     226,
+     226,
+     140
+    ]
+   },
+   "oval": {
+    "n": "Oval window",
+    "h": "כאן ה-stapes יוצר גלי לחץ ב-perilymph של ה-scala vestibuli.",
+    "l": [
+     268,
+     44,
+     239,
+     116
+    ]
+   },
+   "eust": {
+    "n": "Eustachian tube",
+    "h": "מחבר את האוזן התיכונה ל-pharynx ומשווה לחצים משני צידי עור התוף.",
+    "l": [
+     296,
+     250,
+     262,
+     244,
+     "start"
+    ]
+   },
+   "vest": {
+    "n": "Vestibule",
+    "h": "Saccule + utricle: כבידה ותאוצה קווית.",
+    "l": [
+     262,
+     170,
+     262,
+     148
+    ]
+   },
+   "scc": {
+    "n": "Semicircular canals",
+    "h": "שלוש תעלות: חישת סיבוב הראש.",
+    "l": [
+     398,
+     20,
+     290,
+     70,
+     "end"
+    ]
+   },
+   "cochlea": {
+    "n": "Cochlea",
+    "h": "השבלול: איבר השמיעה, עם ה-spiral organ (organ of Corti).",
+    "l": [
+     350,
+     226,
+     330,
+     200
+    ]
+   },
+   "nerve": {
+    "n": "Vestibulocochlear nerve",
+    "h": "עצב גולגולת VIII: מעביר מידע שמיעה ושיווי משקל למוח.",
+    "l": [
+     398,
+     68,
+     362,
+     102,
+     "end"
+    ]
+   }
+  }
+ },
+ "skin": {
+  "vb": "0 0 400 300",
+  "body": "\n<g data-p=\"hypo\"><rect class=\"hyp\" x=\"0\" y=\"196\" width=\"400\" height=\"104\"/><circle class=\"fat s\" cx=\"30\" cy=\"232\" r=\"14\"/><circle class=\"fat s\" cx=\"62\" cy=\"256\" r=\"16\"/><circle class=\"fat s\" cx=\"98\" cy=\"236\" r=\"12\"/><circle class=\"fat s\" cx=\"160\" cy=\"252\" r=\"15\"/><circle class=\"fat s\" cx=\"196\" cy=\"230\" r=\"12\"/><circle class=\"fat s\" cx=\"232\" cy=\"258\" r=\"14\"/><circle class=\"fat s\" cx=\"268\" cy=\"236\" r=\"11\"/><circle class=\"fat s\" cx=\"372\" cy=\"236\" r=\"14\"/><circle class=\"fat s\" cx=\"386\" cy=\"270\" r=\"12\"/><circle class=\"fat s\" cx=\"18\" cy=\"272\" r=\"11\"/><circle class=\"fat s\" cx=\"130\" cy=\"274\" r=\"12\"/><circle class=\"fat s\" cx=\"205\" cy=\"280\" r=\"11\"/></g>\n<g data-p=\"ret\" data-a=\"dermis\"><rect class=\"f5\" x=\"0\" y=\"112\" width=\"400\" height=\"86\"/></g>\n<g data-p=\"pap\" data-a=\"dermis\"><rect class=\"skin\" x=\"0\" y=\"60\" width=\"400\" height=\"54\"/></g>\n<g data-p=\"epi\"><path class=\"f1\" d=\"M0,40 H400 V76 L400,76.0 L396,76.0 L392,76.0 L388,76.0 L384,76.0 L380,76.0 L376,76.0 L372,76.0 L368,76.0 L364,76.0 L360,76.0 L356,76.0 L352,76.0 L348,76.0 L344,76.0 L340,76.0 L336,76.0 L332,75.8 L328,74.8 L324,73.2 L320,71.5 L316,69.8 L312,68.2 L308,67.0 L304,66.3 L300,66.0 L296,66.3 L292,67.0 L288,68.2 L284,69.8 L280,71.5 L276,73.2 L272,74.8 L268,75.8 L264,76.0 L260,76.0 L256,76.0 L252,76.0 L248,76.0 L244,76.0 L240,76.0 L236,76.0 L232,76.0 L228,76.0 L224,76.0 L220,76.0 L216,76.0 L212,76.0 L208,76.0 L204,76.0 L200,76.0 L196,75.2 L192,73.8 L188,72.1 L184,70.3 L180,68.7 L176,67.4 L172,66.5 L168,66.0 L164,66.1 L160,66.7 L156,67.8 L152,69.2 L148,70.9 L144,72.7 L140,74.3 L136,75.6 L132,76.0 L128,76.0 L124,76.0 L120,76.0 L116,76.0 L112,76.0 L108,76.0 L104,76.0 L100,76.0 L96,76.0 L92,76.0 L88,76.0 L84,76.0 L80,76.0 L76,76.0 L72,76.0 L68,76.0 L64,75.6 L60,74.3 L56,72.7 L52,70.9 L48,69.2 L44,67.8 L40,66.7 L36,66.1 L32,66.0 L28,66.5 L24,67.4 L20,68.7 L16,70.3 L12,72.1 L8,73.8 L4,75.2 L0,76.0 Z\"/></g>\n<g data-p=\"basale\" data-a=\"epi\"><path d=\"M400,76 L400,76.0 L396,76.0 L392,76.0 L388,76.0 L384,76.0 L380,76.0 L376,76.0 L372,76.0 L368,76.0 L364,76.0 L360,76.0 L356,76.0 L352,76.0 L348,76.0 L344,76.0 L340,76.0 L336,76.0 L332,75.8 L328,74.8 L324,73.2 L320,71.5 L316,69.8 L312,68.2 L308,67.0 L304,66.3 L300,66.0 L296,66.3 L292,67.0 L288,68.2 L284,69.8 L280,71.5 L276,73.2 L272,74.8 L268,75.8 L264,76.0 L260,76.0 L256,76.0 L252,76.0 L248,76.0 L244,76.0 L240,76.0 L236,76.0 L232,76.0 L228,76.0 L224,76.0 L220,76.0 L216,76.0 L212,76.0 L208,76.0 L204,76.0 L200,76.0 L196,75.2 L192,73.8 L188,72.1 L184,70.3 L180,68.7 L176,67.4 L172,66.5 L168,66.0 L164,66.1 L160,66.7 L156,67.8 L152,69.2 L148,70.9 L144,72.7 L140,74.3 L136,75.6 L132,76.0 L128,76.0 L124,76.0 L120,76.0 L116,76.0 L112,76.0 L108,76.0 L104,76.0 L100,76.0 L96,76.0 L92,76.0 L88,76.0 L84,76.0 L80,76.0 L76,76.0 L72,76.0 L68,76.0 L64,75.6 L60,74.3 L56,72.7 L52,70.9 L48,69.2 L44,67.8 L40,66.7 L36,66.1 L32,66.0 L28,66.5 L24,67.4 L20,68.7 L16,70.3 L12,72.1 L8,73.8 L4,75.2 L0,76.0\" fill=\"none\" class=\"bas\" style=\"stroke-width:4\"/><path d=\"M400,76 L400,76.0 L396,76.0 L392,76.0 L388,76.0 L384,76.0 L380,76.0 L376,76.0 L372,76.0 L368,76.0 L364,76.0 L360,76.0 L356,76.0 L352,76.0 L348,76.0 L344,76.0 L340,76.0 L336,76.0 L332,75.8 L328,74.8 L324,73.2 L320,71.5 L316,69.8 L312,68.2 L308,67.0 L304,66.3 L300,66.0 L296,66.3 L292,67.0 L288,68.2 L284,69.8 L280,71.5 L276,73.2 L272,74.8 L268,75.8 L264,76.0 L260,76.0 L256,76.0 L252,76.0 L248,76.0 L244,76.0 L240,76.0 L236,76.0 L232,76.0 L228,76.0 L224,76.0 L220,76.0 L216,76.0 L212,76.0 L208,76.0 L204,76.0 L200,76.0 L196,75.2 L192,73.8 L188,72.1 L184,70.3 L180,68.7 L176,67.4 L172,66.5 L168,66.0 L164,66.1 L160,66.7 L156,67.8 L152,69.2 L148,70.9 L144,72.7 L140,74.3 L136,75.6 L132,76.0 L128,76.0 L124,76.0 L120,76.0 L116,76.0 L112,76.0 L108,76.0 L104,76.0 L100,76.0 L96,76.0 L92,76.0 L88,76.0 L84,76.0 L80,76.0 L76,76.0 L72,76.0 L68,76.0 L64,75.6 L60,74.3 L56,72.7 L52,70.9 L48,69.2 L44,67.8 L40,66.7 L36,66.1 L32,66.0 L28,66.5 L24,67.4 L20,68.7 L16,70.3 L12,72.1 L8,73.8 L4,75.2 L0,76.0\" fill=\"none\" class=\"hz\" style=\"stroke-width:10\"/></g>\n<g data-p=\"corneum\" data-a=\"epi\"><rect class=\"corn\" x=\"0\" y=\"40\" width=\"400\" height=\"9\"/></g>\n<g data-p=\"vessel\"><path d=\"M0,200 C60,190 120,210 180,198 S300,190 400,200\" fill=\"none\" class=\"vesl\" style=\"stroke-width:6\"/><path d=\"M0,200 C60,190 120,210 180,198 S300,190 400,200\" fill=\"none\" class=\"hz\" style=\"stroke-width:14\"/></g>\n<g data-p=\"sweat\"><path d=\"M300,40 C306,60 294,80 300,100 C306,120 294,140 300,160 C304,176 300,190 296,200 C282,198 276,210 284,218 C292,226 308,222 310,212 C312,202 300,198 292,206 C286,214 296,226 306,224 C316,222 318,210 308,206\" fill=\"none\" class=\"gland\" style=\"stroke-width:5\" stroke-linejoin=\"round\"/><path d=\"M300,40 C306,60 294,80 300,100 C306,120 294,140 300,160 C304,176 300,190 296,200\" fill=\"none\" class=\"hz\" style=\"stroke-width:14\"/><circle class=\"hz\" cx=\"300\" cy=\"212\" r=\"18\"/></g>\n<g data-p=\"follicle\"><path class=\"fol s\" d=\"M108,40 L108,196 C108,206 132,206 132,196 L132,40 Z\"/></g>\n<g data-p=\"bulb\" data-a=\"follicle\"><ellipse class=\"fol s\" cx=\"120\" cy=\"206\" rx=\"17\" ry=\"13\"/><ellipse class=\"pap2\" cx=\"120\" cy=\"211\" rx=\"6\" ry=\"6\"/></g>\n<g data-p=\"rhp\"><path d=\"M106,168 C96,172 96,180 106,182 L134,186 C144,184 144,176 134,174 L106,170\" fill=\"none\" class=\"nrv\" style=\"stroke-width:2\"/><rect class=\"hz\" x=\"94\" y=\"164\" width=\"52\" height=\"26\"/></g>\n<g data-p=\"shaft\"><rect class=\"hair\" x=\"116\" y=\"2\" width=\"8\" height=\"40\" rx=\"3\"/><rect class=\"hz\" x=\"110\" y=\"0\" width=\"20\" height=\"40\"/></g>\n<g data-p=\"root\" data-a=\"follicle\"><rect class=\"hair\" x=\"116\" y=\"40\" width=\"8\" height=\"160\"/></g>\n<g data-p=\"seb\"><ellipse class=\"sebc s\" cx=\"146\" cy=\"112\" rx=\"13\" ry=\"10\"/></g>\n<g data-p=\"arrector\"><path d=\"M132,150 L186,92\" class=\"musc\" style=\"stroke-width:7\" stroke-linecap=\"round\"/><path d=\"M132,150 L186,92\" class=\"hz\" style=\"stroke-width:15\"/></g>\n<g data-p=\"meissner\"><ellipse class=\"rec s\" cx=\"236\" cy=\"74\" rx=\"6\" ry=\"9\"/><path d=\"M236,83 V112\" class=\"nrv\" style=\"stroke-width:1.5\"/><ellipse class=\"hz\" cx=\"236\" cy=\"76\" rx=\"11\" ry=\"14\"/></g>\n<g data-p=\"merkel\"><path d=\"M54,72 h14\" class=\"rec2\" style=\"stroke-width:4\" stroke-linecap=\"round\"/><path d=\"M61,74 V112\" class=\"nrv\" style=\"stroke-width:1.5\"/><rect class=\"hz\" x=\"48\" y=\"64\" width=\"26\" height=\"16\"/></g>\n<g data-p=\"free\"><path d=\"M354,130 L354,74 L344,54 M354,74 L364,56 M354,90 L370,66\" fill=\"none\" class=\"nrv\" style=\"stroke-width:2.2\"/><rect class=\"hz\" x=\"340\" y=\"50\" width=\"34\" height=\"80\"/></g>\n<g data-p=\"ruffini\"><ellipse class=\"rec s\" cx=\"214\" cy=\"150\" rx=\"16\" ry=\"5\" transform=\"rotate(-12 214 150)\"/><ellipse class=\"hz\" cx=\"214\" cy=\"150\" rx=\"20\" ry=\"10\"/></g>\n<g data-p=\"pacinian\"><ellipse class=\"rec s\" cx=\"340\" cy=\"252\" rx=\"20\" ry=\"13\"/><ellipse cx=\"340\" cy=\"252\" rx=\"13\" ry=\"8\" fill=\"none\" class=\"s\"/><ellipse cx=\"340\" cy=\"252\" rx=\"6\" ry=\"4\" fill=\"none\" class=\"s\"/><path d=\"M340,265 V296\" class=\"nrv\" style=\"stroke-width:1.5\"/></g>",
+  "parts": {
+   "epi": {
+    "n": "Epidermis",
+    "h": "השכבה החיצונית: אפיתל רב-שכבתי, אין בה כלי דם. 4–5 שכבות.",
+    "l": [
+     396,
+     30,
+     380,
+     58,
+     "end"
+    ]
+   },
+   "corneum": {
+    "n": "Stratum corneum",
+    "h": "השכבה החיצונית ביותר: 15–30 שכבות של תאים מתים. מתחלפת כל ~4 שבועות.",
+    "l": [
+     262,
+     30,
+     252,
+     44
+    ]
+   },
+   "basale": {
+    "n": "Stratum basale",
+    "h": "השכבה העמוקה: basal cells (תאי גזע) מתחלקים; גם melanocytes ו-Merkel cells.",
+    "l": [
+     22,
+     100,
+     30,
+     76,
+     "start"
+    ]
+   },
+   "dermis": {
+    "n": "Dermis",
+    "h": "כלי דם ולימפה, עצבים, זקיקי שיער ובלוטות זיעה. שתי שכבות: papillary ו-reticular.",
+    "l": [
+     398,
+     146,
+     0,
+     0,
+     "end"
+    ]
+   },
+   "pap": {
+    "n": "Papillary layer",
+    "h": "השכבה השטחית של הדרמיס: רקמת חיבור רופפת, Meissner corpuscles.",
+    "l": [
+     340,
+     100
+    ]
+   },
+   "ret": {
+    "n": "Reticular layer",
+    "h": "השכבה העמוקה של הדרמיס: רקמת חיבור צפופה, elastin ו-collagen.",
+    "l": [
+     256,
+     178
+    ]
+   },
+   "hypo": {
+    "n": "Hypodermis",
+    "h": "מתחת לעור: רקמה רופפת ושומן. בידוד, ריפוד ואגירת שומן.",
+    "l": [
+     290,
+     288
+    ]
+   },
+   "shaft": {
+    "n": "Hair shaft",
+    "h": "החלק של השערה שנראה מעל העור. תאים מתים עם keratin.",
+    "l": [
+     150,
+     14,
+     124,
+     14,
+     "start"
+    ]
+   },
+   "root": {
+    "n": "Hair root",
+    "h": "החלק של השערה בתוך הזקיק, עד ה-bulb.",
+    "l": [
+     66,
+     150,
+     114,
+     150
+    ]
+   },
+   "follicle": {
+    "n": "Hair follicle",
+    "h": "האיבר שמייצר את השערה.",
+    "l": [
+     66,
+     128,
+     106,
+     128
+    ]
+   },
+   "bulb": {
+    "n": "Hair bulb",
+    "h": "בסיס הזקיק, עמוק בדרמיס. עוטף את ה-hair papilla; ה-hair matrix מתחלק כאן.",
+    "l": [
+     70,
+     214,
+     102,
+     208
+    ]
+   },
+   "arrector": {
+    "n": "Arrector pili",
+    "h": "שריר חלק שמזקיף את השערה (\"עור ברווז\") בקור או בפחד.",
+    "l": [
+     200,
+     128,
+     166,
+     116
+    ]
+   },
+   "seb": {
+    "n": "Sebaceous gland",
+    "h": "מפריש sebum לזקיק: סיכה, עמידות למים, אנטיבקטריאלי.",
+    "l": [
+     176,
+     98,
+     158,
+     108,
+     "start"
+    ]
+   },
+   "sweat": {
+    "n": "Sweat gland",
+    "h": "Eccrine: מפרישה זיעה ישירות על העור, חשובה לוויסות חום.",
+    "l": [
+     398,
+     184,
+     316,
+     208,
+     "end"
+    ]
+   },
+   "vessel": {
+    "n": "Blood vessel",
+    "h": "בדרמיס (לא באפידרמיס). הרחבה בחום, היצרות בקור.",
+    "l": [
+     40,
+     186
+    ]
+   },
+   "meissner": {
+    "n": "Meissner corpuscle",
+    "h": "ב-upper dermis (papillary). מגע קל ורטט.",
+    "l": [
+     236,
+     46,
+     236,
+     64
+    ]
+   },
+   "merkel": {
+    "n": "Merkel disc",
+    "h": "בשכבות העמוקות של האפידרמיס. מגע קל.",
+    "l": [
+     38,
+     118,
+     58,
+     80,
+     "start"
+    ]
+   },
+   "free": {
+    "n": "Free nerve endings",
+    "h": "הקולטנים הפשוטים ביותר: מגע, לחץ, רטט, חום וכאב.",
+    "l": [
+     398,
+     118,
+     364,
+     100,
+     "end"
+    ]
+   },
+   "ruffini": {
+    "n": "Ruffini ending",
+    "h": "בדרמיס. לחץ כבד ומתמשך ומתיחת עור.",
+    "l": [
+     214,
+     168
+    ]
+   },
+   "pacinian": {
+    "n": "Pacinian corpuscle",
+    "h": "עמוק (deep dermis / hypodermis). לחץ עמוק ובמיוחד רטט. Pacinian = Profound.",
+    "l": [
+     396,
+     226,
+     358,
+     246,
+     "end"
+    ]
+   },
+   "rhp": {
+    "n": "Root hair plexus",
+    "h": "עצבים סביב בסיס הזקיק: מרגישים תזוזה של שערה.",
+    "l": [
+     66,
+     178,
+     96,
+     176
+    ]
+   }
+  }
+ },
+ "mito": {
+  "vb": "0 0 400 230",
+  "body": "\n<g data-p=\"ims\"><ellipse class=\"f2\" cx=\"200\" cy=\"115\" rx=\"186\" ry=\"96\"/></g>\n<g data-p=\"matrix\"><ellipse class=\"f3\" cx=\"200\" cy=\"115\" rx=\"170\" ry=\"82\"/></g>\n<g data-p=\"inner\"><ellipse cx=\"200\" cy=\"115\" rx=\"170\" ry=\"82\" fill=\"none\" class=\"memb\" style=\"stroke-width:5\"/><ellipse cx=\"200\" cy=\"115\" rx=\"170\" ry=\"82\" fill=\"none\" class=\"hz\" style=\"stroke-width:12\"/></g>\n<g data-p=\"cristae\"><rect class=\"f2 memb\" x=\"70\" y=\"34\" width=\"16\" height=\"78\" rx=\"8\"/><rect class=\"f2 memb\" x=\"118\" y=\"118\" width=\"16\" height=\"78\" rx=\"8\"/><rect class=\"f2 memb\" x=\"166\" y=\"34\" width=\"16\" height=\"78\" rx=\"8\"/><rect class=\"f2 memb\" x=\"214\" y=\"118\" width=\"16\" height=\"78\" rx=\"8\"/><rect class=\"f2 memb\" x=\"262\" y=\"34\" width=\"16\" height=\"78\" rx=\"8\"/><rect class=\"f2 memb\" x=\"310\" y=\"118\" width=\"16\" height=\"78\" rx=\"8\"/></g>\n<g data-p=\"atps\"><circle class=\"zl\" cx=\"78\" cy=\"117\" r=\"4.5\"/><circle class=\"zl\" cx=\"174\" cy=\"117\" r=\"4.5\"/><circle class=\"zl\" cx=\"318\" cy=\"113\" r=\"4.5\"/><circle class=\"zl\" cx=\"126\" cy=\"113\" r=\"4.5\"/><circle class=\"hz\" cx=\"78\" cy=\"118\" r=\"9\"/><circle class=\"hz\" cx=\"174\" cy=\"118\" r=\"9\"/><circle class=\"hz\" cx=\"318\" cy=\"112\" r=\"9\"/><circle class=\"hz\" cx=\"126\" cy=\"112\" r=\"9\"/></g>\n<g data-p=\"dna\"><path d=\"M236,150 c-14,-10 2,-24 12,-12 c8,10 -4,22 -12,12 Z\" fill=\"none\" class=\"dnal\" style=\"stroke-width:2.5\"/><circle class=\"hz\" cx=\"242\" cy=\"146\" r=\"13\"/></g>\n<g data-p=\"ribo\"><circle class=\"ribo\" cx=\"100\" cy=\"150\" r=\"3\"/><circle class=\"ribo\" cx=\"148\" cy=\"80\" r=\"3\"/><circle class=\"ribo\" cx=\"290\" cy=\"76\" r=\"3\"/><circle class=\"ribo\" cx=\"196\" cy=\"160\" r=\"3\"/><circle class=\"hz\" cx=\"100\" cy=\"150\" r=\"9\"/><circle class=\"hz\" cx=\"148\" cy=\"80\" r=\"9\"/><circle class=\"hz\" cx=\"290\" cy=\"76\" r=\"9\"/><circle class=\"hz\" cx=\"196\" cy=\"160\" r=\"9\"/></g>\n<g data-p=\"outer\"><ellipse cx=\"200\" cy=\"115\" rx=\"186\" ry=\"96\" fill=\"none\" class=\"memb\" style=\"stroke-width:6\"/><ellipse cx=\"200\" cy=\"115\" rx=\"186\" ry=\"96\" fill=\"none\" class=\"hz\" style=\"stroke-width:12\"/></g>",
+  "parts": {
+   "outer": {
+    "n": "Outer membrane",
+    "h": "חלקה; מעבירה הרבה מולקולות קטנות.",
+    "l": [
+     54,
+     14,
+     80,
+     30
+    ]
+   },
+   "ims": {
+    "n": "Intermembrane space",
+    "h": "בין שתי הממברנות. לכאן נשאבים הפרוטונים בזרחון החמצוני.",
+    "l": [
+     398,
+     14,
+     330,
+     36,
+     "end"
+    ]
+   },
+   "inner": {
+    "n": "Inner membrane",
+    "h": "מקופלת וסלקטיבית מאוד. כאן נמצאים ה-ETC וה-ATP synthase.",
+    "l": [
+     372,
+     226,
+     330,
+     176,
+     "end"
+    ]
+   },
+   "cristae": {
+    "n": "Cristae",
+    "h": "הקפלים של הממברנה הפנימית: מגדילים את שטח הפנים שבו נוצר ATP.",
+    "l": [
+     60,
+     226,
+     76,
+     190,
+     "start"
+    ]
+   },
+   "matrix": {
+    "n": "Matrix",
+    "h": "בתוך הממברנה הפנימית: עיבוד הפירובט ומעגל קרבס. כאן ה-DNA והריבוזומים.",
+    "l": [
+     200,
+     100
+    ]
+   },
+   "atps": {
+    "n": "ATP synthase",
+    "h": "דרכו הפרוטונים חוזרים למטריקס, והזרימה מייצרת ATP (chemiosmosis).",
+    "l": [
+     200,
+     24,
+     176,
+     112
+    ]
+   },
+   "dna": {
+    "n": "Mitochondrial DNA",
+    "h": "DNA מעגלי משלה (ראיה לתאוריה האנדוסימביוטית).",
+    "l": [
+     268,
+     166,
+     252,
+     152,
+     "start"
+    ]
+   },
+   "ribo": {
+    "n": "Ribosomes",
+    "h": "ריבוזומים משלה, כמו בפרוקריוטים.",
+    "l": [
+     100,
+     176,
+     100,
+     154
+    ]
+   }
+  }
+ },
+ "chloro": {
+  "vb": "0 0 400 230",
+  "body": "\n<g data-p=\"stroma\"><ellipse class=\"f4\" cx=\"200\" cy=\"115\" rx=\"176\" ry=\"86\"/></g>\n<g data-p=\"lamella\"><path d=\"M118,120 H150 M198,142 H230 M278,120 H300 M94,153 C110,175 140,180 160,172\" fill=\"none\" class=\"thyl\" style=\"stroke-width:4\"/><path d=\"M118,120 H150 M198,142 H230 M278,120 H300 M94,153 C110,175 140,180 160,172\" fill=\"none\" class=\"hz\" style=\"stroke-width:12\"/></g>\n<g data-p=\"granum\"><rect class=\"hz\" x=\"66\" y=\"94\" width=\"56\" height=\"64\"/></g><g data-p=\"granum\"><rect class=\"hz\" x=\"146\" y=\"118\" width=\"56\" height=\"64\"/></g><g data-p=\"granum\"><rect class=\"hz\" x=\"226\" y=\"94\" width=\"56\" height=\"64\"/></g><g data-p=\"granum\"><rect class=\"hz\" x=\"296\" y=\"118\" width=\"56\" height=\"64\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"70\" y=\"98\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"70\" y=\"109\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"70\" y=\"120\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"70\" y=\"131\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"70\" y=\"142\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"150\" y=\"122\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"150\" y=\"133\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"150\" y=\"144\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"150\" y=\"155\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"150\" y=\"166\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"230\" y=\"98\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"230\" y=\"109\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"230\" y=\"120\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"230\" y=\"131\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"230\" y=\"142\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"300\" y=\"122\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"300\" y=\"133\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"300\" y=\"144\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"300\" y=\"155\" width=\"48\" height=\"9\" rx=\"4.5\"/></g><g data-p=\"thyl\" data-a=\"granum\"><rect class=\"thy s\" x=\"300\" y=\"166\" width=\"48\" height=\"9\" rx=\"4.5\"/></g>\n<g data-p=\"dna\"><path d=\"M330,70 c-14,-10 2,-24 12,-12 c8,10 -4,22 -12,12 Z\" fill=\"none\" class=\"dnal\" style=\"stroke-width:2.5\"/><circle class=\"hz\" cx=\"336\" cy=\"66\" r=\"13\"/></g>\n<g data-p=\"ribo\"><circle class=\"ribo\" cx=\"110\" cy=\"70\" r=\"3\"/><circle class=\"ribo\" cx=\"210\" cy=\"186\" r=\"3\"/><circle class=\"ribo\" cx=\"350\" cy=\"140\" r=\"3\"/><circle class=\"hz\" cx=\"110\" cy=\"70\" r=\"9\"/><circle class=\"hz\" cx=\"210\" cy=\"186\" r=\"9\"/><circle class=\"hz\" cx=\"350\" cy=\"140\" r=\"9\"/></g>\n<g data-p=\"inner\"><ellipse cx=\"200\" cy=\"115\" rx=\"176\" ry=\"86\" fill=\"none\" class=\"memb\" style=\"stroke-width:4\"/><ellipse cx=\"200\" cy=\"115\" rx=\"176\" ry=\"86\" fill=\"none\" class=\"hz\" style=\"stroke-width:9\"/></g>\n<g data-p=\"outer\"><ellipse cx=\"200\" cy=\"115\" rx=\"186\" ry=\"96\" fill=\"none\" class=\"memb\" style=\"stroke-width:5\"/><ellipse cx=\"200\" cy=\"115\" rx=\"186\" ry=\"96\" fill=\"none\" class=\"hz\" style=\"stroke-width:9\"/></g>",
+  "parts": {
+   "outer": {
+    "n": "Outer membrane",
+    "h": "הממברנה החיצונית מבין השתיים.",
+    "l": [
+     54,
+     14,
+     80,
+     30
+    ]
+   },
+   "inner": {
+    "n": "Inner membrane",
+    "h": "הממברנה הפנימית. בתוכה הסטרומה.",
+    "l": [
+     372,
+     226,
+     340,
+     180,
+     "end"
+    ]
+   },
+   "stroma": {
+    "n": "Stroma",
+    "h": "הנוזל שבתוך הממברנה הפנימית: מעגל קלווין, ה-DNA והריבוזומים.",
+    "l": [
+     200,
+     80
+    ]
+   },
+   "thyl": {
+    "n": "Thylakoid",
+    "h": "שקיק דמוי דיסק. בממברנה שלו מתרחש השלב התלוי באור.",
+    "l": [
+     60,
+     226,
+     94,
+     148,
+     "start"
+    ]
+   },
+   "granum": {
+    "n": "Granum",
+    "h": "ערימה של thylakoids (ברבים: grana).",
+    "l": [
+     324,
+     24,
+     322,
+     118
+    ]
+   },
+   "lamella": {
+    "n": "Stroma lamella",
+    "h": "תילקואיד שמחבר בין grana.",
+    "l": [
+     214,
+     206,
+     214,
+     144
+    ]
+   },
+   "dna": {
+    "n": "Chloroplast DNA",
+    "h": "DNA מעגלי משלו, בסטרומה.",
+    "l": [
+     398,
+     104,
+     340,
+     78,
+     "end"
+    ]
+   },
+   "ribo": {
+    "n": "Ribosomes",
+    "h": "ריבוזומים משלו, בסטרומה.",
+    "l": [
+     110,
+     58
+    ]
+   }
+  }
+ },
+ "longbone": {
+  "vb": "0 0 400 236",
+  "body": "\n<defs><pattern id=\"spongyP\" width=\"10\" height=\"10\" patternUnits=\"userSpaceOnUse\"><rect width=\"10\" height=\"10\" class=\"mar\"/><path d=\"M0,10 L10,0 M-2,2 L2,-2 M8,12 L12,8\" class=\"bonel\" style=\"stroke-width:2.4\"/></pattern></defs>\n<g data-p=\"epi\"><path class=\"brk s\" d=\"M18,42 V36 H104 V42 M296,42 V36 H382 V42\" fill=\"none\"/><rect class=\"hz\" x=\"16\" y=\"22\" width=\"90\" height=\"22\"/><rect class=\"hz\" x=\"294\" y=\"22\" width=\"90\" height=\"22\"/></g>\n<g data-p=\"dia\"><path class=\"brk s\" d=\"M132,42 V36 H268 V42\" fill=\"none\"/><rect class=\"hz\" x=\"130\" y=\"22\" width=\"140\" height=\"22\"/></g>\n<g data-p=\"meta\"><path class=\"brk s\" d=\"M108,190 V196 H128 V190 M272,190 V196 H292 V190\" fill=\"none\"/><rect class=\"hz\" x=\"104\" y=\"186\" width=\"28\" height=\"22\"/><rect class=\"hz\" x=\"268\" y=\"186\" width=\"28\" height=\"22\"/></g>\n<g data-p=\"compact\"><path class=\"cbone s\" d=\"M112,88 C96,60 70,52 48,62 C20,75 18,155 48,168 C70,178 96,170 112,142 L288,142 C304,170 330,178 352,168 C380,155 380,75 352,62 C330,52 304,60 288,88 Z\"/></g>\n<g data-p=\"spongy\"><ellipse cx=\"66\" cy=\"115\" rx=\"40\" ry=\"42\" style=\"fill:url(#spongyP)\" class=\"s\"/><ellipse cx=\"334\" cy=\"115\" rx=\"40\" ry=\"42\" style=\"fill:url(#spongyP)\" class=\"s\"/></g>\n<g data-p=\"med\"><rect class=\"mac s\" x=\"128\" y=\"100\" width=\"144\" height=\"30\" rx=\"12\"/></g>\n<g data-p=\"plate\"><path d=\"M104,76 C110,94 98,112 106,130 C110,142 104,150 104,156 M296,76 C290,94 302,112 294,130 C290,142 296,150 296,156\" fill=\"none\" class=\"cart\" style=\"stroke-width:4\"/><path d=\"M104,76 C110,94 98,112 106,130 C110,142 104,150 104,156 M296,76 C290,94 302,112 294,130 C290,142 296,150 296,156\" fill=\"none\" class=\"hz\" style=\"stroke-width:12\"/></g>\n<g data-p=\"art\"><path d=\"M40,66 C12,84 12,146 40,164 M360,66 C388,84 388,146 360,164\" fill=\"none\" class=\"cart\" style=\"stroke-width:7\" stroke-linecap=\"round\"/><path d=\"M40,66 C12,84 12,146 40,164 M360,66 C388,84 388,146 360,164\" fill=\"none\" class=\"hz\" style=\"stroke-width:14\"/></g>\n<g data-p=\"peri\"><path d=\"M112,88 H288 M112,142 H288\" class=\"perl\" style=\"stroke-width:3\"/><path d=\"M112,88 H288 M112,142 H288\" class=\"hz\" style=\"stroke-width:10\"/></g>",
+  "parts": {
+   "epi": {
+    "n": "Epiphysis",
+    "h": "הקצוות של העצם. בפנים עצם ספוגית עם מח עצם אדום.",
+    "l": [
+     61,
+     24
+    ]
+   },
+   "dia": {
+    "n": "Diaphysis",
+    "h": "גוף העצם. דפנות של עצם קומפקטית סביב ה-medullary cavity.",
+    "l": [
+     200,
+     24
+    ]
+   },
+   "meta": {
+    "n": "Metaphysis",
+    "h": "בין ה-diaphysis ל-epiphysis. כאן ה-growth plate.",
+    "l": [
+     118,
+     222
+    ]
+   },
+   "compact": {
+    "n": "Compact bone",
+    "h": "חיצונית ודחוסה, בנויה מ-osteons. רוב ה-diaphysis.",
+    "l": [
+     200,
+     160,
+     200,
+     140
+    ]
+   },
+   "spongy": {
+    "n": "Spongy bone",
+    "h": "פנימית, עשויה trabeculae. בין העמודונים: מח עצם אדום.",
+    "l": [
+     330,
+     182,
+     334,
+     156
+    ]
+   },
+   "med": {
+    "n": "Medullary cavity",
+    "h": "חלל בגוף העצם עם מח עצם צהוב. osteoclasts בדופן שלו.",
+    "l": [
+     200,
+     119
+    ]
+   },
+   "plate": {
+    "n": "Epiphyseal (growth) plate",
+    "h": "לוחית סחוס ב-metaphysis של עצם גדלה. בגיל 14–24 מתעצם ונשאר epiphyseal line.",
+    "l": [
+     300,
+     208,
+     296,
+     152
+    ]
+   },
+   "art": {
+    "n": "Articular cartilage",
+    "h": "סחוס hyaline שמכסה את ה-epiphysis במפרק.",
+    "l": [
+     24,
+     186,
+     24,
+     150,
+     "start"
+    ]
+   },
+   "peri": {
+    "n": "Periosteum",
+    "h": "קרום שעוטף את העצם (dense irregular CT).",
+    "l": [
+     200,
+     72,
+     200,
+     86
+    ]
+   }
+  }
+ },
+ "osteon": {
+  "vb": "0 0 400 236",
+  "body": "\n<rect class=\"f5\" x=\"0\" y=\"0\" width=\"400\" height=\"236\" rx=\"16\"/>\n<g data-p=\"lamellae\"><circle class=\"cbone\" cx=\"165\" cy=\"118\" r=\"86\"/><circle cx=\"165\" cy=\"118\" r=\"22\" fill=\"none\" class=\"s\" style=\"stroke-width:1.4\"/><circle cx=\"165\" cy=\"118\" r=\"37\" fill=\"none\" class=\"s\" style=\"stroke-width:1.4\"/><circle cx=\"165\" cy=\"118\" r=\"52\" fill=\"none\" class=\"s\" style=\"stroke-width:1.4\"/><circle cx=\"165\" cy=\"118\" r=\"67\" fill=\"none\" class=\"s\" style=\"stroke-width:1.4\"/><circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" class=\"s\" style=\"stroke-width:1.4\"/></g>\n<g data-p=\"lacuna\"><ellipse class=\"lac\" cx=\"169.6\" cy=\"88.4\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(1809 169.6 88.4)\"/><ellipse class=\"lac\" cx=\"194.6\" cy=\"113.2\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(1881 194.6 113.2)\"/><ellipse class=\"lac\" cx=\"178.7\" cy=\"144.7\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(1953 178.7 144.7)\"/><ellipse class=\"lac\" cx=\"143.8\" cy=\"139.3\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(2025 143.8 139.3)\"/><ellipse class=\"lac\" cx=\"138.2\" cy=\"104.4\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(2097 138.2 104.4)\"/><ellipse class=\"lac\" cx=\"188.6\" cy=\"156.3\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(2668 188.6 156.3)\"/><ellipse class=\"lac\" cx=\"149.8\" cy=\"160.4\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(2720 149.8 160.4)\"/><ellipse class=\"lac\" cx=\"122.4\" cy=\"132.5\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(2771 122.4 132.5)\"/><ellipse class=\"lac\" cx=\"127.1\" cy=\"93.8\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(2823 127.1 93.8)\"/><ellipse class=\"lac\" cx=\"160.3\" cy=\"73.2\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(2874 160.3 73.2)\"/><ellipse class=\"lac\" cx=\"197.1\" cy=\"86.4\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(2925 197.1 86.4)\"/><ellipse class=\"lac\" cx=\"209.7\" cy=\"123.4\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(2977 209.7 123.4)\"/><ellipse class=\"lac\" cx=\"107.9\" cy=\"99.7\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3528 107.9 99.7)\"/><ellipse class=\"lac\" cx=\"129.5\" cy=\"69.6\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3564 129.5 69.6)\"/><ellipse class=\"lac\" cx=\"164.7\" cy=\"58.0\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3600 164.7 58.0)\"/><ellipse class=\"lac\" cx=\"200.1\" cy=\"69.3\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3636 200.1 69.3)\"/><ellipse class=\"lac\" cx=\"222.0\" cy=\"99.2\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3672 222.0 99.2)\"/><ellipse class=\"lac\" cx=\"222.1\" cy=\"136.3\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3708 222.1 136.3)\"/><ellipse class=\"lac\" cx=\"200.5\" cy=\"166.4\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3744 200.5 166.4)\"/><ellipse class=\"lac\" cx=\"165.3\" cy=\"178.0\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3780 165.3 178.0)\"/><ellipse class=\"lac\" cx=\"129.9\" cy=\"166.7\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3816 129.9 166.7)\"/><ellipse class=\"lac\" cx=\"108.0\" cy=\"136.8\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(3852 108.0 136.8)\"/><ellipse class=\"lac\" cx=\"234.1\" cy=\"88.9\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4387 234.1 88.9)\"/><ellipse class=\"lac\" cx=\"239.4\" cy=\"127.4\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4417 239.4 127.4)\"/><ellipse class=\"lac\" cx=\"224.8\" cy=\"163.3\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4447 224.8 163.3)\"/><ellipse class=\"lac\" cx=\"194.1\" cy=\"187.1\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4477 194.1 187.1)\"/><ellipse class=\"lac\" cx=\"155.6\" cy=\"192.4\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4507 155.6 192.4)\"/><ellipse class=\"lac\" cx=\"119.7\" cy=\"177.8\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4537 119.7 177.8)\"/><ellipse class=\"lac\" cx=\"95.9\" cy=\"147.1\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4567 95.9 147.1)\"/><ellipse class=\"lac\" cx=\"90.6\" cy=\"108.6\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4597 90.6 108.6)\"/><ellipse class=\"lac\" cx=\"105.2\" cy=\"72.7\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4627 105.2 72.7)\"/><ellipse class=\"lac\" cx=\"135.9\" cy=\"48.9\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4657 135.9 48.9)\"/><ellipse class=\"lac\" cx=\"174.4\" cy=\"43.6\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4687 174.4 43.6)\"/><ellipse class=\"lac\" cx=\"210.3\" cy=\"58.2\" rx=\"4.5\" ry=\"2.4\" transform=\"rotate(4717 210.3 58.2)\"/></g>\n<g data-p=\"perf\"><rect class=\"f2 s\" x=\"178\" y=\"111\" width=\"222\" height=\"14\"/></g>\n<g data-p=\"canal\"><circle class=\"f2 s\" cx=\"165\" cy=\"118\" r=\"13\"/><circle class=\"ves\" cx=\"160\" cy=\"116\" r=\"3.5\"/><circle class=\"vein\" cx=\"170\" cy=\"121\" r=\"3.5\"/></g>",
+  "parts": {
+   "canal": {
+    "n": "Central (Haversian) canal",
+    "h": "במרכז האוסטאון: כלי דם ועצבים.",
+    "l": [
+     100,
+     22,
+     160,
+     104
+    ]
+   },
+   "lamellae": {
+    "n": "Lamellae",
+    "h": "שכבות קונצנטריות של מטריקס עצם סביב התעלה המרכזית.",
+    "l": [
+     300,
+     40,
+     236,
+     90
+    ]
+   },
+   "lacuna": {
+    "n": "Lacuna (with osteocyte)",
+    "h": "חלל קטן שבו יושב osteocyte. ה-canaliculi מחברים בין הלקונות.",
+    "l": [
+     118,
+     224,
+     140,
+     182
+    ]
+   },
+   "perf": {
+    "n": "Perforating (Volkmann's) canal",
+    "h": "תעלה רוחבית מה-periosteum אל התעלות המרכזיות.",
+    "l": [
+     392,
+     150,
+     330,
+     126,
+     "end"
+    ]
+   }
+  }
+ },
+ "epith": {
+  "vb": "0 0 400 236",
+  "body": "\n<g data-p=\"ct\"><rect class=\"skin\" x=\"0\" y=\"158\" width=\"400\" height=\"78\"/><path d=\"M20,190 C80,176 120,206 190,192 M210,214 C260,200 300,226 380,206\" fill=\"none\" class=\"bonel\" style=\"stroke-width:2\"/><ellipse class=\"f6 s\" cx=\"80\" cy=\"214\" rx=\"12\" ry=\"5\"/></g>\n<g data-p=\"vessel\"><ellipse class=\"vesf s\" cx=\"300\" cy=\"190\" rx=\"34\" ry=\"16\"/><circle class=\"ves\" cx=\"290\" cy=\"190\" r=\"5\"/><circle class=\"ves\" cx=\"308\" cy=\"192\" r=\"5\"/></g>\n<g data-p=\"rl\" data-a=\"bm\"><rect class=\"f2\" x=\"20\" y=\"146\" width=\"360\" height=\"12\"/></g>\n<g data-p=\"bl\" data-a=\"bm\"><rect class=\"f3\" x=\"20\" y=\"136\" width=\"360\" height=\"10\"/></g>\n<g data-p=\"cell\"><rect class=\"f1 s\" x=\"20\" y=\"44\" width=\"60\" height=\"92\" rx=\"3\"/><rect class=\"f1 s\" x=\"80\" y=\"44\" width=\"60\" height=\"92\" rx=\"3\"/><rect class=\"f1 s\" x=\"140\" y=\"44\" width=\"60\" height=\"92\" rx=\"3\"/><rect class=\"f1 s\" x=\"200\" y=\"44\" width=\"60\" height=\"92\" rx=\"3\"/><rect class=\"f1 s\" x=\"260\" y=\"44\" width=\"60\" height=\"92\" rx=\"3\"/><rect class=\"f1 s\" x=\"320\" y=\"44\" width=\"60\" height=\"92\" rx=\"3\"/></g>\n<g data-p=\"nucleus\"><ellipse class=\"f3 s\" cx=\"50\" cy=\"108\" rx=\"11\" ry=\"15\"/><ellipse class=\"f3 s\" cx=\"110\" cy=\"108\" rx=\"11\" ry=\"15\"/><ellipse class=\"f3 s\" cx=\"170\" cy=\"108\" rx=\"11\" ry=\"15\"/><ellipse class=\"f3 s\" cx=\"230\" cy=\"108\" rx=\"11\" ry=\"15\"/><ellipse class=\"f3 s\" cx=\"290\" cy=\"108\" rx=\"11\" ry=\"15\"/><ellipse class=\"f3 s\" cx=\"350\" cy=\"108\" rx=\"11\" ry=\"15\"/></g>\n<g data-p=\"lateral\"><rect class=\"hz\" x=\"75\" y=\"52\" width=\"10\" height=\"76\"/><rect class=\"hz\" x=\"135\" y=\"52\" width=\"10\" height=\"76\"/><rect class=\"hz\" x=\"195\" y=\"52\" width=\"10\" height=\"76\"/><rect class=\"hz\" x=\"255\" y=\"52\" width=\"10\" height=\"76\"/><rect class=\"hz\" x=\"315\" y=\"52\" width=\"10\" height=\"76\"/></g>\n<g data-p=\"basal\"><rect class=\"hz\" x=\"20\" y=\"128\" width=\"360\" height=\"8\"/><path d=\"M20,135 H380\" class=\"bas\" style=\"stroke-width:2\"/></g>\n<g data-p=\"apical\"><path d=\"M26,44 V36 M33,44 V36 M40,44 V36 M47,44 V36 M54,44 V36 M61,44 V36 M68,44 V36 M75,44 V36 M82,44 V36 M89,44 V36 M96,44 V36 M103,44 V36 M110,44 V36 M117,44 V36 M124,44 V36 M131,44 V36 M138,44 V36 M145,44 V36 M152,44 V36 M159,44 V36 M166,44 V36 M173,44 V36 M180,44 V36 M187,44 V36 M194,44 V36 M201,44 V36 M208,44 V36 M215,44 V36 M222,44 V36 M229,44 V36 M236,44 V36 M243,44 V36 M250,44 V36 M257,44 V36 M264,44 V36 M271,44 V36 M278,44 V36 M285,44 V36 M292,44 V36 M299,44 V36 M306,44 V36 M313,44 V36 M320,44 V36 M327,44 V36 M334,44 V36 M341,44 V36 M348,44 V36 M355,44 V36 M362,44 V36 M369,44 V36 M376,44 V36 \" class=\"s\" style=\"stroke-width:2\"/><rect class=\"hz\" x=\"20\" y=\"30\" width=\"360\" height=\"22\"/></g>\n<g class=\"orient\"><text x=\"200\" y=\"20\" text-anchor=\"middle\">Lumen / surface</text></g>",
+  "parts": {
+   "apical": {
+    "n": "Apical surface",
+    "h": "פונה לחלל או לפני השטח. לפעמים עם microvilli או cilia.",
+    "l": [
+     396,
+     22,
+     380,
+     40,
+     "end"
+    ]
+   },
+   "lateral": {
+    "n": "Lateral surface",
+    "h": "הצדדים: החיבורים (cell junctions) לתאים השכנים.",
+    "l": [
+     396,
+     70,
+     382,
+     88,
+     "end"
+    ]
+   },
+   "basal": {
+    "n": "Basal surface",
+    "h": "צמוד ל-basement membrane.",
+    "l": [
+     4,
+     124,
+     20,
+     132,
+     "start"
+    ]
+   },
+   "cell": {
+    "n": "Epithelial cell",
+    "h": "תאים צמודים מאוד בשכבה רציפה; כמעט אין חומר בין-תאי.",
+    "l": [
+     110,
+     76
+    ]
+   },
+   "nucleus": {
+    "n": "Nucleus",
+    "h": "גרעין התא.",
+    "l": [
+     230,
+     76,
+     230,
+     94
+    ]
+   },
+   "bm": {
+    "n": "Basement membrane",
+    "h": "שתי שכבות: basal lamina + reticular lamina.",
+    "l": [
+     4,
+     172,
+     20,
+     152,
+     "start"
+    ]
+   },
+   "bl": {
+    "n": "Basal lamina",
+    "h": "קרובה לאפיתל ומופרשת על ידו: collagen + laminin (שנקשר ל-integrins).",
+    "l": [
+     256,
+     232,
+     256,
+     142
+    ]
+   },
+   "rl": {
+    "n": "Reticular lamina",
+    "h": "קרובה לרקמת החיבור: collagen שמייצרים fibroblasts.",
+    "l": [
+     126,
+     232,
+     126,
+     152
+    ]
+   },
+   "ct": {
+    "n": "Connective tissue",
+    "h": "מתחת לאפיתל. מספקת לו חומרי מזון, כי האפיתל avascular.",
+    "l": [
+     84,
+     206
+    ]
+   },
+   "vessel": {
+    "n": "Blood vessel",
+    "h": "כלי הדם נמצאים ברקמת החיבור, לא באפיתל.",
+    "l": [
+     398,
+     226,
+     322,
+     198,
+     "end"
+    ]
+   }
+  }
+ },
+ "carbons": {
+  "vb": "0 0 400 236",
+  "body": "\n<g data-p=\"base\"><line x1=\"64\" y1=\"128\" x2=\"86\" y2=\"128\" class=\"s\" style=\"stroke-width:5\"/><line x1=\"64\" y1=\"128\" x2=\"86\" y2=\"128\" class=\"hz\" style=\"stroke-width:16\"/></g>\n<g data-p=\"base\"><line x1=\"124\" y1=\"128\" x2=\"146\" y2=\"128\" class=\"s\" style=\"stroke-width:5\"/><line x1=\"124\" y1=\"128\" x2=\"146\" y2=\"128\" class=\"hz\" style=\"stroke-width:16\"/></g>\n<g data-p=\"base\"><line x1=\"184\" y1=\"128\" x2=\"206\" y2=\"128\" class=\"s\" style=\"stroke-width:5\"/><line x1=\"184\" y1=\"128\" x2=\"206\" y2=\"128\" class=\"hz\" style=\"stroke-width:16\"/></g>\n<g data-p=\"base\"><line x1=\"244\" y1=\"128\" x2=\"266\" y2=\"128\" class=\"s\" style=\"stroke-width:5\"/><line x1=\"244\" y1=\"128\" x2=\"266\" y2=\"128\" class=\"hz\" style=\"stroke-width:16\"/></g>\n<g data-p=\"base\"><line x1=\"304\" y1=\"128\" x2=\"326\" y2=\"128\" class=\"s\" style=\"stroke-width:5\"/><line x1=\"304\" y1=\"128\" x2=\"326\" y2=\"128\" class=\"hz\" style=\"stroke-width:16\"/></g>\n<g data-p=\"sub\"><line x1=\"105\" y1=\"109\" x2=\"105\" y2=\"90\" class=\"s\" style=\"stroke-width:3\"/><line x1=\"105\" y1=\"109\" x2=\"105\" y2=\"90\" class=\"hz\" style=\"stroke-width:16\"/></g>\n<g data-p=\"sub\"><line x1=\"105\" y1=\"147\" x2=\"105\" y2=\"166\" class=\"s\" style=\"stroke-width:3\"/><line x1=\"105\" y1=\"147\" x2=\"105\" y2=\"166\" class=\"hz\" style=\"stroke-width:16\"/></g>\n<g data-p=\"sub\"><line x1=\"225\" y1=\"109\" x2=\"225\" y2=\"90\" class=\"s\" style=\"stroke-width:3\"/><line x1=\"225\" y1=\"109\" x2=\"225\" y2=\"90\" class=\"hz\" style=\"stroke-width:16\"/></g>\n<g data-p=\"prim\" data-a=\"base\"><circle class=\"f2 s\" cx=\"45\" cy=\"128\" r=\"19\"/><g class=\"orient\"><text x=\"45\" y=\"132\" text-anchor=\"middle\" style=\"font-size:12px;fill:var(--text)\">CH₃</text></g></g>\n<g data-p=\"quat\" data-a=\"base\"><circle class=\"f1 s\" cx=\"105\" cy=\"128\" r=\"19\"/><g class=\"orient\"><text x=\"105\" y=\"132\" text-anchor=\"middle\" style=\"font-size:12px;fill:var(--text)\">C</text></g></g>\n<g data-p=\"sec\" data-a=\"base\"><circle class=\"f3 s\" cx=\"165\" cy=\"128\" r=\"19\"/><g class=\"orient\"><text x=\"165\" y=\"132\" text-anchor=\"middle\" style=\"font-size:12px;fill:var(--text)\">CH₂</text></g></g>\n<g data-p=\"tert\" data-a=\"base\"><circle class=\"f5 s\" cx=\"225\" cy=\"128\" r=\"19\"/><g class=\"orient\"><text x=\"225\" y=\"132\" text-anchor=\"middle\" style=\"font-size:12px;fill:var(--text)\">CH</text></g></g>\n<g data-p=\"sec\" data-a=\"base\"><circle class=\"f3 s\" cx=\"285\" cy=\"128\" r=\"19\"/><g class=\"orient\"><text x=\"285\" y=\"132\" text-anchor=\"middle\" style=\"font-size:12px;fill:var(--text)\">CH₂</text></g></g>\n<g data-p=\"prim\" data-a=\"base\"><circle class=\"f2 s\" cx=\"345\" cy=\"128\" r=\"19\"/><g class=\"orient\"><text x=\"345\" y=\"132\" text-anchor=\"middle\" style=\"font-size:12px;fill:var(--text)\">CH₃</text></g></g>\n<g data-p=\"prim\" data-a=\"sub\"><circle class=\"f2 s\" cx=\"105\" cy=\"71\" r=\"19\"/><g class=\"orient\"><text x=\"105\" y=\"75\" text-anchor=\"middle\" style=\"font-size:12px;fill:var(--text)\">CH₃</text></g></g>\n<g data-p=\"prim\" data-a=\"sub\"><circle class=\"f2 s\" cx=\"105\" cy=\"185\" r=\"19\"/><g class=\"orient\"><text x=\"105\" y=\"189\" text-anchor=\"middle\" style=\"font-size:12px;fill:var(--text)\">CH₃</text></g></g>\n<g data-p=\"prim\" data-a=\"sub\"><circle class=\"f2 s\" cx=\"225\" cy=\"71\" r=\"19\"/><g class=\"orient\"><text x=\"225\" y=\"75\" text-anchor=\"middle\" style=\"font-size:12px;fill:var(--text)\">CH₃</text></g></g>\n<g class=\"orient\"><text x=\"61\" y=\"158\">1</text><text x=\"121\" y=\"158\">2</text><text x=\"181\" y=\"158\">3</text><text x=\"241\" y=\"158\">4</text><text x=\"301\" y=\"158\">5</text><text x=\"361\" y=\"158\">6</text></g>",
+  "parts": {
+   "prim": {
+    "n": "Primary C (1°)",
+    "h": "קשור ישירות לפחמן אחד בלבד. כל ה-CH₃ כאן: קצות השרשרת ושלושת ה-methyl.",
+    "l": [
+     8,
+     100,
+     36,
+     113,
+     "start"
+    ]
+   },
+   "sec": {
+    "n": "Secondary C (2°)",
+    "h": "קשור לשני פחמנים: ה-CH₂ במקומות 3 ו-5.",
+    "l": [
+     165,
+     226,
+     165,
+     147
+    ]
+   },
+   "tert": {
+    "n": "Tertiary C (3°)",
+    "h": "קשור לשלושה פחמנים: פחמן 4 (CH), שנושא methyl.",
+    "l": [
+     262,
+     98,
+     241,
+     117,
+     "start"
+    ]
+   },
+   "quat": {
+    "n": "Quaternary C (4°)",
+    "h": "קשור לארבעה פחמנים ואין עליו מימן: פחמן 2, עם שני methyl.",
+    "l": [
+     8,
+     24,
+     92,
+     112,
+     "start"
+    ]
+   },
+   "base": {
+    "n": "Base chain",
+    "h": "השרשרת הרציפה הארוכה ביותר: 6 פחמנים ← hexane. ממספרים מהקצה הקרוב להסתעפות (משמאל).",
+    "l": [
+     395,
+     200,
+     318,
+     131,
+     "end"
+    ]
+   },
+   "sub": {
+    "n": "Substituent (methyl)",
+    "h": "הסתעפות מהשרשרת = alkyl group. כאן שלושה methyl, על 2, 2 ו-4 ← 2,2,4-trimethyl.",
+    "l": [
+     250,
+     24,
+     229,
+     52,
+     "start"
+    ]
+   }
+  }
+ },
+ "benzene": {
+  "vb": "0 0 400 236",
+  "body": "\n\n<line x1=\"200.0\" y1=\"68.0\" x2=\"255.4\" y2=\"100.0\" class=\"s\" style=\"stroke-width:3\"/>\n<line x1=\"255.4\" y1=\"100.0\" x2=\"255.4\" y2=\"164.0\" class=\"s\" style=\"stroke-width:3\"/>\n<line x1=\"255.4\" y1=\"164.0\" x2=\"200.0\" y2=\"196.0\" class=\"s\" style=\"stroke-width:3\"/>\n<line x1=\"200.0\" y1=\"196.0\" x2=\"144.6\" y2=\"164.0\" class=\"s\" style=\"stroke-width:3\"/>\n<line x1=\"144.6\" y1=\"164.0\" x2=\"144.6\" y2=\"100.0\" class=\"s\" style=\"stroke-width:3\"/>\n<line x1=\"144.6\" y1=\"100.0\" x2=\"200.0\" y2=\"68.0\" class=\"s\" style=\"stroke-width:3\"/>\n<g data-p=\"ring\"><circle cx=\"200\" cy=\"132\" r=\"34\" class=\"hz\" style=\"fill:transparent;stroke-width:14\"/><circle cx=\"200\" cy=\"132\" r=\"34\" fill=\"none\" class=\"s\" style=\"stroke-width:3\"/></g>\n<line x1=\"200\" y1=\"50.0\" x2=\"200\" y2=\"28.0\" class=\"s\" style=\"stroke-width:3\"/>\n<g data-p=\"sub\"><rect x=\"176\" y=\"2.0\" width=\"48\" height=\"26\" rx=\"8\" class=\"f4 s\"/><g class=\"orient\"><text x=\"200\" y=\"20.0\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">OH</text></g></g>\n<g data-p=\"c1\"><circle class=\"f1 s\" cx=\"200.0\" cy=\"68.0\" r=\"18\"/><g class=\"orient\"><text x=\"200.0\" y=\"73.0\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">1</text></g></g>\n<g data-p=\"ortho\"><circle class=\"f2 s\" cx=\"255.4\" cy=\"100.0\" r=\"18\"/><g class=\"orient\"><text x=\"255.4\" y=\"105.0\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">2</text></g></g>\n<g data-p=\"meta\"><circle class=\"f3 s\" cx=\"255.4\" cy=\"164.0\" r=\"18\"/><g class=\"orient\"><text x=\"255.4\" y=\"169.0\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">3</text></g></g>\n<g data-p=\"para\"><circle class=\"f5 s\" cx=\"200.0\" cy=\"196.0\" r=\"18\"/><g class=\"orient\"><text x=\"200.0\" y=\"201.0\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">4</text></g></g>\n<g data-p=\"meta\"><circle class=\"f3 s\" cx=\"144.6\" cy=\"164.0\" r=\"18\"/><g class=\"orient\"><text x=\"144.6\" y=\"169.0\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">5</text></g></g>\n<g data-p=\"ortho\"><circle class=\"f2 s\" cx=\"144.6\" cy=\"100.0\" r=\"18\"/><g class=\"orient\"><text x=\"144.6\" y=\"105.0\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">6</text></g></g>",
+  "parts": {
+   "c1": {
+    "n": "C1 (OH carbon)",
+    "h": "הפחמן שנושא את הקבוצה שנותנת את שם הבסיס (OH ← phenol). הוא תמיד 1 ולא כותבים את המספר.",
+    "l": [
+     232,
+     34,
+     214,
+     58,
+     "start"
+    ]
+   },
+   "ortho": {
+    "n": "ortho: 2 and 6",
+    "h": "הפחמנים הצמודים לפחמן 1. שני מתמירים ב-1,2 = ortho.",
+    "l": [
+     282,
+     104,
+     272,
+     101,
+     "start"
+    ]
+   },
+   "meta": {
+    "n": "meta: 3 and 5",
+    "h": "פחמן אחד מפריד מפחמן 1. שני מתמירים ב-1,3 = meta.",
+    "l": [
+     282,
+     184,
+     270,
+     168,
+     "start"
+    ]
+   },
+   "para": {
+    "n": "para: 4",
+    "h": "מול פחמן 1. שני מתמירים ב-1,4 = para.",
+    "l": [
+     232,
+     230,
+     216,
+     206,
+     "start"
+    ]
+   },
+   "ring": {
+    "n": "Delocalized electrons",
+    "h": "העיגול = 6 אלקטרונים שמשותפים לכל הטבעת (resonance). כל קשרי C–C זהים.",
+    "l": [
+     8,
+     136,
+     166,
+     132,
+     "start"
+    ]
+   },
+   "sub": {
+    "n": "Hydroxyl group (–OH)",
+    "h": "בנזן + OH = phenol. ‏NH₂ ← aniline, ‏CH₃ ← toluene, ‏CHO ← benzaldehyde, ‏COOH ← benzoic acid.",
+    "l": [
+     8,
+     20,
+     174,
+     15,
+     "start"
+    ]
+   }
+  }
+ },
+ "ester": {
+  "vb": "0 0 400 236",
+  "body": "\n\n<line x1=\"128\" y1=\"140\" x2=\"170\" y2=\"140\" class=\"s\" style=\"stroke-width:3\"/>\n<line x1=\"206\" y1=\"140\" x2=\"244\" y2=\"140\" class=\"s\" style=\"stroke-width:3\"/>\n<line x1=\"276\" y1=\"140\" x2=\"304\" y2=\"140\" class=\"s\" style=\"stroke-width:3\"/>\n<line x1=\"184\" y1=\"122\" x2=\"184\" y2=\"88\" class=\"s\" style=\"stroke-width:3\"/><line x1=\"192\" y1=\"122\" x2=\"192\" y2=\"88\" class=\"s\" style=\"stroke-width:3\"/>\n<g data-p=\"acyl\"><rect x=\"40\" y=\"124\" width=\"88\" height=\"32\" rx=\"9\" class=\"f2 s\"/><g class=\"orient\"><text x=\"84\" y=\"145\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">CH₃CH₂</text></g></g>\n<g data-p=\"carbonyl\"><circle class=\"f1 s\" cx=\"188\" cy=\"140\" r=\"18\"/><g class=\"orient\"><text x=\"188\" y=\"145\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">C</text></g><circle class=\"f1 s\" cx=\"188\" cy=\"70\" r=\"18\"/><g class=\"orient\"><text x=\"188\" y=\"75\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">O</text></g></g>\n<g data-p=\"link\"><circle class=\"f3 s\" cx=\"260\" cy=\"140\" r=\"16\"/><g class=\"orient\"><text x=\"260\" y=\"145\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">O</text></g></g>\n<g data-p=\"alkyl\"><rect x=\"304\" y=\"124\" width=\"56\" height=\"32\" rx=\"9\" class=\"f5 s\"/><g class=\"orient\"><text x=\"332\" y=\"145\" text-anchor=\"middle\" style=\"font-size:13px;fill:var(--text)\">CH₃</text></g></g>",
+  "parts": {
+   "acyl": {
+    "n": "Chain from the acid",
+    "h": "CH₃CH₂ + פחמן הקרבוניל = 3 פחמנים מ-propanoic acid ← propanoate (המילה השנייה).",
+    "l": [
+     40,
+     200,
+     84,
+     157,
+     "start"
+    ]
+   },
+   "carbonyl": {
+    "n": "Carbonyl C=O",
+    "h": "ה-C=O תמיד בצד של החומצה. ממספרים ממנו (C1).",
+    "l": [
+     220,
+     40,
+     204,
+     64,
+     "start"
+    ]
+   },
+   "link": {
+    "n": "Ester oxygen",
+    "h": "ה-O היחיד מחבר בין החלקים. בהידרוליזה הקשר כאן נשבר ומתקבלים חומצה וכוהל.",
+    "l": [
+     262,
+     108,
+     260,
+     123,
+     "middle"
+    ]
+   },
+   "alkyl": {
+    "n": "Alkyl (from alcohol)",
+    "h": "CH₃ מ-methanol ← methyl (המילה הראשונה בשם): methyl propanoate.",
+    "l": [
+     396,
+     200,
+     332,
+     157,
+     "end"
+    ]
+   }
+  }
+ }
+}

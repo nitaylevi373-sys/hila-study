@@ -1,0 +1,572 @@
+{
+ "id": "gen_econfig",
+ "subject": "chem",
+ "group": "atom",
+ "title": "מבנה אלקטרוני ותכונות מחזוריות",
+ "en": "C1.4 Electron Configuration and Periodic Characteristics",
+ "summary": "\n<h3>שלושת כללי המילוי</h3>\n<ol>\n<li><b>Aufbau</b>: ממלאים תת-שכבות לפי סדר אנרגיה עולה.</li>\n<li><b>Hund</b>: בתת-שכבה, כל אורביטל מקבל אלקטרון אחד (כולם <b>באותו ספין</b>) לפני שמוסיפים אלקטרון שני.</li>\n<li><b>Pauli</b>: עד 2 אלקטרונים באורביטל, בספינים הפוכים.</li>\n</ol>\n\n<h3>סדר המילוי</h3>\n<div class=\"formula\">1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p → 5s → 4d → 5p → 6s → 4f → 5d → 6p → 7s → 5f → 6d → 7p</div>\n<p><b>4s מתמלאת לפני 3d</b>. דוגמאות: חנקן (7): 1s² 2s² 2p³. מנגן (25): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵.</p>\n\n<h3>קונפיגורציה מקוצרת</h3>\n<p>כותבים את הגז האציל הקודם בסוגריים ואחריו את השאר. כלור: <b>[Ne] 3s² 3p⁵</b>. טכנציום: <b>[Kr] 5s² 4d⁵</b>.</p>\n\n<h3>קונפיגורציה וטבלה מחזורית</h3>\n<ul>\n<li><b>Distinguishing electron</b> = האלקטרון האחרון שנוסף. קובע אם היסוד באזור s, p, d או f.</li>\n<li><b>Valence shell</b> = השכבה החיצונית. <b>אלקטרוני ערכיות</b> = האלקטרונים בה. יסודות באותה קבוצה = אותו מספר אלקטרוני ערכיות; באותו מחזור = אותה שכבת ערכיות.</li>\n<li>קבוצה 5A: <b>ns² np³</b> (5 אלקטרוני ערכיות). קבוצה 2A: 2. קבוצה 7A: 7.</li>\n<li><b>Core electrons</b> = כל האלקטרונים שאינם ערכיות.</li>\n<li>אלקטרונים לא מזווגים: יוד (53) ב-5p⁵ יש <b>1</b>. חנקן ב-2p³ יש <b>3</b>.</li>\n</ul>\n\n<h3>חריגים</h3>\n<p>עקב קרבת האנרגיות של 4s ו-3d: <b>Cr: [Ar] 4s¹ 3d⁵</b>, <b>Cu: [Ar] 4s¹ 3d¹⁰</b>, וכן Ag ו-Au (s¹ d¹⁰).</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>בקונפיגורציה כותבים את 3d <b>אחרי</b> 4s, וממלאים 4s קודם.</li>\n<li>בסכום המעריכים מקבלים את מספר האלקטרונים (המספר האטומי של אטום ניטרלי).</li>\n<li>[Kr] 5s² 4d¹⁰ 5p²: שורה <b>5</b>, קבוצה <b>4A</b>.</li>\n</ul></div>\n<h3>עוד פרטים מהשיעור</h3>\n<ul>\n<li><b>דיאגרמת אורביטלים</b>: מציירים כל אורביטל כתיבה וכל אלקטרון כחץ. רואים כמה אלקטרונים בכל אורביטל ומה הספין שלהם.</li>\n<li>שורה 5 בבלוק d היא <b>4d</b>, לא 5d. הבלוק d ממלא את השכבה n − 1.</li>\n<li>אלקטרוני d אינם חלק מהשכבה החיצונית (למשל קבוצה 5A בשורה 4: 4s² 4p³).</li>\n<li>חריגים נוספים: <b>Ag</b> [Kr] 5s¹ 4d¹⁰ · <b>Au</b> [Xe] 4f¹⁴ 6s¹ 5d¹⁰.</li>\n</ul>",
+ "summaryEn": "\n<h3>The three filling rules</h3>\n<ol>\n<li><b>Aufbau</b>: fill subshells in order of increasing energy.</li>\n<li><b>Hund</b>: within a subshell, every orbital gets one electron (all with the <b>same spin</b>) before any gets a second.</li>\n<li><b>Pauli</b>: at most 2 electrons per orbital, with opposite spins.</li>\n</ol>\n\n<h3>Filling order</h3>\n<div class=\"formula\">1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p → 5s → 4d → 5p → 6s → 4f → 5d → 6p → 7s → 5f → 6d → 7p</div>\n<p><b>4s fills before 3d</b>. Examples: nitrogen (7): 1s² 2s² 2p³. Manganese (25): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵.</p>\n\n<h3>Condensed configuration</h3>\n<p>Write the preceding noble gas in brackets, then the rest. Chlorine: <b>[Ne] 3s² 3p⁵</b>. Technetium: <b>[Kr] 5s² 4d⁵</b>.</p>\n\n<h3>Configuration and the periodic table</h3>\n<ul>\n<li><b>Distinguishing electron</b> = the last electron added. It decides whether the element is in the s, p, d or f area.</li>\n<li><b>Valence shell</b> = outermost shell. <b>Valence electrons</b> = the electrons in it. Same group = same number of valence electrons; same period = same valence shell.</li>\n<li>Group 5A: <b>ns² np³</b> (5 valence electrons). Group 2A: 2. Group 7A: 7.</li>\n<li><b>Core electrons</b> = all electrons that are not valence electrons.</li>\n<li>Unpaired electrons: iodine (53), 5p⁵, has <b>1</b>. Nitrogen, 2p³, has <b>3</b>.</li>\n</ul>\n\n<h3>Exceptions</h3>\n<p>Because 4s and 3d have close energies: <b>Cr: [Ar] 4s¹ 3d⁵</b>, <b>Cu: [Ar] 4s¹ 3d¹⁰</b>, and also Ag and Au (s¹ d¹⁰).</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>In the written configuration 3d goes <b>after</b> 4s, and 4s is filled first.</li>\n<li>The sum of the exponents is the number of electrons (the atomic number of a neutral atom).</li>\n<li>[Kr] 5s² 4d¹⁰ 5p²: row <b>5</b>, group <b>4A</b>.</li>\n</ul></div>\n<h3>More details from the lesson</h3>\n<ul>\n<li><b>Orbital diagram</b>: each orbital is a box and each electron an arrow. It shows how many electrons are in each orbital and their spins.</li>\n<li>The d block of row 5 is <b>4d</b>, not 5d. The d block fills shell n − 1.</li>\n<li>d electrons are not part of the outermost shell (e.g. group 5A in row 4: 4s² 4p³).</li>\n<li>More exceptions: <b>Ag</b> [Kr] 5s¹ 4d¹⁰ · <b>Au</b> [Xe] 4f¹⁴ 6s¹ 5d¹⁰.</li>\n</ul>",
+ "cards": [
+  [
+   "Aufbau principle",
+   "Fill subshells in order of increasing energy"
+  ],
+  [
+   "Hund’s rule",
+   "Each orbital in a subshell gets one electron (same spin) before any gets a second"
+  ],
+  [
+   "Pauli exclusion principle",
+   "Max 2 electrons per orbital, with opposite spins"
+  ],
+  [
+   "Does 4s or 3d fill first?",
+   "4s fills before 3d"
+  ],
+  [
+   "Configuration of N (7)",
+   "1s² 2s² 2p³ (3 unpaired electrons)"
+  ],
+  [
+   "Condensed configuration of Cl",
+   "[Ne] 3s² 3p⁵"
+  ],
+  [
+   "Valence electrons",
+   "Electrons in the outermost shell; same number for all elements in a group"
+  ],
+  [
+   "Core electrons",
+   "Electrons that are not valence electrons"
+  ],
+  [
+   "Outer configuration of group 5A",
+   "ns² np³ (5 valence electrons)"
+  ],
+  [
+   "Distinguishing electron",
+   "The last electron added; defines s, p, d or f area"
+  ],
+  [
+   "Chromium and copper",
+   "Cr: [Ar] 4s¹ 3d⁵\nCu: [Ar] 4s¹ 3d¹⁰ (half- and full-filled d subshell)"
+  ],
+  [
+   "[Kr] 5s² 4d¹⁰ 5p² is found in…",
+   "Row 5, group 4A (Sn)"
+  ],
+  [
+   "Orbital diagram",
+   "Boxes and arrows: shows how many electrons are in each orbital and their spins"
+  ],
+  [
+   "Silver and gold exceptions",
+   "Ag: [Kr] 5s¹ 4d¹⁰ · Au: [Xe] 4f¹⁴ 6s¹ 5d¹⁰"
+  ],
+  [
+   "d block row number",
+   "The d block of row 5 is 4d, not 5d (d fills n − 1)"
+  ],
+  [
+   "Are d electrons valence electrons?",
+   "No. d block electrons are not part of the outermost shell, e.g. group 5A in row 4 is 4s² 4p³"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which atom has the configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁷?",
+   "o": [
+    "Ni",
+    "Co",
+    "Fe",
+    "Mn"
+   ],
+   "a": 1,
+   "e": "סכום האלקטרונים 2+2+6+2+6+2+7 = 27, וזה קובלט (Co).",
+   "eEn": "The electrons add up to 2+2+6+2+6+2+7 = 27, which is cobalt (Co)."
+  },
+  {
+   "q": "The complete electron configuration of vanadium (element 23) is:",
+   "o": [
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p³",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d³",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵"
+   ],
+   "a": 2,
+   "e": "סה״כ 23 אלקטרונים: 18 עד 3p, ועוד 4s² ו-3d³.",
+   "eEn": "23 electrons in total: 18 up to 3p, then 4s² and 3d³."
+  },
+  {
+   "q": "Which general outer configuration belongs to group 5A?",
+   "o": [
+    "ns² np⁵",
+    "ns² np³",
+    "ns² np⁴",
+    "ns² np⁶"
+   ],
+   "a": 1,
+   "e": "לקבוצה 5A יש 5 אלקטרוני ערכיות: ns² np³.",
+   "eEn": "Group 5A has 5 valence electrons: ns² np³."
+  },
+  {
+   "q": "How many valence electrons do all alkaline earth metals have?",
+   "o": [
+    "1",
+    "2",
+    "7",
+    "5"
+   ],
+   "a": 1,
+   "e": "מתכות אלקליות עפרוריות (2A) הן עם 2 אלקטרוני ערכיות.",
+   "eEn": "Alkaline earth metals (2A) have 2 valence electrons."
+  },
+  {
+   "q": "How many unpaired electrons does an iodine atom (element 53) have?",
+   "o": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "a": 3,
+   "e": "יוד בקבוצה 7A: ‏5p⁵, אורביטל אחד עם אלקטרון בודד.",
+   "eEn": "Iodine is in group 7A: 5p⁵, one orbital with a single electron."
+  },
+  {
+   "q": "The condensed electron configuration of Tc (technetium) is:",
+   "o": [
+    "[Kr] 5s² 4d⁵",
+    "[Ar] 4s¹ 3d⁵",
+    "[Kr] 5s¹ 4d⁶",
+    "[Ar] 5s² 4d⁵"
+   ],
+   "a": 0,
+   "e": "טכנציום בשורה 5, קבוצה 7B: ‏[Kr] 5s² 4d⁵.",
+   "eEn": "Technetium is in row 5, group 7B: [Kr] 5s² 4d⁵."
+  },
+  {
+   "q": "In which row and group is the element with [Kr] 5s² 4d¹⁰ 5p²?",
+   "o": [
+    "Row 4, group 4A",
+    "Row 5, group 4A",
+    "Row 5, group 5A",
+    "Row 4, group 5A"
+   ],
+   "a": 1,
+   "e": "השכבה הגבוהה היא n=5 ויש 4 אלקטרוני ערכיות (5s² 5p²): שורה 5, קבוצה 4A.",
+   "eEn": "The highest shell is n = 5 and there are 4 valence electrons (5s² 5p²): row 5, group 4A."
+  },
+  {
+   "q": "Which is the actual (not the predicted) configuration of copper?",
+   "o": [
+    "[Ar] 4s¹ 3d¹⁰",
+    "[Ar] 3d¹¹",
+    "[Ar] 4s² 3d¹⁰",
+    "[Ar] 4s² 3d⁹"
+   ],
+   "a": 0,
+   "e": "נחושת חריגה: אלקטרון עובר מ-4s ל-3d ומתקבלת תת-שכבה d מלאה.",
+   "eEn": "Copper is an exception: one electron moves from 4s to 3d, giving a full d subshell."
+  },
+  {
+   "q": "How many valence electrons are in 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p³?",
+   "o": [
+    "5",
+    "7",
+    "3",
+    "1"
+   ],
+   "a": 0,
+   "e": "אלקטרוני הערכיות הם בשכבה n=4: 4s² 4p³ = 5.",
+   "eEn": "Valence electrons are in shell n = 4: 4s² 4p³ = 5."
+  },
+  {
+   "q": "An atom has 3 electrons in its 2p subshell. Which arrangement follows Hund’s rule?",
+   "o": [
+    "Two electrons in one p orbital and the other two orbitals empty",
+    "One electron in each of the three p orbitals, all with the same spin",
+    "Two orbitals with one electron each, with opposite spins, and the third empty",
+    "Two electrons in one p orbital and one in a second"
+   ],
+   "a": 1,
+   "e": "לפי כלל הונד כל אורביטל בתת-שכבה מקבל אלקטרון אחד, כולם באותו ספין, לפני שאורביטל מקבל אלקטרון שני.",
+   "eEn": "By Hund’s rule each orbital of the subshell gets one electron, all with the same spin, before any orbital gets a second one."
+  },
+  {
+   "q": "Which set contains elements with the same number of valence electrons?",
+   "o": [
+    "Li, Na, K",
+    "C, N, O",
+    "Cl, Ar, K",
+    "Na, Mg, Al"
+   ],
+   "a": 0,
+   "e": "אותו מספר אלקטרוני ערכיות = אותה קבוצה (עמודה). Li, Na, K הם בקבוצה 1A, עם אלקטרון ערכיות אחד.",
+   "eEn": "The same number of valence electrons means the same group (column). Li, Na and K are all in group 1A, with one valence electron."
+  },
+  {
+   "q": "What is the actual ground-state configuration of silver (Ag)?",
+   "o": [
+    "[Kr] 5s¹ 4d¹⁰",
+    "[Kr] 5s² 4d⁹",
+    "[Ar] 4s¹ 3d¹⁰",
+    "[Kr] 5s² 4d¹⁰"
+   ],
+   "a": 0,
+   "e": "כמו נחושת, גם בכסף תת-שכבה d מלאה יציבה יותר: [Kr] 5s¹ 4d¹⁰ ולא [Kr] 5s² 4d⁹.",
+   "eEn": "Like copper, silver prefers a full d subshell: [Kr] 5s¹ 4d¹⁰, not the predicted [Kr] 5s² 4d⁹."
+  },
+  {
+   "q": "How many unpaired electrons does a nitrogen atom have?",
+   "o": [
+    "3",
+    "2",
+    "0",
+    "1"
+   ],
+   "a": 0,
+   "e": "חנקן: 1s² 2s² 2p³. שלושת אלקטרוני ה-2p נמצאים בשלושה אורביטלים נפרדים, ולכן 3 לא מזווגים.",
+   "eEn": "Nitrogen is 1s² 2s² 2p³. The three 2p electrons sit in three separate orbitals, so there are 3 unpaired electrons."
+  }
+ ],
+ "exam": [
+  {
+   "q": "1s² 2s² 2p⁶ 3s² 3p⁴ is the electron configuration of:",
+   "o": [
+    "Sulfur",
+    "Silicon",
+    "Chlorine",
+    "Selenium"
+   ],
+   "a": 0,
+   "e": "סכום האלקטרונים: 2+2+6+2+4 = 16, המספר האטומי של גופרית.",
+   "eEn": "The electrons add up to 2+2+6+2+4 = 16, the atomic number of sulfur."
+  },
+  {
+   "q": "What is the condensed electron configuration of calcium (element 20)?",
+   "o": [
+    "[Ar] 3d²",
+    "[Ar] 4s²",
+    "[Kr] 4s²",
+    "[Ne] 4s²"
+   ],
+   "a": 1,
+   "e": "הגז האציל הקודם לסידן הוא ארגון (18), ואחריו 2 אלקטרונים ב-4s.",
+   "eEn": "The noble gas before calcium is argon (18), followed by 2 electrons in 4s."
+  },
+  {
+   "q": "How many valence electrons does phosphorus (element 15) have?",
+   "o": [
+    "2",
+    "5",
+    "15",
+    "3"
+   ],
+   "a": 1,
+   "e": "זרחן: 1s² 2s² 2p⁶ 3s² 3p³. בשכבה 3 יש 2 + 3 = 5 אלקטרונים. זו קבוצה 5A.",
+   "eEn": "Phosphorus is 1s² 2s² 2p⁶ 3s² 3p³. Shell 3 holds 2 + 3 = 5 electrons. It is in group 5A."
+  },
+  {
+   "q": "Which subshell is filled immediately after 3p?",
+   "o": [
+    "4p",
+    "3d",
+    "4s",
+    "3s"
+   ],
+   "a": 2,
+   "e": "סדר המילוי: 3s, 3p, 4s, 3d. תת-שכבה 4s מתמלאת לפני 3d.",
+   "eEn": "The filling order is 3s, 3p, 4s, 3d. The 4s subshell fills before 3d."
+  },
+  {
+   "q": "Elements whose outer configuration is ns² np⁵ belong to which group?",
+   "o": [
+    "8A",
+    "6A",
+    "5A",
+    "7A"
+   ],
+   "a": 3,
+   "e": "2 + 5 = 7 אלקטרוני ערכיות: קבוצה 7A, ההלוגנים.",
+   "eEn": "2 + 5 = 7 valence electrons: group 7A, the halogens."
+  },
+  {
+   "q": "Which atom has the actual ground-state configuration [Ar] 4s¹ 3d⁵?",
+   "o": [
+    "Vanadium",
+    "Manganese",
+    "Iron",
+    "Chromium"
+   ],
+   "a": 3,
+   "e": "כרום הוא חריג: [Ar] 4s¹ 3d⁵ (תת-שכבה d חצי מלאה). מנגן הוא [Ar] 4s² 3d⁵.",
+   "eEn": "Chromium is an exception: [Ar] 4s¹ 3d⁵ (a half-filled d subshell). Manganese is [Ar] 4s² 3d⁵."
+  },
+  {
+   "q": "How many unpaired electrons does an oxygen atom (1s² 2s² 2p⁴) have?",
+   "o": [
+    "2",
+    "4",
+    "0",
+    "1"
+   ],
+   "a": 0,
+   "e": "ארבעת אלקטרוני ה-2p: שלושה אורביטלים מקבלים אחד כל אחד, והרביעי מזווג עם אחד מהם. נשארים 2 לא מזווגים.",
+   "eEn": "Of the four 2p electrons, each of three orbitals gets one and the fourth pairs with one of them. Two stay unpaired."
+  },
+  {
+   "q": "In which row and group is the element with the configuration [Ar] 4s² 3d¹⁰ 4p⁵?",
+   "o": [
+    "Row 3, group 7A",
+    "Row 4, group 5A",
+    "Row 4, group 7A",
+    "Row 5, group 7A"
+   ],
+   "a": 2,
+   "e": "שכבת הערכיות היא 4, ולכן שורה 4. בשכבה זו 2 + 5 = 7 אלקטרונים: קבוצה 7A (ברום).",
+   "eEn": "The valence shell is 4, so row 4. It holds 2 + 5 = 7 electrons: group 7A (bromine)."
+  },
+  {
+   "q": "Which rule says an orbital holds at most two electrons, and only with opposite spins?",
+   "o": [
+    "Pauli exclusion principle",
+    "Octet rule",
+    "Aufbau principle",
+    "Hund’s rule"
+   ],
+   "a": 0,
+   "e": "עקרון האיסור של פאולי: עד 2 אלקטרונים באורביטל, בספינים הפוכים.",
+   "eEn": "The Pauli exclusion principle: at most 2 electrons per orbital, with opposite spins."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה כלל מילוי?",
+    "bins": {
+     "au": "Aufbau principle",
+     "hu": "Hund’s rule",
+     "pa": "Pauli exclusion principle"
+    },
+    "items": [
+     [
+      "Fill the lowest-energy subshell first",
+      "au"
+     ],
+     [
+      "4s fills before 3d",
+      "au"
+     ],
+     [
+      "Each orbital gets one electron before any gets a second",
+      "hu"
+     ],
+     [
+      "Why nitrogen has three unpaired 2p electrons",
+      "hu"
+     ],
+     [
+      "Unpaired electrons in a subshell share the same spin",
+      "hu"
+     ],
+     [
+      "At most 2 electrons per orbital",
+      "pa"
+     ],
+     [
+      "Two electrons in one orbital have opposite spins",
+      "pa"
+     ],
+     [
+      "No two electrons share all four quantum numbers",
+      "pa"
+     ]
+    ]
+   },
+   {
+    "t": "כמה אלקטרוני ערכיות?",
+    "bins": {
+     "1": "1",
+     "2": "2",
+     "5": "5",
+     "7": "7"
+    },
+    "items": [
+     [
+      "Sodium",
+      "1"
+     ],
+     [
+      "Potassium",
+      "1"
+     ],
+     [
+      "Lithium",
+      "1"
+     ],
+     [
+      "Magnesium",
+      "2"
+     ],
+     [
+      "Calcium",
+      "2"
+     ],
+     [
+      "Barium",
+      "2"
+     ],
+     [
+      "Nitrogen",
+      "5"
+     ],
+     [
+      "Phosphorus",
+      "5"
+     ],
+     [
+      "Arsenic",
+      "5",
+      "ארסן: ‏4s² 4p³, חמישה אלקטרונים בשכבה 4."
+     ],
+     [
+      "Fluorine",
+      "7"
+     ],
+     [
+      "Chlorine",
+      "7"
+     ],
+     [
+      "Bromine",
+      "7"
+     ]
+    ]
+   },
+   {
+    "t": "כמה אלקטרונים לא מזווגים באטום הבסיסי?",
+    "bins": {
+     "0": "0",
+     "1": "1",
+     "2": "2",
+     "3": "3"
+    },
+    "items": [
+     [
+      "Helium",
+      "0"
+     ],
+     [
+      "Neon",
+      "0"
+     ],
+     [
+      "Magnesium",
+      "0",
+      "3s² מלא ואין אלקטרונים לא מזווגים."
+     ],
+     [
+      "Sodium",
+      "1"
+     ],
+     [
+      "Fluorine",
+      "1",
+      "2p⁵: אורביטל אחד עם אלקטרון בודד."
+     ],
+     [
+      "Boron",
+      "1"
+     ],
+     [
+      "Carbon",
+      "2",
+      "2p²: שני אורביטלים נפרדים לפי כלל הונד."
+     ],
+     [
+      "Oxygen",
+      "2"
+     ],
+     [
+      "Sulfur",
+      "2"
+     ],
+     [
+      "Nitrogen",
+      "3"
+     ],
+     [
+      "Phosphorus",
+      "3"
+     ]
+    ]
+   },
+   {
+    "t": "לפי סדר המילוי או חריג?",
+    "bins": {
+     "reg": "Follows the filling order",
+     "exc": "Exception"
+    },
+    "items": [
+     [
+      "Chromium",
+      "exc",
+      "[Ar] 4s¹ 3d⁵: תת-שכבה d חצי מלאה."
+     ],
+     [
+      "Copper",
+      "exc",
+      "[Ar] 4s¹ 3d¹⁰: תת-שכבה d מלאה."
+     ],
+     [
+      "Silver",
+      "exc"
+     ],
+     [
+      "Gold",
+      "exc"
+     ],
+     [
+      "Iron",
+      "reg"
+     ],
+     [
+      "Calcium",
+      "reg"
+     ],
+     [
+      "Zinc",
+      "reg",
+      "[Ar] 4s² 3d¹⁰ הוא לפי הסדר."
+     ],
+     [
+      "Nickel",
+      "reg"
+     ],
+     [
+      "Manganese",
+      "reg"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "סדר מילוי תת-השכבות (מהנמוכה לגבוהה)",
+    "steps": [
+     "1s",
+     "2s",
+     "2p",
+     "3s",
+     "3p",
+     "4s",
+     "3d",
+     "4p",
+     "5s"
+    ],
+    "note": "שימי לב: 4s מתמלאת לפני 3d."
+   }
+  ]
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "id": "protists",
+ "subject": "bio",
+ "group": "micro",
+ "title": "פרוטיסטים",
+ "en": "3.5 Protists",
+ "summary": "\n<h3>מה זה פרוטיסט?</h3>\n<ul>\n<li>קבוצה <b>לא פורמלית</b> של <b>אאוקריוטים</b> מגוונים, בעיקר <b>במים</b>.</li>\n<li>חד-תאיים, <b>מושבות</b> (colonial), או רב-תאיים פשוטים. שונים בגודל, מבנה, רבייה ותזונה.</li>\n<li>כוללים: <b>algae</b> (אצות), <b>water molds</b>, <b>slime molds</b>, <b>protozoa</b>.</li>\n<li>אאוקריוט = פרוטיסט אם <b>אי אפשר לסווג אותו</b> כפטרייה, צמח או חיה.</li>\n</ul>\n\n<h3>תנועה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>אמצעי</th><th>תיאור</th></tr>\n<tr><td><b>Pseudopodia</b></td><td>שלוחות ציטופלזמה שנדחפות קדימה, והציטופלזמה מאחור נמשכת אחריהן (amoeba)</td></tr>\n<tr><td><b>Cilia</b></td><td>אברונים <b>קצרים</b> דמויי שערות שמנופפים</td></tr>\n<tr><td><b>Flagella</b></td><td>אברונים <b>ארוכים</b> דמויי שוט</td></tr></table></div>\n<p>רוב הפרוטיסטים תנועתיים בשלב כלשהו; לחלקם יותר מדרך תנועה אחת.</p>\n\n<h3>תזונה</h3>\n<ul>\n<li>רוב האצות: <b>autotrophic</b> – פוטוסינתזה.</li>\n<li>הטרוטרופים: חלק ב<b>ספיגה</b> (כמו פטריות), חלק \"אוכלים\" כמו חיות – <b>phagocytosis</b>.</li>\n<li>חלק <b>מחליפים</b>: אוטוטרופים בזמנים מסוימים והטרוטרופים באחרים.</li>\n<li>חלק <b>טפילים</b> – חיים בתוך מאכסן וסופגים ממנו מזון.</li>\n</ul>\n\n<h3>מחלות מטפילים פרוטיסטים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>טפיל</th><th>נשא</th><th>תסמינים / הערות</th></tr>\n<tr><td><b>Malaria</b></td><td><b>Plasmodium</b></td><td><b>יתושה נקבה</b> (Anopheles gambiae) ובני אדם</td><td>חום, עייפות, הקאות, כאבי ראש, עד תרדמת ומוות. <b>~2 מיליון</b> מתים בשנה; מחזור חיים מורכב מאוד</td></tr>\n<tr><td><b>African sleeping sickness</b></td><td><b>Trypanosoma brucei</b></td><td><b>Tsetse flies</b></td><td>חום, ישנוניות, קושי בדיבור; פוגע ב-<b>CNS</b></td></tr>\n<tr><td><b>Leishmaniasis</b></td><td><b>Leishmania</b></td><td><b>Sand flies</b></td><td><b>פצעים בעור</b>; רוב מחלימים בלי טיפול, לפעמים קטלני</td></tr>\n<tr><td><b>Toxoplasmosis</b></td><td><b>Toxoplasma gondii</b></td><td><b>חתולים</b> (מעיים)</td><td>דמוי שפעת או נוירולוגי; <b>מסוכן בתחילת הריון</b></td></tr>\n<tr><td><b>Trichomoniasis</b></td><td><b>Trichomonas vaginalis</b> (protozoan)</td><td>בני אדם – <b>מחלת מין</b></td><td>נשים: הפרשה וריח רע; <b>גברים לרוב בלי תסמינים</b></td></tr></table></div>\n\n<div class=\"tip\">טריק לנשאים: <b>מ</b>לריה–<b>יתוש</b> · <b>ש</b>ינה–<b>tsetse</b> · <b>L</b>eishmania–<b>sand</b> · <b>T</b>oxo–<b>חתול</b> · <b>T</b>richo–<b>מגע מיני</b>.</div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>פרוטיסטים הם אאוקריוטים (לא פרוקריוטים!).</li>\n<li>Cilia קצרים, flagella ארוכים, pseudopodia = amoeba.</li>\n<li>Toxoplasma = חתולים, מסוכן בהריון. Trichomonas = מחלת מין.</li>\n<li>מלריה: נשא = יתושה <b>נקבה</b>.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is a protist?</h3>\n<ul>\n<li>An <b>informal</b> group of diverse <b>eukaryotes</b>, mostly <b>aquatic</b>.</li>\n<li>Unicellular, <b>colonial</b>, or simple multicellular. They vary in size, structure, reproduction and nutrition.</li>\n<li>Include: <b>algae</b>, <b>water molds</b>, <b>slime molds</b>, <b>protozoa</b>.</li>\n<li>A eukaryote is a protist if it <b>cannot be classified</b> as a fungus, plant or animal.</li>\n</ul>\n\n<h3>Movement</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Means</th><th>Description</th></tr>\n<tr><td><b>Pseudopodia</b></td><td>Cytoplasmic extensions pushed forward, with the trailing cytoplasm pulled after them (amoeba)</td></tr>\n<tr><td><b>Cilia</b></td><td><b>Short</b> hairlike organelles that wave</td></tr>\n<tr><td><b>Flagella</b></td><td><b>Long</b> whiplike organelles</td></tr></table></div>\n<p>Most protists are motile at some stage; some have more than one way of moving.</p>\n\n<h3>Nutrition</h3>\n<ul>\n<li>Most algae: <b>autotrophic</b> – photosynthesis.</li>\n<li>Heterotrophs: some by <b>absorption</b> (like fungi), some “eat” like animals – <b>phagocytosis</b>.</li>\n<li>Some <b>switch</b>: autotrophic at certain times and heterotrophic at others.</li>\n<li>Some are <b>parasites</b> – living inside a host and absorbing food from it.</li>\n</ul>\n\n<h3>Diseases caused by protist parasites</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>Parasite</th><th>Carrier</th><th>Symptoms / notes</th></tr>\n<tr><td><b>Malaria</b></td><td><b>Plasmodium</b></td><td><b>Female mosquitoes</b> (Anopheles gambiae) and humans</td><td>Fever, fatigue, vomiting, headaches, up to coma and death. <b>~2 million</b> deaths a year; very complex life cycle</td></tr>\n<tr><td><b>African sleeping sickness</b></td><td><b>Trypanosoma brucei</b></td><td><b>Tsetse flies</b></td><td>Fever, sleepiness, difficulty speaking; affects the <b>CNS</b></td></tr>\n<tr><td><b>Leishmaniasis</b></td><td><b>Leishmania</b></td><td><b>Sand flies</b></td><td><b>Skin sores</b>; most recover without treatment, sometimes fatal</td></tr>\n<tr><td><b>Toxoplasmosis</b></td><td><b>Toxoplasma gondii</b></td><td><b>Cats</b> (intestines)</td><td>Flu-like or neurological; <b>dangerous in early pregnancy</b></td></tr>\n<tr><td><b>Trichomoniasis</b></td><td><b>Trichomonas vaginalis</b> (protozoan)</td><td>Humans – <b>sexually transmitted</b></td><td>Women: discharge and odor; <b>men usually symptomless</b></td></tr></table></div>\n\n<div class=\"tip\">Carrier mnemonic: <b>M</b>alaria–<b>M</b>osquito · <b>S</b>leeping sickness–tsetse · <b>L</b>eishmania–sand flies · <b>T</b>oxo–ca<b>t</b>s · <b>T</b>richo–sexual contact.</div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Protists are eukaryotes (not prokaryotes!).</li>\n<li>Cilia are short, flagella long, pseudopodia = amoeba.</li>\n<li>Toxoplasma = cats, dangerous in pregnancy. Trichomonas = STD.</li>\n<li>Malaria: the carrier is the <b>female</b> mosquito.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Protists – definition",
+   "Informal group of diverse eukaryotes (mostly aquatic) that cannot be classified as fungi, plants or animals"
+  ],
+  [
+   "Protist body forms",
+   "Unicellular, colonial, or simple multicellular"
+  ],
+  [
+   "Groups included in protists",
+   "Algae, water molds, slime molds, protozoa"
+  ],
+  [
+   "Pseudopodia",
+   "Cytoplasmic extensions pushed out at the leading edge (amoeba movement)"
+  ],
+  [
+   "Cilia",
+   "Short hairlike organelles that wave"
+  ],
+  [
+   "Flagella",
+   "Long whiplike organelles that lash"
+  ],
+  [
+   "Nutrition of protist algae",
+   "Mostly autotrophic – photosynthesis"
+  ],
+  [
+   "Heterotrophic protists – 2 ways",
+   "Absorption (like fungi) or ingestion by phagocytosis (like animals)"
+  ],
+  [
+   "Parasitic protists",
+   "Live inside a host and absorb nutrition from it"
+  ],
+  [
+   "Malaria – parasite & carrier",
+   "Plasmodium; female Anopheles mosquitoes and humans"
+  ],
+  [
+   "Malaria – facts",
+   "~2 million deaths per year; very complex life cycle; fever, vomiting, coma or death"
+  ],
+  [
+   "African sleeping sickness",
+   "Trypanosoma brucei; tsetse flies; affects the CNS (sleepiness, difficulty speaking)"
+  ],
+  [
+   "Leishmaniasis",
+   "Leishmania; sand flies; skin sores; most recover without treatment"
+  ],
+  [
+   "Toxoplasmosis",
+   "Toxoplasma gondii; cats (intestines); dangerous in early pregnancy"
+  ],
+  [
+   "Trichomoniasis",
+   "Trichomonas vaginalis; sexually transmitted; women – discharge and odor, men usually no symptoms"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Protists are:",
+   "o": [
+    "Prokaryotes",
+    "A type of bacteria",
+    "Acellular particles",
+    "Eukaryotes that are not fungi, plants or animals"
+   ],
+   "a": 3,
+   "e": "פרוטיסט = אאוקריוט שלא ניתן לסווג כפטרייה, צמח או חיה.",
+   "eEn": "Protist = a eukaryote that cannot be classified as a fungus, plant or animal."
+  },
+  {
+   "q": "Amoebas move by means of:",
+   "o": [
+    "Cilia",
+    "Sex pili",
+    "Pseudopodia",
+    "Flagella"
+   ],
+   "a": 2,
+   "e": "Pseudopodia = שלוחות ציטופלזמה שנדחפות קדימה.",
+   "eEn": "Pseudopodia = cytoplasmic extensions pushed forward."
+  },
+  {
+   "q": "Short hairlike organelles used for locomotion are called:",
+   "o": [
+    "Hyphae",
+    "Cilia",
+    "Pseudopodia",
+    "Flagella"
+   ],
+   "a": 1,
+   "e": "Cilia קצרים; flagella ארוכים כמו שוט.",
+   "eEn": "Cilia are short; flagella are long like a whip."
+  },
+  {
+   "q": "Most protist algae obtain their nutrients by:",
+   "o": [
+    "Absorption",
+    "Phagocytosis",
+    "Parasitism",
+    "Photosynthesis"
+   ],
+   "a": 3,
+   "e": "רוב האצות אוטוטרופיות ומבצעות פוטוסינתזה.",
+   "eEn": "Most algae are autotrophic and photosynthesize."
+  },
+  {
+   "q": "Which statement about protist nutrition is correct?",
+   "o": [
+    "All protists are autotrophic",
+    "All protists are heterotrophic",
+    "Protists never ingest food",
+    "Some protists switch between autotrophic and heterotrophic modes"
+   ],
+   "a": 3,
+   "e": "יש פרוטיסטים שמחליפים מצב תזונה לפי הזמן.",
+   "eEn": "Some protists switch nutrition mode depending on the time."
+  },
+  {
+   "q": "Malaria is caused by:",
+   "o": [
+    "Leishmania",
+    "Toxoplasma gondii",
+    "Trypanosoma brucei",
+    "Plasmodium"
+   ],
+   "a": 3,
+   "e": "Plasmodium, שמועבר על ידי יתושות נקבה.",
+   "eEn": "Plasmodium, transmitted by female mosquitoes."
+  },
+  {
+   "q": "African sleeping sickness is transmitted by:",
+   "o": [
+    "Female mosquitoes",
+    "Cats",
+    "Tsetse flies",
+    "Sand flies"
+   ],
+   "a": 2,
+   "e": "Trypanosoma brucei מועבר בזבובי tsetse ופוגע ב-CNS.",
+   "eEn": "Trypanosoma brucei is transmitted by tsetse flies and affects the CNS."
+  },
+  {
+   "q": "Toxoplasmosis is particularly dangerous for:",
+   "o": [
+    "Children over 10",
+    "Men",
+    "Cats",
+    "Women in early-stage pregnancy"
+   ],
+   "a": 3,
+   "e": "Toxoplasma gondii מגיע מחתולים ומסוכן בתחילת הריון.",
+   "eEn": "Toxoplasma gondii comes from cats and is dangerous in early pregnancy."
+  },
+  {
+   "q": "Skin sores transmitted by sand flies are typical of:",
+   "o": [
+    "Malaria",
+    "Toxoplasmosis",
+    "Trichomoniasis",
+    "Leishmaniasis"
+   ],
+   "a": 3,
+   "e": "Leishmania; רוב החולים מחלימים בלי טיפול.",
+   "eEn": "Leishmania; most patients recover without treatment."
+  },
+  {
+   "q": "Trichomoniasis:",
+   "o": [
+    "Is caused by a fungus",
+    "Is a sexually transmitted disease; men usually show no symptoms",
+    "Affects mainly the central nervous system",
+    "Is transmitted by mosquitoes"
+   ],
+   "a": 1,
+   "e": "Trichomonas vaginalis הוא protozoan שעובר במגע מיני.",
+   "eEn": "Trichomonas vaginalis is a protozoan transmitted sexually."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מי מעביר את המחלה?",
+    "bins": {
+     "m": "Female mosquitoes",
+     "ts": "Tsetse flies",
+     "sf": "Sand flies",
+     "c": "Cats",
+     "sx": "Sexual contact"
+    },
+    "items": [
+     [
+      "Malaria (Plasmodium)",
+      "m"
+     ],
+     [
+      "African sleeping sickness (Trypanosoma)",
+      "ts"
+     ],
+     [
+      "Leishmaniasis",
+      "sf"
+     ],
+     [
+      "Toxoplasmosis",
+      "c"
+     ],
+     [
+      "Trichomoniasis",
+      "sx"
+     ]
+    ]
+   }
+  ]
+ }
+}

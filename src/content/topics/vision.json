@@ -1,0 +1,685 @@
+{
+ "id": "vision",
+ "subject": "bio",
+ "group": "neuro",
+ "title": "מערכת הראייה",
+ "en": "4.2D The Visual System",
+ "summary": "\n<h3>גלים אלקטרומגנטיים ואור</h3>\n<ul>\n<li>קרינה אלקטרומגנטית: גלים שנבדלים זה מזה ב<b>אורך הגל</b> (המרחק בין שתי פסגות). הספקטרום כולל גמא, רנטגן, UV, אור נראה, אינפרא-אדום, מיקרוגל ורדיו.</li>\n<li>העין קולטת <b>אור נראה</b>: אורכי גל של כ-<b>400–700 nm</b>. ‏400 nm = סגול, ‏700 nm = אדום.</li>\n<li>עצם נראה בצבע של אורכי הגל שהוא <b>מחזיר</b>. ‏<b>לבן</b> מחזיר את כל אורכי הגל, ‏<b>שחור</b> בולע את כולם.</li>\n</ul>\n\n<h3>שלוש שכבות בדופן גלגל העין</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>שכבה</th><th>חלקים</th><th>תפקיד</th></tr>\n<tr><td><b>Fibrous tunic</b> (חיצונית)</td><td><b>Cornea</b> (קדמי)<br><b>Sclera</b> (אחורי)</td><td>קרנית שקופה ומעוקלת שעוזרת למקד את האור.<br>ה\"לבן\" של העין: נותן צורה וקשיחות, מגן ומשמש עיגון לשרירי העין.</td></tr>\n<tr><td><b>Vascular tunic / uvea</b> (אמצעית)</td><td><b>Choroid</b>, ‏<b>ciliary body</b>, ‏<b>iris</b></td><td>Choroid: עשיר בכלי דם, מזין את הרשתית מאחור.</td></tr>\n<tr><td><b>Retina</b> (פנימית)</td><td>שכבה פיגמנטית + שכבה עצבית</td><td>תחילת מסלול הראייה</td></tr></table></div>\n\n<h3>Ciliary body</h3>\n<ul>\n<li><b>Ciliary processes</b>: קפלים עם נימי דם ש<b>מפרישים aqueous humor</b>.</li>\n<li><b>Ciliary muscle</b>: שריר חלק עגול. ההתכווצות שלו משנה את המתח ב-<b>zonular fibers</b> (הרצועות שמחזיקות את העדשה), וכך משנה את צורת העדשה לראייה קרובה או רחוקה.</li>\n</ul>\n\n<h3>הקשתית והאישון (Iris & pupil)</h3>\n<ul>\n<li>כמות ה-<b>melanin</b> בקשתית קובעת את צבע העיניים: הרבה = חום-שחור, מעט מאוד = כחול, בינוני = ירוק.</li>\n<li>הקשתית מווסתת את כמות האור שנכנסת דרך ה<b>אישון</b>. האישון נראה שחור כי רואים דרכו את הדופן האחורית הפיגמנטית. באור חזק ישיר הוא נראה אדום בגלל כלי הדם ברשתית.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>תנאי</th><th>מערכת</th><th>שריר</th><th>תוצאה</th></tr>\n<tr><td>אור חזק</td><td><b>פאראסימפתטית</b></td><td>Sphincter pupillae (מעגלי)</td><td><b>היצרות</b> האישון</td></tr>\n<tr><td>אור חלש</td><td><b>סימפתטית</b></td><td>Dilator pupillae (רדיאלי)</td><td><b>הרחבה</b> של האישון</td></tr></table></div>\n\n<h3>הרשתית (Retina)</h3>\n<ul>\n<li><b>שכבה פיגמנטית</b>: תאי אפיתל עם מלנין, בין ה-choroid לחלק העצבי.</li>\n<li><b>שכבה עצבית</b>: שלוש שכבות נוירונים, ‏<b>photoreceptors ← bipolar cells ← ganglion cells</b>.</li>\n<li>בשכבת התאים הדו-קוטביים יש גם <b>horizontal cells</b> ו-<b>amacrine cells</b>, שיוצרים מעגלים צדדיים ומשנים את האותות בדרך.</li>\n<li>האקסונים של תאי ה-ganglion יוצאים מהעין ב-<b>optic disc</b> ויוצרים את <b>עצב הראייה</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Rods</th><th>Cones</th></tr>\n<tr><td>כמות בכל רשתית</td><td>~<b>120 מיליון</b></td><td>~<b>6 מיליון</b></td></tr>\n<tr><td>תפקיד</td><td>ראייה ב<b>אור עמום</b>, בלי צבע</td><td>אור חזק יותר, <b>ראיית צבע</b></td></tr>\n<tr><td>סוגים</td><td>אחד</td><td>שלושה: כחול, ירוק, אדום</td></tr>\n<tr><td>פיגמנט</td><td><b>Rhodopsin</b></td><td><b>Photopsins</b></td></tr></table></div>\n<ul>\n<li><b>Optic disc</b> = <b>הכתם העיוור</b>: אין בו קולטנים. עוברים בו גם העורק והווריד המרכזיים של הרשתית.</li>\n<li><b>Macula lutea</b>: מרכז החלק האחורי של הרשתית. כשמסתכלים על משהו, מרכז המקולה, מרכז העדשה והעצם נמצאים בקו ישר.</li>\n<li><b>Fovea centralis</b>: שקע קטן במרכז המקולה, <b>רק cones</b>, אזור החדות הגבוהה ביותר.</li>\n</ul>\n\n<h3>חללי העין</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלל</th><th>מיקום</th><th>תוכן</th></tr>\n<tr><td><b>Anterior cavity</b></td><td>לפני העדשה. שני תאים: anterior chamber (בין הקרנית לקשתית) ו-posterior chamber (בין הקשתית לעדשה)</td><td><b>Aqueous humor</b>: נוזל מימי שקוף שמזין את העדשה והקרנית</td></tr>\n<tr><td><b>Vitreous chamber</b></td><td>בין העדשה לרשתית (החלל הגדול)</td><td><b>Vitreous body</b>: חומר ג׳לי שמצמיד את הרשתית ל-choroid</td></tr></table></div>\n<div class=\"tip\">מסלול ה-aqueous humor: נוצר ב-ciliary processes ← posterior chamber ← דרך האישון ← anterior chamber ← מתנקז ל-<b>canal of Schlemm</b> (scleral venous sinus) ← לדם.</div>\n\n<h3>יצירת התמונה</h3>\n<ul>\n<li><b>Refraction</b>: שבירת אור במעבר בין חומרים בצפיפות שונה. הקרנית והעדשה שוברות את האור כך שיתמקד על הרשתית.</li>\n<li>התמונה על הרשתית <b>הפוכה</b> (למעלה-למטה) וגם <b>מוחלפת ימין-שמאל</b>. המוח לומד לתקן את זה.</li>\n<li>מעצם במרחק <b>6 מטר ומעלה</b> הקרניים כמעט מקבילות.</li>\n<li>מעצם קרוב יותר הקרניים מתפזרות, וצריך לשבור אותן יותר: <b>accommodation</b>, כלומר העדשה נעשית מעוקלת יותר. עדשה קמורה (convex) מרכזת את הקרניים, וככל שהיא מעוקלת יותר, כוח המיקוד שלה גדול יותר.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>ראייה רחוקה</th><th>ראייה קרובה</th></tr>\n<tr><td>Ciliary muscle</td><td><b>רפוי</b></td><td><b>מתכווץ</b></td></tr>\n<tr><td>Zonular fibers</td><td>מתוחים</td><td>רפויים</td></tr>\n<tr><td>העדשה</td><td><b>שטוחה</b></td><td><b>מעוקלת</b></td></tr></table></div>\n<p><b>Near point</b>: המרחק הקרוב ביותר שאפשר למקד אליו. אצל מבוגר עם ראייה תקינה: <b>25 ס\"מ</b> (בילדים פחות).</p>\n\n<h3>בעיות שבירה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מצב</th><th>סיבה</th><th>איפה מתמקדת התמונה</th><th>רואים טוב</th></tr>\n<tr><td><b>Emmetropia</b> (תקין)</td><td>—</td><td>על הרשתית</td><td>הכול</td></tr>\n<tr><td><b>Myopia</b> (קוצר ראייה)</td><td>גלגל עין <b>ארוך</b> מדי או עדשה עבה מדי</td><td><b>לפני</b> הרשתית</td><td><b>קרוב</b></td></tr>\n<tr><td><b>Hyperopia</b> (רוחק ראייה)</td><td>גלגל עין <b>קצר</b> מדי או עדשה דקה מדי</td><td><b>מאחורי</b> הרשתית</td><td><b>רחוק</b></td></tr>\n<tr><td><b>Astigmatism</b></td><td>עקמומיות לא סדירה של הקרנית או העדשה</td><td>חלקים לא בפוקוס</td><td>ראייה מטושטשת או מעוותת</td></tr></table></div>\n\n<h3>פיגמנטים ועיבוד האות</h3>\n<ul>\n<li>בחלק <b>הפנימי</b> של הקולטן: הגרעין, הגולג׳י והרבה מיטוכונדריות. בחלק <b>החיצוני</b>: הפיגמנטים, מסודרים בדסקיות בממברנה.</li>\n<li>כל פיגמנט בנוי משני חלקים: <b>retinal</b> (נגזרת של <b>ויטמין A</b>, החלק שבולע אור) ו-<b>opsin</b> (גליקופרוטאין).</li>\n<li>כשה-retinal בולע אור, פחמן מספר 11 עובר מ-<b>cis ל-trans</b>. זה משנה את כמות הנוירוטרנסמיטר שמשתחרר לתאים הדו-קוטביים.</li>\n</ul>\n\n<h3>מסלול הראייה</h3>\n<div class=\"formula\">ganglion cells → optic nerve → optic chiasm → optic tract → thalamus (lateral geniculate nucleus) → optic radiations → occipital lobe</div>\n<ul>\n<li>ב-<b>optic chiasm</b> חלק מהאקסונים חוצים לצד השני וחלק לא.</li>\n<li>שדות הראייה של שתי העיניים חופפים: <b>ראייה בינוקולרית</b>, שעוזרת בתפיסת עומק ומרחק.</li>\n<li>לכל עין חצי <b>nasal</b> (מרכזי) וחצי <b>temporal</b> (היקפי) של שדה הראייה. אור מהחצי ה-nasal של השדה פוגע בחצי ה-temporal של הרשתית, ולהפך.</li>\n<li>מידע מה<b>חצי הימני</b> של שדה הראייה מגיע ל<b>צד השמאלי</b> של המוח, ולהפך.</li>\n</ul>\n\n<h3>מחלות עיניים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה זה</th><th>סיבות וטיפול</th></tr>\n<tr><td><b>Color blindness</b></td><td>חסרים חלק מה-cones או כולם</td><td>גנטי, בעיקר על כרומוזום <b>X</b>, ולכן שכיח יותר בגברים. הנפוץ: עיוורון אדום-ירוק</td></tr>\n<tr><td><b>Detached retina</b></td><td>הרשתית מתנתקת ממקומה</td><td>בדרך כלל ממכה בראש. ‏floaters והבזקים, ירידה בראייה. <b>מצב חירום</b> שדורש ניתוח</td></tr>\n<tr><td><b>Cataract</b></td><td>העדשה נעשית <b>עכורה</b></td><td>גיל, פציעה, סוכרת. ראייה כמו דרך חלון מעורפל. ניתוח להחלפת העדשה</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>אור חזק = פאראסימפתטי = היצרות. אור חלש = סימפתטי = הרחבה.</li>\n<li>ראייה קרובה: שריר ה-ciliary <b>מתכווץ</b> והעדשה <b>מתעגלת</b>. זה נשמע הפוך, אבל ההתכווצות משחררת את המתח מהרצועות.</li>\n<li>Myopia = רואים <b>קרוב</b> ולא רחוק, התמונה <b>לפני</b> הרשתית.</li>\n<li>ה-fovea: רק cones וחדות מקסימלית. ה-optic disc: אין קולטנים בכלל.</li>\n<li>Rods רבים בהרבה מ-cones (120 מול 6 מיליון), ואחראים לראייה בחושך.</li>\n</ul></div>",
+ "summaryEn": "<h3>Electromagnetic waves and light</h3>\n<ul>\n<li>Electromagnetic radiation: waves that differ in <b>wavelength</b> (the distance between two peaks). The spectrum includes gamma, X-ray, UV, visible light, infrared, microwave and radio.</li>\n<li>The eye detects <b>visible light</b>: wavelengths of about <b>400–700 nm</b>. 400 nm = violet, 700 nm = red.</li>\n<li>An object appears the color of the wavelengths it <b>reflects</b>. <b>White</b> reflects all wavelengths, <b>black</b> absorbs them all.</li>\n</ul>\n\n<h3>Three layers of the eyeball wall</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Layer</th><th>Parts</th><th>Function</th></tr>\n<tr><td><b>Fibrous tunic</b> (outer)</td><td><b>Cornea</b> (front)<br><b>Sclera</b> (back)</td><td>Transparent, curved cornea that helps focus light.<br>The “white” of the eye: gives shape and rigidity, protects and anchors the eye muscles.</td></tr>\n<tr><td><b>Vascular tunic / uvea</b> (middle)</td><td><b>Choroid</b>, <b>ciliary body</b>, <b>iris</b></td><td>Choroid: rich in blood vessels, nourishes the retina from behind.</td></tr>\n<tr><td><b>Retina</b> (inner)</td><td>Pigmented layer + neural layer</td><td>Start of the visual pathway</td></tr></table></div>\n\n<h3>Ciliary body</h3>\n<ul>\n<li><b>Ciliary processes</b>: folds with capillaries that <b>secrete aqueous humor</b>.</li>\n<li><b>Ciliary muscle</b>: a ring of smooth muscle. Its contraction changes the tension on the <b>zonular fibers</b> (ligaments holding the lens), which changes the lens shape for near or far vision.</li>\n</ul>\n\n<h3>Iris and pupil</h3>\n<ul>\n<li>The amount of <b>melanin</b> in the iris determines eye color: a lot = brown-black, very little = blue, medium = green.</li>\n<li>The iris regulates the amount of light entering through the <b>pupil</b>. The pupil looks black because you see the pigmented back wall through it. In direct bright light it looks red because of the retinal blood vessels.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Condition</th><th>System</th><th>Muscle</th><th>Result</th></tr>\n<tr><td>Bright light</td><td><b>Parasympathetic</b></td><td>Sphincter pupillae (circular)</td><td>Pupil <b>constricts</b></td></tr>\n<tr><td>Dim light</td><td><b>Sympathetic</b></td><td>Dilator pupillae (radial)</td><td>Pupil <b>dilates</b></td></tr></table></div>\n\n<h3>The retina</h3>\n<ul>\n<li><b>Pigmented layer</b>: epithelial cells with melanin, between the choroid and the neural part.</li>\n<li><b>Neural layer</b>: three layers of neurons, <b>photoreceptors → bipolar cells → ganglion cells</b>.</li>\n<li>The bipolar cell layer also has <b>horizontal cells</b> and <b>amacrine cells</b>, which form lateral circuits and modify signals on the way.</li>\n<li>Ganglion cell axons leave the eye at the <b>optic disc</b> and form the <b>optic nerve</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Rods</th><th>Cones</th></tr>\n<tr><td>Number per retina</td><td>~<b>120 million</b></td><td>~<b>6 million</b></td></tr>\n<tr><td>Role</td><td>Vision in <b>dim light</b>, no color</td><td>Brighter light, <b>color vision</b></td></tr>\n<tr><td>Types</td><td>One</td><td>Three: blue, green, red</td></tr>\n<tr><td>Pigment</td><td><b>Rhodopsin</b></td><td><b>Photopsins</b></td></tr></table></div>\n<ul>\n<li><b>Optic disc</b> = the <b>blind spot</b>: it has no receptors. The central retinal artery and vein also pass through it.</li>\n<li><b>Macula lutea</b>: the center of the posterior retina. When you look at something, the center of the macula, the center of the lens and the object are in a straight line.</li>\n<li><b>Fovea centralis</b>: a small pit in the center of the macula, <b>cones only</b>, the region of sharpest vision.</li>\n</ul>\n\n<h3>Cavities of the eye</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cavity</th><th>Location</th><th>Contents</th></tr>\n<tr><td><b>Anterior cavity</b></td><td>In front of the lens. Two chambers: anterior chamber (between cornea and iris) and posterior chamber (between iris and lens)</td><td><b>Aqueous humor</b>: clear watery fluid that nourishes the lens and cornea</td></tr>\n<tr><td><b>Vitreous chamber</b></td><td>Between the lens and the retina (the large cavity)</td><td><b>Vitreous body</b>: a jelly that holds the retina against the choroid</td></tr></table></div>\n<div class=\"tip\">Aqueous humor path: made by the ciliary processes → posterior chamber → through the pupil → anterior chamber → drains into the <b>canal of Schlemm</b> (scleral venous sinus) → into the blood.</div>\n\n<h3>Forming the image</h3>\n<ul>\n<li><b>Refraction</b>: bending of light as it passes between materials of different density. The cornea and lens bend light so it focuses on the retina.</li>\n<li>The image on the retina is <b>upside down</b> and also <b>reversed left–right</b>. The brain learns to correct this.</li>\n<li>From an object <b>6 m or more</b> away the rays are almost parallel.</li>\n<li>From a closer object the rays diverge and must be bent more: <b>accommodation</b>, meaning the lens becomes more curved. A convex lens converges rays, and the more curved it is, the greater its focusing power.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Far vision</th><th>Near vision</th></tr>\n<tr><td>Ciliary muscle</td><td><b>Relaxed</b></td><td><b>Contracted</b></td></tr>\n<tr><td>Zonular fibers</td><td>Taut</td><td>Slack</td></tr>\n<tr><td>The lens</td><td><b>Flat</b></td><td><b>Rounded</b></td></tr></table></div>\n<p><b>Near point</b>: the closest distance you can focus on. For an adult with normal vision: <b>25 cm</b> (less in children).</p>\n\n<h3>Refractive problems</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Condition</th><th>Cause</th><th>Where the image focuses</th><th>Sees well</th></tr>\n<tr><td><b>Emmetropia</b> (normal)</td><td>—</td><td>On the retina</td><td>Everything</td></tr>\n<tr><td><b>Myopia</b> (nearsightedness)</td><td>Eyeball too <b>long</b> or lens too thick</td><td><b>In front of</b> the retina</td><td><b>Near</b></td></tr>\n<tr><td><b>Hyperopia</b> (farsightedness)</td><td>Eyeball too <b>short</b> or lens too thin</td><td><b>Behind</b> the retina</td><td><b>Far</b></td></tr>\n<tr><td><b>Astigmatism</b></td><td>Irregular curvature of the cornea or lens</td><td>Parts out of focus</td><td>Blurred or distorted vision</td></tr></table></div>\n\n<h3>Pigments and signal processing</h3>\n<ul>\n<li>In the <b>inner</b> segment of the receptor: the nucleus, Golgi and many mitochondria. In the <b>outer</b> segment: the pigments, arranged in membrane discs.</li>\n<li>Each pigment has two parts: <b>retinal</b> (a <b>vitamin A</b> derivative, the light-absorbing part) and <b>opsin</b> (a glycoprotein).</li>\n<li>When retinal absorbs light, carbon 11 changes from <b>cis to trans</b>. This changes the amount of neurotransmitter released to the bipolar cells.</li>\n</ul>\n\n<h3>The visual pathway</h3>\n<div class=\"formula\">ganglion cells → optic nerve → optic chiasm → optic tract → thalamus (lateral geniculate nucleus) → optic radiations → occipital lobe</div>\n<ul>\n<li>At the <b>optic chiasm</b> some axons cross to the other side and some don’t.</li>\n<li>The visual fields of the two eyes overlap: <b>binocular vision</b>, which helps with depth and distance perception.</li>\n<li>Each eye has a <b>nasal</b> (central) and a <b>temporal</b> (peripheral) half of the visual field. Light from the nasal half of the field hits the temporal half of the retina, and vice versa.</li>\n<li>Information from the <b>right half</b> of the visual field reaches the <b>left side</b> of the brain, and vice versa.</li>\n</ul>\n\n<h3>Eye disorders</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disorder</th><th>What it is</th><th>Causes and treatment</th></tr>\n<tr><td><b>Color blindness</b></td><td>Some or all cones are missing</td><td>Genetic, mainly on the <b>X</b> chromosome, so more common in males. Most common: red–green</td></tr>\n<tr><td><b>Detached retina</b></td><td>The retina separates from its place</td><td>Usually from a blow to the head. Floaters and flashes, vision loss. An <b>emergency</b> requiring surgery</td></tr>\n<tr><td><b>Cataract</b></td><td>The lens becomes <b>cloudy</b></td><td>Age, injury, diabetes. Vision like through a foggy window. Surgery to replace the lens</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Bright light = parasympathetic = constriction. Dim light = sympathetic = dilation.</li>\n<li>Near vision: the ciliary muscle <b>contracts</b> and the lens <b>rounds up</b>. It sounds backwards, but the contraction releases tension on the ligaments.</li>\n<li>Myopia = you see <b>near</b> but not far, the image is <b>in front of</b> the retina.</li>\n<li>The fovea: cones only and maximal sharpness. The optic disc: no receptors at all.</li>\n<li>Rods far outnumber cones (120 vs 6 million) and are responsible for night vision.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Visible light wavelengths",
+   "About 400–700 nm (400 = violet, 700 = red)"
+  ],
+  [
+   "Why does an object look white / black?",
+   "White: reflects all visible wavelengths\nBlack: absorbs all of them"
+  ],
+  [
+   "Three layers of the eyeball wall",
+   "Fibrous tunic, vascular tunic (uvea), retina"
+  ],
+  [
+   "Fibrous tunic",
+   "Cornea (anterior) + sclera (posterior)"
+  ],
+  [
+   "Cornea",
+   "Transparent, curved; helps focus light onto the retina"
+  ],
+  [
+   "Sclera",
+   "The \"white\" of the eye: shape, rigidity, protection, muscle attachment"
+  ],
+  [
+   "Vascular tunic (uvea)",
+   "Choroid, ciliary body, iris"
+  ],
+  [
+   "Choroid",
+   "Highly vascular; nourishes the posterior retina"
+  ],
+  [
+   "Ciliary processes",
+   "Secrete aqueous humor"
+  ],
+  [
+   "Ciliary muscle",
+   "Changes tension of the zonular fibers → changes lens shape"
+  ],
+  [
+   "Eye color",
+   "Determined by the amount of melanin in the iris"
+  ],
+  [
+   "Pupil in bright light",
+   "Parasympathetic → sphincter pupillae contracts → constriction"
+  ],
+  [
+   "Pupil in dim light",
+   "Sympathetic → dilator pupillae contracts → dilation"
+  ],
+  [
+   "Neural retina – 3 layers",
+   "Photoreceptors → bipolar cells → ganglion cells"
+  ],
+  [
+   "Horizontal and amacrine cells",
+   "Lateral circuits in the bipolar layer that modify signals"
+  ],
+  [
+   "Rods",
+   "~120 million; dim light; no color; pigment rhodopsin"
+  ],
+  [
+   "Cones",
+   "~6 million; bright light; color (blue, green, red); pigments photopsins"
+  ],
+  [
+   "Optic disc",
+   "Where the optic nerve exits = blind spot (no rods or cones)"
+  ],
+  [
+   "Fovea centralis",
+   "Depression in the macula lutea; only cones; highest visual acuity"
+  ],
+  [
+   "Aqueous humor",
+   "Fills the anterior cavity; nourishes lens and cornea; drains into the canal of Schlemm"
+  ],
+  [
+   "Vitreous body",
+   "Jelly in the vitreous chamber; holds the retina against the choroid"
+  ],
+  [
+   "Refraction",
+   "Bending of light between substances of different density (cornea + lens)"
+  ],
+  [
+   "Image on the retina",
+   "Inverted and reversed right-to-left"
+  ],
+  [
+   "Accommodation",
+   "Lens becomes more curved for near vision"
+  ],
+  [
+   "Near vision – ciliary muscle and lens",
+   "Muscle contracts → zonular fibers relax → lens rounder"
+  ],
+  [
+   "Far vision – ciliary muscle and lens",
+   "Muscle relaxed → zonular fibers taut → lens flatter"
+  ],
+  [
+   "Near point",
+   "Closest focusing distance; ~25 cm in adults"
+  ],
+  [
+   "Myopia",
+   "Nearsightedness: eyeball too long / lens too thick → image in FRONT of retina"
+  ],
+  [
+   "Hyperopia",
+   "Farsightedness: eyeball too short / lens too thin → image BEHIND retina"
+  ],
+  [
+   "Astigmatism",
+   "Irregular curvature of the cornea or lens → blurred, distorted vision"
+  ],
+  [
+   "Parts of a photopigment",
+   "Retinal (vitamin A derivative, absorbs light) + opsin (glycoprotein)"
+  ],
+  [
+   "Effect of light on retinal",
+   "Carbon 11 changes from cis to trans"
+  ],
+  [
+   "Visual pathway",
+   "Optic nerve → optic chiasm → optic tract → lateral geniculate nucleus (thalamus) → optic radiations → occipital lobe"
+  ],
+  [
+   "Right visual field goes to…",
+   "The LEFT side of the brain (and vice versa)"
+  ],
+  [
+   "Color blindness",
+   "Missing cones; mostly X-linked → more common in males; red–green most common"
+  ],
+  [
+   "Cataract",
+   "Clouding of the lens; treated by lens replacement surgery"
+  ],
+  [
+   "Detached retina",
+   "Retina pulls away; floaters and flashes; emergency surgery"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The range of wavelengths of visible light is approximately:",
+   "o": [
+    "10–100 nm",
+    "400–700 nm",
+    "700–1000 nm",
+    "1–10 m"
+   ],
+   "a": 1,
+   "e": "העין קולטת אורכי גל של כ-400–700 nm. ‏400 הוא סגול ו-700 אדום.",
+   "eEn": "The eye detects wavelengths of about 400–700 nm. 400 is violet and 700 is red."
+  },
+  {
+   "q": "An object appears black because it:",
+   "o": [
+    "Emits no infrared radiation",
+    "Reflects only red light",
+    "Reflects all wavelengths of visible light",
+    "Absorbs all wavelengths of visible light"
+   ],
+   "a": 3,
+   "e": "עצם נראה בצבע שהוא מחזיר. שחור בולע את כל אורכי הגל, ולבן מחזיר את כולם.",
+   "eEn": "An object appears the color it reflects. Black absorbs all wavelengths, and white reflects them all."
+  },
+  {
+   "q": "Which structures make up the fibrous tunic of the eye?",
+   "o": [
+    "Retina and lens",
+    "Choroid and iris",
+    "Ciliary body and choroid",
+    "Cornea and sclera"
+   ],
+   "a": 3,
+   "e": "השכבה החיצונית כוללת את הקרנית מקדימה ואת הסקלרה מאחור.",
+   "eEn": "The outer layer includes the cornea in front and the sclera behind."
+  },
+  {
+   "q": "Aqueous humor is secreted by the:",
+   "o": [
+    "Retina",
+    "Lens",
+    "Ciliary processes",
+    "Canal of Schlemm"
+   ],
+   "a": 2,
+   "e": "נימי הדם ב-ciliary processes מפרישים את ה-aqueous humor. הוא מתנקז ב-canal of Schlemm.",
+   "eEn": "Capillaries in the ciliary processes secrete aqueous humor. It drains through the canal of Schlemm."
+  },
+  {
+   "q": "In bright light, the pupil constricts because:",
+   "o": [
+    "The ciliary muscle relaxes",
+    "The lens becomes flatter",
+    "Sympathetic fibers stimulate the dilator pupillae",
+    "Parasympathetic fibers stimulate the sphincter pupillae"
+   ],
+   "a": 3,
+   "e": "באור חזק מערכת העצבים הפאראסימפתטית מכווצת את השריר המעגלי, והאישון מצטמצם.",
+   "eEn": "In bright light the parasympathetic system contracts the circular muscle, and the pupil constricts."
+  },
+  {
+   "q": "Eye color is determined mainly by:",
+   "o": [
+    "The color of the aqueous humor",
+    "The number of cones",
+    "The thickness of the cornea",
+    "The amount of melanin in the iris"
+   ],
+   "a": 3,
+   "e": "הרבה מלנין נותן עיניים חומות-שחורות, מעט מאוד נותן כחול, וכמות בינונית נותנת ירוק.",
+   "eEn": "Lots of melanin gives brown-black eyes, very little gives blue, and a medium amount gives green."
+  },
+  {
+   "q": "What is the correct order of neural layers through which visual signals travel in the retina?",
+   "o": [
+    "Photoreceptor → bipolar → ganglion",
+    "Bipolar → photoreceptor → ganglion",
+    "Ganglion → bipolar → photoreceptor",
+    "Photoreceptor → ganglion → bipolar"
+   ],
+   "a": 0,
+   "e": "הקולטנים מעבירים לתאים הדו-קוטביים, ומשם לתאי ה-ganglion, שהאקסונים שלהם יוצרים את עצב הראייה.",
+   "eEn": "Receptors pass the signal to bipolar cells, then to ganglion cells, whose axons form the optic nerve."
+  },
+  {
+   "q": "Which statement about rods is correct?",
+   "o": [
+    "They allow vision in dim light",
+    "They provide color vision",
+    "They are concentrated in the fovea",
+    "There are about 6 million in each retina"
+   ],
+   "a": 0,
+   "e": "Rods (כ-120 מיליון) מאפשרים ראייה באור עמום ולא נותנים צבע. ב-fovea יש רק cones.",
+   "eEn": "Rods (about 120 million) allow vision in dim light and give no color. The fovea has only cones."
+  },
+  {
+   "q": "Why can we not see images that fall on the optic disc?",
+   "o": [
+    "It contains no photoreceptors",
+    "It has no blood supply",
+    "It is covered by the iris",
+    "It has only cones"
+   ],
+   "a": 0,
+   "e": "ב-optic disc יוצא עצב הראייה ואין בו rods או cones, ולכן הוא הכתם העיוור.",
+   "eEn": "The optic nerve leaves at the optic disc, which has no rods or cones, so it is the blind spot."
+  },
+  {
+   "q": "The area of highest visual acuity in the retina is the:",
+   "o": [
+    "Optic disc",
+    "Fovea centralis",
+    "Choroid",
+    "Ciliary body"
+   ],
+   "a": 1,
+   "e": "ה-fovea centralis, במרכז ה-macula lutea, מכיל רק cones ונותן את הראייה החדה ביותר.",
+   "eEn": "The fovea centralis, in the center of the macula lutea, has only cones and gives the sharpest vision."
+  },
+  {
+   "q": "Which substance holds the retina flush against the choroid?",
+   "o": [
+    "Vitreous body",
+    "Cerebrospinal fluid",
+    "Aqueous humor",
+    "Sebum"
+   ],
+   "a": 0,
+   "e": "ה-vitreous body, החומר הג׳לי בחלל האחורי, מצמיד את הרשתית ומאפשר תמונה ברורה.",
+   "eEn": "The vitreous body, the jelly in the posterior cavity, holds the retina in place and allows a clear image."
+  },
+  {
+   "q": "Aqueous humor drains into the blood through the:",
+   "o": [
+    "Zonular fibers",
+    "Optic disc",
+    "Fovea",
+    "Canal of Schlemm (scleral venous sinus)"
+   ],
+   "a": 3,
+   "e": "הנוזל זורם מה-posterior chamber דרך האישון ל-anterior chamber, ומשם מתנקז ב-canal of Schlemm לדם.",
+   "eEn": "The fluid flows from the posterior chamber through the pupil to the anterior chamber, then drains via the canal of Schlemm into the blood."
+  },
+  {
+   "q": "When focusing on a close object:",
+   "o": [
+    "The ciliary muscle contracts and the lens becomes more curved",
+    "The ciliary muscle relaxes and the lens flattens",
+    "The pupil dilates and the lens flattens",
+    "The zonular fibers become taut"
+   ],
+   "a": 0,
+   "e": "השריר מתכווץ, המתח ברצועות משתחרר, והעדשה מתעגלת (accommodation) כדי לשבור יותר את הקרניים המתפזרות.",
+   "eEn": "The muscle contracts, ligament tension is released, and the lens rounds up (accommodation) to bend diverging rays more."
+  },
+  {
+   "q": "The near point for an adult with normal vision is about:",
+   "o": [
+    "6 m",
+    "5 cm",
+    "1 m",
+    "25 cm"
+   ],
+   "a": 3,
+   "e": "זה המרחק הקרוב ביותר שאפשר למקד אליו: כ-25 ס\"מ, ובילדים פחות.",
+   "eEn": "This is the closest distance you can focus on: about 25 cm, and less in children."
+  },
+  {
+   "q": "In myopia (nearsightedness):",
+   "o": [
+    "The cornea has irregular curvature",
+    "The eyeball is too long and the image falls in front of the retina",
+    "The lens is cloudy",
+    "The eyeball is too short and the image falls behind the retina"
+   ],
+   "a": 1,
+   "e": "בקוצר ראייה גלגל העין ארוך מדי או העדשה עבה מדי, התמונה מתמקדת לפני הרשתית, ורואים טוב רק מקרוב.",
+   "eEn": "In myopia the eyeball is too long or the lens too thick, the image focuses in front of the retina, and only near objects are clear."
+  },
+  {
+   "q": "A person who sees distant objects clearly but not close ones most likely has:",
+   "o": [
+    "Color blindness",
+    "Hyperopia",
+    "Myopia",
+    "Cataract"
+   ],
+   "a": 1,
+   "e": "ברוחק ראייה התמונה מתמקדת מאחורי הרשתית, כי גלגל העין קצר מדי או העדשה דקה מדי.",
+   "eEn": "In hyperopia the image focuses behind the retina, because the eyeball is too short or the lens too thin."
+  },
+  {
+   "q": "The light-absorbing part of all visual photopigments is:",
+   "o": [
+    "Opsin",
+    "Melanin",
+    "Rhodopsin kinase",
+    "Retinal"
+   ],
+   "a": 3,
+   "e": "Retinal, נגזרת של ויטמין A, בולע את האור. ה-opsin הוא הגליקופרוטאין שמסייע לו.",
+   "eEn": "Retinal, a vitamin A derivative, absorbs light. Opsin is the glycoprotein that assists it."
+  },
+  {
+   "q": "When retinal absorbs light:",
+   "o": [
+    "It leaves the photoreceptor",
+    "It is converted to vitamin A",
+    "It changes from trans to cis at carbon 11",
+    "It changes from cis to trans at carbon 11"
+   ],
+   "a": 3,
+   "e": "פחמן 11 עובר מ-cis ל-trans, וזה משנה את כמות הנוירוטרנסמיטר שמשתחרר לתאים הדו-קוטביים.",
+   "eEn": "Carbon 11 changes from cis to trans, which changes the amount of neurotransmitter released to bipolar cells."
+  },
+  {
+   "q": "Most axons of the optic tract terminate in the:",
+   "o": [
+    "Hypothalamus",
+    "Cerebellum",
+    "Medulla oblongata",
+    "Lateral geniculate nucleus of the thalamus"
+   ],
+   "a": 3,
+   "e": "הם יוצרים סינפסה בגרעין ה-lateral geniculate בתלמוס, ומשם ה-optic radiations מגיעות לאונה העורפית.",
+   "eEn": "They synapse in the lateral geniculate nucleus of the thalamus, and from there the optic radiations reach the occipital lobe."
+  },
+  {
+   "q": "Visual information from the right half of each visual field is processed in:",
+   "o": [
+    "Both hemispheres equally",
+    "The left side of the brain",
+    "The cerebellum",
+    "The right occipital lobe"
+   ],
+   "a": 1,
+   "e": "בזכות ההצלבה החלקית ב-optic chiasm, החצי הימני של שדה הראייה מגיע לצד השמאלי של המוח.",
+   "eEn": "Thanks to the partial crossing at the optic chiasm, the right half of the visual field reaches the left side of the brain."
+  },
+  {
+   "q": "Red–green color blindness is more common in males because:",
+   "o": [
+    "Males have fewer rods",
+    "It is caused by head trauma",
+    "The genes are mostly on the X chromosome",
+    "Males have less melanin"
+   ],
+   "a": 2,
+   "e": "העיוורון נגרם בעיקר מגנים על כרומוזום X. לגברים יש X אחד בלבד, ולכן אין להם עותק תקין \"גיבוי\".",
+   "eEn": "It is caused mainly by genes on the X chromosome. Males have only one X, so they have no normal “backup” copy."
+  },
+  {
+   "q": "Clouding of the lens of the eye is called:",
+   "o": [
+    "Cataract",
+    "Astigmatism",
+    "Myopia",
+    "Detached retina"
+   ],
+   "a": 0,
+   "e": "קטרקט הוא עכירות של העדשה. הוא קשור לגיל, לפציעה ולסוכרת, ומטופל בהחלפת העדשה בניתוח.",
+   "eEn": "A cataract is clouding of the lens. It is linked to age, injury and diabetes, and treated by surgically replacing the lens."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "eye",
+    "t": "מבנה העין"
+   }
+  ],
+  "sort": [
+   {
+    "t": "באיזו שכבה של גלגל העין?",
+    "bins": {
+     "fi": "Fibrous tunic",
+     "va": "Vascular tunic",
+     "re": "Retina"
+    },
+    "items": [
+     [
+      "Cornea",
+      "fi"
+     ],
+     [
+      "Sclera",
+      "fi"
+     ],
+     [
+      "Choroid",
+      "va"
+     ],
+     [
+      "Ciliary body",
+      "va"
+     ],
+     [
+      "Iris",
+      "va"
+     ],
+     [
+      "Photoreceptors",
+      "re"
+     ],
+     [
+      "Bipolar cells",
+      "re"
+     ],
+     [
+      "Ganglion cells",
+      "re"
+     ],
+     [
+      "Fovea centralis",
+      "re"
+     ],
+     [
+      "Pigmented layer with melanin",
+      "re"
+     ]
+    ]
+   },
+   {
+    "t": "Rods או Cones?",
+    "bins": {
+     "r": "Rods",
+     "c": "Cones"
+    },
+    "items": [
+     [
+      "About 120 million per retina",
+      "r"
+     ],
+     [
+      "About 6 million per retina",
+      "c"
+     ],
+     [
+      "Vision in dim light",
+      "r"
+     ],
+     [
+      "Color vision",
+      "c"
+     ],
+     [
+      "Rhodopsin",
+      "r"
+     ],
+     [
+      "Photopsins",
+      "c"
+     ],
+     [
+      "The only photoreceptors in the fovea",
+      "c"
+     ],
+     [
+      "Three types: blue, green, red",
+      "c"
+     ]
+    ]
+   },
+   {
+    "t": "ראייה קרובה או רחוקה?",
+    "bins": {
+     "n": "Near vision",
+     "f": "Far vision"
+    },
+    "items": [
+     [
+      "Ciliary muscle contracts",
+      "n"
+     ],
+     [
+      "Ciliary muscle relaxed",
+      "f"
+     ],
+     [
+      "Lens more curved",
+      "n"
+     ],
+     [
+      "Lens flatter",
+      "f"
+     ],
+     [
+      "Zonular fibers taut",
+      "f"
+     ],
+     [
+      "Zonular fibers slack",
+      "n"
+     ],
+     [
+      "Accommodation",
+      "n"
+     ],
+     [
+      "Nearly parallel rays (6 m or more)",
+      "f"
+     ]
+    ]
+   },
+   {
+    "t": "Myopia או Hyperopia?",
+    "bins": {
+     "m": "Myopia",
+     "h": "Hyperopia"
+    },
+    "items": [
+     [
+      "Eyeball too long",
+      "m"
+     ],
+     [
+      "Eyeball too short",
+      "h"
+     ],
+     [
+      "Image in front of the retina",
+      "m"
+     ],
+     [
+      "Image behind the retina",
+      "h"
+     ],
+     [
+      "Sees near objects clearly",
+      "m"
+     ],
+     [
+      "Sees far objects clearly",
+      "h"
+     ],
+     [
+      "Lens thicker than normal",
+      "m"
+     ],
+     [
+      "Lens thinner than normal",
+      "h"
+     ]
+    ]
+   },
+   {
+    "t": "אור חזק או אור חלש?",
+    "bins": {
+     "b": "Bright light",
+     "d": "Dim light"
+    },
+    "items": [
+     [
+      "Parasympathetic fibers",
+      "b"
+     ],
+     [
+      "Sympathetic fibers",
+      "d"
+     ],
+     [
+      "Sphincter pupillae contracts",
+      "b"
+     ],
+     [
+      "Dilator pupillae contracts",
+      "d"
+     ],
+     [
+      "The pupil constricts",
+      "b"
+     ],
+     [
+      "The pupil dilates",
+      "d"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול האור בעין",
+    "steps": [
+     "Cornea",
+     "Aqueous humor (anterior chamber)",
+     "Pupil",
+     "Lens",
+     "Vitreous body",
+     "Retina"
+    ]
+   },
+   {
+    "t": "מסלול האות ברשתית",
+    "steps": [
+     "Photoreceptors",
+     "Bipolar cells",
+     "Ganglion cells",
+     "Optic nerve"
+    ]
+   },
+   {
+    "t": "מסלול הראייה למוח",
+    "steps": [
+     "Optic nerve",
+     "Optic chiasm",
+     "Optic tract",
+     "Lateral geniculate nucleus (thalamus)",
+     "Optic radiations",
+     "Primary visual cortex (occipital)"
+    ]
+   },
+   {
+    "t": "זרימת ה-aqueous humor",
+    "steps": [
+     "Ciliary processes",
+     "Posterior chamber",
+     "Pupil",
+     "Anterior chamber",
+     "Canal of Schlemm",
+     "Blood"
+    ]
+   }
+  ]
+ }
+}

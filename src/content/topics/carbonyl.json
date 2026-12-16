@@ -1,0 +1,505 @@
+{
+ "id": "carbonyl",
+ "subject": "chem",
+ "group": "org",
+ "title": "אלדהידים וקטונים",
+ "en": "8.8 Aldehydes and Ketones",
+ "summary": "\n<h3>קבוצת הקרבוניל</h3>\n<ul>\n<li>לשניהם אותה קבוצה פונקציונלית: <b>carbonyl</b> – ‏<b>C=O</b>.</li>\n<li><b>Aldehyde</b> (R–CHO): לפחמן הקרבוניל מחוברים <b>R אחד ו-H אחד</b>. היוצא מן הכלל: <b>formaldehyde</b> (HCHO) – שני H.</li>\n<li><b>Ketone</b> (R–CO–R′): לפחמן הקרבוניל מחוברות <b>שתי קבוצות R</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>‎</th><th>‎Aldehyde</th><th>‎Ketone</th></tr>\n<tr><td>מיקום ה-C=O</td><td>תמיד <b>בקצה</b> השרשרת</td><td><b>באמצע</b> השרשרת</td></tr>\n<tr><td>מינימום פחמנים</td><td>‎<b>1</b> (formaldehyde, HCHO)</td><td>‎<b>3</b> (acetone, CH₃COCH₃)</td></tr>\n<tr><td>סיומת IUPAC</td><td>‎<b>-al</b></td><td>‎<b>-one</b></td></tr>\n<tr><td>דוגמה</td><td>‎CH₃CHO = ethanal</td><td>‎CH₃COCH₃ = propanone</td></tr></table></div>\n<p>CH₃–O–CH₃ הוא <b>אתר</b> – אין בו C=O, ולכן הוא <b>לא</b> תרכובת קרבונילית.</p>\n\n<h3>מתן שם</h3>\n<ul>\n<li><b>אלדהידים</b>: מורידים את ה-e של האלקן ומוסיפים <b>al</b>. פחמן הקרבוניל = <b>1</b>, והמספר <b>לא נכתב</b>. אין אלדהידים טבעתיים (בהגדרה).</li>\n<li><b>קטונים</b>: מורידים e ומוסיפים <b>one</b>. ממספרים כך שהקרבוניל יקבל <b>מספר נמוך</b>, ו<b>כותבים את מיקומו</b> (2-pentanone).</li>\n<li><b>קטונים טבעתיים</b>: התחילית <b>cyclo</b>. פחמן הקרבוניל = 1 (לא כותבים), והכיוון בטבעת – למספרים הנמוכים למתמירים.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מבנה</th><th>שם</th></tr>\n<tr><td>‎CH₃CH(CH₃)CH₂CHO</td><td>‎<b>3-methylbutanal</b></td></tr>\n<tr><td>‎CH₃CH(CH₃)CH₂CH(CH₃)CH₂CHO</td><td>‎<b>3,5-dimethylhexanal</b></td></tr>\n<tr><td>‎CH₃COCH(CH₃)CH₂CH₃</td><td>‎<b>3-methyl-2-pentanone</b></td></tr>\n<tr><td>cyclopentanone עם שני methyl על אותו פחמן, שני מקומות מהקרבוניל</td><td>‎<b>3,3-dimethylcyclopentanone</b></td></tr></table></div>\n\n<h3>כמה קבוצות פונקציונליות</h3>\n<ul>\n<li>אלדהידים וקטונים: <b>מתחת</b> לחומצות ולאסטרים (ולאמידים), <b>מעל</b> כל השאר. ‏aldehyde &gt; ketone.</li>\n<li>עם קבוצות חלשות יותר (כוהל וכו') – הן נכתבות כמתמירים: OH = <b>hydroxy</b>.</li>\n<li>עם חומצה או אסטר – ה-C=O של הקטון/אלדהיד הוא מתמיר בשם <b>oxo</b>.</li>\n<li>אלדהיד וחומצה בדרך כלל לא באים יחד באותו קצה – שניהם צריכים את הפחמן האחרון.</li>\n</ul>\n<div class=\"formula\">HOCH₂CH₂CHO = 3-hydroxypropanal   ·   2,3-dihydroxycyclopentanone   ·   CH₃COCH₂CH₂COOH = 4-oxopentanoic acid</div>\n\n<h3>תכונות</h3>\n<ul>\n<li>קבוצת הקרבוניל קוטבית ← <b>קוטביים במידה בינונית</b>. רותחים <b>גבוה מאלקנים</b> בגודל דומה.</li>\n<li><b>אין קשרי מימן</b> ביניהם ← רותחים <b>נמוך מכוהלים</b>.</li>\n<li>מסיסים בממסים אורגניים. הקטנים (<b>עד 5–6 פחמנים</b>) מסיסים גם במים, כי ה-O <b>מקבל</b> קשרי מימן מהמים. המסיסות יורדת ככל שיש יותר פחמנים.</li>\n<li><b>ממסים מצוינים</b>: ממיסים גם חומרים קוטביים וגם לא קוטביים.</li>\n<li>השוואת מסיסות: סופרים נקודות לקשרי מימן – שני OH ועוד C=O מנצחים.</li>\n</ul>\n<div class=\"formula\">2,3-dihydroxybutanal  &gt;  1-hydroxy-2-butanone  &gt;  butanal ≈ 2-butanone</div>\n\n<h3>תגובות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תגובה</th><th>מה קורה</th></tr>\n<tr><td><b>חמצון של כוהל</b></td><td>כוהל <b>ראשוני</b> ← <b>אלדהיד</b> (ethanol ← ethanal). כוהל <b>שניוני</b> ← <b>קטון</b></td></tr>\n<tr><td><b>Reduction</b> (ההפך)</td><td>אלדהיד ← <b>כוהל ראשוני</b>. קטון ← <b>כוהל שניוני</b>. המספור לא משתנה: 3-methyl-2-pentanone ← 3-methyl-2-pentanol</td></tr>\n<tr><td><b>חמצון של אלדהיד</b></td><td>ה-H שעל פחמן הקרבוניל מוחלף ב-OH ← <b>חומצה קרבוקסילית</b>. לקטון <b>אין</b> את ה-H הזה – הוא לא מגיב בצורה נקייה עם מחמצנים</td></tr></table></div>\n\n<h3>בדיקות מעבדה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>בדיקה</th><th>מגיב</th><th>תוצאה חיובית</th><th>חיובית עם</th></tr>\n<tr><td>‎<b>Tollens'</b></td><td>‎AgNO₃ + ammonia</td><td><b>מראת כסף</b> (Ag⁺ מתחזר ל-Ag)</td><td><b>אלדהידים</b> – לא קטונים</td></tr>\n<tr><td>‎<b>Benedict's</b></td><td>CuSO₄, בחימום</td><td>משקע <b>אדום-לבנה</b> של <b>Cu₂O</b></td><td>אלדהיד עם <b>OH צמוד</b> (כמו סוכרים). שלילית עם אלדהידים וקטונים פשוטים</td></tr></table></div>\n\n<h3>Hemiacetal ו-Acetal</h3>\n<ul>\n<li><b>Hemiacetal</b>: פחמן אחד שקשורים אליו גם <b>OH</b> וגם <b>OR</b>. נוצר מ<b>סיפוח</b> (addition) של כוהל לאלדהיד או לקטון.</li>\n<li>בדרך כלל <b>לא יציב</b> – חוזר מהר לאלדהיד/קטון. בשיווי משקל יש מעט מאוד hemiacetal.</li>\n<li><b>יוצא מן הכלל</b>: כשה-OH וה-CHO באותה מולקולה ← <b>hemiacetal טבעתי</b> יציב מאוד. לכן רוב הסוכרים הפשוטים (כמו <b>גלוקוז</b>) נמצאים בעיקר בצורה הטבעתית.</li>\n<li><b>Acetal</b>: עם מעט <b>זרז חומצה</b>, ה-hemiacetal מגיב עם כוהל נוסף (<b>התמרה</b>) ← פחמן עם <b>שתי קבוצות OR</b> (יכולות להיות שונות) + H₂O.</li>\n<li>Acetal <b>אינו</b> אתר: באתר יש OR אחד על הפחמן, ב-acetal – שניים על אותו פחמן.</li>\n</ul>\n<div class=\"formula\">CH₃CHO + CH₃OH → CH₃CH(OH)OCH₃ (hemiacetal)   ·   CH₃CHO + 2CH₃OH → CH₃CH(OCH₃)₂ (acetal) + H₂O</div>\n\n<h3>אלדהידים וקטונים מוכרים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חומר</th><th>מה לזכור</th></tr>\n<tr><td>‎<b>Formaldehyde</b> (HCHO, methanal)</td><td>גז חסר צבע עם ריח חריף ומחניק. מגרה עיניים, גרון וסימפונות; ריכוז גבוה ← <b>התקפי אסתמה</b>; במגע עם העור ← <b>dermatitis</b>. מיוצר מ<b>חמצון methanol</b>. תמיסה מימית = <b>formalin</b></td></tr>\n<tr><td>‎<b>Acetaldehyde</b> (CH₃CHO, ethanal)</td><td>נוזל דליק עם ריח מתוק, נמצא בפירות בשלים (<b>תפוחים</b>). נוצר מ<b>חמצון ethanol</b>. פחות רעיל מ-formaldehyde; כמויות קטנות נוצרות בפירוק פחמימות</td></tr>\n<tr><td>‎<b>Acetone</b> (CH₃COCH₃, propanone)</td><td>נוזל, מהממסים הנפוצים ביותר; מסיס במים. נדיף – <b>סכנת שריפה ופיצוץ</b> בחלל סגור. נוצר בגוף בפירוק <b>שומנים</b> ומתפרק ל-CO₂ ו-H₂O. <b>אצטון בשתן = סימן לסוכרת</b></td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>האלדהיד הקטן ביותר – 1 פחמן; הקטון הקטן ביותר – <b>3</b> פחמנים.</li>\n<li>3-methylbutanal – בלי \"1-\". ובקטון כן כותבים מיקום: 2-pentanone.</li>\n<li>חיזור קטון ← כוהל <b>שניוני</b> (לא ראשוני). חיזור אלדהיד ← כוהל ראשוני.</li>\n<li>Tollens' מבחין בין אלדהיד לקטון. Benedict's שלילית עם אלדהיד פשוט.</li>\n<li>Acetal = שני OR על אותו פחמן; hemiacetal = OH + OR.</li>\n<li>Acetaldehyde = ethanal (שם מקובל ושם IUPAC של אותו חומר).</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The carbonyl group</h3>\n<ul>\n<li>Both have the same functional group: the <b>carbonyl</b> – <b>C=O</b>.</li>\n<li><b>Aldehyde</b> (R–CHO): the carbonyl carbon carries <b>one R and one H</b>. The exception: <b>formaldehyde</b> (HCHO) – two H.</li>\n<li><b>Ketone</b> (R–CO–R′): the carbonyl carbon carries <b>two R groups</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Aldehyde</th><th>Ketone</th></tr>\n<tr><td>Position of C=O</td><td>Always at the <b>end</b> of the chain</td><td>In the <b>middle</b> of the chain</td></tr>\n<tr><td>Minimum carbons</td><td><b>1</b> (formaldehyde, HCHO)</td><td><b>3</b> (acetone, CH₃COCH₃)</td></tr>\n<tr><td>IUPAC suffix</td><td><b>-al</b></td><td><b>-one</b></td></tr>\n<tr><td>Example</td><td>CH₃CHO = ethanal</td><td>CH₃COCH₃ = propanone</td></tr></table></div>\n<p>CH₃–O–CH₃ is an <b>ether</b> – it has no C=O, so it is <b>not</b> a carbonyl compound.</p>\n\n<h3>Naming</h3>\n<ul>\n<li><b>Aldehydes</b>: drop the e of the alkane and add <b>al</b>. The carbonyl carbon = <b>1</b>, and the number is <b>not written</b>. There are no cyclic aldehydes (by definition).</li>\n<li><b>Ketones</b>: drop the e and add <b>one</b>. Number so that the carbonyl gets the <b>lowest number</b>, and <b>write its position</b> (2-pentanone).</li>\n<li><b>Cyclic ketones</b>: the prefix <b>cyclo</b>. The carbonyl carbon = 1 (not written), and the ring direction gives the substituents the lowest numbers.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Structure</th><th>Name</th></tr>\n<tr><td>CH₃CH(CH₃)CH₂CHO</td><td><b>3-methylbutanal</b> (not 3-methyl-1-butanal)</td></tr>\n<tr><td>CH₃CH(CH₃)CH₂CH(CH₃)CH₂CHO</td><td><b>3,5-dimethylhexanal</b></td></tr>\n<tr><td>CH₃COCH(CH₃)CH₂CH₃</td><td><b>3-methyl-2-pentanone</b></td></tr>\n<tr><td>Cyclopentanone with two methyls on the same carbon, two places from the carbonyl</td><td><b>3,3-dimethylcyclopentanone</b></td></tr></table></div>\n\n<h3>Several functional groups</h3>\n<ul>\n<li>Aldehydes and ketones: <b>below</b> acids and esters (and amides), <b>above</b> everything else. Aldehyde &gt; ketone.</li>\n<li>With weaker groups (alcohol etc.) – those are written as substituents: OH = <b>hydroxy</b>.</li>\n<li>With an acid or an ester – the C=O of the ketone/aldehyde is a substituent called <b>oxo</b>.</li>\n<li>An aldehyde and an acid usually do not share the same end – both need the last carbon.</li>\n</ul>\n<div class=\"formula\">HOCH₂CH₂CHO = 3-hydroxypropanal   ·   2,3-dihydroxycyclopentanone   ·   CH₃COCH₂CH₂COOH = 4-oxopentanoic acid</div>\n\n<h3>Properties</h3>\n<ul>\n<li>The carbonyl group is polar → <b>moderately polar</b>. They boil <b>higher than alkanes</b> of similar size.</li>\n<li><b>No hydrogen bonds</b> between them → they boil <b>lower than alcohols</b>.</li>\n<li>Soluble in organic solvents. The small ones (<b>up to 5–6 carbons</b>) also dissolve in water, because the O <b>accepts</b> hydrogen bonds from water. Solubility falls as the number of carbons rises.</li>\n<li><b>Excellent solvents</b>: they dissolve both polar and nonpolar compounds.</li>\n<li>Comparing solubility: count the hydrogen-bond sites. 2,3-dihydroxybutanal (two OH + C=O) &gt; 1-hydroxy-2-butanone &gt; butanal ≈ 2-butanone.</li>\n</ul>\n\n<h3>Reactions</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Reaction</th><th>What happens</th></tr>\n<tr><td><b>Oxidation of an alcohol</b></td><td><b>Primary</b> alcohol → <b>aldehyde</b> (ethanol → ethanal). <b>Secondary</b> alcohol → <b>ketone</b></td></tr>\n<tr><td><b>Reduction</b> (the reverse)</td><td>Aldehyde → <b>primary alcohol</b>. Ketone → <b>secondary alcohol</b>. Numbering does not change: 3-methyl-2-pentanone → 3-methyl-2-pentanol</td></tr>\n<tr><td><b>Oxidation of an aldehyde</b></td><td>The H on the carbonyl carbon is replaced by OH → <b>carboxylic acid</b>. A ketone has <b>no</b> such H – it does not react cleanly with oxidizing agents</td></tr></table></div>\n\n<h3>Lab tests</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Test</th><th>Reagent</th><th>Positive result</th><th>Positive with</th></tr>\n<tr><td><b>Tollens'</b></td><td>AgNO₃ + ammonia</td><td><b>Silver mirror</b> (Ag⁺ is reduced to Ag)</td><td><b>Aldehydes</b> – not ketones</td></tr>\n<tr><td><b>Benedict's</b></td><td>CuSO₄, heated</td><td><b>Brick-red</b> solid of <b>Cu₂O</b></td><td>An aldehyde with an <b>adjacent OH</b> (like sugars). Negative with simple aldehydes and ketones</td></tr></table></div>\n\n<h3>Hemiacetals and acetals</h3>\n<ul>\n<li><b>Hemiacetal</b>: one carbon bonded to both an <b>OH</b> and an <b>OR</b>. Formed by <b>addition</b> of an alcohol to an aldehyde or a ketone.</li>\n<li>Usually <b>unstable</b> – it quickly reverts to the aldehyde/ketone. At equilibrium very little hemiacetal is present.</li>\n<li><b>The exception</b>: when the OH and the CHO are in the same molecule → a very stable <b>cyclic hemiacetal</b>. That is why most simple sugars (like <b>glucose</b>) exist mainly in the ring form.</li>\n<li><b>Acetal</b>: with a little <b>acid catalyst</b>, the hemiacetal reacts with another alcohol (<b>substitution</b>) → a carbon with <b>two OR groups</b> (they can differ) + H₂O.</li>\n<li>An acetal is <b>not</b> an ether: an ether has one OR on the carbon, an acetal has two on the same carbon.</li>\n</ul>\n<div class=\"formula\">CH₃CHO + CH₃OH → CH₃CH(OH)OCH₃ (hemiacetal)   ·   CH₃CHO + 2CH₃OH → CH₃CH(OCH₃)₂ (acetal) + H₂O</div>\n\n<h3>Well-known aldehydes and ketones</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Compound</th><th>What to remember</th></tr>\n<tr><td><b>Formaldehyde</b> (HCHO, methanal)</td><td>Colorless gas with a pungent, suffocating odor. Irritates eyes, throat and bronchi; high levels → <b>asthma attacks</b>; skin contact → <b>dermatitis</b>. Made by <b>oxidation of methanol</b>. Water solution = <b>formalin</b></td></tr>\n<tr><td><b>Acetaldehyde</b> (CH₃CHO, ethanal)</td><td>Sweet-smelling, flammable liquid found in ripe fruit (<b>apples</b>). Formed by <b>oxidation of ethanol</b>. Less toxic than formaldehyde; small amounts form in carbohydrate breakdown</td></tr>\n<tr><td><b>Acetone</b> (CH₃COCH₃, propanone)</td><td>A liquid and one of the most used solvents; water soluble. Volatile – <b>fire and explosion hazard</b> in a closed space. Made in the body when breaking down <b>fats</b>, normally degraded to CO₂ and H₂O. <b>Acetone in urine = a sign of diabetes</b></td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>The smallest aldehyde has 1 carbon; the smallest ketone has <b>3</b>.</li>\n<li>3-methylbutanal – no \"1-\". For a ketone the position is written: 2-pentanone.</li>\n<li>Reducing a ketone gives a <b>secondary</b> alcohol (not primary). Reducing an aldehyde gives a primary alcohol.</li>\n<li>Tollens' tells an aldehyde from a ketone. Benedict's is negative with a simple aldehyde.</li>\n<li>Acetal = two OR on the same carbon; hemiacetal = OH + OR.</li>\n<li>Acetaldehyde = ethanal (common and IUPAC names of the same compound).</li>\n</ul></div>",
+ "cards": [
+  [
+   "Carbonyl group",
+   "C=O – the functional group of aldehydes and ketones"
+  ],
+  [
+   "Aldehyde – structure",
+   "R–CHO: the carbonyl carbon carries one R group and one H (formaldehyde: two H)"
+  ],
+  [
+   "Ketone – structure",
+   "R–CO–R′: the carbonyl carbon carries two R groups"
+  ],
+  [
+   "Smallest aldehyde",
+   "Formaldehyde, HCHO – 1 carbon"
+  ],
+  [
+   "Smallest ketone",
+   "Acetone, CH₃COCH₃ – 3 carbons"
+  ],
+  [
+   "IUPAC suffix: aldehyde / ketone",
+   "-al / -one"
+  ],
+  [
+   "Numbering an aldehyde",
+   "The carbonyl carbon is C1 and the number is not written; no cyclic aldehydes"
+  ],
+  [
+   "Numbering a ketone",
+   "The carbonyl gets the lowest number and its position is written (2-pentanone)"
+  ],
+  [
+   "Name of CH₃CH(CH₃)CH₂CHO",
+   "3-methylbutanal"
+  ],
+  [
+   "C=O named as a substituent",
+   "Oxo (when combined with a carboxylic acid or ester)"
+  ],
+  [
+   "Name of HOCH₂CH₂CHO",
+   "3-hydroxypropanal"
+  ],
+  [
+   "Boiling point of aldehydes and ketones",
+   "Higher than alkanes (polar C=O), lower than alcohols (no H-bonds between them)"
+  ],
+  [
+   "Water solubility of aldehydes and ketones",
+   "Up to 5–6 carbons – soluble (the O accepts H-bonds); falls with chain length"
+  ],
+  [
+   "Oxidation of a primary / secondary alcohol",
+   "Primary → aldehyde; secondary → ketone"
+  ],
+  [
+   "Reduction of an aldehyde / ketone",
+   "Aldehyde → primary alcohol; ketone → secondary alcohol"
+  ],
+  [
+   "Oxidation of an aldehyde",
+   "Gives a carboxylic acid (ketones do not oxidize cleanly)"
+  ],
+  [
+   "Tollens' test",
+   "AgNO₃ + ammonia; aldehydes give a silver mirror, ketones do not"
+  ],
+  [
+   "Benedict's test",
+   "CuSO₄, heated; aldehyde with an adjacent OH (sugars) → brick-red Cu₂O; negative with simple aldehydes"
+  ],
+  [
+   "Hemiacetal",
+   "A carbon bonded to both OH and OR; alcohol added to an aldehyde or ketone"
+  ],
+  [
+   "Cyclic hemiacetal",
+   "Forms when OH and CHO are in the same molecule; very stable – most simple sugars (glucose)"
+  ],
+  [
+   "Acetal",
+   "A carbon bonded to two OR groups; hemiacetal + alcohol with an acid catalyst"
+  ],
+  [
+   "CH₃CHO + 2CH₃OH → ?",
+   "CH₃CH(OCH₃)₂ (an acetal) + H₂O"
+  ],
+  [
+   "Formaldehyde – key facts",
+   "Methanal; pungent gas; irritant, asthma, dermatitis; from oxidation of methanol; solution = formalin"
+  ],
+  [
+   "Acetaldehyde – key facts",
+   "Ethanal; sweet-smelling flammable liquid in ripe apples; from oxidation of ethanol"
+  ],
+  [
+   "Acetone – key facts",
+   "Propanone; common water-soluble solvent; fire hazard; made from fat breakdown; in urine – a sign of diabetes"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What is the smallest number of carbon atoms that can be present in an aldehyde?",
+   "o": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "a": 2,
+   "e": "Formaldehyde (HCHO) – פחמן אחד, עם שני H על הקרבוניל.",
+   "eEn": "Formaldehyde (HCHO) – one carbon, with two H on the carbonyl."
+  },
+  {
+   "q": "What is the smallest number of carbon atoms that can be present in a ketone?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "a": 1,
+   "e": "בקטון ה-C=O על פחמן שאינו בקצה, לכן צריך לפחות 3 פחמנים: CH₃COCH₃.",
+   "eEn": "In a ketone the C=O is on a non-end carbon, so at least 3 carbons are needed: CH₃COCH₃."
+  },
+  {
+   "q": "Which compound does NOT belong among the carbonyl compounds?",
+   "o": [
+    "CH₃–O–CH₃",
+    "CH₃–CO–CH₃",
+    "CH₃–CHO",
+    "HCHO"
+   ],
+   "a": 0,
+   "e": "CH₃–O–CH₃ הוא אתר (dimethyl ether) – אין בו C=O.",
+   "eEn": "CH₃–O–CH₃ is an ether (dimethyl ether) – no C=O."
+  },
+  {
+   "q": "The correct name for CH₃CH(CH₃)CH₂CHO is:",
+   "o": [
+    "2-methylbutanal",
+    "3-methyl-1-butanone",
+    "3-methylbutanal",
+    "3-methyl-1-butanal"
+   ],
+   "a": 2,
+   "e": "4 פחמנים, ממספרים מהאלדהיד, methyl על 3. לא כותבים \"1-\".",
+   "eEn": "4 carbons, numbered from the aldehyde, methyl on 3. No \"1-\"."
+  },
+  {
+   "q": "What is the IUPAC name of HOCH₂CH₂CHO?",
+   "o": [
+    "2-hydroxypropanal",
+    "3-hydroxy-1-propanal",
+    "1,3-propanedial",
+    "3-hydroxypropanal"
+   ],
+   "a": 3,
+   "e": "לאלדהיד עדיפות על הכוהל ← propanal; ה-OH על 3 ← 3-hydroxy.",
+   "eEn": "The aldehyde outranks the alcohol → propanal; the OH on 3 → 3-hydroxy."
+  },
+  {
+   "q": "A cyclopentanone ring carries two methyl groups on the carbon two positions away from C=O. Its name is:",
+   "o": [
+    "1,1-dimethyl-3-pentanone",
+    "1,1-dimethyl-3-cyclopentanone",
+    "3,3-dimethyl-1-pentanone",
+    "3,3-dimethylcyclopentanone"
+   ],
+   "a": 3,
+   "e": "קטון טבעתי ← cyclopentanone. הקרבוניל = 1 (לא כותבים), שני ה-methyl על 3.",
+   "eEn": "Cyclic ketone → cyclopentanone. The carbonyl = 1 (not written), both methyls on 3."
+  },
+  {
+   "q": "When an aldehyde or ketone is combined with a carboxylic acid, the C=O is named as the substituent:",
+   "o": [
+    "Oxo",
+    "Hydroxy",
+    "Keto-al",
+    "Carbonyl"
+   ],
+   "a": 0,
+   "e": "עם חומצה או אסטר, ה-C=O הוא oxo – למשל 4-oxopentanoic acid.",
+   "eEn": "With an acid or ester the C=O is \"oxo\" – e.g. 4-oxopentanoic acid."
+  },
+  {
+   "q": "Aldehydes and ketones boil lower than alcohols of similar mass because:",
+   "o": [
+    "They are ionic",
+    "They cannot hydrogen-bond with each other",
+    "They are nonpolar",
+    "They have fewer electrons"
+   ],
+   "a": 1,
+   "e": "אין להם H על O, לכן אין קשרי מימן ביניהם – רק dipole–dipole.",
+   "eEn": "They have no H on an O, so no hydrogen bonds between them – only dipole–dipole."
+  },
+  {
+   "q": "Which of the following is most soluble in water?",
+   "o": [
+    "2-butanone",
+    "Butanal",
+    "2,3-dihydroxybutanal",
+    "1-hydroxy-2-butanone"
+   ],
+   "a": 2,
+   "e": "הכי הרבה נקודות לקשרי מימן: שני OH + O של האלדהיד.",
+   "eEn": "The most hydrogen-bond sites: two OH groups + the aldehyde O."
+  },
+  {
+   "q": "What is the product of the reduction of 3-methyl-2-pentanone?",
+   "o": [
+    "3-methyl-2-pentene",
+    "3-methyl-2-pentanol",
+    "2-methyl-3-pentanol",
+    "3-methyl-2-pentanal"
+   ],
+   "a": 1,
+   "e": "קטון ← כוהל שניוני. המספור לא משתנה.",
+   "eEn": "Ketone → secondary alcohol. The numbering stays the same."
+  },
+  {
+   "q": "Ethanal is prepared by the oxidation of:",
+   "o": [
+    "Propan-2-ol",
+    "Propan-1-ol",
+    "Acetaldehyde",
+    "Ethanol"
+   ],
+   "a": 3,
+   "e": "חמצון כוהל ראשוני נותן אלדהיד: CH₃CH₂OH ← CH₃CHO. ‏Acetaldehyde הוא ethanal עצמו.",
+   "eEn": "Oxidizing a primary alcohol gives an aldehyde: CH₃CH₂OH → CH₃CHO. Acetaldehyde is ethanal itself."
+  },
+  {
+   "q": "Oxidation of an aldehyde produces:",
+   "o": [
+    "A primary alcohol",
+    "A ketone",
+    "A carboxylic acid",
+    "An ester"
+   ],
+   "a": 2,
+   "e": "ה-H שעל פחמן הקרבוניל מוחלף ב-OH. לקטון אין H כזה.",
+   "eEn": "The H on the carbonyl carbon is replaced by OH. A ketone has no such H."
+  },
+  {
+   "q": "Which result shows a positive Tollens' test?",
+   "o": [
+    "A silver mirror",
+    "A blue solution",
+    "Bubbles of gas",
+    "A brick-red precipitate"
+   ],
+   "a": 0,
+   "e": "Ag⁺ מתחזר ויוצר שכבת כסף על הדופן. רק אלדהידים, לא קטונים. משקע אדום-לבנה = Benedict.",
+   "eEn": "Ag⁺ is reduced and coats the glass with silver. Aldehydes only, not ketones. A brick-red solid = Benedict."
+  },
+  {
+   "q": "Benedict's test is positive for:",
+   "o": [
+    "All ketones",
+    "Carboxylic acids",
+    "Aldehydes with an adjacent hydroxyl group, such as sugars",
+    "All aldehydes"
+   ],
+   "a": 2,
+   "e": "נוצר Cu₂O אדום-לבנה. עם אלדהידים וקטונים פשוטים – שלילית.",
+   "eEn": "Brick-red Cu₂O forms. Negative with simple aldehydes and ketones."
+  },
+  {
+   "q": "A hemiacetal is a compound in which one carbon is bonded to:",
+   "o": [
+    "A C=O and an OH",
+    "Two OH groups",
+    "Two OR groups",
+    "An OH group and an OR group"
+   ],
+   "a": 3,
+   "e": "Hemiacetal = OH + OR. ‏Acetal = שני OR.",
+   "eEn": "Hemiacetal = OH + OR. Acetal = two OR."
+  },
+  {
+   "q": "Consider the reaction CH₃CHO + 2CH₃OH → X + H₂O. The major product X is:",
+   "o": [
+    "CH₃CH(OH)OCH₃",
+    "CH₃CH(OCH₃)₂",
+    "CH₃CH₂OCH₂CH₃",
+    "CH₃CH(OCH₃)CH₃"
+   ],
+   "a": 1,
+   "e": "אלדהיד + 2 כוהל (זרז חומצה) ← acetal: שני OCH₃ על אותו פחמן. ‏CH₃CH(OH)OCH₃ הוא ה-hemiacetal.",
+   "eEn": "Aldehyde + 2 alcohols (acid catalyst) → acetal: two OCH₃ on the same carbon. CH₃CH(OH)OCH₃ is the hemiacetal."
+  },
+  {
+   "q": "Most simple sugars, such as glucose, exist mainly as:",
+   "o": [
+    "Cyclic hemiacetals",
+    "Open-chain aldehydes",
+    "Ketones",
+    "Acetals"
+   ],
+   "a": 0,
+   "e": "כשה-OH וה-CHO באותה מולקולה נוצר hemiacetal טבעתי יציב מאוד.",
+   "eEn": "When the OH and CHO are in the same molecule, a very stable cyclic hemiacetal forms."
+  },
+  {
+   "q": "The presence of acetone in the urine is a sign of:",
+   "o": [
+    "Kidney stones",
+    "Liver failure",
+    "Diabetes",
+    "Dehydration only"
+   ],
+   "a": 2,
+   "e": "אצטון נוצר בפירוק שומנים. בסוכרת נוצר יותר ממה שהגוף מפרק.",
+   "eEn": "Acetone forms in fat breakdown. In diabetes more is made than the body can degrade."
+  },
+  {
+   "q": "An aqueous solution of formaldehyde is called:",
+   "o": [
+    "Formate",
+    "Formic acid",
+    "Formalin",
+    "Methanol"
+   ],
+   "a": 2,
+   "e": "Formalin. ‏formaldehyde מיוצר מחמצון של methanol.",
+   "eEn": "Formalin. Formaldehyde is made by oxidizing methanol."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "אלדהיד, קטון או לא קרבוניל?",
+    "bins": {
+     "al": "Aldehyde",
+     "ket": "Ketone",
+     "no": "Not a carbonyl compound"
+    },
+    "items": [
+     [
+      "HCHO",
+      "al"
+     ],
+     [
+      "CH₃CHO",
+      "al"
+     ],
+     [
+      "CH₃CH(CH₃)CH₂CHO",
+      "al"
+     ],
+     [
+      "Benzaldehyde",
+      "al"
+     ],
+     [
+      "CH₃COCH₃",
+      "ket"
+     ],
+     [
+      "CH₃COCH₂CH₃",
+      "ket"
+     ],
+     [
+      "Cyclopentanone",
+      "ket",
+      "אין אלדהידים טבעתיים – C=O בטבעת הוא קטון."
+     ],
+     [
+      "CH₃–O–CH₃",
+      "no",
+      "אתר – אין C=O."
+     ],
+     [
+      "CH₃CH₂OH",
+      "no"
+     ],
+     [
+      "CH₃CH(OCH₃)₂",
+      "no",
+      "Acetal – אין C=O."
+     ]
+    ]
+   },
+   {
+    "t": "מה המוצר?",
+    "bins": {
+     "a1": "Primary alcohol",
+     "a2": "Secondary alcohol",
+     "ald": "Aldehyde",
+     "ket": "Ketone",
+     "acid": "Carboxylic acid",
+     "hemi": "Hemiacetal",
+     "acet": "Acetal"
+    },
+    "items": [
+     [
+      "Reduction of an aldehyde",
+      "a1"
+     ],
+     [
+      "Reduction of a ketone",
+      "a2"
+     ],
+     [
+      "Reduction of 3-methyl-2-pentanone",
+      "a2"
+     ],
+     [
+      "Oxidation of a primary alcohol",
+      "ald"
+     ],
+     [
+      "Oxidation of ethanol",
+      "ald"
+     ],
+     [
+      "Oxidation of a secondary alcohol",
+      "ket"
+     ],
+     [
+      "Oxidation of an aldehyde",
+      "acid"
+     ],
+     [
+      "Aldehyde + one alcohol",
+      "hemi"
+     ],
+     [
+      "Glucose in its ring form",
+      "hemi",
+      "hemiacetal טבעתי ויציב."
+     ],
+     [
+      "Aldehyde + two alcohols, acid catalyst",
+      "acet"
+     ]
+    ]
+   },
+   {
+    "t": "בדיקת Tollens' או Benedict's – חיובית או שלילית?",
+    "bins": {
+     "pos": "Positive",
+     "neg": "Negative"
+    },
+    "items": [
+     [
+      "Tollens' + propanal",
+      "pos"
+     ],
+     [
+      "Tollens' + formaldehyde",
+      "pos"
+     ],
+     [
+      "Tollens' + acetone",
+      "neg"
+     ],
+     [
+      "Tollens' + 2-butanone",
+      "neg"
+     ],
+     [
+      "Benedict's + glucose",
+      "pos",
+      "אלדהיד עם OH צמוד."
+     ],
+     [
+      "Benedict's + propanal",
+      "neg",
+      "אלדהיד פשוט – שלילית."
+     ],
+     [
+      "Benedict's + acetone",
+      "neg"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מתן שם לקטון",
+    "steps": [
+     "Find the longest chain that contains the C=O carbon",
+     "Drop the -e of the alkane and add -one",
+     "Number so the carbonyl carbon gets the lowest number",
+     "Name and number the substituents",
+     "Write the carbonyl position before the base name"
+    ],
+    "note": "בקטון טבעתי – פחמן ה-C=O הוא 1 ולא כותבים אותו."
+   }
+  ]
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "id": "microintro",
+ "subject": "bio",
+ "group": "micro",
+ "title": "מבוא למיקרוביולוגיה",
+ "en": "3.1 Introduction to Microbiology",
+ "summary": "\n<h3>מה זה מיקרוביולוגיה?</h3>\n<p><b>Microbiology</b> = חקר האורגניזמים המיקרוסקופיים. ארבע הקבוצות בקורס:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצה</th><th>מה זה</th><th>נקודה חשובה</th></tr>\n<tr><td><b>Bacteria</b></td><td>אחד מ-<b>3 ה-domains</b> של החיים; <b>פרוקריוטים</b> חד-תאיים</td><td>אין גרעין ואין אברונים עם ממברנה</td></tr>\n<tr><td><b>Viruses</b></td><td>חומר גנטי עטוף בחלבון</td><td><b>לא עשויים מתאים</b>; מתרבים <b>רק בתוך תא מאכסן חי</b></td></tr>\n<tr><td><b>Fungi</b></td><td>ממלכה של <b>אאוקריוטים</b>, גוף בנוי לרוב מחוטים</td><td>משיגים מזון ב<b>ספיגה</b> (absorption)</td></tr>\n<tr><td><b>Protists</b></td><td>כל אאוקריוט שהוא <b>לא</b> צמח יבשתי, לא חיה ולא פטרייה</td><td>רובם חד-תאיים, חלקם רב-תאיים או <b>מושבות</b> (colonies)</td></tr></table></div>\n\n<h3>פתוגנים</h3>\n<ul>\n<li><b>Pathogen</b> = כל אורגניזם שמסוגל לגרום למחלה.</li>\n<li>מחלות אדם שנגרמות ממיקרואורגניזמים = <b>pathogenic diseases</b>.</li>\n<li><b>לא כל מחלה נגרמת מפתוגן</b>: יש מחלות שנגרמות מ-<b>רעלנים</b> (toxins) או מ-<b>הפרעות גנטיות</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>חיידקים = פרוקריוטים. פטריות ופרוטיסטים = אאוקריוטים.</li>\n<li>וירוס הוא לא תא, ולא יכול להתרבות לבד.</li>\n<li>פרוטיסט מוגדר \"בשלילה\": אאוקריוט שהוא לא צמח, לא חיה ולא פטרייה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is microbiology?</h3>\n<p><b>Microbiology</b> = the study of microscopic organisms. The four groups in the course:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Group</th><th>What it is</th><th>Key point</th></tr>\n<tr><td><b>Bacteria</b></td><td>One of the <b>3 domains</b> of life; unicellular <b>prokaryotes</b></td><td>No nucleus and no membrane-bound organelles</td></tr>\n<tr><td><b>Viruses</b></td><td>Genetic material wrapped in protein</td><td><b>Not made of cells</b>; reproduce <b>only inside a living host cell</b></td></tr>\n<tr><td><b>Fungi</b></td><td>A kingdom of <b>eukaryotes</b>, body usually made of filaments</td><td>Obtain food by <b>absorption</b></td></tr>\n<tr><td><b>Protists</b></td><td>Any eukaryote that is <b>not</b> a land plant, animal or fungus</td><td>Most are unicellular; some multicellular or <b>colonies</b></td></tr></table></div>\n\n<h3>Pathogens</h3>\n<ul>\n<li><b>Pathogen</b> = any organism capable of causing disease.</li>\n<li>Human diseases caused by microorganisms = <b>pathogenic diseases</b>.</li>\n<li><b>Not every disease is caused by a pathogen</b>: some are caused by <b>toxins</b> or <b>genetic disorders</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Bacteria = prokaryotes. Fungi and protists = eukaryotes.</li>\n<li>A virus is not a cell and cannot reproduce on its own.</li>\n<li>A protist is defined “by exclusion”: a eukaryote that is not a plant, animal or fungus.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Microbiology",
+   "The study of microscopic organisms"
+  ],
+  [
+   "Bacteria – definition",
+   "One of the 3 domains of life; unicellular PROKARYOTES"
+  ],
+  [
+   "Viruses – definition",
+   "Genetic material wrapped in protein; NOT made of cells, reproduce only inside living host cells"
+  ],
+  [
+   "Fungi – definition",
+   "Kingdom of EUKARYOTES, body usually made of filaments; obtain nutrients by ABSORPTION"
+  ],
+  [
+   "Protists – definition",
+   "Any eukaryote that is not a land plant, animal or fungus"
+  ],
+  [
+   "Protists – cell number",
+   "Most are unicellular; some are multicellular or form colonies"
+  ],
+  [
+   "Pathogen",
+   "Any organism capable of causing disease"
+  ],
+  [
+   "Pathogenic diseases",
+   "Human diseases caused by microorganisms"
+  ],
+  [
+   "Are all diseases caused by pathogens?",
+   "No – some are caused by toxins or genetic disorders"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following groups consists of prokaryotes?",
+   "o": [
+    "Viruses",
+    "Protists",
+    "Bacteria",
+    "Fungi"
+   ],
+   "a": 2,
+   "e": "חיידקים הם פרוקריוטים חד-תאיים. פטריות ופרוטיסטים הם אאוקריוטים, ווירוסים בכלל לא תאים.",
+   "eEn": "Bacteria are unicellular prokaryotes. Fungi and protists are eukaryotes, and viruses are not cells at all."
+  },
+  {
+   "q": "Which statement about viruses is correct?",
+   "o": [
+    "They are unicellular eukaryotes",
+    "They can reproduce only within living host cells",
+    "They obtain nutrients by absorption",
+    "They are one of the three domains of life"
+   ],
+   "a": 1,
+   "e": "וירוס הוא חומר גנטי עטוף בחלבון, לא תא, ומתרבה רק בתוך תא מאכסן חי.",
+   "eEn": "A virus is genetic material wrapped in protein, not a cell, and reproduces only inside a living host cell."
+  },
+  {
+   "q": "A eukaryote that is not a land plant, an animal or a fungus is classified as a:",
+   "o": [
+    "Virus",
+    "Bacterium",
+    "Prion",
+    "Protist"
+   ],
+   "a": 3,
+   "e": "זו בדיוק ההגדרה של פרוטיסט.",
+   "eEn": "That is exactly the definition of a protist."
+  },
+  {
+   "q": "Fungi obtain their nutrients by:",
+   "o": [
+    "Phagocytosis only",
+    "Photosynthesis",
+    "Absorption",
+    "Chemosynthesis"
+   ],
+   "a": 2,
+   "e": "פטריות מפרישות אנזימים החוצה וסופגות את המזון המפורק.",
+   "eEn": "Fungi secrete enzymes outward and absorb the digested food."
+  },
+  {
+   "q": "A pathogen is best defined as:",
+   "o": [
+    "Any virus",
+    "Any organism capable of causing disease",
+    "Any microorganism",
+    "Any toxin"
+   ],
+   "a": 1,
+   "e": "לא כל מיקרואורגניזם הוא פתוגן. פתוגן = מסוגל לגרום למחלה.",
+   "eEn": "Not every microorganism is a pathogen. Pathogen = capable of causing disease."
+  },
+  {
+   "q": "Besides pathogens, diseases can also be caused by:",
+   "o": [
+    "Toxins only",
+    "Toxins and genetic disorders",
+    "Genetic disorders only",
+    "Nothing else – all diseases are caused by pathogens"
+   ],
+   "a": 1,
+   "e": "מחלות יכולות להיגרם גם מרעלנים ומהפרעות גנטיות, לא רק מפתוגנים.",
+   "eEn": "Diseases can also be caused by toxins and genetic disorders, not only by pathogens."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג מיקרואורגניזם?",
+    "bins": {
+     "bac": "Bacteria",
+     "vir": "Virus",
+     "fun": "Fungus",
+     "pro": "Protist"
+    },
+    "items": [
+     [
+      "Unicellular prokaryote",
+      "bac"
+     ],
+     [
+      "One of the 3 domains of life",
+      "bac"
+     ],
+     [
+      "E. coli",
+      "bac"
+     ],
+     [
+      "Genetic material wrapped in protein",
+      "vir"
+     ],
+     [
+      "Not made of cells",
+      "vir"
+     ],
+     [
+      "Reproduces only inside host cells",
+      "vir"
+     ],
+     [
+      "Influenza",
+      "vir"
+     ],
+     [
+      "Eukaryote that absorbs its nutrients",
+      "fun"
+     ],
+     [
+      "Body made of filaments",
+      "fun"
+     ],
+     [
+      "Yeast",
+      "fun"
+     ],
+     [
+      "Mold",
+      "fun"
+     ],
+     [
+      "Any eukaryote that is not a plant, animal or fungus",
+      "pro"
+     ],
+     [
+      "Amoeba",
+      "pro"
+     ],
+     [
+      "Paramecium",
+      "pro"
+     ]
+    ]
+   },
+   {
+    "t": "פרוקריוט או אאוקריוט?",
+    "bins": {
+     "pro": "Prokaryote",
+     "euk": "Eukaryote",
+     "non": "Not a cell"
+    },
+    "items": [
+     [
+      "Bacteria",
+      "pro"
+     ],
+     [
+      "Archaea",
+      "pro"
+     ],
+     [
+      "Fungi",
+      "euk"
+     ],
+     [
+      "Protists",
+      "euk"
+     ],
+     [
+      "Yeast",
+      "euk"
+     ],
+     [
+      "Amoeba",
+      "euk"
+     ],
+     [
+      "Viruses",
+      "non"
+     ],
+     [
+      "Influenza virus",
+      "non"
+     ],
+     [
+      "HIV",
+      "non"
+     ]
+    ]
+   }
+  ]
+ }
+}

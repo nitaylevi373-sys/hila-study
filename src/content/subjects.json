@@ -1,0 +1,107 @@
+[
+ {
+  "id": "basic",
+  "he": "ביולוגיה · יסודות ומולקולות החיים",
+  "en": "Biology · Basics & Molecules of Life"
+ },
+ {
+  "id": "cell",
+  "he": "ביולוגיה של התא",
+  "en": "Cell Biology"
+ },
+ {
+  "id": "gen",
+  "he": "גנטיקה",
+  "en": "Genetics"
+ },
+ {
+  "id": "anat",
+  "he": "אנטומיה ופיזיולוגיה",
+  "en": "Anatomy & Physiology"
+ },
+ {
+  "id": "bio",
+  "he": "ביולוגיה · היסטולוגיה",
+  "en": "Biology · Histology"
+ },
+ {
+  "id": "neuro",
+  "he": "מערכת העצבים והחושים",
+  "en": "Nervous System & Senses"
+ },
+ {
+  "id": "endo",
+  "he": "תקשורת בין תאים והורמונים",
+  "en": "Cell Signaling & Hormones"
+ },
+ {
+  "id": "micro",
+  "he": "מיקרוביולוגיה",
+  "en": "Microbiology"
+ },
+ {
+  "id": "chem",
+  "he": "כימיה",
+  "en": "Chemistry"
+ },
+ {
+  "id": "acid",
+  "he": "כימיה · חומצות ובסיסים",
+  "en": "Chemistry · Acids & Bases"
+ },
+ {
+  "id": "org",
+  "he": "כימיה · כימיה אורגנית",
+  "en": "Chemistry · Organic Chemistry"
+ },
+ {
+  "id": "cardio",
+  "he": "מחזור הדם והחיסון",
+  "en": "Circulation & Immunity"
+ },
+ {
+  "id": "sys",
+  "he": "מערכות הגוף",
+  "en": "Body Systems"
+ },
+ {
+  "id": "repro",
+  "he": "רבייה והתפתחות",
+  "en": "Reproduction & Development"
+ },
+ {
+  "id": "evo",
+  "he": "אקולוגיה ואבולוציה",
+  "en": "Ecology & Evolution"
+ },
+ {
+  "id": "plant",
+  "he": "ביולוגיה של הצמח",
+  "en": "Plant Biology"
+ },
+ {
+  "id": "atom",
+  "he": "כימיה · מבנה האטום והטבלה המחזורית",
+  "en": "Chemistry · Atom & Periodic Table"
+ },
+ {
+  "id": "bond",
+  "he": "כימיה · קשרים כימיים",
+  "en": "Chemistry · Chemical Bonds"
+ },
+ {
+  "id": "matter",
+  "he": "כימיה · מצבי צבירה, תמיסות וגזים",
+  "en": "Chemistry · Matter, Solutions & Gases"
+ },
+ {
+  "id": "stoich",
+  "he": "כימיה · סטויכיומטריה וריכוזים",
+  "en": "Chemistry · Stoichiometry & Concentration"
+ },
+ {
+  "id": "biochem",
+  "he": "כימיה · ביוכימיה ואי-אורגנית",
+  "en": "Chemistry · Biochemistry & Inorganic"
+ }
+]

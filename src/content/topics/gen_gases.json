@@ -1,0 +1,339 @@
+{
+ "id": "gen_gases",
+ "subject": "chem",
+ "group": "matter",
+ "title": "גזים",
+ "en": "C4.10 Gases",
+ "summary": "\n<h3>תכונות הגז</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>גודל</th><th>סימן</th><th>יחידות</th></tr>\n<tr><td>לחץ</td><td>P</td><td>atm, mmHg, Torr, Pa, kPa</td></tr>\n<tr><td>נפח</td><td>V</td><td>L, mL</td></tr>\n<tr><td>טמפרטורה</td><td>T</td><td>K (תמיד בקלווין בנוסחאות!)</td></tr>\n<tr><td>כמות</td><td>n</td><td>mol</td></tr></table></div>\n<div class=\"formula\">1 atm = 760 mmHg = 760 Torr = 101.3 kPa · 1 Torr = 1 mmHg</div>\n<p>לחץ = כוח / שטח. לחץ אטמוספרי נמדד בברומטר: עמוד כספית של 760 מ״מ.</p>\n\n<h3>חוקי הגזים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חוק</th><th>קבוע</th><th>נוסחה</th><th>קשר</th></tr>\n<tr><td><b>Boyle</b></td><td>n, T</td><td>P₁V₁ = P₂V₂</td><td>P ו-V <b>הפוך</b></td></tr>\n<tr><td><b>Charles</b></td><td>n, P</td><td>V₁/T₁ = V₂/T₂</td><td>V ו-T <b>ישר</b></td></tr>\n<tr><td><b>Gay-Lussac</b></td><td>n, V</td><td>P₁/T₁ = P₂/T₂</td><td>P ו-T <b>ישר</b></td></tr>\n<tr><td><b>Avogadro</b></td><td>P, T</td><td>V₁/n₁ = V₂/n₂</td><td>V ו-n <b>ישר</b></td></tr></table></div>\n\n<h3>משוואת הגז האידאלי</h3>\n<div class=\"formula\">PV = nRT</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>יחידות P</th><th>R</th></tr>\n<tr><td>atm (עם L)</td><td><b>0.082</b> L·atm/(mol·K)</td></tr>\n<tr><td>kPa</td><td><b>8.314</b></td></tr>\n<tr><td>mmHg / Torr</td><td><b>62.36</b></td></tr></table></div>\n<ul>\n<li><b>STP</b>: ‏T = 273 K ו-P = 1 atm. בתנאים אלה מול אחד של כל גז תופס <b>22.4 L</b>.</li>\n<li>דוגמה: 8.8 g CO₂ (M = 44) = 0.2 mol → 0.2 × 22.4 = <b>4.48 L</b>.</li>\n<li>בתנאי לחץ וטמפרטורה זהים (לא רק STP), מול אחד מכל גז תופס אותו נפח.</li>\n</ul>\n\n<h3>חוק דלטון (לחצים חלקיים)</h3>\n<p><b>P(total) = P₁ + P₂ + …</b>. סוג הגז לא משנה, רק מספר המולקולות. לחץ חלקי של גז = שברו המולרי × הלחץ הכולל.</p>\n\n<h3>סטויכיומטריה עם נפחי גזים</h3>\n<p>בלחץ וטמפרטורה זהים, יחס הנפחים = יחס המקדמים. 4NH₃ + 3O₂ → 2N₂ + 6H₂O: מ-10 L אמוניה מתקבלים <b>5 L</b> N₂. ל-2 L אמוניה דרושים <b>1.5 L</b> O₂. לא צריך לדעת P ו-T.</p>\n\n<h3>תורת הקינטית של גזים (KMT)</h3>\n<ul>\n<li>גז = חלקיקים בתנועה מתמדת בקווים ישרים, מתנגשים זה בזה ובדפנות.</li>\n<li><b>לחץ</b> = התנגשויות בדפנות. <b>Boyle</b>: נפח קטן יותר → יותר התנגשויות ליחידת שטח → לחץ גבוה. <b>Avogadro</b>: יותר חלקיקים → יותר התנגשויות. <b>Dalton</b>: בטמפרטורה נתונה לכל החלקיקים אותה אנרגיה קינטית ממוצעת, ולכן הלחץ תלוי רק במספרם.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>טמפרטורה תמיד בקלווין: K = °C + 273.</li>\n<li>ב-Boyle ובחוק התערובת מחשבים עם אותן יחידות משני הצדדים.</li>\n<li>בחישוב לפי תגובה עם נפחים לא צריך את R.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Properties of gases</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Quantity</th><th>Symbol</th><th>Units</th></tr>\n<tr><td>Pressure</td><td>P</td><td>atm, mmHg, Torr, Pa, kPa</td></tr>\n<tr><td>Volume</td><td>V</td><td>L, mL</td></tr>\n<tr><td>Temperature</td><td>T</td><td>K (always kelvin in formulas!)</td></tr>\n<tr><td>Amount</td><td>n</td><td>mol</td></tr></table></div>\n<div class=\"formula\">1 atm = 760 mmHg = 760 Torr = 101.3 kPa · 1 Torr = 1 mmHg</div>\n<p>Pressure = force / area. Atmospheric pressure is measured with a barometer: a mercury column of 760 mm.</p>\n\n<h3>Gas laws</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Law</th><th>Constant</th><th>Formula</th><th>Relationship</th></tr>\n<tr><td><b>Boyle</b></td><td>n, T</td><td>P₁V₁ = P₂V₂</td><td>P and V <b>inverse</b></td></tr>\n<tr><td><b>Charles</b></td><td>n, P</td><td>V₁/T₁ = V₂/T₂</td><td>V and T <b>direct</b></td></tr>\n<tr><td><b>Gay-Lussac</b></td><td>n, V</td><td>P₁/T₁ = P₂/T₂</td><td>P and T <b>direct</b></td></tr>\n<tr><td><b>Avogadro</b></td><td>P, T</td><td>V₁/n₁ = V₂/n₂</td><td>V and n <b>direct</b></td></tr></table></div>\n\n<h3>Ideal gas equation</h3>\n<div class=\"formula\">PV = nRT</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Units of P</th><th>R</th></tr>\n<tr><td>atm (with L)</td><td><b>0.082</b> L·atm/(mol·K)</td></tr>\n<tr><td>kPa</td><td><b>8.314</b></td></tr>\n<tr><td>mmHg / Torr</td><td><b>62.36</b></td></tr></table></div>\n<ul>\n<li><b>STP</b>: T = 273 K and P = 1 atm. Under these conditions one mole of any gas occupies <b>22.4 L</b>.</li>\n<li>Example: 8.8 g CO₂ (M = 44) = 0.2 mol → 0.2 × 22.4 = <b>4.48 L</b>.</li>\n<li>At the same pressure and temperature (not just STP), one mole of any gas occupies the same volume.</li>\n</ul>\n\n<h3>Dalton's law (partial pressures)</h3>\n<p><b>P(total) = P₁ + P₂ + …</b>. The type of gas does not matter, only the number of molecules. Partial pressure of a gas = its mole fraction × total pressure.</p>\n\n<h3>Stoichiometry with gas volumes</h3>\n<p>At the same pressure and temperature, volume ratio = coefficient ratio. 4NH₃ + 3O₂ → 2N₂ + 6H₂O: from 10 L of ammonia you get <b>5 L</b> of N₂. 2 L of ammonia needs <b>1.5 L</b> of O₂. You do not need P and T.</p>\n\n<h3>Kinetic molecular theory (KMT)</h3>\n<ul>\n<li>A gas = particles in constant motion in straight lines, colliding with each other and the walls.</li>\n<li><b>Pressure</b> = collisions with the walls. <b>Boyle</b>: smaller volume → more collisions per unit area → higher pressure. <b>Avogadro</b>: more particles → more collisions. <b>Dalton</b>: at a given temperature all particles have the same average kinetic energy, so pressure depends only on their number.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Temperature is always in kelvin: K = °C + 273.</li>\n<li>In Boyle's law use the same units on both sides.</li>\n<li>In volume-based stoichiometry you do not need R.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Pressure units",
+   "1 atm = 760 mmHg = 760 Torr = 101.3 kPa"
+  ],
+  [
+   "Boyle’s law",
+   "P₁V₁ = P₂V₂ (constant n, T); P and V inverse"
+  ],
+  [
+   "Charles’s law",
+   "V₁/T₁ = V₂/T₂ (constant n, P); T in kelvin"
+  ],
+  [
+   "Gay-Lussac’s law",
+   "P₁/T₁ = P₂/T₂ (constant n, V)"
+  ],
+  [
+   "Avogadro’s law",
+   "V₁/n₁ = V₂/n₂ (constant P, T)"
+  ],
+  [
+   "Ideal gas law",
+   "PV = nRT"
+  ],
+  [
+   "Values of R",
+   "0.082 (atm, L)\n8.314 (kPa, L)\n62.36 (mmHg or torr, L)"
+  ],
+  [
+   "STP",
+   "273 K and 1 atm; 1 mol of gas = 22.4 L"
+  ],
+  [
+   "Dalton’s law",
+   "Total pressure = sum of the partial pressures"
+  ],
+  [
+   "Gas volume stoichiometry",
+   "At the same P and T, volume ratio = coefficient ratio"
+  ],
+  [
+   "KMT: explanation of pressure",
+   "Particles collide with the walls; more collisions → higher pressure"
+  ],
+  [
+   "Kelvin conversion",
+   "K = °C + 273"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "5.0 mol of gas at 1.0 atm expands at constant temperature from 10 L to 15 L. The final pressure is:",
+   "o": [
+    "7.5 atm",
+    "0.67 atm",
+    "1.5 atm",
+    "3.3 atm"
+   ],
+   "a": 1,
+   "e": "‏P₂ = P₁V₁/V₂ = 1.0 × 10/15 = 0.67 atm.",
+   "eEn": "P₂ = P₁V₁/V₂ = 1.0 × 10/15 = 0.67 atm."
+  },
+  {
+   "q": "A closed 3.00 L container of gas at 25 °C and 76.0 torr is heated to 270 °C. The pressure becomes about:",
+   "o": [
+    "39.5 torr",
+    "138 torr",
+    "912 torr",
+    "76.5 torr"
+   ],
+   "a": 1,
+   "e": "‏T₁ = 298 K, ‏T₂ = 543 K. ‏P₂ = 76 × 543/298 ≈ 138 torr.",
+   "eEn": "T₁ = 298 K, T₂ = 543 K. P₂ = 76 × 543/298 ≈ 138 torr."
+  },
+  {
+   "q": "Which describes Avogadro’s law?",
+   "o": [
+    "P/V = constant",
+    "V/n = constant",
+    "V/T = constant",
+    "PV = constant"
+   ],
+   "a": 1,
+   "e": "במתאם ישר בין נפח למספר המולים: V/n קבוע.",
+   "eEn": "Volume is directly proportional to moles: V/n is constant."
+  },
+  {
+   "q": "The pressure of 1.0 mol of gas in a 13 L flask at 22 °C is about (R = 8.314 for kPa):",
+   "o": [
+    "18 kPa",
+    "188.7 kPa",
+    "2.4 kPa",
+    "560 kPa"
+   ],
+   "a": 1,
+   "e": "‏P = nRT/V = 8.314 × 295/13 ≈ 188.7 kPa.",
+   "eEn": "P = nRT/V = 8.314 × 295/13 ≈ 188.7 kPa."
+  },
+  {
+   "q": "What mass of CO₂ is in a 5.33 L vessel at 48 °C and 1.44 atm?",
+   "o": [
+    "44.0 g",
+    "12.8 g",
+    "0.291 g",
+    "151 g"
+   ],
+   "a": 1,
+   "e": "‏n = PV/RT = 1.44 × 5.33/(0.082 × 321) = 0.29 mol, כפול 44 = 12.8 g.",
+   "eEn": "n = PV/RT = 1.44 × 5.33/(0.082 × 321) = 0.29 mol, times 44 = 12.8 g."
+  },
+  {
+   "q": "What is the volume of 8.8 g of CO₂ at STP (M = 44)?",
+   "o": [
+    "2.24 L",
+    "0.20 L",
+    "4.48 L",
+    "22.4 L"
+   ],
+   "a": 2,
+   "e": "‏0.2 mol × 22.4 L/mol = 4.48 L.",
+   "eEn": "0.2 mol × 22.4 L/mol = 4.48 L."
+  },
+  {
+   "q": "What volume of CO₂ (STP) forms from oxidation of 1 g of glucose, C₆H₁₂O₆ (M = 180)?",
+   "o": [
+    "113.5 L",
+    "2.76 L",
+    "0.75 L",
+    "1.87 L"
+   ],
+   "a": 2,
+   "e": "‏1/180 = 0.00556 mol גלוקוז, ‏× 6 = 0.0333 mol CO₂, ‏× 22.4 ≈ 0.75 L.",
+   "eEn": "1/180 = 0.00556 mol glucose, × 6 = 0.0333 mol CO₂, × 22.4 ≈ 0.75 L."
+  },
+  {
+   "q": "A 10.0 L vessel at 273 K holds 2.34 mol CO₂, 1.73 mol SO₂ and 4.50 mol Ar. The total pressure is about:",
+   "o": [
+    "1.92 atm",
+    "19.2 atm",
+    "0.192 atm",
+    "192 atm"
+   ],
+   "a": 1,
+   "e": "סך המולים 8.57. ‏P = nRT/V = 8.57 × 0.082 × 273/10 ≈ 19.2 atm.",
+   "eEn": "Total moles 8.57. P = nRT/V = 8.57 × 0.082 × 273/10 ≈ 19.2 atm."
+  },
+  {
+   "q": "How much O₂ is needed to react with 2 L of NH₃ in 4NH₃(g) + 3O₂(g) → 2N₂(g) + 6H₂O(g) at the same T and P?",
+   "o": [
+    "22.4 L",
+    "2 L",
+    "1.5 L",
+    "1 L"
+   ],
+   "a": 2,
+   "e": "יחס הנפחים כיחס המקדמים: 2 × 3/4 = 1.5 L.",
+   "eEn": "Volume ratio equals coefficient ratio: 2 × 3/4 = 1.5 L."
+  },
+  {
+   "q": "Which statement matches the kinetic molecular theory?",
+   "o": [
+    "Gas particles stop moving at STP",
+    "Pressure is unrelated to the number of particles",
+    "Gas particles attract each other strongly",
+    "Pressure results from collisions of particles with the walls"
+   ],
+   "a": 3,
+   "e": "לפי KMT הלחץ נובע מהתנגשויות החלקיקים בדפנות.",
+   "eEn": "By KMT, pressure results from particle collisions with the walls."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה חוק גזים?",
+    "bins": {
+     "b": "Boyle’s law",
+     "c": "Charles’s law",
+     "g": "Gay-Lussac’s law",
+     "a": "Avogadro’s law"
+    },
+    "items": [
+     [
+      "P₁V₁ = P₂V₂",
+      "b"
+     ],
+     [
+      "V₁/T₁ = V₂/T₂",
+      "c"
+     ],
+     [
+      "P₁/T₁ = P₂/T₂",
+      "g"
+     ],
+     [
+      "V₁/n₁ = V₂/n₂",
+      "a"
+     ],
+     [
+      "Pressure and volume are inversely related",
+      "b"
+     ],
+     [
+      "Volume is proportional to the Kelvin temperature",
+      "c"
+     ],
+     [
+      "Pressure is proportional to the Kelvin temperature at constant volume",
+      "g"
+     ],
+     [
+      "Volume is proportional to the moles of gas",
+      "a"
+     ],
+     [
+      "Pushing in a syringe plunger raises the pressure",
+      "b"
+     ],
+     [
+      "A balloon expands when heated",
+      "c"
+     ],
+     [
+      "A sealed can heated on a stove",
+      "g"
+     ],
+     [
+      "Inflating a balloon with more air",
+      "a"
+     ]
+    ]
+   },
+   {
+    "t": "עולה או יורד?",
+    "bins": {
+     "inc": "Increases",
+     "dec": "Decreases"
+    },
+    "items": [
+     [
+      "Volume when the pressure rises (n, T constant)",
+      "dec"
+     ],
+     [
+      "Volume when the temperature rises (n, P constant)",
+      "inc"
+     ],
+     [
+      "Pressure when the temperature rises (n, V constant)",
+      "inc"
+     ],
+     [
+      "Pressure when the volume shrinks (n, T constant)",
+      "inc"
+     ],
+     [
+      "Volume when moles of gas are added (P, T constant)",
+      "inc"
+     ],
+     [
+      "Pressure when moles of gas are added (V, T constant)",
+      "inc"
+     ],
+     [
+      "Volume when the gas is cooled (n, P constant)",
+      "dec"
+     ],
+     [
+      "Pressure when the temperature falls (n, V constant)",
+      "dec"
+     ]
+    ]
+   },
+   {
+    "t": "האם זה שווה ל-1 atm?",
+    "bins": {
+     "yes": "Equals 1 atm",
+     "no": "Does not equal 1 atm"
+    },
+    "items": [
+     [
+      "760 mmHg",
+      "yes"
+     ],
+     [
+      "760 Torr",
+      "yes"
+     ],
+     [
+      "101.3 kPa",
+      "yes"
+     ],
+     [
+      "76 mmHg",
+      "no"
+     ],
+     [
+      "1013 kPa",
+      "no"
+     ],
+     [
+      "273 mmHg",
+      "no"
+     ],
+     [
+      "10.13 kPa",
+      "no"
+     ],
+     [
+      "7.6 Torr",
+      "no"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "פתרון תרגיל בחוקי הגזים",
+    "steps": [
+     "Identify the known and unknown variables",
+     "Convert the temperature to kelvin",
+     "Choose the law that matches the constant quantities",
+     "Substitute the values with matching units",
+     "Solve and check that the answer makes sense"
+    ],
+    "note": "טמפרטורה תמיד בקלווין: K = °C + 273."
+   }
+  ]
+ }
+}

@@ -1,0 +1,567 @@
+{
+ "id": "respiration",
+ "subject": "bio",
+ "group": "cell",
+ "title": "נשימה אירובית ותסיסה",
+ "en": "2.15 Aerobic Respiration and Fermentation",
+ "summary": "\n<h3>נשימה אירובית – הפקת אנרגיה מגלוקוז</h3>\n<p>גלוקוז מחומצן בסדרה ארוכה ומבוקרת של תגובות חמצון-חיזור, ומניב <b>עד 36–38 ATP</b>. ארבעה שלבים:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>שלב</th><th>איפה</th><th>תוצרים עיקריים</th><th>ATP</th></tr>\n<tr><td>1. Glycolysis</td><td><b>ציטופלזמה</b></td><td>2 pyruvate, ‏2 NADH</td><td>2 (נטו)</td></tr>\n<tr><td>2. Pyruvate processing</td><td>מטריקס המיטוכונדריה</td><td>Acetyl CoA, ‏NADH, ‏CO₂</td><td>0</td></tr>\n<tr><td>3. Citric acid cycle</td><td>מטריקס המיטוכונדריה</td><td>NADH, ‏FADH₂, ‏CO₂</td><td>2</td></tr>\n<tr><td>4. Oxidative phosphorylation</td><td>הממברנה הפנימית</td><td>H₂O</td><td><b>32</b></td></tr></table></div>\n\n<h3>1. גליקוליזה (Glycolysis)</h3>\n<ul>\n<li>רצף של <b>10 תגובות</b> בציטופלזמה: גלוקוז ← 2 pyruvate.</li>\n<li><b>Energy-investment phase</b> (תגובות 1–5): משקיעים <b>2 ATP</b>.</li>\n<li><b>Energy-payoff phase</b> (תגובות 6–10): כאן מתקבלים ה-ATP הראשונים ומולקולות לשלבים הבאים.</li>\n<li>תוצר נטו לכל גלוקוז: <b>2 ATP, ‏2 NADH, ‏2 pyruvate</b> (מולקולה של 3 פחמנים, נקראת גם pyruvic acid).</li>\n</ul>\n\n<h3>2. עיבוד הפירובט (Pyruvate processing)</h3>\n<ul>\n<li>באאוקריוטים הפירובט עובר למיטוכונדריה: דרך נקבוביות בממברנה החיצונית, ואז בעזרת חלבון נשא בממברנה הפנימית אל המטריקס.</li>\n<li>במטריקס פועל קומפלקס האנזים <b>pyruvate dehydrogenase</b>:\n<ul><li>פחמן אחד מחומצן ל-<b>CO₂</b> שמשתחרר.</li>\n<li>‏NAD⁺ מתחזר ל-<b>NADH</b>.</li>\n<li>יחידת האצטיל (2 פחמנים) מתחברת ל-<b>coenzyme A</b> ויוצרת <b>acetyl CoA</b>.</li></ul></li>\n</ul>\n\n<h3>3. מעגל קרבס (Citric acid / Krebs / TCA cycle)</h3>\n<ul>\n<li>האנזימים נמצאים ב<b>מטריקס</b> המיטוכונדריה.</li>\n<li>לכל acetyl CoA (סיבוב אחד): <b>3 NADH, ‏1 FADH₂, ‏1 ATP, ‏2 CO₂</b>.</li>\n<li>לכל גלוקוז יש <b>2 סיבובים</b>, כי נוצרו 2 acetyl CoA.</li>\n<li>רוב ה-CO₂ שאנחנו נושפים נוצר במעגל קרבס.</li>\n</ul>\n\n<h3>4. זרחון חמצוני (Oxidative phosphorylation)</h3>\n<ul>\n<li><b>Electron transport chain (ETC)</b>: קבוצת קומפלקסים בממברנה <b>הפנימית</b> של המיטוכונדריה.</li>\n<li>‏NADH ו-FADH₂ מוסרים אלקטרונים שעוברים בין הקומפלקסים בסדרת תגובות חמצון-חיזור.</li>\n<li><b>מקבל האלקטרונים הסופי הוא חמצן</b> (האלקטרושלילי ביותר), ונוצרים <b>מים</b>.</li>\n<li>התוצאה המרכזית: שאיבת פרוטונים (H⁺) <b>מהמטריקס אל המרווח הבין-ממברנלי</b>, ויצירת מפל אלקטרוכימי.</li>\n<li>מרכיבי ה-ETC: קומפלקסים I–IV, ‏<b>ubiquinone</b> (coenzyme Q, ‏CoQ, ‏Q), ‏<b>cytochrome c</b>.</li>\n</ul>\n<div class=\"tip\"><b>Chemiosmosis</b>: תנועת יונים דרך ממברנה במורד המפל האלקטרוכימי. הפרוטונים חוזרים למטריקס דרך <b>ATP synthase</b>, שמנצל את הזרימה (proton-motive force) כדי לייצר ATP מ-ADP ופוספט. כאן נוצר <b>רוב</b> ה-ATP.</div>\n\n<h3>נשימה אירובית מול אנאירובית</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Aerobic respiration</th><th>Anaerobic respiration</th></tr>\n<tr><td>מקבל אלקטרונים סופי</td><td><b>חמצן</b></td><td>חומר אחר, למשל NO₃⁻ או SO₄²⁻</td></tr>\n<tr><td>אצל מי</td><td>כל האאוקריוטים ומגוון פרוקריוטים</td><td>חיידקים וארכאות בסביבה דלת חמצן</td></tr></table></div>\n<p>חמצן נותן את <b>תפוקת האנרגיה הגבוהה ביותר</b>. שימי לב: נשימה אנאירובית עדיין משתמשת ב-ETC, וזה לא אותו דבר כמו תסיסה.</p>\n\n<h3>תסיסה (Fermentation)</h3>\n<ul>\n<li>לא יעילה בכלל: רק <b>2 ATP לגלוקוז</b> (לעומת יותר מ-30 בנשימה אירובית).</li>\n<li>בלי חמצן ה-ETC נעצר ולא מחמצן NADH חזרה ל-NAD⁺. בלי NAD⁺ גם הגליקוליזה נעצרת.</li>\n<li>תפקיד התסיסה: <b>לחדש NAD⁺ בציטופלזמה</b>, כדי שהגליקוליזה תמשיך לייצר ATP.</li>\n<li>אורגניזמים שיכולים לעבור בין תסיסה לנשימה אירובית: <b>facultative anaerobes</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Lactic acid fermentation</th><th>Alcohol fermentation</th></tr>\n<tr><td>איפה</td><td>תאי <b>שריר</b> במחסור בחמצן</td><td><b>שמרים</b></td></tr>\n<tr><td>מה קורה לפירובט</td><td>pyruvate ← <b>lactate</b></td><td>pyruvate ← acetaldehyde + <b>CO₂</b>, ואז acetaldehyde ← <b>ethanol</b></td></tr>\n<tr><td>הערה</td><td><b>Oxygen debt</b>: החמצן הנוסף שתאי הכבד צריכים כדי להפוך lactate חזרה לפירובט</td><td>ה-CO₂ מתפיח לחם ויוצר בועות בבירה ובשמפניה</td></tr></table></div>\n\n<h3>אנרגיה מחומרים אחרים</h3>\n<ul>\n<li><b>חלבונים</b>: קודם מסירים את קבוצת האמין (NH₂), תהליך שנקרא <b>deamination</b>. ביונקים האמין הופך ל-<b>אוריאה</b> ומופרש. שרשרת הפחמנים נכנסת לאחד משלבי הנשימה.</li>\n<li><b>שומנים</b>: ‏<b>glycerol</b> מקבל פוספט, הופך ל-G3P ונכנס ל<b>גליקוליזה</b>. ‏<b>חומצות שומן</b> הופכות ל-<b>acetyl CoA</b> ונכנסות ל<b>מעגל קרבס</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>חומר</th><th>אנרגיה (J/g)</th></tr>\n<tr><td>פחמימות</td><td>16,000</td></tr>\n<tr><td><b>שומנים</b> (טריגליצרידים)</td><td><b>39,000</b></td></tr>\n<tr><td>חלבונים</td><td>17,000</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>גליקוליזה בציטופלזמה. כל השאר במיטוכונדריה: עיבוד פירובט וקרבס במטריקס, ‏ETC בממברנה הפנימית.</li>\n<li>הגליקוליזה משקיעה 2 ATP ומייצרת 4, ולכן הנטו הוא 2.</li>\n<li>הנתונים של קרבס הם לסיבוב אחד. לגלוקוז מכפילים ב-2.</li>\n<li>הפרוטונים נשאבים <b>אל</b> המרווח הבין-ממברנלי, וחוזרים למטריקס דרך ATP synthase.</li>\n<li>חמצן הוא מקבל האלקטרונים <b>הסופי</b>, לא הראשון. ה-CO₂ שאנחנו נושפים לא מגיע מהחמצן שנשמנו.</li>\n<li>המטרה של תסיסה היא חידוש NAD⁺, לא ייצור ATP נוסף מעבר לגליקוליזה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Aerobic respiration – extracting energy from glucose</h3>\n<p>Glucose is oxidized in a long, controlled series of redox reactions, yielding <b>up to 36–38 ATP</b>. Four stages:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Stage</th><th>Where</th><th>Main products</th><th>ATP</th></tr>\n<tr><td>1. Glycolysis</td><td><b>Cytoplasm</b></td><td>2 pyruvate, 2 NADH</td><td>2 (net)</td></tr>\n<tr><td>2. Pyruvate processing</td><td>Mitochondrial matrix</td><td>Acetyl CoA, NADH, CO₂</td><td>0</td></tr>\n<tr><td>3. Citric acid cycle</td><td>Mitochondrial matrix</td><td>NADH, FADH₂, CO₂</td><td>2</td></tr>\n<tr><td>4. Oxidative phosphorylation</td><td>Inner membrane</td><td>H₂O</td><td><b>32</b></td></tr></table></div>\n\n<h3>1. Glycolysis</h3>\n<ul>\n<li>A sequence of <b>10 reactions</b> in the cytoplasm: glucose → 2 pyruvate.</li>\n<li><b>Energy-investment phase</b> (reactions 1–5): <b>2 ATP</b> are invested.</li>\n<li><b>Energy-payoff phase</b> (reactions 6–10): the first ATP and molecules for the next stages are produced.</li>\n<li>Net yield per glucose: <b>2 ATP, 2 NADH, 2 pyruvate</b> (a 3-carbon molecule, also called pyruvic acid).</li>\n</ul>\n\n<h3>2. Pyruvate processing</h3>\n<ul>\n<li>In eukaryotes pyruvate moves into the mitochondrion: through pores in the outer membrane, then via a carrier protein in the inner membrane into the matrix.</li>\n<li>In the matrix the enzyme complex <b>pyruvate dehydrogenase</b> acts:\n<ul><li>One carbon is oxidized to <b>CO₂</b>, which is released.</li>\n<li>NAD⁺ is reduced to <b>NADH</b>.</li>\n<li>The acetyl unit (2 carbons) joins <b>coenzyme A</b> to form <b>acetyl CoA</b>.</li></ul></li>\n</ul>\n\n<h3>3. The Krebs cycle (citric acid / TCA cycle)</h3>\n<ul>\n<li>The enzymes are in the mitochondrial <b>matrix</b>.</li>\n<li>Per acetyl CoA (one turn): <b>3 NADH, 1 FADH₂, 1 ATP, 2 CO₂</b>.</li>\n<li>Per glucose there are <b>2 turns</b>, because 2 acetyl CoA were formed.</li>\n<li>Most of the CO₂ we exhale is produced in the Krebs cycle.</li>\n</ul>\n\n<h3>4. Oxidative phosphorylation</h3>\n<ul>\n<li><b>Electron transport chain (ETC)</b>: a group of complexes in the <b>inner</b> mitochondrial membrane.</li>\n<li>NADH and FADH₂ hand over electrons that pass between the complexes in a series of redox reactions.</li>\n<li><b>The final electron acceptor is oxygen</b> (the most electronegative), and <b>water</b> forms.</li>\n<li>The key result: protons (H⁺) are pumped <b>from the matrix into the intermembrane space</b>, creating an electrochemical gradient.</li>\n<li>ETC components: complexes I–IV, <b>ubiquinone</b> (coenzyme Q, CoQ, Q), <b>cytochrome c</b>.</li>\n</ul>\n<div class=\"tip\"><b>Chemiosmosis</b>: movement of ions across a membrane down an electrochemical gradient. Protons return to the matrix through <b>ATP synthase</b>, which uses the flow (proton-motive force) to make ATP from ADP and phosphate. <b>Most</b> ATP is made here.</div>\n\n<h3>Aerobic vs anaerobic respiration</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Aerobic respiration</th><th>Anaerobic respiration</th></tr>\n<tr><td>Final electron acceptor</td><td><b>Oxygen</b></td><td>Another substance, e.g. NO₃⁻ or SO₄²⁻</td></tr>\n<tr><td>Who</td><td>All eukaryotes and many prokaryotes</td><td>Bacteria and archaea in low-oxygen environments</td></tr></table></div>\n<p>Oxygen gives the <b>highest energy yield</b>. Note: anaerobic respiration still uses an ETC – it is not the same as fermentation.</p>\n\n<h3>Fermentation</h3>\n<ul>\n<li>Very inefficient: only <b>2 ATP per glucose</b> (compared with over 30 in aerobic respiration).</li>\n<li>Without oxygen the ETC stops and does not oxidize NADH back to NAD⁺. Without NAD⁺ glycolysis stops too.</li>\n<li>The role of fermentation: <b>regenerate NAD⁺ in the cytoplasm</b> so glycolysis can keep making ATP.</li>\n<li>Organisms that can switch between fermentation and aerobic respiration: <b>facultative anaerobes</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Lactic acid fermentation</th><th>Alcohol fermentation</th></tr>\n<tr><td>Where</td><td><b>Muscle</b> cells lacking oxygen</td><td><b>Yeast</b></td></tr>\n<tr><td>What happens to pyruvate</td><td>pyruvate → <b>lactate</b></td><td>pyruvate → acetaldehyde + <b>CO₂</b>, then acetaldehyde → <b>ethanol</b></td></tr>\n<tr><td>Note</td><td><b>Oxygen debt</b>: the extra oxygen liver cells need to turn lactate back into pyruvate</td><td>The CO₂ makes bread rise and creates bubbles in beer and champagne</td></tr></table></div>\n\n<h3>Energy from other molecules</h3>\n<ul>\n<li><b>Proteins</b>: first the amino group (NH₂) is removed – <b>deamination</b>. In mammals it becomes <b>urea</b> and is excreted. The carbon chain enters one of the stages of respiration.</li>\n<li><b>Fats</b>: <b>glycerol</b> gains a phosphate, becomes G3P and enters <b>glycolysis</b>. <b>Fatty acids</b> become <b>acetyl CoA</b> and enter the <b>Krebs cycle</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Molecule</th><th>Energy (J/g)</th></tr>\n<tr><td>Carbohydrates</td><td>16,000</td></tr>\n<tr><td><b>Fats</b> (triglycerides)</td><td><b>39,000</b></td></tr>\n<tr><td>Proteins</td><td>17,000</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Glycolysis is in the cytoplasm. Everything else is in the mitochondrion: pyruvate processing and Krebs in the matrix, ETC in the inner membrane.</li>\n<li>Glycolysis invests 2 ATP and produces 4, so the net is 2.</li>\n<li>Krebs numbers are per turn. For glucose multiply by 2.</li>\n<li>Protons are pumped <b>into</b> the intermembrane space, and return to the matrix through ATP synthase.</li>\n<li>Oxygen is the <b>final</b> electron acceptor, not the first. The CO₂ we exhale does not come from the oxygen we inhaled.</li>\n<li>The goal of fermentation is regenerating NAD⁺, not making extra ATP beyond glycolysis.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Aerobic respiration – 4 stages",
+   "1. Glycolysis\n2. Pyruvate processing\n3. Citric acid cycle\n4. Oxidative phosphorylation"
+  ],
+  [
+   "Max ATP from one glucose",
+   "36–38 ATP"
+  ],
+  [
+   "Where does glycolysis occur?",
+   "In the cytoplasm (10 reactions)"
+  ],
+  [
+   "Glycolysis – energy-investment phase",
+   "Reactions 1–5; uses 2 ATP"
+  ],
+  [
+   "Glycolysis – net yield per glucose",
+   "2 ATP, 2 NADH, 2 pyruvate (3-carbon)"
+  ],
+  [
+   "Pyruvate dehydrogenase",
+   "Enzyme complex in the matrix:\npyruvate → acetyl CoA + CO₂ + NADH"
+  ],
+  [
+   "Acetyl CoA",
+   "2-carbon acetyl unit + coenzyme A\nEnters the citric acid cycle"
+  ],
+  [
+   "Other names for the citric acid cycle",
+   "Krebs cycle, TCA (tricarboxylic acid) cycle"
+  ],
+  [
+   "Krebs cycle – yield per acetyl CoA",
+   "3 NADH, 1 FADH₂, 1 ATP, 2 CO₂"
+  ],
+  [
+   "Location of the Krebs cycle",
+   "Mitochondrial matrix"
+  ],
+  [
+   "Source of most exhaled CO₂",
+   "The citric acid cycle"
+  ],
+  [
+   "Electron transport chain (ETC)",
+   "Molecular complexes in the inner mitochondrial membrane\nComplexes I–IV, ubiquinone (CoQ), cytochrome c"
+  ],
+  [
+   "Final electron acceptor (aerobic)",
+   "Oxygen → forms water"
+  ],
+  [
+   "Direction of proton pumping in the ETC",
+   "From the matrix to the intermembrane space"
+  ],
+  [
+   "Chemiosmosis",
+   "Ions move across a membrane down their electrochemical gradient\nH⁺ flow through ATP synthase → ATP"
+  ],
+  [
+   "Proton-motive force",
+   "The force of proton flow that powers ATP synthase"
+  ],
+  [
+   "Where is most ATP made?",
+   "Oxidative phosphorylation (chemiosmosis) – about 32 ATP"
+  ],
+  [
+   "ATP per stage (per glucose)",
+   "Glycolysis 2 · Krebs 2 · Oxidative phosphorylation 32"
+  ],
+  [
+   "Anaerobic respiration",
+   "Uses an ETC with a final acceptor other than O₂ (NO₃⁻, SO₄²⁻)"
+  ],
+  [
+   "Fermentation – ATP yield",
+   "2 ATP per glucose"
+  ],
+  [
+   "Purpose of fermentation",
+   "Regenerates NAD⁺ in the cytoplasm so glycolysis can continue"
+  ],
+  [
+   "Facultative anaerobes",
+   "Organisms that can switch between fermentation and aerobic respiration"
+  ],
+  [
+   "Lactic acid fermentation",
+   "In muscle cells lacking O₂: pyruvate → lactate"
+  ],
+  [
+   "Oxygen debt",
+   "Extra O₂ needed by liver cells to convert lactate back to pyruvate"
+  ],
+  [
+   "Alcohol fermentation",
+   "In yeast: pyruvate → acetaldehyde + CO₂ → ethanol"
+  ],
+  [
+   "Protein metabolism",
+   "Deamination (remove NH₂) → urea; carbon chain enters respiration"
+  ],
+  [
+   "Fat metabolism",
+   "Glycerol → G3P → glycolysis\nFatty acids → acetyl CoA → Krebs cycle"
+  ],
+  [
+   "Calorific values (J/g)",
+   "Carbohydrates 16,000 · Fats 39,000 · Proteins 17,000"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What is the maximum ATP yield of aerobic respiration from one glucose molecule?",
+   "o": [
+    "100",
+    "36–38",
+    "2",
+    "4"
+   ],
+   "a": 1,
+   "e": "גלוקוז מחומצן בסדרת תגובות מבוקרת ומניב עד 36–38 ATP. ‏2 ATP הם התפוקה של תסיסה.",
+   "eEn": "Glucose is oxidized in a controlled series of reactions and yields up to 36–38 ATP. 2 ATP is the yield of fermentation."
+  },
+  {
+   "q": "Where does glycolysis take place in a eukaryotic cell?",
+   "o": [
+    "Intermembrane space",
+    "Cytoplasm",
+    "Inner mitochondrial membrane",
+    "Mitochondrial matrix"
+   ],
+   "a": 1,
+   "e": "גליקוליזה היא השלב היחיד שמתרחש בציטופלזמה. שאר השלבים במיטוכונדריה.",
+   "eEn": "Glycolysis is the only stage that occurs in the cytoplasm. The other stages are in the mitochondria."
+  },
+  {
+   "q": "The net yield of glycolysis per glucose molecule is:",
+   "o": [
+    "4 ATP, 2 NADH, 2 pyruvate",
+    "2 ATP, 2 NADH, 2 pyruvate",
+    "36 ATP",
+    "2 ATP, 2 FADH₂, 2 acetyl CoA"
+   ],
+   "a": 1,
+   "e": "בשלב ההשקעה משתמשים ב-2 ATP, ובשלב התשלום מקבלים 4, ולכן הנטו הוא 2 ATP, יחד עם 2 NADH ו-2 פירובט.",
+   "eEn": "The investment phase uses 2 ATP and the payoff phase gives 4, so the net is 2 ATP, along with 2 NADH and 2 pyruvate."
+  },
+  {
+   "q": "Which enzyme complex converts pyruvate to acetyl CoA?",
+   "o": [
+    "ATP synthase",
+    "Cytochrome c",
+    "Pyruvate dehydrogenase",
+    "Rubisco"
+   ],
+   "a": 2,
+   "e": "Pyruvate dehydrogenase במטריקס מחמצן פחמן אחד ל-CO₂, מחזר NAD⁺ ל-NADH, ומחבר את יחידת האצטיל ל-coenzyme A.",
+   "eEn": "Pyruvate dehydrogenase in the matrix oxidizes one carbon to CO₂, reduces NAD⁺ to NADH, and attaches the acetyl unit to coenzyme A."
+  },
+  {
+   "q": "For each acetyl CoA that enters the citric acid cycle, the products are:",
+   "o": [
+    "2 ATP, 2 pyruvate",
+    "1 NADH, 3 FADH₂, 2 ATP",
+    "3 NADH, 1 FADH₂, 1 ATP, 2 CO₂",
+    "2 NADH, 2 ATP, 1 CO₂"
+   ],
+   "a": 2,
+   "e": "סיבוב אחד של קרבס נותן 3 NADH, ‏1 FADH₂, ‏1 ATP ו-2 CO₂. לגלוקוז שלם יש שני סיבובים.",
+   "eEn": "One turn of the Krebs cycle gives 3 NADH, 1 FADH₂, 1 ATP and 2 CO₂. A whole glucose gives two turns."
+  },
+  {
+   "q": "The majority of the CO₂ that we exhale is produced in:",
+   "o": [
+    "Lactic acid fermentation",
+    "The electron transport chain",
+    "The citric acid cycle",
+    "Glycolysis"
+   ],
+   "a": 2,
+   "e": "רוב ה-CO₂ נוצר במעגל קרבס. בגליקוליזה לא משתחרר CO₂, וב-ETC נוצרים מים.",
+   "eEn": "Most CO₂ is produced in the Krebs cycle. Glycolysis releases no CO₂, and the ETC produces water."
+  },
+  {
+   "q": "What is the final electron acceptor in aerobic respiration?",
+   "o": [
+    "Pyruvate",
+    "Oxygen",
+    "FADH₂",
+    "NAD⁺"
+   ],
+   "a": 1,
+   "e": "בסוף ה-ETC האלקטרונים עוברים לחמצן, האלקטרושלילי ביותר, ונוצרים מים.",
+   "eEn": "At the end of the ETC electrons pass to oxygen, the most electronegative, and water forms."
+  },
+  {
+   "q": "The electron transport chain pumps protons:",
+   "o": [
+    "From the matrix into the intermembrane space",
+    "From the intermembrane space into the matrix",
+    "From the cytoplasm into the matrix",
+    "Out of the cell"
+   ],
+   "a": 0,
+   "e": "הפרוטונים נשאבים מהמטריקס למרווח הבין-ממברנלי, ואז זורמים חזרה למטריקס דרך ATP synthase.",
+   "eEn": "Protons are pumped from the matrix into the intermembrane space, then flow back into the matrix through ATP synthase."
+  },
+  {
+   "q": "Chemiosmosis refers to:",
+   "o": [
+    "The splitting of glucose into pyruvate",
+    "Ion movement across a membrane down an electrochemical gradient, driving ATP synthesis",
+    "Diffusion of water through a membrane",
+    "The conversion of pyruvate to lactate"
+   ],
+   "a": 1,
+   "e": "זרימת H⁺ במורד המפל דרך ATP synthase מספקת את האנרגיה לייצור ATP. כאן נוצר רוב ה-ATP.",
+   "eEn": "The flow of H⁺ down its gradient through ATP synthase provides the energy to make ATP. Most ATP is made here."
+  },
+  {
+   "q": "Which stage of aerobic respiration produces the most ATP?",
+   "o": [
+    "Oxidative phosphorylation",
+    "Pyruvate processing",
+    "Glycolysis",
+    "Citric acid cycle"
+   ],
+   "a": 0,
+   "e": "זרחון חמצוני מייצר כ-32 ATP, לעומת 2 בגליקוליזה ו-2 בקרבס.",
+   "eEn": "Oxidative phosphorylation makes about 32 ATP, compared with 2 in glycolysis and 2 in the Krebs cycle."
+  },
+  {
+   "q": "Which of the following is NOT a component of the mitochondrial electron transport chain?",
+   "o": [
+    "Complex IV",
+    "Ubiquinone (coenzyme Q)",
+    "Cytochrome c",
+    "Pyruvate dehydrogenase"
+   ],
+   "a": 3,
+   "e": "ה-ETC כולל את קומפלקסים I–IV, ‏ubiquinone ו-cytochrome c. ‏Pyruvate dehydrogenase שייך לשלב עיבוד הפירובט.",
+   "eEn": "The ETC includes complexes I–IV, ubiquinone and cytochrome c. Pyruvate dehydrogenase belongs to the pyruvate processing stage."
+  },
+  {
+   "q": "Anaerobic respiration differs from aerobic respiration in that:",
+   "o": [
+    "It does not use an electron transport chain",
+    "Its final electron acceptor is not oxygen (e.g. nitrate or sulfate)",
+    "It occurs only in animals",
+    "It produces more ATP"
+   ],
+   "a": 1,
+   "e": "נשימה אנאירובית עדיין משתמשת ב-ETC, אבל מקבל האלקטרונים הסופי הוא חומר אחר. חמצן נותן את התפוקה הגבוהה ביותר.",
+   "eEn": "Anaerobic respiration still uses an ETC, but the final electron acceptor is a different substance. Oxygen gives the highest yield."
+  },
+  {
+   "q": "The main purpose of fermentation is to:",
+   "o": [
+    "Regenerate NAD⁺ so that glycolysis can continue",
+    "Produce oxygen",
+    "Produce large amounts of ATP",
+    "Run the citric acid cycle without oxygen"
+   ],
+   "a": 0,
+   "e": "בלי חמצן ה-ETC נעצר ו-NADH לא חוזר להיות NAD⁺. התסיסה מחדשת NAD⁺ בציטופלזמה כדי שהגליקוליזה תמשיך.",
+   "eEn": "Without oxygen the ETC stops and NADH is not recycled to NAD⁺. Fermentation regenerates NAD⁺ in the cytoplasm so glycolysis can continue."
+  },
+  {
+   "q": "How many ATP molecules does fermentation produce per glucose?",
+   "o": [
+    "0",
+    "32",
+    "2",
+    "4"
+   ],
+   "a": 2,
+   "e": "תסיסה מייצרת רק 2 ATP לגלוקוז, כולם מהגליקוליזה.",
+   "eEn": "Fermentation makes only 2 ATP per glucose, all from glycolysis."
+  },
+  {
+   "q": "During intense exercise with oxygen deprivation, muscle cells convert pyruvate to:",
+   "o": [
+    "Ethanol",
+    "Acetaldehyde",
+    "Acetyl CoA",
+    "Lactate"
+   ],
+   "a": 3,
+   "e": "בתאי שריר מתרחשת תסיסה לקטית: פירובט הופך ל-lactate.",
+   "eEn": "Muscle cells perform lactic acid fermentation: pyruvate becomes lactate."
+  },
+  {
+   "q": "The \"oxygen debt\" refers to:",
+   "o": [
+    "The O₂ released in photosynthesis",
+    "The O₂ consumed in glycolysis",
+    "The O₂ used by yeast to make ethanol",
+    "The extra O₂ the liver needs to convert lactate back to pyruvate"
+   ],
+   "a": 3,
+   "e": "אחרי מאמץ, תאי הכבד צריכים חמצן נוסף כדי להפוך את ה-lactate חזרה לפירובט.",
+   "eEn": "After exercise, liver cells need extra oxygen to convert lactate back to pyruvate."
+  },
+  {
+   "q": "In alcohol fermentation by yeast, which molecule causes bread to rise?",
+   "o": [
+    "CO₂",
+    "Ethanol",
+    "Lactate",
+    "O₂"
+   ],
+   "a": 0,
+   "e": "הפירובט הופך ל-acetaldehyde ומשתחרר CO₂, שמתפיח את הבצק. אחר כך acetaldehyde מקבל אלקטרונים מ-NADH והופך לאתנול.",
+   "eEn": "Pyruvate becomes acetaldehyde and CO₂ is released, which makes the dough rise. Then acetaldehyde receives electrons from NADH and becomes ethanol."
+  },
+  {
+   "q": "Organisms that can switch between fermentation and aerobic respiration are called:",
+   "o": [
+    "Facultative anaerobes",
+    "Obligate aerobes",
+    "Autotrophs",
+    "Ectotherms"
+   ],
+   "a": 0,
+   "e": "Facultative anaerobes משתמשים בנשימה אירובית כשיש חמצן, ובתסיסה כשאין.",
+   "eEn": "Facultative anaerobes use aerobic respiration when oxygen is present, and fermentation when it is not."
+  },
+  {
+   "q": "Before amino acids can be used as fuel, they undergo:",
+   "o": [
+    "Phosphorylation",
+    "Deamination",
+    "Fermentation",
+    "Hydrogenation"
+   ],
+   "a": 1,
+   "e": "קודם מסירים את קבוצת האמין (NH₂). ביונקים היא הופכת לאוריאה, ושרשרת הפחמנים נכנסת לנשימה.",
+   "eEn": "First the amino group (NH₂) is removed. In mammals it becomes urea, and the carbon chain enters respiration."
+  },
+  {
+   "q": "Fatty acids enter aerobic respiration after being converted to:",
+   "o": [
+    "Acetyl CoA",
+    "G3P",
+    "Glucose",
+    "Lactate"
+   ],
+   "a": 0,
+   "e": "חומצות שומן הופכות ל-acetyl CoA ונכנסות למעגל קרבס. הגליצרול הופך ל-G3P ונכנס לגליקוליזה.",
+   "eEn": "Fatty acids become acetyl CoA and enter the Krebs cycle. Glycerol becomes G3P and enters glycolysis."
+  },
+  {
+   "q": "Which type of molecule has the highest calorific value per gram?",
+   "o": [
+    "Fats",
+    "Proteins",
+    "Carbohydrates",
+    "Nucleic acids"
+   ],
+   "a": 0,
+   "e": "שומנים: כ-39,000 J/g, לעומת 16,000 בפחמימות ו-17,000 בחלבונים.",
+   "eEn": "Fats: about 39,000 J/g, compared with 16,000 for carbohydrates and 17,000 for proteins."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "mito",
+    "t": "איפה קורה כל שלב?",
+    "ask": [
+     "outer",
+     "ims",
+     "inner",
+     "cristae",
+     "matrix",
+     "atps"
+    ],
+    "h": {
+     "matrix": "כאן עיבוד הפירובט (pyruvate dehydrogenase) ומעגל קרבס.",
+     "ims": "לכאן ה-ETC שואב פרוטונים מהמטריקס, ונוצר מפל אלקטרוכימי.",
+     "inner": "כאן שרשרת הובלת האלקטרונים (ETC) וה-ATP synthase.",
+     "atps": "הפרוטונים חוזרים דרכו למטריקס ומייצרים ATP: chemiosmosis.",
+     "cristae": "הקפלים מגדילים את שטח הממברנה שבו מתרחש הזרחון החמצוני."
+    }
+   }
+  ],
+  "sort": [
+   {
+    "t": "איפה זה קורה?",
+    "bins": {
+     "cy": "Cytoplasm",
+     "ma": "Matrix",
+     "im": "Inner membrane",
+     "is": "Intermembrane space"
+    },
+    "items": [
+     [
+      "Glycolysis",
+      "cy"
+     ],
+     [
+      "Lactic acid fermentation",
+      "cy"
+     ],
+     [
+      "Alcohol fermentation",
+      "cy"
+     ],
+     [
+      "Pyruvate dehydrogenase",
+      "ma"
+     ],
+     [
+      "Citric acid cycle",
+      "ma"
+     ],
+     [
+      "Electron transport chain",
+      "im"
+     ],
+     [
+      "ATP synthase",
+      "im"
+     ],
+     [
+      "Ubiquinone and cytochrome c",
+      "im"
+     ],
+     [
+      "Protons accumulate here",
+      "is"
+     ]
+    ]
+   },
+   {
+    "t": "מה נוצר בכל שלב?",
+    "bins": {
+     "gl": "Glycolysis",
+     "pp": "Pyruvate processing",
+     "kr": "Citric acid cycle",
+     "ox": "Oxidative phosphorylation"
+    },
+    "items": [
+     [
+      "2 pyruvate",
+      "gl"
+     ],
+     [
+      "Uses 2 ATP in the investment phase",
+      "gl"
+     ],
+     [
+      "Acetyl CoA",
+      "pp"
+     ],
+     [
+      "One carbon released as CO₂ for each pyruvate",
+      "pp"
+     ],
+     [
+      "FADH₂",
+      "kr"
+     ],
+     [
+      "2 CO₂, 3 NADH and 1 ATP per turn",
+      "kr"
+     ],
+     [
+      "Water",
+      "ox"
+     ],
+     [
+      "About 32 ATP",
+      "ox"
+     ]
+    ]
+   },
+   {
+    "t": "אירובית, אנאירובית או תסיסה?",
+    "bins": {
+     "ae": "Aerobic respiration",
+     "an": "Anaerobic respiration",
+     "fe": "Fermentation"
+    },
+    "items": [
+     [
+      "Final electron acceptor: O₂",
+      "ae"
+     ],
+     [
+      "36–38 ATP per glucose",
+      "ae"
+     ],
+     [
+      "Final acceptor: nitrate or sulfate",
+      "an"
+     ],
+     [
+      "Bacteria in oxygen-poor environments",
+      "an"
+     ],
+     [
+      "No electron transport chain",
+      "fe"
+     ],
+     [
+      "2 ATP per glucose",
+      "fe"
+     ],
+     [
+      "Regenerates NAD⁺ in the cytoplasm",
+      "fe"
+     ],
+     [
+      "Produces lactate or ethanol",
+      "fe"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "ארבעת שלבי הנשימה האירובית",
+    "steps": [
+     "Glycolysis",
+     "Pyruvate processing",
+     "Citric acid cycle",
+     "Oxidative phosphorylation"
+    ]
+   },
+   {
+    "t": "מסלול האלקטרונים ב-ETC",
+    "steps": [
+     "NADH",
+     "Complex I",
+     "Ubiquinone (CoQ)",
+     "Complex III",
+     "Cytochrome c",
+     "Complex IV",
+     "O₂ → H₂O"
+    ],
+    "note": "FADH₂ מוסר את האלקטרונים שלו ישירות ל-ubiquinone, בלי לעבור ב-Complex I."
+   },
+   {
+    "t": "תסיסה אלכוהולית בשמרים",
+    "steps": [
+     "Glucose",
+     "Pyruvate",
+     "Acetaldehyde + CO₂",
+     "Ethanol (NAD⁺ regenerated)"
+    ]
+   }
+  ]
+ }
+}

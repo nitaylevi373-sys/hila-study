@@ -1,0 +1,499 @@
+{
+ "id": "viruses",
+ "subject": "bio",
+ "group": "micro",
+ "title": "וירוסים",
+ "en": "3.3 Viruses",
+ "summary": "\n<h3>מה זה וירוס?</h3>\n<ul>\n<li><b>חומר גנטי עטוף בחלבון</b>. לא נחשב אורגניזם: אין מבנה תאי, אין מטבוליזם או שכפול עצמאי.</li>\n<li>חלקיק ויראלי = <b>virion</b> (לא \"תא\"). מתארים אותו כ-<b>active/inactive</b>, לא חי/מת.</li>\n<li>יכול להדביק כל סוג של אורגניזם. התא המודבק = <b>host cell</b>.</li>\n<li><b>Host range</b> – מספר מוגבל של סוגי תאים שהווירוס יכול להדביק.</li>\n<li><b>Tissue tropism</b> – ברב-תאיים, הווירוס תוקף רק תאים מסוימים: <b>rabies ← נוירונים</b>, <b>hepatitis ← תאי כבד</b>.</li>\n</ul>\n\n<h3>מבנה, צורה וגודל</h3>\n<ul>\n<li>ליבה של <b>DNA או RNA</b> + מעטפת חלבון = <b>capsid</b>. <b>אין ציטופלזמה</b>.</li>\n<li>להרבה וירוסים של בעלי חיים יש <b>envelope</b> מסביב ל-capsid: חלבונים ויראליים + <b>ליפידים של התא המאכסן</b> + גליקופרוטאינים.</li>\n<li>לחלק יש <b>אנזימים</b> בתוך ה-capsid, למשל <b>reverse transcriptase</b>.</li>\n<li>גודל: <b>20–300 nm</b>.</li>\n<li>צורות: <b>helical</b> (מוט/חוט), <b>polyhedral</b> (כדור כדורגל – לרוב <b>icosahedron</b>, 20 משולשים שווי צלעות), <b>spherical</b> (פחות נפוץ).</li>\n</ul>\n\n<h3>הגנום הוויראלי</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>איך עובד</th><th>דוגמה</th></tr>\n<tr><td><b>DNA viruses</b> (רובם דו-גדיליים)</td><td>הדרך הרגילה: DNA ← mRNA ← חלבון. ה-DNA משוכפל ב<b>גרעין</b> של התא המאכסן</td><td>Herpes</td></tr>\n<tr><td><b>RNA viruses</b> (רובם חד-גדיליים)</td><td>חלבונים ושכפול ב<b>ציטופלזמה</b>. שכפול RNA מועד לטעויות ← <b>הרבה מוטציות</b> ← קשה לחיסונים ותרופות</td><td>Coronavirus</td></tr>\n<tr><td><b>Retroviruses</b></td><td><b>reverse transcriptase</b> הופך RNA ל-DNA שמשתלב בכרומוזום של המאכסן. זרימת המידע: <b>RNA ← DNA ← RNA</b>. גם כאן הרבה מוטציות</td><td><b>HIV</b></td></tr></table></div>\n\n<h3>מחזור הרבייה (6 שלבים)</h3>\n<div class=\"formula\">Attachment → Penetration/Entry → Transcription & Translation → Genome replication → Assembly → Release</div>\n<ul>\n<li><b>Attachment</b> – השלב שקובע את ה-<b>host range</b>.</li>\n<li>משך הרבייה: <b>20 דקות עד יותר משעה</b>.</li>\n</ul>\n\n<h3>Bacteriophages</h3>\n<p>וירוסים שמדביקים <b>חיידקים</b>. יכולים לעבור בין שני מחזורים:</p>\n<ul>\n<li><b>Lytic cycle</b> – משכפל הרבה חלקיקים ואז <b>מפרק</b> (lyses) את התא.</li>\n<li><b>Lysogenic cycle</b> – <b>לא הורג מיד</b>; הגנום משתלב בגנום החיידק (<b>prophage</b>) ומשוכפל איתו בכל חלוקה (<b>vertical transfer</b>).</li>\n</ul>\n\n<h3>מחלות ויראליות</h3>\n<ul>\n<li>נזק לתאים: שחרור אנזימים הידרוליטיים מ-<b>lysosomes</b>, ייצור רעלנים, או רכיבים רעילים (כמו חלבוני envelope).</li>\n<li>חום וכאבי גוף נובעים בעיקר מ<b>מאמצי ההגנה של הגוף עצמו</b>.</li>\n<li>הנזק תלוי ביכולת הרקמה להתחדש: אפיתל דרכי הנשימה (הצטננות) מתחדש; <b>נוירונים בוגרים</b> (פוליו) לא.</li>\n<li>חיסונים מונעים חלק מהמחלות, אבל אחרי ההדבקה קשה לרפא. <b>אנטיביוטיקה לא עוזרת!</b></li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>וירוס</th><th>מחלה</th><th>וירוס</th></tr>\n<tr><td>Flu</td><td>Influenza</td><td>AIDS</td><td>HIV</td></tr>\n<tr><td>Common cold</td><td>Rhinovirus</td><td>Measles</td><td>Paramyxovirus</td></tr>\n<tr><td>Hepatitis B</td><td>HBV</td><td>Rabies</td><td>Rhabdovirus</td></tr>\n<tr><td>Herpes</td><td>Herpes simplex</td><td>Polio</td><td>Enterovirus</td></tr>\n<tr><td>Smallpox</td><td>Variola</td><td>Ebola</td><td>Filovirus</td></tr>\n<tr><td>Chickenpox</td><td>Varicella-zoster</td><td>Covid-19</td><td>Coronavirus</td></tr></table></div>\n\n<h3>Viroids ו-Prions</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Viroid</th><th>Prion</th></tr>\n<tr><td>מה זה</td><td><b>RNA חד-גדילי, מעגלי, \"עירום\"</b> וקצר מאוד (<b>250–400</b> נוקלאוטידים), בלי מעטפת חלבון</td><td><b>חלבון</b> שהתקפל לא נכון ו\"מעביר\" את הקיפול השגוי לחלבונים תקינים</td></tr>\n<tr><td>מחלות</td><td>בעיקר צמחים; באדם: viroid בתוך capsid של HBV ← <b>hepatitis D</b></td><td>מחלות ניווניות קטלניות: <b>BSE</b> (\"מחלת הפרה המשוגעת\"), <b>CJD</b> באדם</td></tr>\n<tr><td>הערות</td><td>יותר מ-30 מינים ידועים</td><td>אין טיפול; תמיד קטלני</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>אנטיביוטיקה לא עובדת על וירוסים.</li>\n<li>DNA וירוסים משתכפלים ב<b>גרעין</b>; RNA וירוסים ב<b>ציטופלזמה</b>.</li>\n<li>Retrovirus (HIV) משתמש ב-reverse transcriptase: RNA ← DNA.</li>\n<li>Attachment קובע את ה-host range.</li>\n<li>Prophage = הגנום הוויראלי משולב ב-DNA החיידק (lysogenic).</li>\n<li>Prion = חלבון בלבד; Viroid = RNA בלבד.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is a virus?</h3>\n<ul>\n<li><b>Genetic material enclosed in protein</b>. Not considered an organism: no cellular structure, no independent metabolism or replication.</li>\n<li>A viral particle = a <b>virion</b> (not a “cell”). Described as <b>active/inactive</b>, not alive/dead.</li>\n<li>Can infect any type of organism. The infected cell = the <b>host cell</b>.</li>\n<li><b>Host range</b> – the limited number of cell types a virus can infect.</li>\n<li><b>Tissue tropism</b> – in multicellular hosts, the virus attacks only certain cells: <b>rabies → neurons</b>, <b>hepatitis → liver cells</b>.</li>\n</ul>\n\n<h3>Structure, shape and size</h3>\n<ul>\n<li>A core of <b>DNA or RNA</b> + a protein coat = <b>capsid</b>. <b>No cytoplasm</b>.</li>\n<li>Many animal viruses have an <b>envelope</b> around the capsid: viral proteins + <b>host cell lipids</b> + glycoproteins.</li>\n<li>Some carry <b>enzymes</b> inside the capsid, e.g. <b>reverse transcriptase</b>.</li>\n<li>Size: <b>20–300 nm</b>.</li>\n<li>Shapes: <b>helical</b> (rod/thread), <b>polyhedral</b> (soccer ball – usually an <b>icosahedron</b>, 20 equilateral triangles), <b>spherical</b> (less common).</li>\n</ul>\n\n<h3>The viral genome</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>How it works</th><th>Example</th></tr>\n<tr><td><b>DNA viruses</b> (mostly double-stranded)</td><td>The usual route: DNA → mRNA → protein. DNA is replicated in the host <b>nucleus</b></td><td>Herpes</td></tr>\n<tr><td><b>RNA viruses</b> (mostly single-stranded)</td><td>Proteins and replication in the <b>cytoplasm</b>. RNA replication is error-prone → <b>many mutations</b> → hard for vaccines and drugs</td><td>Coronavirus</td></tr>\n<tr><td><b>Retroviruses</b></td><td><b>Reverse transcriptase</b> turns RNA into DNA that integrates into the host chromosome. Information flow: <b>RNA → DNA → RNA</b>. Also many mutations</td><td><b>HIV</b></td></tr></table></div>\n\n<h3>The reproductive cycle (6 steps)</h3>\n<div class=\"formula\">Attachment → Penetration/Entry → Transcription & Translation → Genome replication → Assembly → Release</div>\n<ul>\n<li><b>Attachment</b> – the step that determines the <b>host range</b>.</li>\n<li>Duration of reproduction: <b>20 minutes to over an hour</b>.</li>\n</ul>\n\n<h3>Bacteriophages</h3>\n<p>Viruses that infect <b>bacteria</b>. They can switch between two cycles:</p>\n<ul>\n<li><b>Lytic cycle</b> – replicates many particles and then <b>lyses</b> (destroys) the cell.</li>\n<li><b>Lysogenic cycle</b> – <b>doesn’t kill right away</b>; the genome integrates into the bacterial genome (<b>prophage</b>) and is copied with it at every division (<b>vertical transfer</b>).</li>\n</ul>\n\n<h3>Viral diseases</h3>\n<ul>\n<li>Cell damage: release of hydrolytic enzymes from <b>lysosomes</b>, toxin production, or toxic components (such as envelope proteins).</li>\n<li>Fever and body aches come mainly from <b>the body’s own defense efforts</b>.</li>\n<li>Damage depends on the tissue’s ability to regenerate: airway epithelium (common cold) regenerates; <b>mature neurons</b> (polio) do not.</li>\n<li>Vaccines prevent some diseases, but after infection cure is difficult. <b>Antibiotics don’t help!</b></li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>Virus</th><th>Disease</th><th>Virus</th></tr>\n<tr><td>Flu</td><td>Influenza</td><td>AIDS</td><td>HIV</td></tr>\n<tr><td>Common cold</td><td>Rhinovirus</td><td>Measles</td><td>Paramyxovirus</td></tr>\n<tr><td>Hepatitis B</td><td>HBV</td><td>Rabies</td><td>Rhabdovirus</td></tr>\n<tr><td>Herpes</td><td>Herpes simplex</td><td>Polio</td><td>Enterovirus</td></tr>\n<tr><td>Smallpox</td><td>Variola</td><td>Ebola</td><td>Filovirus</td></tr>\n<tr><td>Chickenpox</td><td>Varicella-zoster</td><td>Covid-19</td><td>Coronavirus</td></tr></table></div>\n\n<h3>Viroids and prions</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Viroid</th><th>Prion</th></tr>\n<tr><td>What</td><td><b>Single-stranded, circular, “naked” RNA</b>, very short (<b>250–400</b> nucleotides), no protein coat</td><td>A misfolded <b>protein</b> that “passes on” its wrong fold to normal proteins</td></tr>\n<tr><td>Diseases</td><td>Mainly plants; in humans: a viroid inside an HBV capsid → <b>hepatitis D</b></td><td>Fatal neurodegenerative diseases: <b>BSE</b> (“mad cow disease”), <b>CJD</b> in humans</td></tr>\n<tr><td>Notes</td><td>More than 30 known species</td><td>No treatment; always fatal</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Antibiotics don’t work on viruses.</li>\n<li>DNA viruses replicate in the <b>nucleus</b>; RNA viruses in the <b>cytoplasm</b>.</li>\n<li>A retrovirus (HIV) uses reverse transcriptase: RNA → DNA.</li>\n<li>Attachment determines the host range.</li>\n<li>Prophage = the viral genome integrated in the bacterial DNA (lysogenic).</li>\n<li>Prion = protein only; viroid = RNA only.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Virus – basic definition",
+   "Genetic elements (DNA or RNA) enclosed in protein; not cells, not considered organisms"
+  ],
+  [
+   "Virion",
+   "A viral particle (described as active or inactive, not alive or dead)"
+  ],
+  [
+   "Host cell",
+   "The cell infected by a virus"
+  ],
+  [
+   "Host range",
+   "The limited number of cell types a virus can infect"
+  ],
+  [
+   "Tissue tropism",
+   "Virus targets only specific cells in a multicellular host (rabies → neurons, hepatitis → liver)"
+  ],
+  [
+   "Capsid",
+   "The protein sheath around the viral nucleic acid"
+  ],
+  [
+   "Envelope",
+   "Layer around the capsid: viral proteins + HOST lipids + glycoproteins"
+  ],
+  [
+   "Enzyme found inside some capsids",
+   "Reverse transcriptase"
+  ],
+  [
+   "Virus size",
+   "20–300 nanometers in diameter"
+  ],
+  [
+   "Helical virus shape",
+   "Rodlike or threadlike"
+  ],
+  [
+   "Icosahedron",
+   "Common polyhedral virus shape – 20 equilateral triangular facets"
+  ],
+  [
+   "DNA viruses",
+   "Mostly double-stranded; DNA → mRNA → protein; replicated in the host NUCLEUS (e.g., herpes)"
+  ],
+  [
+   "RNA viruses",
+   "Mostly single-stranded; proteins and replication in the CYTOPLASM; high mutation rate (e.g., coronavirus)"
+  ],
+  [
+   "Why are RNA viruses hard to fight?",
+   "Error-prone RNA replication → high mutation rates"
+  ],
+  [
+   "Retroviruses",
+   "RNA → DNA by reverse transcriptase; DNA integrates into host chromosome (e.g., HIV)"
+  ],
+  [
+   "Information flow in retroviruses",
+   "RNA → DNA → RNA"
+  ],
+  [
+   "6 steps of viral reproduction",
+   "Attachment → Penetration → Transcription & translation → Genome replication → Assembly → Release"
+  ],
+  [
+   "Which step limits the host range?",
+   "Attachment"
+  ],
+  [
+   "Time for viral reproduction",
+   "20 minutes to more than 1 hour"
+  ],
+  [
+   "Bacteriophage",
+   "A virus that infects bacteria"
+  ],
+  [
+   "Lytic cycle",
+   "Virus replicates many particles and then lyses (destroys) the host cell"
+  ],
+  [
+   "Lysogenic cycle",
+   "Viral genome integrates into the host genome (prophage) and replicates with it"
+  ],
+  [
+   "Prophage",
+   "Viral genome incorporated into the bacterial genome"
+  ],
+  [
+   "Fever and body aches in viral infection",
+   "Mostly result from the body’s own defense efforts"
+  ],
+  [
+   "Common cold vs polio – damage",
+   "Respiratory epithelium can regenerate; mature neurons (polio) cannot"
+  ],
+  [
+   "Antibiotics and viruses",
+   "Antibiotics are useless against viruses"
+  ],
+  [
+   "Viroid",
+   "Very short circular single strand of naked RNA (250–400 nucleotides), no protein coat"
+  ],
+  [
+   "Human disease caused by a viroid",
+   "Hepatitis D (viroid enclosed in a hepatitis B capsid)"
+  ],
+  [
+   "Prion",
+   "Misfolded protein that transmits its misfolded shape to normal proteins"
+  ],
+  [
+   "Prion diseases",
+   "BSE (mad cow disease), Creutzfeldt–Jakob disease (CJD); untreatable and always fatal"
+  ],
+  [
+   "Flu / Common cold",
+   "Influenza virus / Rhinovirus"
+  ],
+  [
+   "Chickenpox / Smallpox",
+   "Varicella-zoster virus / Variola virus"
+  ],
+  [
+   "Rabies / Polio",
+   "Rhabdovirus / Enterovirus"
+  ],
+  [
+   "Measles / Ebola",
+   "Paramyxovirus / Filovirus"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Why are viruses not considered living organisms?",
+   "o": [
+    "They are larger than bacteria",
+    "They lack cellular structure and independent metabolism",
+    "They contain no nucleic acid",
+    "They cannot mutate"
+   ],
+   "a": 1,
+   "e": "לווירוסים אין מבנה תאי, מטבוליזם או מנגנון שכפול עצמאי.",
+   "eEn": "Viruses have no cellular structure, metabolism or independent replication mechanism."
+  },
+  {
+   "q": "The rabies virus attacks neurons while the hepatitis virus targets liver cells. This is an example of:",
+   "o": [
+    "Host range",
+    "Tissue tropism",
+    "Lysogeny",
+    "Transduction"
+   ],
+   "a": 1,
+   "e": "Tissue tropism = הווירוס תוקף רק סוגי תאים מסוימים ברב-תאי.",
+   "eEn": "Tissue tropism = the virus attacks only certain cell types in a multicellular host."
+  },
+  {
+   "q": "The protein sheath that surrounds the viral genome is called:",
+   "o": [
+    "Capsid",
+    "Cell wall",
+    "Envelope",
+    "Capsule"
+   ],
+   "a": 0,
+   "e": "Capsid = מעטפת החלבון. Envelope = שכבה נוספת עם ליפידים של המאכסן.",
+   "eEn": "Capsid = the protein coat. Envelope = an extra layer with host lipids."
+  },
+  {
+   "q": "The viral envelope contains lipids that originate from:",
+   "o": [
+    "The host cell",
+    "Bacteria",
+    "The virus itself",
+    "The capsid"
+   ],
+   "a": 0,
+   "e": "ה-envelope בנוי מחלבונים ויראליים + ליפידים של התא המאכסן + גליקופרוטאינים.",
+   "eEn": "The envelope is made of viral proteins + host cell lipids + glycoproteins."
+  },
+  {
+   "q": "The diameter of most viruses is between:",
+   "o": [
+    "2–30 nm",
+    "2–30 µm",
+    "200–3000 µm",
+    "20–300 nm"
+   ],
+   "a": 3,
+   "e": "20 עד 300 ננומטר – קטנים מכל תא.",
+   "eEn": "20 to 300 nanometers – smaller than any cell."
+  },
+  {
+   "q": "An icosahedron is a viral shape made of:",
+   "o": [
+    "A sphere with spikes",
+    "A helical rod",
+    "20 equilateral triangular facets",
+    "12 square facets"
+   ],
+   "a": 2,
+   "e": "Icosahedron = 20 משולשים שווי צלעות; הצורה הפוליהדרלית הנפוצה.",
+   "eEn": "Icosahedron = 20 equilateral triangles; the common polyhedral shape."
+  },
+  {
+   "q": "In which part of a eukaryotic host cell is the DNA of a DNA virus replicated?",
+   "o": [
+    "Cytoplasm",
+    "Nucleus",
+    "Golgi apparatus",
+    "Mitochondria"
+   ],
+   "a": 1,
+   "e": "DNA וירוסים (כמו herpes) משתכפלים בגרעין; RNA וירוסים בציטופלזמה.",
+   "eEn": "DNA viruses (like herpes) replicate in the nucleus; RNA viruses in the cytoplasm."
+  },
+  {
+   "q": "RNA viruses are difficult targets for vaccines mainly because:",
+   "o": [
+    "They have no capsid",
+    "They are larger than DNA viruses",
+    "They replicate only in the nucleus",
+    "Their RNA replication is error-prone, causing high mutation rates"
+   ],
+   "a": 3,
+   "e": "שכפול RNA מלא טעויות, ולכן שיעור המוטציות גבוה.",
+   "eEn": "RNA replication is error-prone, so the mutation rate is high."
+  },
+  {
+   "q": "HIV is an example of a:",
+   "o": [
+    "Viroid",
+    "DNA virus",
+    "Retrovirus",
+    "Prion"
+   ],
+   "a": 2,
+   "e": "HIV הוא retrovirus שמשתמש ב-reverse transcriptase.",
+   "eEn": "HIV is a retrovirus that uses reverse transcriptase."
+  },
+  {
+   "q": "Reverse transcriptase converts:",
+   "o": [
+    "RNA to DNA",
+    "Protein to RNA",
+    "RNA to protein",
+    "DNA to RNA"
+   ],
+   "a": 0,
+   "e": "באנזים הזה RNA הופך ל-DNA, ש\"נכנס\" לכרומוזום של המאכסן.",
+   "eEn": "With this enzyme RNA becomes DNA, which “enters” the host chromosome."
+  },
+  {
+   "q": "Which step of the viral reproduction cycle limits the viral host range?",
+   "o": [
+    "Release",
+    "Genome replication",
+    "Attachment",
+    "Assembly"
+   ],
+   "a": 2,
+   "e": "בשלב ההיצמדות הווירוס נקשר לתא, וזה מגביל אילו תאים הוא יכול להדביק.",
+   "eEn": "In attachment the virus binds the cell, which limits which cells it can infect."
+  },
+  {
+   "q": "A bacteriophage that integrates its genome into the bacterial DNA without killing the host is in the:",
+   "o": [
+    "Assembly stage",
+    "Lysogenic cycle",
+    "Lytic cycle",
+    "Release stage"
+   ],
+   "a": 1,
+   "e": "במחזור הליזוגני נוצר prophage, שמשוכפל יחד עם ה-DNA של החיידק.",
+   "eEn": "In the lysogenic cycle a prophage forms, which is replicated along with the bacterial DNA."
+  },
+  {
+   "q": "Why does a polio infection cause more lasting damage than a common cold?",
+   "o": [
+    "Mature nerve cells cannot regenerate, while respiratory epithelium can",
+    "Polio is a bacterium",
+    "Antibiotics cure the common cold",
+    "The common cold virus has no capsid"
+   ],
+   "a": 0,
+   "e": "הנזק תלוי ביכולת הרקמה להתחדש. נוירונים בוגרים לא מתחדשים.",
+   "eEn": "Damage depends on the tissue’s ability to regenerate. Mature neurons do not regenerate."
+  },
+  {
+   "q": "Which statement about treating viral infections is correct?",
+   "o": [
+    "Penicillin destroys the viral capsid",
+    "Viral infections are always easy to cure",
+    "Antibiotics are useless against viruses",
+    "Antibiotics are the main treatment"
+   ],
+   "a": 2,
+   "e": "חיסונים יכולים למנוע, אבל אנטיביוטיקה לא משפיעה על וירוסים.",
+   "eEn": "Vaccines can prevent infection, but antibiotics have no effect on viruses."
+  },
+  {
+   "q": "A viroid consists of:",
+   "o": [
+    "A short circular single strand of naked RNA",
+    "A virus with an envelope",
+    "Misfolded protein",
+    "DNA inside a capsid"
+   ],
+   "a": 0,
+   "e": "Viroid = RNA עירום, 250–400 נוקלאוטידים, בלי מעטפת חלבון.",
+   "eEn": "Viroid = naked RNA, 250–400 nucleotides, with no protein coat."
+  },
+  {
+   "q": "Hepatitis D is caused by:",
+   "o": [
+    "A prion",
+    "A viroid enclosed in a hepatitis B virus capsid",
+    "A protist",
+    "A bacterium"
+   ],
+   "a": 1,
+   "e": "זו הדוגמה למחלת אדם שנגרמת מ-viroid.",
+   "eEn": "This is the example of a human disease caused by a viroid."
+  },
+  {
+   "q": "Creutzfeldt–Jakob disease (CJD) is caused by:",
+   "o": [
+    "Retroviruses",
+    "Prions",
+    "Viroids",
+    "Bacteriophages"
+   ],
+   "a": 1,
+   "e": "Prions = חלבונים שהתקפלו לא נכון; גם BSE נגרמת מהם. אין טיפול.",
+   "eEn": "Prions = misfolded proteins; BSE is also caused by them. There is no treatment."
+  },
+  {
+   "q": "Chickenpox is caused by:",
+   "o": [
+    "Rhinovirus",
+    "Paramyxovirus",
+    "Variola virus",
+    "Varicella-zoster virus"
+   ],
+   "a": 3,
+   "e": "Varicella-zoster = אבעבועות רוח. Variola = אבעבועות שחורות (smallpox).",
+   "eEn": "Varicella-zoster = chickenpox. Variola = smallpox."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "DNA, RNA או Retrovirus?",
+    "bins": {
+     "d": "DNA virus",
+     "r": "RNA virus",
+     "rt": "Retrovirus"
+    },
+    "items": [
+     [
+      "Herpes",
+      "d"
+     ],
+     [
+      "Coronavirus",
+      "r"
+     ],
+     [
+      "HIV",
+      "rt"
+     ],
+     [
+      "Replicated in the host nucleus",
+      "d"
+     ],
+     [
+      "Replicated in the cytoplasm",
+      "r"
+     ],
+     [
+      "Uses reverse transcriptase",
+      "rt"
+     ],
+     [
+      "RNA → DNA → RNA",
+      "rt"
+     ],
+     [
+      "Mostly double-stranded",
+      "d"
+     ],
+     [
+      "Mostly single-stranded; very high mutation rate",
+      "r"
+     ]
+    ]
+   },
+   {
+    "t": "איזה וירוס גורם למחלה?",
+    "bins": {
+     "inf": "Influenza",
+     "rh": "Rhinovirus",
+     "vz": "Varicella-zoster",
+     "va": "Variola",
+     "rb": "Rhabdovirus",
+     "en": "Enterovirus"
+    },
+    "items": [
+     [
+      "The flu",
+      "inf"
+     ],
+     [
+      "Common cold",
+      "rh"
+     ],
+     [
+      "Chickenpox",
+      "vz"
+     ],
+     [
+      "Smallpox",
+      "va"
+     ],
+     [
+      "Rabies",
+      "rb"
+     ],
+     [
+      "Polio",
+      "en"
+     ]
+    ]
+   },
+   {
+    "t": "Viroid או Prion?",
+    "bins": {
+     "v": "Viroid",
+     "p": "Prion"
+    },
+    "items": [
+     [
+      "Naked circular RNA",
+      "v"
+     ],
+     [
+      "Misfolded protein",
+      "p"
+     ],
+     [
+      "250–400 nucleotides",
+      "v"
+     ],
+     [
+      "Mad cow disease (BSE)",
+      "p"
+     ],
+     [
+      "Creutzfeldt–Jakob disease",
+      "p"
+     ],
+     [
+      "Hepatitis D",
+      "v"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מחזור הרבייה של וירוס",
+    "steps": [
+     "Attachment",
+     "Penetration / Entry",
+     "Transcription & translation",
+     "Genome replication",
+     "Assembly",
+     "Release"
+    ],
+    "note": "ה-attachment הוא השלב שמגביל את ה-host range."
+   }
+  ]
+ }
+}

@@ -1,0 +1,515 @@
+{
+ "id": "vascular",
+ "subject": "bio",
+ "group": "cardio",
+ "title": "מערכת כלי הדם",
+ "en": "2.1C The Vascular System",
+ "summary": "\n<h3>סוגי כלי הדם</h3>\n<ul>\n<li><b>Artery</b> מוביל דם <b>מהלב</b> אל הרקמות ← מתפצל ל-<b>arterioles</b> ← <b>capillaries</b> ← מתמזגים ל-<b>venules</b> ← <b>veins</b> שמחזירים דם ללב.</li>\n<li>דופן עורק או וריד – 3 שכבות: <b>פנימית</b> – endothelium (שכבת תאי אפיתל שטוחים); <b>אמצעית</b> – שריר חלק; <b>חיצונית</b> – רקמת חיבור עם elastin ו-collagen.</li>\n<li><b>דופן עורק עבה יותר</b> מדופן וריד (לחץ גבוה). <b>רק לוורידים יש מסתמים</b> – שומרים על זרימה חד-כיוונית בלחץ נמוך.</li>\n<li><b>Capillaries</b> – הכלים הקטנים ביותר (קוטר מעט גדול מ-RBC). דופן = endothelium + <b>basal lamina</b> בלבד. <b>חילוף חומרים בין הדם לנוזל הבין-תאי מתרחש רק בנימים</b>, כי רק דופנם דקה מספיק.</li>\n</ul>\n\n<h3>זרימה כפולה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחזור</th><th>מסלול</th></tr>\n<tr><td><b>Pulmonary</b></td><td>RA → RV → pulmonary trunk → <b>2</b> pulmonary arteries → נימי הריאה → <b>4</b> pulmonary veins (2 מכל ריאה) → LA</td></tr>\n<tr><td><b>Systemic</b></td><td>LV → aorta → כל הגוף → vena cava → RA</td></tr></table></div>\n<ul>\n<li>ה-pulmonary arteries הם <b>העורקים היחידים</b> שנושאים דם דל חמצן; ה-pulmonary veins הם <b>הוורידים היחידים</b> שנושאים דם עשיר חמצן.</li>\n</ul>\n\n<h3>המחזור הסיסטמי</h3>\n<ul>\n<li><b>Aorta</b> = העורק הגדול ביותר. 4 חלקים: <b>ascending</b>, <b>arch</b>, <b>descending</b>, <b>abdominal</b>.</li>\n<li>ה-<b>coronary arteries</b> יוצאים מה-ascending aorta.</li>\n<li>3 ענפים של ה-aortic arch: <b>Brachiocephalic trunk</b>, <b>Left common carotid</b>, <b>Left subclavian</b> – לראש ולגפיים העליונות.</li>\n<li>ענפי ה-abdominal aorta: <b>Celiac trunk</b>, <b>Renal</b>, <b>Mesenteric</b> (superior ו-inferior).</li>\n<li>ה-abdominal aorta מתפצל ל-2 <b>common iliac</b> ← <b>external iliac</b> ← <b>femoral</b>.</li>\n</ul>\n<h3>ורידים עיקריים</h3>\n<ul>\n<li>ורידים רצים במקביל לעורקים, אך <b>שטחיים</b> יותר, ולרוב בשם זהה.</li>\n<li>חריגים: <b>vena cava</b> (עליון ותחתון); במקום carotid vein – <b>internal/external jugular</b>; <b>great saphenous vein</b> – הווריד הארוך בגוף, מתנקז ל-femoral.</li>\n</ul>\n\n<h3>לחץ דם</h3>\n<div class=\"formula\">Blood pressure תלוי ב: Cardiac Output · נפח הדם · התנגדות לזרימה</div>\n<ul>\n<li><b>CO</b> עולה ← לחץ עולה.</li>\n<li><b>נפח דם</b>: יורד בדימום, עולה בצריכת מלח גבוהה (שימור מים).</li>\n<li><b>התנגדות</b>: עולה עם צמיגות דם או חיכוך בדופן.</li>\n<li>נמדד בזרוע עם <b>sphygmomanometer</b>; כתוב \"systolic over diastolic\" (110/70).</li>\n<li><b>נורמלי</b>: systolic &lt; 120 ו-diastolic &lt; 80 mm Hg. <b>גבוה</b>: systolic &gt; 140 או diastolic &gt; 90.</li>\n<li>הלחץ בעורקים עולה ב-systole ויורד ב-diastole. הוא הגבוה ביותר בעורקים הגדולים ויורד לכיוון הנימים; בוורידים כמעט אפס.</li>\n</ul>\n<h3>החזרה ורידית</h3>\n<ul>\n<li>לרוב הוורידים מעל 2 מ\"מ שמובילים דם כלפי מעלה יש <b>מסתמים</b> (2 cusps).</li>\n<li>תנועת <b>שרירי השלד</b> דוחסת וורידים ודוחפת דם כלפי מעלה.</li>\n<li>עמידה ממושכת ללא תנועה ← דם מצטבר בוורידים ← לחץ בנימים עולה ← פלזמה יוצאת ← פחות דם למוח ← <b>עילפון</b> (תגובה מגנה).</li>\n</ul>\n\n<h3>ויסות לחץ הדם</h3>\n<ul>\n<li><b>Baroreceptors</b> בדפנות עורקים מסוימים ובלב רגישים לשינויי לחץ.</li>\n<li>לחץ יורד ← עצבים <b>סימפתטיים</b> מכווצים שריר חלק בכלים = <b>vasoconstriction</b> ← הלחץ עולה.</li>\n<li>לחץ עולה ← עצבים <b>פרסימפתטיים</b> מאטים את הלב ומרפים שריר חלק, מרחיבים arterioles = <b>vasodilation</b> ← הלחץ יורד.</li>\n</ul>\n\n<h3>מהירות הזרימה</h3>\n<ul>\n<li>הגבוהה ביותר ב-<b>aorta</b>: ~<b>30 ס\"מ/שנייה</b>.</li>\n<li>ככל שהכלים מתפצלים, <b>שטח החתך הכולל</b> גדל ← <b>המהירות יורדת</b>.</li>\n<li>הנמוכה ביותר ב-<b>capillaries</b> (~0.026 ס\"מ/שנייה) ← חילוף חומרים יעיל.</li>\n<li>בוורידים המהירות עולה שוב (שטח חתך קטן), אך לא כמו ב-aorta.</li>\n</ul>\n\n<h3>מחלות כלי דם</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה זה</th><th>גורמים ותוצאות</th></tr>\n<tr><td><b>Atherosclerosis</b></td><td>הצטברות plaque (משקעי שומן) בעורקים</td><td>כולסטרול לא תקין, לחץ דם גבוה, סוכרת, עישון, השמנה, היסטוריה משפחתית. עלולה לגרום ל-coronary artery disease, מחלת עורקים היקפית, בעיות כליה</td></tr>\n<tr><td><b>Ischemic stroke</b></td><td>כלי דם במוח צרים או חסומים (ischemia)</td><td>Atherosclerosis וקרישי דם. הפחתה חמורה בזרימה ← מות תאים</td></tr>\n<tr><td><b>Hemorrhagic stroke</b></td><td>כלי דם במוח דולף או נקרע</td><td>לחץ דם גבוה, שימוש יתר בנוגדי קרישה, <b>aneurysms</b> (בליטות בנקודות חולשה בדופן)</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>מסתמים רק בוורידים (ובלב). חילוף חומרים רק בנימים.</li>\n<li>מהירות הזרימה <b>הנמוכה ביותר</b> בנימים, אף שלחץ הדם שם כבר נמוך – הסיבה היא שטח החתך הכולל הגדול.</li>\n<li>Vasoconstriction = לחץ עולה; vasodilation = לחץ יורד.</li>\n<li>Ischemic = חסימה; Hemorrhagic = דימום.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Types of blood vessels</h3>\n<ul>\n<li>An <b>artery</b> carries blood <b>away from the heart</b> → branches into <b>arterioles</b> → <b>capillaries</b> → merge into <b>venules</b> → <b>veins</b> returning blood to the heart.</li>\n<li>Artery and vein walls have 3 layers: <b>inner</b> – endothelium (single layer of flat epithelial cells); <b>middle</b> – smooth muscle; <b>outer</b> – connective tissue rich in elastin and collagen.</li>\n<li><b>Arterial walls are thicker</b> than venous walls (high pressure). <b>Only veins have valves</b> – they keep flow one-way at low pressure.</li>\n<li><b>Capillaries</b> – the smallest vessels (diameter just above an RBC). Wall = endothelium + <b>basal lamina</b> only. <b>Exchange between blood and interstitial fluid happens only in capillaries</b>, since only their wall is thin enough.</li>\n</ul>\n\n<h3>Double circulation</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Circuit</th><th>Route</th></tr>\n<tr><td><b>Pulmonary</b></td><td>RA → RV → pulmonary trunk → <b>2</b> pulmonary arteries → lung capillaries → <b>4</b> pulmonary veins (2 per lung) → LA</td></tr>\n<tr><td><b>Systemic</b></td><td>LV → aorta → whole body → vena cava → RA</td></tr></table></div>\n<ul>\n<li>The pulmonary arteries are the <b>only arteries</b> carrying oxygen-poor blood; the pulmonary veins are the <b>only veins</b> carrying oxygen-rich blood.</li>\n</ul>\n\n<h3>The systemic circulation</h3>\n<ul>\n<li><b>Aorta</b> = the largest artery. 4 parts: <b>ascending</b>, <b>arch</b>, <b>descending</b>, <b>abdominal</b>.</li>\n<li>The <b>coronary arteries</b> arise from the ascending aorta.</li>\n<li>3 branches of the aortic arch: <b>Brachiocephalic trunk</b>, <b>Left common carotid</b>, <b>Left subclavian</b> – to the head and upper limbs.</li>\n<li>Branches of the abdominal aorta: <b>Celiac trunk</b>, <b>Renal</b>, <b>Mesenteric</b> (superior and inferior).</li>\n<li>The abdominal aorta splits into 2 <b>common iliac</b> arteries → <b>external iliac</b> → <b>femoral</b>.</li>\n</ul>\n<h3>Major veins</h3>\n<ul>\n<li>Veins run parallel to arteries but more <b>superficially</b>, and mostly share their names.</li>\n<li>Exceptions: the <b>vena cava</b> (superior and inferior); instead of a carotid vein – <b>internal/external jugular</b>; the <b>great saphenous vein</b> – the longest vein, drains to the femoral vein.</li>\n</ul>\n\n<h3>Blood pressure</h3>\n<div class=\"formula\">Blood pressure depends on: Cardiac Output · blood volume · resistance to flow</div>\n<ul>\n<li><b>CO</b> up → pressure up.</li>\n<li><b>Blood volume</b>: falls with bleeding, rises with high salt intake (water retention).</li>\n<li><b>Resistance</b>: rises with blood viscosity or friction against the vessel wall.</li>\n<li>Measured at the upper arm with a <b>sphygmomanometer</b>; written “systolic over diastolic” (110/70).</li>\n<li><b>Normal</b>: systolic &lt; 120 and diastolic &lt; 80 mm Hg. <b>High</b>: systolic &gt; 140 or diastolic &gt; 90.</li>\n<li>Arterial pressure rises in systole and falls in diastole. It is highest in the large arteries and falls toward the capillaries; in veins it is close to zero.</li>\n</ul>\n<h3>Venous return</h3>\n<ul>\n<li>Most veins wider than 2 mm carrying blood upward have <b>valves</b> (2 cusps).</li>\n<li><b>Skeletal muscle</b> movement compresses veins and pushes blood upward.</li>\n<li>Standing still for long → blood pools in veins → capillary pressure rises → plasma leaves the circulation → less blood to the brain → <b>fainting</b> (a protective response).</li>\n</ul>\n\n<h3>Regulation of blood pressure</h3>\n<ul>\n<li><b>Baroreceptors</b> in certain artery walls and the heart sense pressure changes.</li>\n<li>Pressure falls → <b>sympathetic</b> nerves contract vessel smooth muscle = <b>vasoconstriction</b> → pressure rises.</li>\n<li>Pressure rises → <b>parasympathetic</b> nerves slow the heart and relax smooth muscle, dilating arterioles = <b>vasodilation</b> → pressure falls.</li>\n</ul>\n\n<h3>Rate of blood flow</h3>\n<ul>\n<li>Fastest in the <b>aorta</b>: ~<b>30 cm/s</b>.</li>\n<li>As vessels branch, the <b>total cross-section area</b> increases → <b>flow slows</b>.</li>\n<li>Slowest in the <b>capillaries</b> (~0.026 cm/s) → efficient exchange.</li>\n<li>In venules and veins the area shrinks and flow speeds up again, but not to the aortic rate.</li>\n</ul>\n\n<h3>Vascular diseases</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>What it is</th><th>Causes and results</th></tr>\n<tr><td><b>Atherosclerosis</b></td><td>Build-up of plaque (fatty deposits) in arteries</td><td>Abnormal cholesterol, high blood pressure, diabetes, smoking, obesity, family history. Can lead to coronary artery disease, peripheral artery disease, kidney problems</td></tr>\n<tr><td><b>Ischemic stroke</b></td><td>Brain vessels narrowed or blocked (ischemia)</td><td>Atherosclerosis and blood clots. Severely reduced flow → cell death</td></tr>\n<tr><td><b>Hemorrhagic stroke</b></td><td>A brain vessel leaks or ruptures</td><td>High blood pressure, overuse of blood thinners, <b>aneurysms</b> (bulges at weak spots in the wall)</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Valves only in veins (and the heart). Exchange only in capillaries.</li>\n<li>Flow is <b>slowest</b> in capillaries – because their total cross-section area is the largest.</li>\n<li>Vasoconstriction = pressure up; vasodilation = pressure down.</li>\n<li>Ischemic = blockage; Hemorrhagic = bleeding.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Path of blood: artery → … → heart",
+   "Artery → arterioles → capillaries → venules → veins → heart"
+  ],
+  [
+   "3 layers of an artery/vein wall",
+   "Inner: endothelium\nMiddle: smooth muscle\nOuter: connective tissue (elastin + collagen)"
+  ],
+  [
+   "Why are arterial walls thicker than venous walls?",
+   "They withstand blood pumped at high pressure by the heart"
+  ],
+  [
+   "Which vessels have valves?",
+   "Veins (to keep one-way flow at low pressure)"
+  ],
+  [
+   "Capillary wall structure",
+   "Endothelium + basal lamina only"
+  ],
+  [
+   "Where does exchange with interstitial fluid occur?",
+   "Only in capillaries (thin walls)"
+  ],
+  [
+   "Pulmonary circulation path",
+   "RA → RV → pulmonary trunk → 2 pulmonary arteries → lung capillaries → 4 pulmonary veins → LA"
+  ],
+  [
+   "Only arteries carrying oxygen-poor blood",
+   "The pulmonary arteries"
+  ],
+  [
+   "Only veins carrying oxygen-rich blood",
+   "The pulmonary veins (4: two from each lung)"
+  ],
+  [
+   "Largest artery; its 4 parts",
+   "Aorta: ascending, arch, descending, abdominal"
+  ],
+  [
+   "Coronary arteries arise from…",
+   "The ascending aorta"
+  ],
+  [
+   "3 branches of the aortic arch",
+   "Brachiocephalic trunk\nLeft common carotid artery\nLeft subclavian artery"
+  ],
+  [
+   "Branches of the abdominal aorta",
+   "Celiac trunk, renal arteries, mesenteric arteries (superior and inferior)"
+  ],
+  [
+   "Abdominal aorta → leg arteries",
+   "Common iliac → external iliac → femoral arteries"
+  ],
+  [
+   "Great saphenous vein",
+   "Longest vein in the body; drains to the femoral vein"
+  ],
+  [
+   "Veins replacing the \"carotid vein\"",
+   "Internal and external jugular veins"
+  ],
+  [
+   "3 determinants of blood pressure",
+   "Cardiac output, blood volume, resistance to flow"
+  ],
+  [
+   "What raises blood volume?",
+   "High salt intake (water retention); bleeding lowers it"
+  ],
+  [
+   "Blood pressure instrument",
+   "Sphygmomanometer (upper arm)"
+  ],
+  [
+   "Normal blood pressure",
+   "Systolic < 120 and diastolic < 80 mm Hg"
+  ],
+  [
+   "High blood pressure",
+   "Systolic > 140 or diastolic > 90 mm Hg"
+  ],
+  [
+   "Where is blood pressure highest / lowest?",
+   "Highest in large arteries; falls through arterioles and capillaries; near zero in veins"
+  ],
+  [
+   "What helps venous return?",
+   "Valves + skeletal muscle compressing the veins"
+  ],
+  [
+   "Why do people faint after standing still for long?",
+   "Blood pools in veins → less blood reaches the brain"
+  ],
+  [
+   "Baroreceptors",
+   "Pressure sensors in certain artery walls and the heart wall"
+  ],
+  [
+   "Low blood pressure → response",
+   "Sympathetic nerves → vasoconstriction → pressure rises"
+  ],
+  [
+   "High blood pressure → response",
+   "Parasympathetic nerves slow the heart; vasodilation of arterioles → pressure falls"
+  ],
+  [
+   "Fastest blood flow – where, how fast?",
+   "Aorta, ~30 cm/s"
+  ],
+  [
+   "Slowest blood flow – where, why?",
+   "Capillaries (~0.026 cm/s): the total cross-section area is largest → efficient exchange"
+  ],
+  [
+   "Atherosclerosis",
+   "Build-up of plaque (fatty deposits) in arteries; risk: cholesterol, hypertension, diabetes, smoking, obesity"
+  ],
+  [
+   "Ischemic vs. hemorrhagic stroke",
+   "Ischemic: brain vessel narrowed/blocked (atherosclerosis, clots)\nHemorrhagic: vessel leaks or ruptures (hypertension, aneurysm)"
+  ],
+  [
+   "Aneurysm",
+   "A bulge at a weak spot in a vessel wall; can rupture → hemorrhagic stroke"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Exchange of substances between blood and interstitial fluid occurs mainly in the:",
+   "o": [
+    "Arterioles",
+    "Capillaries",
+    "Venules",
+    "Large veins"
+   ],
+   "a": 1,
+   "e": "רק לנימים יש דופן דקה דיה (endothelium + basal lamina).",
+   "eEn": "Only capillaries have walls thin enough (endothelium + basal lamina)."
+  },
+  {
+   "q": "Which feature distinguishes veins from arteries?",
+   "o": [
+    "Veins have thicker walls",
+    "Veins have valves",
+    "Veins carry blood away from the heart",
+    "Veins have no smooth muscle"
+   ],
+   "a": 1,
+   "e": "מסתמים שומרים על זרימה חד-כיוונית בלחץ הנמוך של הוורידים.",
+   "eEn": "Valves keep one-way flow at the low pressure in veins."
+  },
+  {
+   "q": "The innermost layer of an artery wall is composed of:",
+   "o": [
+    "Elastin and collagen",
+    "Smooth muscle",
+    "Basal lamina only",
+    "Endothelium"
+   ],
+   "a": 3,
+   "e": "השכבה הפנימית: endothelium; האמצעית: שריר חלק; החיצונית: רקמת חיבור.",
+   "eEn": "Inner: endothelium; middle: smooth muscle; outer: connective tissue."
+  },
+  {
+   "q": "Which vessels are the ONLY arteries that carry oxygen-poor blood?",
+   "o": [
+    "Pulmonary arteries",
+    "Coronary arteries",
+    "Renal arteries",
+    "Pulmonary veins"
+   ],
+   "a": 0,
+   "e": "ה-pulmonary arteries הם העורקים היחידים שנושאים דם דל חמצן.",
+   "eEn": "The pulmonary arteries are the only arteries with oxygen-poor blood."
+  },
+  {
+   "q": "How many pulmonary veins return blood to the left atrium?",
+   "o": [
+    "6",
+    "1",
+    "4",
+    "2"
+   ],
+   "a": 2,
+   "e": "ארבעה – שניים מכל ריאה. יש 2 pulmonary arteries.",
+   "eEn": "Four – two from each lung. There are 2 pulmonary arteries."
+  },
+  {
+   "q": "The coronary arteries arise from the:",
+   "o": [
+    "Ascending aorta",
+    "Abdominal aorta",
+    "Aortic arch",
+    "Pulmonary trunk"
+   ],
+   "a": 0,
+   "e": "ה-coronary arteries יוצאים מה-ascending aorta.",
+   "eEn": "The coronary arteries arise from the ascending aorta."
+  },
+  {
+   "q": "Which is NOT a branch of the aortic arch?",
+   "o": [
+    "Celiac trunk",
+    "Left common carotid artery",
+    "Left subclavian artery",
+    "Brachiocephalic trunk"
+   ],
+   "a": 0,
+   "e": "ה-Celiac trunk הוא ענף של ה-abdominal aorta.",
+   "eEn": "The celiac trunk branches from the abdominal aorta."
+  },
+  {
+   "q": "The longest vein in the body is the:",
+   "o": [
+    "Great saphenous vein",
+    "Inferior vena cava",
+    "Femoral vein",
+    "Internal jugular vein"
+   ],
+   "a": 0,
+   "e": "Great saphenous מתנקז ל-femoral vein.",
+   "eEn": "The great saphenous vein drains into the femoral vein."
+  },
+  {
+   "q": "Which of the following INCREASES blood pressure?",
+   "o": [
+    "Decreased blood viscosity",
+    "Vasodilation of arterioles",
+    "Blood loss from bleeding",
+    "Increased cardiac output"
+   ],
+   "a": 3,
+   "e": "CO גבוה ← לחץ גבוה. דימום והרחבת כלים מורידים לחץ.",
+   "eEn": "Higher CO raises pressure. Bleeding and vasodilation lower it."
+  },
+  {
+   "q": "A blood pressure reading of 150/95 mm Hg is classified as:",
+   "o": [
+    "Low",
+    "Normal",
+    "Borderline normal",
+    "High blood pressure"
+   ],
+   "a": 3,
+   "e": "מעל 140 systolic או מעל 90 diastolic = גבוה.",
+   "eEn": "Above 140 systolic or above 90 diastolic = high."
+  },
+  {
+   "q": "In which vessels is blood pressure closest to zero?",
+   "o": [
+    "Arterioles",
+    "Veins",
+    "Aorta",
+    "Capillaries"
+   ],
+   "a": 1,
+   "e": "הלחץ יורד לאורך הכלים ומתקרב לאפס בוורידים.",
+   "eEn": "Pressure falls along the vessels and approaches zero in veins."
+  },
+  {
+   "q": "Which mechanism helps return blood upward through leg veins?",
+   "o": [
+    "Skeletal muscle contraction compressing veins",
+    "Pulsation of capillaries",
+    "Contraction of venous endothelium",
+    "High arterial pressure transmitted to veins"
+   ],
+   "a": 0,
+   "e": "שרירי השלד דוחסים את הוורידים והמסתמים מונעים זרימה לאחור.",
+   "eEn": "Skeletal muscles compress the veins and valves prevent backflow."
+  },
+  {
+   "q": "Prolonged motionless standing may cause fainting because:",
+   "o": [
+    "The heart rate becomes too fast",
+    "Capillaries constrict",
+    "Arterial pressure becomes too high",
+    "Blood pools in the veins and less reaches the brain"
+   ],
+   "a": 3,
+   "e": "הצטברות דם ברגליים ← פחות דם למוח ← עילפון כתגובה מגנה.",
+   "eEn": "Blood pools in the legs, reducing flow to the brain; fainting is protective."
+  },
+  {
+   "q": "When blood pressure falls, baroreceptors lead to:",
+   "o": [
+    "Reduced cardiac output",
+    "Parasympathetic vasodilation",
+    "Sympathetic stimulation causing vasoconstriction",
+    "Slower heart rate"
+   ],
+   "a": 2,
+   "e": "סימפתטי ← vasoconstriction ← עליית לחץ.",
+   "eEn": "Sympathetic → vasoconstriction → pressure rises."
+  },
+  {
+   "q": "Where is blood flow velocity the greatest?",
+   "o": [
+    "Venules",
+    "Vena cava",
+    "Capillaries",
+    "Aorta"
+   ],
+   "a": 3,
+   "e": "~30 ס\"מ/שנייה ב-aorta.",
+   "eEn": "~30 cm/s in the aorta."
+  },
+  {
+   "q": "Blood flows slowest in the capillaries because:",
+   "o": [
+    "They have the thickest walls",
+    "They are the longest vessels",
+    "Their pressure is the highest",
+    "Their total cross-sectional area is the greatest"
+   ],
+   "a": 3,
+   "e": "שטח החתך הכולל של הנימים הוא הגדול ביותר, וזה מאפשר חילוף יעיל.",
+   "eEn": "The capillaries have the largest total cross-sectional area, allowing efficient exchange."
+  },
+  {
+   "q": "A buildup of fatty plaque in arteries is called:",
+   "o": [
+    "Aneurysm",
+    "Ischemia",
+    "Atherosclerosis",
+    "Hypertrophy"
+   ],
+   "a": 2,
+   "e": "Atherosclerosis: plaque ← עלול לגרום לאוטם או לשבץ.",
+   "eEn": "Atherosclerosis: plaque that may lead to heart attack or stroke."
+  },
+  {
+   "q": "A stroke caused by a ruptured weak spot (aneurysm) in a brain vessel is:",
+   "o": [
+    "Ischemic stroke",
+    "Heart failure",
+    "Embolism of the leg",
+    "Hemorrhagic stroke"
+   ],
+   "a": 3,
+   "e": "Hemorrhagic = דימום; Ischemic = חסימה.",
+   "eEn": "Hemorrhagic = bleeding; ischemic = blockage."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "עורק, ורידים או נימים?",
+    "bins": {
+     "a": "Artery",
+     "v": "Vein",
+     "c": "Capillary"
+    },
+    "items": [
+     [
+      "Thick muscular wall",
+      "a"
+     ],
+     [
+      "Carries blood away from the heart",
+      "a"
+     ],
+     [
+      "High pressure",
+      "a"
+     ],
+     [
+      "Elastic walls that recoil",
+      "a"
+     ],
+     [
+      "Has valves",
+      "v"
+     ],
+     [
+      "Carries blood to the heart",
+      "v"
+     ],
+     [
+      "Low pressure",
+      "v"
+     ],
+     [
+      "Thinner wall and wide lumen",
+      "v"
+     ],
+     [
+      "Wall of endothelium only",
+      "c"
+     ],
+     [
+      "Site of exchange with the tissues",
+      "c"
+     ],
+     [
+      "Smallest vessel",
+      "c"
+     ]
+    ]
+   },
+   {
+    "t": "אחד היוצא מן הכלל: חמצן",
+    "bins": {
+     "r": "Carries oxygen-rich blood",
+     "p": "Carries oxygen-poor blood"
+    },
+    "items": [
+     [
+      "Aorta",
+      "r"
+     ],
+     [
+      "Pulmonary veins",
+      "r"
+     ],
+     [
+      "Coronary arteries",
+      "r"
+     ],
+     [
+      "Carotid arteries",
+      "r"
+     ],
+     [
+      "Femoral artery",
+      "r"
+     ],
+     [
+      "Pulmonary arteries",
+      "p",
+      "העורקים היחידים שנושאים דם דל בחמצן."
+     ],
+     [
+      "Vena cava",
+      "p"
+     ],
+     [
+      "Jugular veins",
+      "p"
+     ],
+     [
+      "Great saphenous vein",
+      "p"
+     ]
+    ]
+   },
+   {
+    "t": "מהו הענף של הארובה?",
+    "bins": {
+     "arch": "Aortic arch",
+     "abd": "Abdominal aorta"
+    },
+    "items": [
+     [
+      "Brachiocephalic trunk",
+      "arch"
+     ],
+     [
+      "Left common carotid artery",
+      "arch"
+     ],
+     [
+      "Left subclavian artery",
+      "arch"
+     ],
+     [
+      "Celiac trunk",
+      "abd"
+     ],
+     [
+      "Renal arteries",
+      "abd"
+     ],
+     [
+      "Superior mesenteric artery",
+      "abd"
+     ],
+     [
+      "Inferior mesenteric artery",
+      "abd"
+     ],
+     [
+      "Common iliac arteries",
+      "abd"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול הדם מהעורק חזרה ללב",
+    "steps": [
+     "Artery",
+     "Arteriole",
+     "Capillary",
+     "Venule",
+     "Vein"
+    ],
+    "note": "חילופי חומרים מתרחשים רק בנימים."
+   }
+  ]
+ }
+}

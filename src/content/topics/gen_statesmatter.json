@@ -1,0 +1,358 @@
+{
+ "id": "gen_statesmatter",
+ "subject": "chem",
+ "group": "matter",
+ "title": "מצבי צבירה",
+ "en": "C3.2 States of Matter",
+ "summary": "\n<h3>גז, נוזל ומוצק</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>גז</th><th>נוזל</th><th>מוצק</th></tr>\n<tr><td>צורה ונפח</td><td>צורת ונפח המיכל</td><td>צורת המיכל, נפח קבוע</td><td>צורה ונפח קבועים</td></tr>\n<tr><td>צפיפות</td><td>נמוכה (מולקולות רחוקות)</td><td>בינונית</td><td>הגבוהה ביותר (חריג: קרח צף על מים)</td></tr>\n<tr><td>דחיסות</td><td>דחיס</td><td>כמעט לא דחיס</td><td>כמעט לא דחוס</td></tr>\n<tr><td>זרימה</td><td>זורם</td><td>זורם</td><td>לא זורם</td></tr>\n<tr><td>כוחות בין-מולקולריים</td><td>אין (כמעט)</td><td>בינוניים</td><td>חזקים</td></tr></table></div>\n\n<h3>מעברי מצב וגרף חימום</h3>\n<ul>\n<li>מעבר מוצק ← נוזל ← גז דורש התגברות על כוחות בין-מולקולריים, באמצעות חום (אנרגיה קינטית).</li>\n<li>בגרף חימום, האזורים <b>המשופעים</b> = עליית טמפרטורה; ה<b>מישורים</b> = מעבר מופע, והאנרגיה משמשת לשבירת כוחות <b>בין-מולקולריים</b> (לא קשרים קוולנטיים).</li>\n<li>כוחות חזקים יותר → נקודות <b>התכה ורתיחה גבוהות</b> יותר. מים: 0°C ו-100°C; H₂: −259°C ו-−252°C.</li>\n<li>סדר רתיחה: קודם בודקים את הכוח החזק ביותר בכל חומר: קשר מימן &gt; דיפול-דיפול &gt; London. למשל F₂ &lt; HCl &lt; HF. בין חומרים לא קוטביים: המולקולה הגדולה רותחת גבוה יותר (C₅H₁₂ &gt; CH₄).</li>\n</ul>\n\n<h3>לחץ אדים ורתיחה</h3>\n<ul>\n<li>בכלי סגור קורה <b>שיווי משקל דינמי</b>: קצב האידוי = קצב העיבוי. הלחץ של האדים הוא <b>לחץ האדים</b>.</li>\n<li>לחץ אדים עולה עם <b>הטמפרטורה</b> ויורד עם <b>כוחות בין-מולקולריים חזקים</b>. הוא <b>אינו תלוי</b> בשטח הפנים או בנפח הנוזל.</li>\n<li><b>נקודת רתיחה</b> = הטמפרטורה שבה לחץ האדים שווה ללחץ האטמוספרי. בגובה רב מים רותחים בטמפרטורה נמוכה יותר; בסיר לחץ בגבוהה יותר.</li>\n<li><b>Normal boiling point</b> = בלחץ של 1 atm.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>אידוי</th><th>רתיחה</th></tr>\n<tr><td>קצב</td><td>איטי</td><td>מהיר</td></tr>\n<tr><td>טמפרטורה</td><td>כל טמפרטורה</td><td>טמפרטורה מסוימת</td></tr>\n<tr><td>היכן</td><td>על פני השטח</td><td>בכל הנוזל (בועות)</td></tr></table></div>\n\n<h3>דיאגרמת מופעים</h3>\n<ul>\n<li>ציר x: טמפרטורה, ציר y: לחץ. שלוש עקומות: <b>לחץ אדים</b> (נוזל/גז), <b>המסה/התכה</b> (מוצק/נוזל), <b>סובלימציה</b> (מוצק/גז).</li>\n<li><b>Triple point</b>: שלושת המופעים בשיווי משקל. <b>Critical point</b>: סוף עקומת לחץ האדים; מעבר לה <b>supercritical fluid</b>.</li>\n</ul>\n\n<h3>צמיגות ומתח פנים</h3>\n<ul>\n<li><b>צמיגות</b>: התנגדות לזרימה. עולה עם כוחות בין-מולקולריים חזקים ועם צורה ארוכה; <b>יורדת</b> עם הטמפרטורה.</li>\n<li><b>מתח פנים</b>: נטיית פני הנוזל להצטמצם לשטח מינימלי (מים כמו \"עור אלסטי\"). יורד כשהכוחות הבין-מולקולריים חלשים.</li>\n</ul>\n\n<h3>מוצקים</h3>\n<ul>\n<li><b>Crystal lattice</b>: סדר חוזר, נקודת התכה מוגדרת. <b>Amorphous</b>: בלי סדר (זכוכית, פלסטיקים).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג גביש</th><th>מרכיבים</th><th>תכונות</th></tr>\n<tr><td><b>יוני</b></td><td>יונים + ו-−</td><td>קשה ושביר, נקודת התכה גבוהה. מוליך חשמל רק כנוזל</td></tr>\n<tr><td><b>מולקולרי</b></td><td>מולקולות</td><td>רך, נקודת התכה נמוכה, לא מוליך (H₂O, C₄H₁₀, S₈)</td></tr>\n<tr><td><b>קוולנטי (network)</b></td><td>אטומים בקשרים קוולנטיים</td><td>קשה מאוד, התכה גבוהה מאוד, מוליך גרוע (יהלום, SiO₂, SiC)</td></tr>\n<tr><td><b>מתכתי</b></td><td>קטיונים בים אלקטרונים</td><td>מוליך חשמל וחום מצוין, מבריק, נקודות התכה משתנות</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>גופרית (S) מוצקה היא גביש <b>מולקולרי</b>, לא מתכתי.</li>\n<li>הגבהת הלחץ מעל המים מעלה את נקודת הרתיחה (105°C במקום 100°C).</li>\n<li>הטמפרטורה קבועה במהלך מעבר מופע.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Gas, liquid and solid</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Gas</th><th>Liquid</th><th>Solid</th></tr>\n<tr><td>Shape and volume</td><td>Container's shape and volume</td><td>Container's shape, fixed volume</td><td>Own shape and volume</td></tr>\n<tr><td>Density</td><td>Low (molecules far apart)</td><td>Medium</td><td>Highest (exception: ice floats on water)</td></tr>\n<tr><td>Compressibility</td><td>Compressible</td><td>Almost incompressible</td><td>Almost incompressible</td></tr>\n<tr><td>Flow</td><td>Flows</td><td>Flows</td><td>Does not flow</td></tr>\n<tr><td>Intermolecular forces</td><td>None (almost)</td><td>Medium</td><td>Strong</td></tr></table></div>\n\n<h3>Changes of state and heating curves</h3>\n<ul>\n<li>Going solid → liquid → gas requires overcoming intermolecular forces, using heat (kinetic energy).</li>\n<li>In a heating curve the <b>sloped</b> regions = temperature rise; the <b>flat</b> regions = phase change, with energy used to break <b>intermolecular</b> forces (not covalent bonds).</li>\n<li>Stronger forces → <b>higher melting and boiling points</b>. Water: 0°C and 100°C; H₂: −259°C and −252°C.</li>\n<li>Ranking boiling points: first find the strongest force in each substance: hydrogen bond &gt; dipole-dipole &gt; London. For example F₂ &lt; HCl &lt; HF. Among nonpolar substances the larger molecule boils higher (C₅H₁₂ &gt; CH₄).</li>\n</ul>\n\n<h3>Vapor pressure and boiling</h3>\n<ul>\n<li>In a sealed container <b>dynamic equilibrium</b> is reached: rate of evaporation = rate of condensation. The pressure of the vapor is the <b>vapor pressure</b>.</li>\n<li>Vapor pressure rises with <b>temperature</b> and falls with <b>strong intermolecular forces</b>. It does <b>not depend</b> on surface area or liquid volume.</li>\n<li><b>Boiling point</b> = the temperature at which vapor pressure equals atmospheric pressure. At high altitude water boils at a lower temperature; in a pressure cooker, higher.</li>\n<li><b>Normal boiling point</b> = at 1 atm.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Evaporation</th><th>Boiling</th></tr>\n<tr><td>Rate</td><td>Slow</td><td>Fast</td></tr>\n<tr><td>Temperature</td><td>Any temperature</td><td>A specific temperature</td></tr>\n<tr><td>Where</td><td>Liquid surface</td><td>Throughout the liquid (bubbles)</td></tr></table></div>\n\n<h3>Phase diagram</h3>\n<ul>\n<li>x axis: temperature, y axis: pressure. Three curves: <b>vapor-pressure</b> (liquid/gas), <b>melting</b> (solid/liquid), <b>sublimation</b> (solid/gas).</li>\n<li><b>Triple point</b>: all three phases in equilibrium. <b>Critical point</b>: end of the vapor-pressure curve; beyond it a <b>supercritical fluid</b>.</li>\n</ul>\n\n<h3>Viscosity and surface tension</h3>\n<ul>\n<li><b>Viscosity</b>: resistance to flow. Increases with strong intermolecular forces and long shapes; <b>decreases</b> with temperature.</li>\n<li><b>Surface tension</b>: the tendency of a liquid surface to shrink to a minimum area (water acts like an elastic skin). It falls when intermolecular forces are weaker.</li>\n</ul>\n\n<h3>Solids</h3>\n<ul>\n<li><b>Crystal lattice</b>: regular repeating order, sharp melting point. <b>Amorphous</b>: no order (glass, plastics).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Crystal type</th><th>Built from</th><th>Properties</th></tr>\n<tr><td><b>Ionic</b></td><td>+ and − ions</td><td>Hard and brittle, high melting point. Conducts only as a liquid</td></tr>\n<tr><td><b>Molecular</b></td><td>Molecules</td><td>Soft, low melting point, nonconductive (H₂O, C₄H₁₀, S₈)</td></tr>\n<tr><td><b>Covalent (network)</b></td><td>Atoms with covalent bonds</td><td>Very hard, very high melting point, poor conductors (diamond, SiO₂, SiC)</td></tr>\n<tr><td><b>Metallic</b></td><td>Cations in a sea of electrons</td><td>Excellent conductors of electricity and heat, shiny, variable melting points</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Solid sulfur (S) is a <b>molecular</b> crystal, not metallic.</li>\n<li>Raising the pressure above water raises its boiling point (105°C instead of 100°C).</li>\n<li>Temperature stays constant during a phase change.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Gas vs. liquid vs. solid: intermolecular forces",
+   "Gas: none/very weak; liquid: medium; solid: strong"
+  ],
+  [
+   "Which state is least dense for water?",
+   "Ice is less dense than liquid water (due to hydrogen bonds)"
+  ],
+  [
+   "Flat region in a heating curve",
+   "Phase change; energy breaks intermolecular forces (not covalent bonds); temperature is constant"
+  ],
+  [
+   "Stronger intermolecular forces mean…",
+   "Higher melting and boiling points"
+  ],
+  [
+   "Boiling point order: F₂, HCl, HF",
+   "F₂ < HCl < HF (London < dipole-dipole < H-bond)"
+  ],
+  [
+   "Dynamic equilibrium (vapor pressure)",
+   "Rate of evaporation = rate of condensation in a sealed container"
+  ],
+  [
+   "Vapor pressure depends on…",
+   "Temperature and the liquid’s intermolecular forces; NOT on surface area or volume"
+  ],
+  [
+   "Boiling point definition",
+   "Temperature at which vapor pressure equals the surrounding pressure"
+  ],
+  [
+   "Normal boiling point",
+   "The boiling point at 1 atm"
+  ],
+  [
+   "Triple point / critical point",
+   "Triple: three phases coexist\nCritical: end of liquid–gas line; beyond it a supercritical fluid"
+  ],
+  [
+   "Viscosity",
+   "Resistance to flow; rises with stronger forces and long molecules, falls with temperature"
+  ],
+  [
+   "Surface tension",
+   "Tendency of a liquid surface to minimize area; weaker with weaker forces"
+  ],
+  [
+   "Ionic crystal",
+   "Hard, brittle, high mp; conducts only when molten or dissolved"
+  ],
+  [
+   "Network (covalent) solid",
+   "Atoms joined by covalent bonds; very hard, very high mp (diamond, SiO₂)"
+  ],
+  [
+   "Metallic crystal",
+   "Cations in an electron sea; conducts heat and electricity, shiny"
+  ],
+  [
+   "Molecular crystal",
+   "Soft, low mp, no conduction (ice, solid S₈, butane)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which is expected to have the highest normal boiling point?",
+   "o": [
+    "C₂H₆",
+    "C₃H₈",
+    "C₄H₁₀",
+    "C₅H₁₂"
+   ],
+   "a": 3,
+   "e": "כולם לא קוטביים, ו-London גדלים עם גודל המולקולה: C₅H₁₂ הגדול ביותר.",
+   "eEn": "All are nonpolar and London forces grow with size: C₅H₁₂ is the largest."
+  },
+  {
+   "q": "Which has the highest boiling point?",
+   "o": [
+    "HCl",
+    "HF",
+    "HBr",
+    "HI"
+   ],
+   "a": 1,
+   "e": "ל-HF יש קשרי מימן, שהם חזקים בהרבה מדיפול-דיפול.",
+   "eEn": "HF forms hydrogen bonds, which are much stronger than dipole-dipole forces."
+  },
+  {
+   "q": "Water could be made to boil at 105°C by:",
+   "o": [
+    "Reducing the heat",
+    "Increasing the air pressure on the water",
+    "Applying a lot of heat",
+    "Decreasing the air pressure"
+   ],
+   "a": 1,
+   "e": "מים רותחים כשלחץ האדים שווה ללחץ החיצוני. העלאת הלחץ מעלה את נקודת הרתיחה.",
+   "eEn": "Water boils when vapor pressure equals external pressure. Raising the pressure raises the boiling point."
+  },
+  {
+   "q": "The equilibrium vapor pressure of a liquid does NOT depend on:",
+   "o": [
+    "Its intermolecular forces",
+    "The identity of the liquid",
+    "The volume of liquid in the container",
+    "Temperature"
+   ],
+   "a": 2,
+   "e": "לחץ אדים תלוי בחומר ובטמפרטורה, לא בנפח הנוזל או בשטח הפנים.",
+   "eEn": "Vapor pressure depends on the substance and temperature, not on liquid volume or surface area."
+  },
+  {
+   "q": "A flat section of a heating curve indicates:",
+   "o": [
+    "Breaking of covalent bonds",
+    "A phase change at constant temperature",
+    "A rise in kinetic energy",
+    "Cooling"
+   ],
+   "a": 1,
+   "e": "במעבר מופע הטמפרטורה קבועה והאנרגיה שוברת כוחות בין-מולקולריים.",
+   "eEn": "During a phase change temperature is constant and energy breaks intermolecular forces."
+  },
+  {
+   "q": "Which classification is incorrect?",
+   "o": [
+    "KF(s), ionic solid",
+    "H₂O(s), molecular solid",
+    "C₄H₁₀(s), molecular solid",
+    "S(s), metallic solid"
+   ],
+   "a": 3,
+   "e": "גופרית אינה מתכת וגבישה מולקולרי.",
+   "eEn": "Sulfur is not a metal; its crystal is molecular."
+  },
+  {
+   "q": "Which has the strongest bonds in its lattice and the highest melting point?",
+   "o": [
+    "Ice",
+    "Solid butane",
+    "Diamond",
+    "Solid CO₂"
+   ],
+   "a": 2,
+   "e": "יהלום הוא גביש קוולנטי (network), עם קשרים קוולנטיים בכל הסריג.",
+   "eEn": "Diamond is a covalent network solid with covalent bonds throughout the lattice."
+  },
+  {
+   "q": "Which statement is FALSE?",
+   "o": [
+    "Intermolecular forces in molecular solids are stronger than the forces in ionic or covalent lattices",
+    "Metals are cations in a sea of valence electrons",
+    "Molecular solids melt lower than covalent solids",
+    "Metallic solids have a wide range of melting points"
+   ],
+   "a": 0,
+   "e": "בגבישים מולקולריים הכוחות חלשים בהרבה מאלה שביוניים או בקוולנטיים.",
+   "eEn": "In molecular solids the forces are much weaker than in ionic or covalent lattices."
+  },
+  {
+   "q": "Viscosity of a liquid generally:",
+   "o": [
+    "Increases with temperature",
+    "Does not depend on forces",
+    "Is higher with weaker forces",
+    "Decreases with temperature"
+   ],
+   "a": 3,
+   "e": "חימום מקטין צמיגות. כוחות חזקים מעלים אותה.",
+   "eEn": "Heating decreases viscosity. Strong forces increase it."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג גביש?",
+    "bins": {
+     "ion": "Ionic",
+     "net": "Network covalent",
+     "met": "Metallic",
+     "mol": "Molecular"
+    },
+    "items": [
+     [
+      "NaCl",
+      "ion"
+     ],
+     [
+      "MgO",
+      "ion"
+     ],
+     [
+      "CaF₂",
+      "ion"
+     ],
+     [
+      "Diamond",
+      "net"
+     ],
+     [
+      "SiO₂ (quartz)",
+      "net"
+     ],
+     [
+      "Copper",
+      "met"
+     ],
+     [
+      "Iron",
+      "met"
+     ],
+     [
+      "Sodium",
+      "met"
+     ],
+     [
+      "Ice",
+      "mol"
+     ],
+     [
+      "Dry ice (solid CO₂)",
+      "mol"
+     ],
+     [
+      "Solid sulfur (S₈)",
+      "mol"
+     ],
+     [
+      "Iodine (I₂)",
+      "mol"
+     ]
+    ]
+   },
+   {
+    "t": "לאיזה סוג מוצק שייכת התכונה?",
+    "bins": {
+     "ion": "Ionic",
+     "net": "Network covalent",
+     "met": "Metallic",
+     "mol": "Molecular"
+    },
+    "items": [
+     [
+      "Very hard with a very high melting point",
+      "net"
+     ],
+     [
+      "Atoms linked by covalent bonds throughout",
+      "net"
+     ],
+     [
+      "Conducts only when molten or dissolved",
+      "ion"
+     ],
+     [
+      "Hard and brittle",
+      "ion"
+     ],
+     [
+      "Cations in a sea of electrons",
+      "met"
+     ],
+     [
+      "Conducts electricity as a solid and is shiny",
+      "met"
+     ],
+     [
+      "Soft with a low melting point",
+      "mol"
+     ],
+     [
+      "Does not conduct electricity",
+      "mol"
+     ],
+     [
+      "Held only by weak intermolecular forces",
+      "mol"
+     ]
+    ]
+   },
+   {
+    "t": "באיזה מצב צבירה?",
+    "bins": {
+     "s": "Solid",
+     "l": "Liquid",
+     "g": "Gas"
+    },
+    "items": [
+     [
+      "Fixed shape and fixed volume",
+      "s"
+     ],
+     [
+      "Fixed volume, takes the shape of its container",
+      "l"
+     ],
+     [
+      "Fills the whole container",
+      "g"
+     ],
+     [
+      "Particles very far apart",
+      "g"
+     ],
+     [
+      "Particles close and held in place",
+      "s"
+     ],
+     [
+      "Particles close but able to slide past each other",
+      "l"
+     ],
+     [
+      "Very weak intermolecular forces",
+      "g"
+     ],
+     [
+      "Strong intermolecular forces",
+      "s"
+     ],
+     [
+      "Easily compressed",
+      "g"
+     ],
+     [
+      "Medium intermolecular forces",
+      "l"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "עקומת חימום של קרח",
+    "steps": [
+     "Solid ice warms up",
+     "Melting (flat region)",
+     "Liquid water warms up",
+     "Boiling (flat region)",
+     "Steam warms up"
+    ],
+    "note": "באזורים השטוחים הטמפרטורה קבועה והאנרגיה שוברת כוחות בין-מולקולריים."
+   }
+  ]
+ }
+}

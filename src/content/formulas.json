@@ -1,0 +1,144 @@
+{
+ "gen_units": [
+  [
+   "K = °C + 273",
+   "טמפרטורה בקלווין",
+   "Temperature in kelvin"
+  ],
+  [
+   "kilo 10³ · milli 10⁻³ · micro 10⁻⁶ · nano 10⁻⁹",
+   "קידומות",
+   "Prefixes"
+  ]
+ ],
+ "gen_mole": [
+  [
+   "n = N / N_A",
+   "N_A = 6.022×10²³",
+   "N_A = 6.022×10²³"
+  ]
+ ],
+ "gen_molarmass": [
+  [
+   "n = m / M",
+   "מולים = מסה ÷ מסה מולרית",
+   "moles = mass ÷ molar mass"
+  ],
+  [
+   "M(avg) = Σ (fraction × isotope mass)",
+   "מסה אטומית ממוצעת",
+   "Average atomic mass"
+  ]
+ ],
+ "gen_stoichcalc": [
+  [
+   "m → n = m/M → mole ratio → m = n·M",
+   "מסה למסה: תמיד דרך מולים",
+   "Mass to mass: always through moles"
+  ],
+  [
+   "% yield = actual / theoretical × 100",
+   "אחוז תמורה",
+   "Percent yield"
+  ]
+ ],
+ "gen_molarity": [
+  [
+   "c = n / V  (V in L)",
+   "מולריות",
+   "Molarity"
+  ],
+  [
+   "M₁V₁ = M₂V₂",
+   "דילול",
+   "Dilution"
+  ]
+ ],
+ "gen_concunits": [
+  [
+   "% m/v = g solute / mL solution × 100",
+   "",
+   ""
+  ],
+  [
+   "% m/m = g solute / g solution × 100",
+   "",
+   ""
+  ],
+  [
+   "% v/v = mL solute / mL solution × 100",
+   "",
+   ""
+  ],
+  [
+   "χ = n(A) / n(total)",
+   "שבר מולרי",
+   "Mole fraction"
+  ],
+  [
+   "molality = mol solute / kg solvent",
+   "מולליות",
+   "Molality"
+  ]
+ ],
+ "gen_limiting": [
+  [
+   "n / coefficient: the smallest = limiting",
+   "המגביל הוא בעל n÷מקדם הנמוך ביותר",
+   "The limiting reactant has the smallest n ÷ coefficient"
+  ]
+ ],
+ "gen_gases": [
+  [
+   "PV = nRT",
+   "R = 0.082 (atm, L) · 8.314 (kPa, L) · 62.36 (mmHg, L)",
+   "R = 0.082 (atm, L) · 8.314 (kPa, L) · 62.36 (mmHg, L)"
+  ],
+  [
+   "P₁V₁ = P₂V₂ · V₁/T₁ = V₂/T₂ · P₁/T₁ = P₂/T₂ · V₁/n₁ = V₂/n₂",
+   "בויל · שארל · גיי-לוסאק · אבוגדרו",
+   "Boyle · Charles · Gay-Lussac · Avogadro"
+  ],
+  [
+   "P(total) = P₁ + P₂ + …",
+   "דלטון",
+   "Dalton"
+  ],
+  [
+   "STP: 273 K, 1 atm → 22.4 L/mol",
+   "",
+   ""
+  ]
+ ],
+ "gen_colligative": [
+  [
+   "ΔT_f = i · m · K_f   (K_f water = 1.86)",
+   "הורדת נקודת קיפאון",
+   "Freezing-point depression"
+  ],
+  [
+   "ΔT_b = i · m · K_b   (K_b water = 0.512)",
+   "העלאת נקודת רתיחה",
+   "Boiling-point elevation"
+  ],
+  [
+   "π = i · c · R · T",
+   "לחץ אוסמוטי",
+   "Osmotic pressure"
+  ]
+ ],
+ "gen_solutions": [
+  [
+   "Henry: solubility ∝ gas pressure",
+   "מסיסות גז פרופורציונית ללחץ",
+   "Gas solubility is proportional to pressure"
+  ]
+ ],
+ "gen_precip": [
+  [
+   "Soluble: Group 1A, NH₄⁺, NO₃⁻, CH₃COO⁻",
+   "תמיד מסיסים",
+   "Always soluble"
+  ]
+ ]
+}

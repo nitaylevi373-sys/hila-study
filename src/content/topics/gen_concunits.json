@@ -1,0 +1,262 @@
+{
+ "id": "gen_concunits",
+ "subject": "chem",
+ "group": "stoich",
+ "title": "יחידות ריכוז נוספות",
+ "en": "C4.8 Additional Units of Concentration",
+ "summary": "\n<h3>סיכום היחידות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>יחידה</th><th>נוסחה</th></tr>\n<tr><td><b>% m/v</b> (בבתי חולים)</td><td>גרם מומס / mL תמיסה × 100%</td></tr>\n<tr><td><b>% v/v</b></td><td>נפח מומס / נפח תמיסה × 100% (אותן יחידות)</td></tr>\n<tr><td><b>% m/m</b> (w/w)</td><td>מסת מומס / (מסת מומס + מסת ממס) × 100%</td></tr>\n<tr><td><b>Mol % / mole fraction</b></td><td>מולי מומס / מולים כוללים (שבר מולרי = בלי ×100)</td></tr>\n<tr><td><b>Molality (m)</b></td><td>מולי מומס / <b>ק״ג ממס</b></td></tr></table></div>\n\n<h3>דוגמאות</h3>\n<ul>\n<li>5% m/v גלוקוז = 5 g ב-100 mL תמיסה.</li>\n<li>1.65 g NaF ב-150 mL: 1.65/150 × 100 = <b>1.10%</b>.</li>\n<li>100 g גלוקוז במנה של 5% m/v: V = 100/0.05 = 2000 mL = <b>2.0 L</b>.</li>\n<li>דילול 110 mL של 6% ל-330 mL: 6 × 110/330 = <b>2.0%</b>.</li>\n<li>238 mL אתנול + 569 mL מים: 238/807 = <b>29.5% v/v</b>.</li>\n<li>3.50 g KNO₃ + 12.0 g מים: 3.50/15.5 = <b>22.6%</b>.</li>\n<li>3.0% w/w ב-250 g: <b>7.5 g</b> מלח.</li>\n<li>11.28% m/m של NaC₂H₃O₂ ב-400 g מים: x = 0.1128 × 400 / 0.8872 ≈ <b>50.86 g</b>.</li>\n<li>שבר מולרי: 20.0 g CH₃OH (32.04) = 0.624 mol, 31.5 g מים = 1.75 mol → <b>0.263</b>.</li>\n<li>מולליות: 5.10 g גלוקוז (180.16) = 0.0283 mol ב-0.1105 kg → <b>0.256 m</b>.</li>\n</ul>\n\n<h3>המרה בין % m/v למולריות</h3>\n<p>מחשבים כמה גרם יש בליטר (1000 mL), מחלקים ב-M. למשל 5% m/v גלוקוז: 50 g/L ÷ 180 = <b>0.278 M</b>.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות</b><ul>\n<li>מולליות לפי ק״ג <b>ממס</b>, מולריות לפי ליטר <b>תמיסה</b>.</li>\n<li>% m/m מחלקים במסת התמיסה כולה.</li>\n<li>% v/v: אותן יחידות נפח במונה ובמכנה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Summary of units</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Unit</th><th>Formula</th></tr>\n<tr><td><b>% m/v</b> (hospitals)</td><td>grams of solute / mL of solution × 100%</td></tr>\n<tr><td><b>% v/v</b></td><td>volume of solute / volume of solution × 100% (same units)</td></tr>\n<tr><td><b>% m/m</b> (w/w)</td><td>mass of solute / (mass of solute + mass of solvent) × 100%</td></tr>\n<tr><td><b>Mol % / mole fraction</b></td><td>moles of solute / total moles (mole fraction = without ×100)</td></tr>\n<tr><td><b>Molality (m)</b></td><td>moles of solute / <b>kg of solvent</b></td></tr></table></div>\n\n<h3>Examples</h3>\n<ul>\n<li>5% m/v glucose = 5 g in 100 mL of solution.</li>\n<li>1.65 g NaF in 150 mL: 1.65/150 × 100 = <b>1.10%</b>.</li>\n<li>100 g of glucose from a 5% m/v solution: V = 100/0.05 = 2000 mL = <b>2.0 L</b>.</li>\n<li>Diluting 110 mL of 6% to 330 mL: 6 × 110/330 = <b>2.0%</b>.</li>\n<li>238 mL ethanol + 569 mL water: 238/807 = <b>29.5% v/v</b>.</li>\n<li>3.50 g KNO₃ + 12.0 g water: 3.50/15.5 = <b>22.6%</b>.</li>\n<li>3.0% w/w in 250 g: <b>7.5 g</b> of salt.</li>\n<li>11.28% m/m of NaC₂H₃O₂ in 400 g water: x = 0.1128 × 400 / 0.8872 ≈ <b>50.86 g</b>.</li>\n<li>Mole fraction: 20.0 g CH₃OH (32.04) = 0.624 mol, 31.5 g water = 1.75 mol → <b>0.263</b>.</li>\n<li>Molality: 5.10 g glucose (180.16) = 0.0283 mol in 0.1105 kg → <b>0.256 m</b>.</li>\n</ul>\n\n<h3>Converting % m/v to molarity</h3>\n<p>Find the grams in a liter (1000 mL), then divide by M. For example 5% m/v glucose: 50 g/L ÷ 180 = <b>0.278 M</b>.</p>\n\n<div class=\"trap\"><b class=\"h\">Traps</b><ul>\n<li>Molality is per kg of <b>solvent</b>, molarity per liter of <b>solution</b>.</li>\n<li>% m/m is divided by the mass of the whole solution.</li>\n<li>% v/v: the same volume units in numerator and denominator.</li>\n</ul></div>",
+ "cards": [
+  [
+   "% m/v",
+   "g solute per 100 mL solution (×100%)"
+  ],
+  [
+   "% v/v",
+   "Volume of solute / volume of solution × 100%"
+  ],
+  [
+   "% m/m",
+   "Mass of solute / mass of solution × 100%"
+  ],
+  [
+   "Mole fraction",
+   "Moles of component / total moles"
+  ],
+  [
+   "Molality",
+   "mol solute per kg of solvent"
+  ],
+  [
+   "Molality vs. molarity",
+   "Molality: per kg solvent; molarity: per liter solution"
+  ],
+  [
+   "5% m/v glucose",
+   "5 g glucose in 100 mL; 50 g/L ≈ 0.278 M (M = 180)"
+  ],
+  [
+   "Dilution of % solutions",
+   "C₁V₁ = C₂V₂, e.g. 110 mL of 6% to 330 mL gives 2%"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "1.65 g NaF in a total volume of 150.0 mL. What is % (m/V)?",
+   "o": [
+    "11.0%",
+    "1.10%",
+    "0.011%",
+    "110%"
+   ],
+   "a": 1,
+   "e": "‏1.65/150 × 100 = 1.10%.",
+   "eEn": "1.65/150 × 100 = 1.10%."
+  },
+  {
+   "q": "A patient needs 100.0 g of glucose. What volume of 5.0% (m/V) glucose solution?",
+   "o": [
+    "200 mL",
+    "5.0 L",
+    "20 L",
+    "2.0 L"
+   ],
+   "a": 3,
+   "e": "‏5% = 5 g/100 mL. ‏100 g דורשים 2000 mL = 2.0 L.",
+   "eEn": "5% = 5 g per 100 mL. 100 g needs 2000 mL = 2.0 L."
+  },
+  {
+   "q": "110 mL of 6.0% (m/v) KOH is diluted to 330 mL. The new % is:",
+   "o": [
+    "2.0%",
+    "18%",
+    "6.0%",
+    "1.0%"
+   ],
+   "a": 0,
+   "e": "‏6.0 × 110/330 = 2.0%.",
+   "eEn": "6.0 × 110/330 = 2.0%."
+  },
+  {
+   "q": "569 mL water is mixed with 238 mL ethanol. The ethanol % (v/v) is:",
+   "o": [
+    "70.5%",
+    "41.8%",
+    "0.295%",
+    "29.5%"
+   ],
+   "a": 3,
+   "e": "‏238/(569+238) = 29.5%.",
+   "eEn": "238/(569+238) = 29.5%."
+  },
+  {
+   "q": "3.50 g KNO₃ is mixed with 12.0 g water. The mass percent is:",
+   "o": [
+    "41.8%",
+    "22.6%",
+    "29.2%",
+    "28.0%"
+   ],
+   "a": 1,
+   "e": "‏3.50/15.5 × 100 = 22.6%.",
+   "eEn": "3.50/15.5 × 100 = 22.6%."
+  },
+  {
+   "q": "How much salt is in 250 g of a 3.0% (w/w) solution?",
+   "o": [
+    "1.5 g",
+    "3.0 g",
+    "1.2 g",
+    "7.5 g"
+   ],
+   "a": 3,
+   "e": "‏0.03 × 250 = 7.5 g.",
+   "eEn": "0.03 × 250 = 7.5 g."
+  },
+  {
+   "q": "20.0 g CH₃OH (M = 32.04) is dissolved in 31.5 g water (M = 18.02). The mole fraction of CH₃OH is:",
+   "o": [
+    "0.624",
+    "0.388",
+    "0.357",
+    "0.263"
+   ],
+   "a": 3,
+   "e": "‏0.624 mol / (0.624 + 1.748) = 0.263.",
+   "eEn": "0.624 mol / (0.624 + 1.748) = 0.263."
+  },
+  {
+   "q": "5.10 g glucose (M = 180.16) in 110.5 g water. The molality is:",
+   "o": [
+    "0.351 m",
+    "0.256 m",
+    "0.000256 m",
+    "0.283 m"
+   ],
+   "a": 1,
+   "e": "‏0.0283 mol / 0.1105 kg = 0.256 m.",
+   "eEn": "0.0283 mol / 0.1105 kg = 0.256 m."
+  },
+  {
+   "q": "The molality of 10.0% ethanol (M = 46.07) by mass in water is:",
+   "o": [
+    "2.66 m",
+    "1.38 m",
+    "1.77 m",
+    "2.41 m"
+   ],
+   "a": 3,
+   "e": "ב-100 g תמיסה: 10 g אתנול = 0.217 mol ב-90 g מים → 2.41 m.",
+   "eEn": "In 100 g of solution: 10 g ethanol = 0.217 mol in 90 g water → 2.41 m."
+  },
+  {
+   "q": "What is the molarity of 5% (m/v) glucose (M = 180)?",
+   "o": [
+    "2.78 M",
+    "5 M",
+    "0.028 M",
+    "0.278 M"
+   ],
+   "a": 3,
+   "e": "‏50 g/L ÷ 180 = 0.278 M.",
+   "eEn": "50 g/L ÷ 180 = 0.278 M."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו יחידת ריכוז?",
+    "bins": {
+     "mv": "% m/v",
+     "vv": "% v/v",
+     "mm": "% m/m",
+     "xm": "Mole fraction",
+     "mo": "Molality"
+    },
+    "items": [
+     [
+      "g of solute per 100 mL of solution",
+      "mv"
+     ],
+     [
+      "Used for IV solutions such as 5% glucose",
+      "mv"
+     ],
+     [
+      "mL of solute per 100 mL of solution",
+      "vv"
+     ],
+     [
+      "Alcohol content of a drink",
+      "vv"
+     ],
+     [
+      "g of solute per 100 g of solution",
+      "mm"
+     ],
+     [
+      "Mass of solute / mass of solution",
+      "mm"
+     ],
+     [
+      "Moles of one component / total moles",
+      "xm"
+     ],
+     [
+      "Has no units and the fractions add up to 1",
+      "xm"
+     ],
+     [
+      "Moles of solute per kg of solvent",
+      "mo"
+     ],
+     [
+      "Uses the mass of the solvent only",
+      "mo"
+     ]
+    ]
+   },
+   {
+    "t": "מולריות או מולליות?",
+    "bins": {
+     "M": "Molarity (M)",
+     "m": "Molality (m)"
+    },
+    "items": [
+     [
+      "Moles per liter of solution",
+      "M"
+     ],
+     [
+      "Changes with temperature",
+      "M"
+     ],
+     [
+      "Used in the dilution equation M₁V₁ = M₂V₂",
+      "M"
+     ],
+     [
+      "The denominator is a volume of solution",
+      "M"
+     ],
+     [
+      "Moles per kg of solvent",
+      "m"
+     ],
+     [
+      "Does not depend on temperature",
+      "m"
+     ],
+     [
+      "Used for colligative properties",
+      "m"
+     ],
+     [
+      "The denominator is a mass of solvent",
+      "m"
+     ]
+    ]
+   }
+  ]
+ }
+}

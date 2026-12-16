@@ -1,0 +1,515 @@
+{
+ "id": "extmendel",
+ "subject": "bio",
+ "group": "gen",
+ "title": "הרחבות לגנטיקה המנדלית",
+ "en": "5.2 Extending Mendelian Genetics",
+ "summary": "\n<h3>דרגות של דומיננטיות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>ההטרוזיגוט</th><th>דוגמה</th></tr>\n<tr><td><b>Complete dominance</b></td><td>זהה להומוזיגוט הדומיננטי</td><td>אפונה Pp – סגולה</td></tr>\n<tr><td><b>Incomplete dominance</b></td><td><b>ביניים</b> בין שני ההורים</td><td>לוע הארי: אדום × לבן ← <b>ורוד</b>. ב-F2 היחס הגנוטיפי <b>וגם</b> הפנוטיפי <b>1:2:1</b></td></tr>\n<tr><td><b>Codominance</b></td><td>מציג את <b>שתי</b> התכונות (לא ביניים)</td><td>סוג דם <b>AB</b></td></tr></table></div>\n<div class=\"formula\">Incomplete: RR red × rr white → Rr pink · Rr × Rr → 1 red : 2 pink : 1 white</div>\n\n<h3>Multiple alleles – מערכת ABO</h3>\n<ul>\n<li>לרוב הגנים יותר משני אללים. בסוג הדם: <b>Iᴬ</b> (אנטיגן A), <b>Iᴮ</b> (אנטיגן B), <b>i</b> (בלי אנטיגן).</li>\n<li>Iᴬ ו-Iᴮ – <b>codominant</b> זה לזה; שניהם <b>דומיננטיים על i</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג דם</th><th>גנוטיפ</th><th>אנטיגנים</th><th>נוגדנים בפלזמה</th><th>מקבל מ...</th><th>תורם ל...</th></tr>\n<tr><td><b>A</b></td><td>IᴬIᴬ / Iᴬi</td><td>A</td><td>anti-B</td><td>A, O</td><td>A, AB</td></tr>\n<tr><td><b>B</b></td><td>IᴮIᴮ / Iᴮi</td><td>B</td><td>anti-A</td><td>B, O</td><td>B, AB</td></tr>\n<tr><td><b>AB</b></td><td>IᴬIᴮ</td><td>A + B</td><td>אין</td><td><b>כולם</b> – universal acceptor</td><td>AB בלבד</td></tr>\n<tr><td><b>O</b></td><td>ii</td><td>אין</td><td>anti-A + anti-B</td><td>O בלבד</td><td><b>כולם</b> – universal donor</td></tr></table></div>\n<ul>\n<li>עירוי לא מתאים ← הנוגדנים תוקפים את הדם ← <b>agglutination</b> (תאי הדם מתגבשים וחוסמים כלי דם).</li>\n<li>טריקים: AB × AB ← 25% A, 50% AB, 25% B. ‏Iᴬi × Iᴮi ← 25% מכל סוג (A, B, AB, O). ‏AB × O ← רק A או B – <b>אף פעם לא O ולא AB</b>.</li>\n</ul>\n\n<h3>Rh factor</h3>\n<ul>\n<li><b>Rh+</b> – יש אנטיגן Rh על תאי הדם האדומים; <b>Rh−</b> – אין.</li>\n<li>האלל ל-Rh <b>דומיננטי</b>: Rh− = הומוזיגוט רצסיבי (−−); Rh+ = ++ או +−.</li>\n<li>Rh+ מקבל מ-Rh+ ומ-Rh−; <b>Rh− מקבל רק מ-Rh−</b>.</li>\n<li>Rh− לא מייצר anti-Rh <b>אלא אחרי חשיפה</b> לדם Rh+.</li>\n</ul>\n<h3>HDN – Hemolytic disease of the newborn</h3>\n<ul>\n<li>אם Rh− נושאת עובר Rh+: הילד ה<b>ראשון</b> לא בסכנה (אין עדיין נוגדנים).</li>\n<li>בלידה האם נחשפת לדם העובר ומתחילה לייצר <b>anti-Rh</b>.</li>\n<li>בהיריון הבא עם עובר Rh+ – הנוגדנים עוברים את השליה והורסים את תאי הדם של העובר.</li>\n<li>טיפול: מיד אחרי הלידה נותנים לאם תרופה שמנקה את תאי ה-Rh+ ומונעת יצירת נוגדנים.</li>\n</ul>\n\n<h3>Pleiotropy</h3>\n<p>גן אחד משפיע על <b>כמה תכונות</b> שנראות לא קשורות. באפונה: הגן לצבע הפרח קובע גם את צבע קליפת הזרע. מחלות: <b>albinism, sickle cell anemia, PKU, Marfan syndrome</b>.</p>\n\n<h3>Epistasis</h3>\n<ul>\n<li>ביטוי של גן אחד <b>משפיע על ביטוי גן אחר</b>.</li>\n<li>לברדור: <b>B</b> (שחור) דומיננטי על <b>b</b> (חום). גן שני: <b>E</b> = הפיגמנט מושקע, <b>ee</b> = אין שקיעה ← <b>צהוב</b>, בלי קשר ל-B/b.</li>\n<li>הגן E/e הוא <b>epistatic</b> לגן B/b.</li>\n</ul>\n<div class=\"formula\">BbEe × BbEe → 9 black : 3 chocolate : 4 yellow</div>\n\n<h3>Linked genes</h3>\n<ul>\n<li>גנים <b>קרובים מאוד על אותו כרומוזום</b> ← כמעט תמיד עוברים יחד לאותה גמטה.</li>\n<li>AB על כרומוזום אחד ו-ab על ההומולוג, בצמידות מלאה ← רק גמטות <b>AB</b> ו-<b>ab</b>. הם מתנהגים כמו גן אחד ← ב-F2 יחס <b>3:1</b>.</li>\n<li>AaBb × aabb עם צמידות מלאה ← רק <b>2 גנוטיפים</b> (בלי צמידות – 4).</li>\n<li>הצמידות רציפה: ככל שהגנים קרובים יותר – הצמידות חזקה יותר. המרחק נמדד ב-<b>Morgan</b>, על שם <b>T.H. Morgan</b> (זבובי פירות, גילה crossing over וסידור גנים על הכרומוזום) ← מפות גנים.</li>\n</ul>\n\n<h3>Polygenic inheritance</h3>\n<ul>\n<li>מנדל עבד עם תכונות <b>בדידות</b>. תכונות כמו גובה, משקל וצבע עור משתנות <b>ברצף</b> = <b>quantitative traits</b>.</li>\n<li>נקבעות על ידי <b>הרבה גנים</b> (צבע עור – עד 60 גנים).</li>\n<li>מודל עם 3 גנים: כל אות גדולה מוסיפה כהות. AABBCC – הכי כהה; aabbcc – הכי בהיר; AaBbCc – ביניים. F2 של AaBbCc × AaBbCc ← טווח רציף מכהה מאוד לבהיר מאוד.</li>\n</ul>\n\n<h3>Extranuclear inheritance</h3>\n<p>DNA של <b>מיטוכונדריה וכלורופלסטים</b> לא עובר כמו DNA גרעיני. הזרע תורם רק DNA גרעיני ← כל ה-DNA המיטוכונדרי <b>מהאם</b> = <b>maternal inheritance</b>. מחלות של DNA מיטוכונדרי עוברות כך.</p>\n\n<h3>Nature and nurture</h3>\n<p>הפנוטיפ תלוי גם ב<b>סביבה</b>: תזונה ← גובה, ספורט ← מבנה גוף, שמש ← שיזוף. גם תאומים זהים צוברים הבדלים. גנוטיפ = <b>טווח</b> של פנוטיפים אפשריים. אבל יש תכונות גנטיות לגמרי – למשל <b>סוג דם ABO</b>.</p>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Incomplete = ביניים (ורוד); codominance = שתי התכונות יחד (AB).</li>\n<li>בדומיננטיות לא מלאה היחס הפנוטיפי ב-F2 הוא 1:2:1, לא 3:1.</li>\n<li>O = universal <b>donor</b>; AB = universal <b>acceptor</b>.</li>\n<li>לסוג A יש נוגדני <b>anti-B</b> (נגד מה שאין לו).</li>\n<li>הילד הראשון Rh+ של אם Rh− לא בסכנה – רק הבא.</li>\n<li>Rh− מקבל רק Rh−.</li>\n<li>Epistasis = גן משפיע על גן <b>אחר</b>; pleiotropy = גן אחד משפיע על <b>כמה תכונות</b>.</li>\n<li>DNA מיטוכונדרי – רק מהאם.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Degrees of dominance</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>The heterozygote</th><th>Example</th></tr>\n<tr><td><b>Complete dominance</b></td><td>Same as the dominant homozygote</td><td>Pea Pp – purple</td></tr>\n<tr><td><b>Incomplete dominance</b></td><td><b>Intermediate</b> between the parents</td><td>Snapdragons: red × white → <b>pink</b>. F2 genotypic <b>and</b> phenotypic ratios are both <b>1:2:1</b></td></tr>\n<tr><td><b>Codominance</b></td><td>Shows <b>both</b> traits (not intermediate)</td><td>Blood type <b>AB</b></td></tr></table></div>\n<div class=\"formula\">Incomplete: RR red × rr white → Rr pink · Rr × Rr → 1 red : 2 pink : 1 white</div>\n\n<h3>Multiple alleles – the ABO system</h3>\n<ul>\n<li>Most genes have more than two alleles. For blood type: <b>Iᴬ</b> (antigen A), <b>Iᴮ</b> (antigen B), <b>i</b> (no antigen).</li>\n<li>Iᴬ and Iᴮ are <b>codominant</b> with each other; both are <b>dominant over i</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Blood type</th><th>Genotype</th><th>Antigens</th><th>Plasma antibodies</th><th>Can receive from</th><th>Can donate to</th></tr>\n<tr><td><b>A</b></td><td>IᴬIᴬ / Iᴬi</td><td>A</td><td>anti-B</td><td>A, O</td><td>A, AB</td></tr>\n<tr><td><b>B</b></td><td>IᴮIᴮ / Iᴮi</td><td>B</td><td>anti-A</td><td>B, O</td><td>B, AB</td></tr>\n<tr><td><b>AB</b></td><td>IᴬIᴮ</td><td>A + B</td><td>None</td><td><b>All</b> – universal acceptor</td><td>AB only</td></tr>\n<tr><td><b>O</b></td><td>ii</td><td>None</td><td>anti-A + anti-B</td><td>O only</td><td><b>All</b> – universal donor</td></tr></table></div>\n<ul>\n<li>A mismatched transfusion → antibodies attack the blood → <b>agglutination</b> (red cells clump and block vessels).</li>\n<li>Tricks: AB × AB → 25% A, 50% AB, 25% B. Iᴬi × Iᴮi → 25% each (A, B, AB, O). AB × O → only A or B – <b>never O or AB</b>.</li>\n</ul>\n\n<h3>The Rh factor</h3>\n<ul>\n<li><b>Rh+</b> – Rh antigen on red blood cells; <b>Rh−</b> – none.</li>\n<li>The Rh allele is <b>dominant</b>: Rh− = homozygous recessive (−−); Rh+ = ++ or +−.</li>\n<li>Rh+ receives from Rh+ and Rh−; <b>Rh− receives only from Rh−</b>.</li>\n<li>Rh− people do not make anti-Rh <b>until exposed</b> to Rh+ blood.</li>\n</ul>\n<h3>HDN – hemolytic disease of the newborn</h3>\n<ul>\n<li>If an Rh− mother carries an Rh+ fetus: the <b>first</b> child is not at risk (no antibodies yet).</li>\n<li>At birth the mother is exposed to fetal blood and starts making <b>anti-Rh</b>.</li>\n<li>In the next pregnancy with an Rh+ fetus, the antibodies cross the placenta and destroy fetal red blood cells.</li>\n<li>Treatment: right after childbirth the mother gets a drug that clears the Rh+ cells and prevents antibody formation.</li>\n</ul>\n\n<h3>Pleiotropy</h3>\n<p>One gene affects <b>several</b> seemingly unrelated traits. In peas: the flower-color gene also sets the seed-coat color. Diseases: <b>albinism, sickle cell anemia, PKU, Marfan syndrome</b>.</p>\n\n<h3>Epistasis</h3>\n<ul>\n<li>The expression of one gene <b>affects the expression of another</b>.</li>\n<li>Labradors: <b>B</b> (black) is dominant over <b>b</b> (brown). A second gene: <b>E</b> = pigment deposited, <b>ee</b> = no deposition → <b>yellow</b>, regardless of B/b.</li>\n<li>The E/e gene is <b>epistatic</b> to the B/b gene.</li>\n</ul>\n<div class=\"formula\">BbEe × BbEe → 9 black : 3 chocolate : 4 yellow</div>\n\n<h3>Linked genes</h3>\n<ul>\n<li>Genes <b>very close on the same chromosome</b> → almost always go to the same gamete.</li>\n<li>AB on one chromosome and ab on its homolog, completely linked → only <b>AB</b> and <b>ab</b> gametes. They behave like one gene → F2 ratio <b>3:1</b>.</li>\n<li>AaBb × aabb with complete linkage → only <b>2 genotypes</b> (without linkage – 4).</li>\n<li>Linkage is continuous: the closer the genes, the stronger the linkage. Distance is measured in <b>Morgans</b>, after <b>T.H. Morgan</b> (fruit flies; discovered crossing over and that genes lie along chromosomes) → gene maps.</li>\n</ul>\n\n<h3>Polygenic inheritance</h3>\n<ul>\n<li>Mendel worked with <b>discrete</b> traits. Height, weight and skin color vary <b>continuously</b> = <b>quantitative traits</b>.</li>\n<li>They are set by <b>many genes</b> (skin color – up to 60 genes).</li>\n<li>A 3-gene model: each uppercase letter adds darkness. AABBCC – darkest; aabbcc – lightest; AaBbCc – intermediate. F2 of AaBbCc × AaBbCc → a continuous range from very dark to very light.</li>\n</ul>\n\n<h3>Extranuclear inheritance</h3>\n<p>DNA of <b>mitochondria and chloroplasts</b> is not inherited like nuclear DNA. Sperm contribute only nuclear DNA → all mitochondrial DNA comes <b>from the mother</b> = <b>maternal inheritance</b>. Diseases of mitochondrial DNA are inherited this way.</p>\n\n<h3>Nature and nurture</h3>\n<p>The phenotype also depends on the <b>environment</b>: nutrition → height, exercise → build, sun → tanning. Even identical twins accumulate differences. A genotype = a <b>range</b> of possible phenotypes. Some traits are purely genetic – e.g. <b>ABO blood type</b>.</p>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Incomplete = intermediate (pink); codominance = both traits together (AB).</li>\n<li>With incomplete dominance the F2 phenotypic ratio is 1:2:1, not 3:1.</li>\n<li>O = universal <b>donor</b>; AB = universal <b>acceptor</b>.</li>\n<li>Type A has <b>anti-B</b> antibodies (against what it lacks).</li>\n<li>The first Rh+ child of an Rh− mother is not at risk – only the next one.</li>\n<li>Rh− receives only Rh−.</li>\n<li>Epistasis = one gene affects <b>another</b> gene; pleiotropy = one gene affects <b>several traits</b>.</li>\n<li>Mitochondrial DNA – from the mother only.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Complete dominance",
+   "Heterozygote looks like the dominant homozygote"
+  ],
+  [
+   "Incomplete dominance",
+   "Heterozygote is intermediate (red × white snapdragons → pink); F2 1:2:1"
+  ],
+  [
+   "Codominance",
+   "Heterozygote expresses both traits (e.g. blood type AB)"
+  ],
+  [
+   "ABO alleles",
+   "Iᴬ, Iᴮ (codominant with each other) and i (recessive)"
+  ],
+  [
+   "Blood type A – genotypes, antibodies",
+   "IᴬIᴬ or Iᴬi; anti-B antibodies"
+  ],
+  [
+   "Blood type B – genotypes, antibodies",
+   "IᴮIᴮ or Iᴮi; anti-A antibodies"
+  ],
+  [
+   "Blood type AB",
+   "IᴬIᴮ; antigens A and B, no antibodies; universal acceptor"
+  ],
+  [
+   "Blood type O",
+   "ii; no antigens, anti-A and anti-B; universal donor"
+  ],
+  [
+   "Agglutination",
+   "Clumping of red blood cells after a mismatched transfusion"
+  ],
+  [
+   "AB × O children",
+   "Only A (Iᴬi) or B (Iᴮi) – never O or AB"
+  ],
+  [
+   "Rh inheritance",
+   "Rh+ allele is dominant; Rh− people are homozygous recessive"
+  ],
+  [
+   "Rh transfusion rule",
+   "Rh+ receives Rh+ or Rh−; Rh− receives only Rh−"
+  ],
+  [
+   "Hemolytic disease of the newborn (HDN)",
+   "Rh− mother sensitized by a first Rh+ baby; her anti-Rh attack the next Rh+ fetus"
+  ],
+  [
+   "Preventing HDN",
+   "Treating the Rh− mother right after childbirth to clear Rh+ fetal cells"
+  ],
+  [
+   "Pleiotropy",
+   "One gene influences several seemingly unrelated traits (e.g. sickle cell, PKU, Marfan)"
+  ],
+  [
+   "Epistasis",
+   "One gene affects the expression of another gene"
+  ],
+  [
+   "Labrador coat color",
+   "B black > b brown; ee = yellow regardless of B/b; BbEe × BbEe → 9:3:4"
+  ],
+  [
+   "Linked genes",
+   "Very close on the same chromosome; usually go to the same gamete"
+  ],
+  [
+   "Completely linked AB/ab – gametes",
+   "Only AB and ab; F2 behaves like a 3:1 monohybrid cross"
+  ],
+  [
+   "Morgan (unit)",
+   "Unit of genetic distance, named after T.H. Morgan"
+  ],
+  [
+   "Polygenic inheritance",
+   "Many genes affect one quantitative trait (height, skin color – up to 60 genes)"
+  ],
+  [
+   "Maternal (extranuclear) inheritance",
+   "Mitochondrial and chloroplast DNA come only from the mother"
+  ],
+  [
+   "Nature and nurture",
+   "Phenotype depends on genotype and environment; ABO is not affected by environment"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Red snapdragons crossed with white snapdragons give all pink F1. This is an example of:",
+   "o": [
+    "Complete dominance",
+    "Codominance",
+    "Epistasis",
+    "Incomplete dominance"
+   ],
+   "a": 3,
+   "e": "ההטרוזיגוט ביניים בין ההורים = דומיננטיות לא מלאה.",
+   "eEn": "The heterozygote is intermediate between the parents = incomplete dominance."
+  },
+  {
+   "q": "Which cross produces red : pink : white in a 1 : 2 : 1 ratio (incomplete dominance)?",
+   "o": [
+    "White × pink",
+    "Pink × pink",
+    "Red × white",
+    "Red × pink"
+   ],
+   "a": 1,
+   "e": "Rr × Rr ← 1 RR : 2 Rr : 1 rr.",
+   "eEn": "Rr × Rr → 1 RR : 2 Rr : 1 rr."
+  },
+  {
+   "q": "Blood type AB, in which both antigens are fully expressed, is an example of:",
+   "o": [
+    "Incomplete dominance",
+    "Pleiotropy",
+    "Codominance",
+    "Polygenic inheritance"
+   ],
+   "a": 2,
+   "e": "שני האללים מתבטאים במלואם – codominance.",
+   "eEn": "Both alleles are fully expressed – codominance."
+  },
+  {
+   "q": "Two parents with blood type AB have children. The expected blood types are:",
+   "o": [
+    "25% A, 50% AB, 25% B",
+    "50% A, 50% B",
+    "All AB",
+    "25% each of A, B, AB and O"
+   ],
+   "a": 0,
+   "e": "IᴬIᴮ × IᴬIᴮ ← ¼ IᴬIᴬ, ½ IᴬIᴮ, ¼ IᴮIᴮ.",
+   "eEn": "IᴬIᴮ × IᴬIᴮ → ¼ IᴬIᴬ, ½ IᴬIᴮ, ¼ IᴮIᴮ."
+  },
+  {
+   "q": "A woman Iᴬi and a man Iᴮi have children. Which blood types are possible?",
+   "o": [
+    "Only A and B",
+    "A, B, AB and O, 25% each",
+    "Only O",
+    "Only AB"
+   ],
+   "a": 1,
+   "e": "ארבעה צירופים שווים: IᴬIᴮ, Iᴬi, Iᴮi, ii.",
+   "eEn": "Four equal combinations: IᴬIᴮ, Iᴬi, Iᴮi, ii."
+  },
+  {
+   "q": "A man with type AB and a woman with type O have three children: A, B and O. Which child is adopted?",
+   "o": [
+    "The A child",
+    "None – all could be natural",
+    "The B child",
+    "The O child"
+   ],
+   "a": 3,
+   "e": "IᴬIᴮ × ii נותן רק Iᴬi או Iᴮi – אף פעם לא O.",
+   "eEn": "IᴬIᴮ × ii gives only Iᴬi or Iᴮi – never O."
+  },
+  {
+   "q": "A type B father and a type O mother have a type O child. The chance their next child is type O is:",
+   "o": [
+    "0%",
+    "100%",
+    "50%",
+    "25%"
+   ],
+   "a": 2,
+   "e": "הילד ii ← האב Iᴮi. ‏Iᴮi × ii ← 50% O לכל ילד.",
+   "eEn": "The child is ii → the father is Iᴮi. Iᴮi × ii → 50% O for every child."
+  },
+  {
+   "q": "A type A man and a type B woman have a type O child. The parents’ genotypes are:",
+   "o": [
+    "IᴬIᴬ × Iᴮi",
+    "Iᴬi × IᴮIᴮ",
+    "IᴬIᴬ × IᴮIᴮ",
+    "Iᴬi × Iᴮi"
+   ],
+   "a": 3,
+   "e": "לילד O צריך i מכל הורה ← שניהם הטרוזיגוטים.",
+   "eEn": "An O child needs an i from each parent → both are heterozygous."
+  },
+  {
+   "q": "A person with blood type O has:",
+   "o": [
+    "Antigen B and anti-A",
+    "Antigens A and B, no antibodies",
+    "No antigens, and both anti-A and anti-B antibodies",
+    "Antigen A and anti-B"
+   ],
+   "a": 2,
+   "e": "ii ← אין אנטיגנים ← יש נוגדנים נגד שניהם.",
+   "eEn": "ii → no antigens → antibodies against both."
+  },
+  {
+   "q": "The universal blood donor (ABO) is type ___ and the universal acceptor is type ___.",
+   "o": [
+    "O; O",
+    "O; AB",
+    "A; B",
+    "AB; O"
+   ],
+   "a": 1,
+   "e": "O – בלי אנטיגנים, תורם לכולם. AB – בלי נוגדנים, מקבל מכולם.",
+   "eEn": "O – no antigens, donates to all. AB – no antibodies, receives from all."
+  },
+  {
+   "q": "Which transfusion is safe?",
+   "o": [
+    "B Rh+ to A Rh+",
+    "O Rh+ to B Rh−",
+    "A Rh+ to A Rh−",
+    "O Rh− to O Rh+"
+   ],
+   "a": 3,
+   "e": "O− מתאים ל-O+. ‏B לא ל-A, ו-Rh+ לא ל-Rh−.",
+   "eEn": "O− suits O+. B cannot go to A, and Rh+ cannot go to Rh−."
+  },
+  {
+   "q": "A type A patient has anti-Rh antibodies. Which blood can he safely receive?",
+   "o": [
+    "AB− and B−",
+    "Any Rh− blood",
+    "A− and O−",
+    "A+ and O+"
+   ],
+   "a": 2,
+   "e": "סוג A ← לא B ולא AB. יש anti-Rh ← רק Rh−. נשארים A− ו-O−.",
+   "eEn": "Type A → no B or AB. Anti-Rh present → only Rh−. That leaves A− and O−."
+  },
+  {
+   "q": "In hemolytic disease of the newborn, the baby at risk is:",
+   "o": [
+    "The first Rh+ baby of an Rh− mother",
+    "A second Rh+ baby of an Rh− mother who was sensitized earlier",
+    "The first Rh− baby of an Rh+ mother",
+    "Any Rh+ baby of an Rh+ mother"
+   ],
+   "a": 1,
+   "e": "בלידה הראשונה האם נחשפת ומייצרת anti-Rh, שתוקפים עובר Rh+ בהיריון הבא.",
+   "eEn": "At the first birth the mother is exposed and makes anti-Rh, which attack an Rh+ fetus in the next pregnancy."
+  },
+  {
+   "q": "A woman B− and a man B+ have a B− child and an O+ child. The parents are:",
+   "o": [
+    "Woman Iᴮi +−, man Iᴮi +−",
+    "Woman Iᴮi −−, man Iᴮi +−",
+    "Woman IᴮIᴮ −−, man Iᴮi ++",
+    "Woman Iᴮi −−, man IᴮIᴮ +−"
+   ],
+   "a": 1,
+   "e": "ילד O ← שניהם Iᴮi. ילד Rh− ← האב נתן − ← +−. האם Rh− ← −−.",
+   "eEn": "An O child → both Iᴮi. An Rh− child → the father gave − → +−. The mother is Rh− → −−."
+  },
+  {
+   "q": "A single gene that affects several seemingly unrelated traits shows:",
+   "o": [
+    "Codominance",
+    "Pleiotropy",
+    "Linkage",
+    "Epistasis"
+   ],
+   "a": 1,
+   "e": "Pleiotropy – למשל sickle cell, PKU ו-Marfan.",
+   "eEn": "Pleiotropy – e.g. sickle cell, PKU and Marfan."
+  },
+  {
+   "q": "In Labradors, ee dogs are yellow regardless of the B/b gene. This is an example of:",
+   "o": [
+    "Sex linkage",
+    "Incomplete dominance",
+    "Pleiotropy",
+    "Epistasis"
+   ],
+   "a": 3,
+   "e": "הגן E/e (שקיעת פיגמנט) משפיע על ביטוי הגן B/b ← epistasis.",
+   "eEn": "The E/e gene (pigment deposition) affects the expression of B/b → epistasis."
+  },
+  {
+   "q": "Crossing two BbEe Labradors gives black : chocolate : yellow in the ratio:",
+   "o": [
+    "1:2:1",
+    "9:3:4",
+    "9:3:3:1",
+    "3:1"
+   ],
+   "a": 1,
+   "e": "9 B_E_ שחורים, 3 bbE_ חומים, 4 __ee צהובים.",
+   "eEn": "9 B_E_ black, 3 bbE_ chocolate, 4 __ee yellow."
+  },
+  {
+   "q": "In a cross AaBb × aabb only two genotypes are produced. This is possible if:",
+   "o": [
+    "The genes are completely linked",
+    "Independent assortment occurred",
+    "The genes are on different chromosomes",
+    "Crossing over occurred"
+   ],
+   "a": 0,
+   "e": "בצמידות מלאה AaBb נותן רק AB ו-ab ← שני גנוטיפים בלבד.",
+   "eEn": "With complete linkage AaBb gives only AB and ab → only two genotypes."
+  },
+  {
+   "q": "The distance between genes on a chromosome is measured in units named after:",
+   "o": [
+    "Watson",
+    "Mendel",
+    "Darwin",
+    "Morgan"
+   ],
+   "a": 3,
+   "e": "Morgan – על שם T.H. Morgan, שעבד עם זבובי פירות.",
+   "eEn": "Morgan – after T.H. Morgan, who worked with fruit flies."
+  },
+  {
+   "q": "Human height and skin color vary continuously because they are:",
+   "o": [
+    "Controlled by many genes (polygenic)",
+    "Codominant",
+    "Inherited only from the mother",
+    "Sex-linked"
+   ],
+   "a": 0,
+   "e": "תכונות כמותיות נקבעות על ידי הרבה גנים (ומושפעות מהסביבה).",
+   "eEn": "Quantitative traits are set by many genes (and influenced by the environment)."
+  },
+  {
+   "q": "Mitochondrial DNA is inherited:",
+   "o": [
+    "From both parents equally",
+    "Only from the father",
+    "Only by sons",
+    "Only from the mother"
+   ],
+   "a": 3,
+   "e": "הזרע תורם רק DNA גרעיני ← maternal inheritance.",
+   "eEn": "Sperm contribute only nuclear DNA → maternal inheritance."
+  },
+  {
+   "q": "Which trait is NOT influenced by the environment?",
+   "o": [
+    "Skin color",
+    "Height",
+    "ABO blood type",
+    "Body build"
+   ],
+   "a": 2,
+   "e": "סוג הדם ABO נקבע רק על ידי הגנוטיפ.",
+   "eEn": "ABO blood type is set only by the genotype."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג תורשה?",
+    "bins": {
+     "inc": "Incomplete dominance",
+     "co": "Codominance",
+     "ple": "Pleiotropy",
+     "epi": "Epistasis",
+     "pol": "Polygenic",
+     "mat": "Maternal"
+    },
+    "items": [
+     [
+      "Pink snapdragons from red × white",
+      "inc"
+     ],
+     [
+      "F2 phenotypes 1:2:1",
+      "inc"
+     ],
+     [
+      "Blood type AB",
+      "co"
+     ],
+     [
+      "Sickle cell anemia affecting many traits",
+      "ple"
+     ],
+     [
+      "Flower-color gene also sets seed-coat color",
+      "ple"
+     ],
+     [
+      "Yellow Labradors (ee)",
+      "epi"
+     ],
+     [
+      "9:3:4 ratio",
+      "epi"
+     ],
+     [
+      "Skin color – up to 60 genes",
+      "pol"
+     ],
+     [
+      "Height varies continuously",
+      "pol"
+     ],
+     [
+      "Mitochondrial DNA disease",
+      "mat"
+     ]
+    ]
+   },
+   {
+    "t": "סוג דם: מה יש בדם?",
+    "bins": {
+     "A": "Type A",
+     "B": "Type B",
+     "AB": "Type AB",
+     "O": "Type O"
+    },
+    "items": [
+     [
+      "Antigen A and anti-B antibodies",
+      "A"
+     ],
+     [
+      "Iᴬi",
+      "A"
+     ],
+     [
+      "Antigen B and anti-A antibodies",
+      "B"
+     ],
+     [
+      "IᴮIᴮ",
+      "B"
+     ],
+     [
+      "Both antigens, no antibodies",
+      "AB"
+     ],
+     [
+      "Universal acceptor",
+      "AB"
+     ],
+     [
+      "No antigens, anti-A and anti-B",
+      "O"
+     ],
+     [
+      "Universal donor",
+      "O"
+     ],
+     [
+      "ii",
+      "O"
+     ]
+    ]
+   },
+   {
+    "t": "העירוי בטוח?",
+    "bins": {
+     "y": "Safe",
+     "n": "Not safe"
+    },
+    "items": [
+     [
+      "O− → AB+",
+      "y"
+     ],
+     [
+      "O− → O+",
+      "y"
+     ],
+     [
+      "A− → A+",
+      "y"
+     ],
+     [
+      "A+ → AB+",
+      "y"
+     ],
+     [
+      "B+ → A+",
+      "n"
+     ],
+     [
+      "A+ → A−",
+      "n",
+      "Rh+ לא ניתן ל-Rh−."
+     ],
+     [
+      "O+ → B−",
+      "n"
+     ],
+     [
+      "AB− → O−",
+      "n"
+     ]
+    ]
+   }
+  ]
+ }
+}

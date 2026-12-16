@@ -1,0 +1,579 @@
+{
+ "id": "auditory",
+ "subject": "bio",
+ "group": "neuro",
+ "title": "מערכת השמיעה",
+ "en": "4.2C The Auditory System",
+ "summary": "\n<h3>3 חלקי האוזן</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלק</th><th>מה יש בו</th><th>תפקיד</th></tr>\n<tr><td><b>External ear</b></td><td>Auricle (pinna), external acoustic meatus</td><td>אוסף ומכוון גלי קול</td></tr>\n<tr><td><b>Middle ear</b></td><td>Tympanic cavity, ossicles, Eustachian tube</td><td>מעביר ומגביר; בחלק ה-petrous של עצם ה-temporal</td></tr>\n<tr><td><b>Internal ear</b></td><td>Cochlea, vestibule, semicircular canals</td><td>איברי <b>שמיעה ושיווי משקל</b></td></tr></table></div>\n\n<h3>האוזן החיצונית</h3>\n<ul>\n<li><b>Auricle</b> – מגינה על הפתח ונותנת <b>רגישות כיוונית</b> (חוסמת קולות מאחור).</li>\n<li><b>Ceruminous glands</b> בתעלה מפרישים <b>cerumen</b> (שעווה) – חוסם חרקים וגופים זרים ומאט גדילת חיידקים.</li>\n<li>התעלה נגמרת ב-<b>tympanic membrane</b> (עור התוף), שמפריד בין החיצונית לתיכונה.</li>\n</ul>\n\n<h3>האוזן התיכונה</h3>\n<ul>\n<li>חלל <b>מלא אוויר</b>.</li>\n<li><b>Auditory (Eustachian) tube</b> – מחבר לחלק העליון של ה-<b>pharynx</b>, ו<b>משווה לחצים</b> משני צידי עור התוף.</li>\n<li><b>3 עצמות (ossicles)</b>: <b>malleus</b> (מחובר לעור התוף ב-3 נקודות) ← <b>incus</b> ← <b>stapes</b> (מחובר ל-<b>oval window</b>).</li>\n<li>הן פועלות כמו <b>מנוף</b>: מרכזות את הכוח על ה-oval window ← <b>הגברה</b> משמעותית.</li>\n<li>המפרקים ביניהן הם <b>המפרקים הסינוביאליים הקטנים ביותר בגוף</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>שריר מגן</th><th>נצמד ל-</th><th>פעולה ברעש חזק</th></tr>\n<tr><td><b>Tensor tympani</b></td><td>\"ידית\" ה-<b>malleus</b></td><td>מושך את ה-malleus פנימה ← עור התוף מתקשח</td></tr>\n<tr><td><b>Stapedius</b></td><td><b>Stapes</b></td><td>מפחית את תנועת ה-stapes ב-oval window</td></tr></table></div>\n<div class=\"tip\">טריק: <b>M</b>alleus ← <b>I</b>ncus ← <b>S</b>tapes = <b>MIS</b> (פטיש, סדן, ארכוף). השריר נקרא לפי העצם או לפי עור התוף שהוא מותח.</div>\n\n<h3>האוזן הפנימית</h3>\n<ul>\n<li><b>Bony labyrinth</b> – מעטפת עצם צפופה. בתוכה <b>membranous labyrinth</b> – צינורות עדינים מלאי נוזל עם הקולטנים.</li>\n<li><b>Perilymph</b> – בין שני המבוכים; דומה ל-<b>CSF</b>.</li>\n<li><b>Endolymph</b> – בתוך המבוך הממברני; ריכוז אלקטרוליטים <b>שונה</b> מנוזלי גוף רגילים.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלק</th><th>חוש</th></tr>\n<tr><td><b>Vestibule</b>: saccule + utricle</td><td><b>כבידה ותאוצה קווית</b></td></tr>\n<tr><td><b>3 semicircular canals</b> (עם semicircular ducts)</td><td><b>סיבוב</b> הראש</td></tr>\n<tr><td><b>Cochlea</b> (cochlear duct)</td><td><b>שמיעה</b></td></tr></table></div>\n<p>Vestibule + semicircular canals = <b>vestibular complex</b>.</p>\n\n<h3>שיווי משקל – סיבוב</h3>\n<ul>\n<li>בכל duct יש <b>ampulla</b>, ובדופן שלה <b>crista</b> עם תאי שערה, צמודה ל-<b>cupula</b> ג'לטינית.</li>\n<li>לכל תא שערה <b>80–100 stereocilia</b>.</li>\n<li>תזוזת הראש ← ה-<b>endolymph</b> זז ← ה-cupula זזה ← ה-stereocilia מגורים. פעיל רק בתנועה.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>תנועה</th><th>duct</th></tr>\n<tr><td>\"לא\" (סיבוב אופקי)</td><td><b>Lateral</b></td></tr>\n<tr><td>\"כן\" (הנהון)</td><td><b>Anterior</b></td></tr>\n<tr><td>הטיית הראש מצד לצד</td><td><b>Posterior</b></td></tr></table></div>\n\n<h3>שיווי משקל – תאוצה קווית</h3>\n<ul>\n<li>ב-utricle וב-saccule תאי השערה מקובצים ב-<b>maculae</b>: utricle ← תנועה <b>אופקית</b>; saccule ← תנועה <b>אנכית</b>.</li>\n<li>תאי השערה בתוך <b>otolithic membrane</b> ג'לטינית, ועליה גבישי <b>calcium carbonate</b> = <b>otoliths</b>.</li>\n<li>הכבידה מושכת את ה-otoliths אל ה-stereocilia ← זרם קבוע של אותות. בתאוצה הלחץ משתנה ← המוח מבין כיוון וגודל.</li>\n</ul>\n\n<h3>מה זה קול</h3>\n<ul>\n<li>גלי לחץ בתווך (אוויר, מים): אזורים צפופים ואזורים דלילים.</li>\n<li><b>Wavelength</b> – מרחק בין שני שיאים. <b>Frequency</b> – מחזורים לשנייה, ביחידות <b>Hz</b>. הם <b>ביחס הפוך</b>.</li>\n<li><b>Pitch</b> (גובה) = התגובה לתדירות. גבוה: 10,000 Hz ומעלה. נמוך: 100 Hz ומטה.</li>\n<li>ילדים צעירים שומעים <b>20–20,000 Hz</b>; הטווח מצטמצם עם הגיל.</li>\n<li><b>Amplitude</b> = אנרגיה ← <b>עוצמה</b>. נמדדת ב-<b>decibels</b>.</li>\n</ul>\n\n<h3>השבלול (Cochlea)</h3>\n<ul>\n<li>צינור ספירלי כמו קונכייה. ה-<b>cochlear duct</b> (endolymph) נמצא בין <b>scala vestibuli</b> ל-<b>scala tympani</b> (perilymph).</li>\n<li>שתי ה-scalae מחוברות בקצה הספירלה – חדר אחד רציף: <b>oval window</b> ← scala vestibuli ← קצה השבלול ← scala tympani ← <b>round window</b>.</li>\n<li><b>Spiral organ (organ of Corti)</b> – איבר הקולטנים לשמיעה; תאי שערה בשורות על ה-<b>basilar membrane</b>.</li>\n</ul>\n\n<h3>תהליך השמיעה</h3>\n<ol>\n<li>גלי קול נכנסים בתעלה ומרטיטים את <b>עור התוף</b>.</li>\n<li>ה-<b>ossicles</b> זזים ← <b>הגברה</b>.</li>\n<li>ה-<b>stapes</b> ב-oval window יוצר גלי לחץ ב-<b>perilymph</b> של ה-scala vestibuli.</li>\n<li>הגלים מעוותים את ה-<b>basilar membrane</b> בדרך ל-round window. המיקום תלוי בתדירות: <b>תדר גבוה ← קרוב ל-oval window</b>; תדר נמוך ← רחוק יותר. קול חזק יותר ← תזוזה גדולה יותר.</li>\n<li>תאי השערה ב-spiral organ רוטטים ← ה-stereocilia זזים ← שחרור <b>NT</b> שמגרה נוירונים תחושתיים.</li>\n<li>נוירונים <b>bipolar</b> מעבירים למוח דרך הענף ה-cochlear של <b>עצב גולגולת VIII</b>.</li>\n</ol>\n\n<h3>מחלות ופתרונות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג חירשות</th><th>מה נפגע</th><th>סיבות</th></tr>\n<tr><td><b>Sensorineural</b></td><td>תאי השערה בשבלול או ענף ה-cochlear של עצב VIII</td><td>atherosclerosis, רעש חוזר, תרופות (<b>aspirin, streptomycin</b>), גנטיקה</td></tr>\n<tr><td><b>Conduction</b></td><td>מנגנוני ההולכה באוזן החיצונית והתיכונה</td><td><b>Otosclerosis</b> (עצם חדשה סביב ה-oval window), שעווה דחוסה, פגיעה בעור התוף, גיל</td></tr></table></div>\n<ul>\n<li><b>Hearing aids</b> – מגבירים קול (מיקרופון, שבב, רמקול, סוללה). הכי טובים לילדים ולאובדן <b>sensorineural קל עד בינוני</b>.</li>\n<li><b>Cochlear implants</b> – עוקפים את החלק הפגוע ומגרים <b>ישירות את עצב השמיעה</b>. לא משחזרים שמיעה, אבל נותנים תחושת קול. חלק חיצוני (מיקרופון, מעבד, משדר) + חלק פנימי (מקלט ואלקטרודות), מחוברים ב<b>מגנט</b>.</li>\n<li><b>Otitis media</b> – דלקת חיידקית באוזן התיכונה, קשורה לזיהומי אף וגרון; כאב, חום, עור תוף אדום ובולט. נפוץ בילדים כי ה-<b>Eustachian tube כמעט אופקי</b> ← ניקוז גרוע. טיפול חוזר: <b>tympanotomy</b> (צינורית בעור התוף).</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>תדר <b>גבוה</b> מרטיט את ה-basilar membrane <b>ליד ה-oval window</b>.</li>\n<li>Perilymph (דומה ל-CSF) ב-scalae; endolymph ב-cochlear duct ובמבוך הממברני.</li>\n<li>Utricle = אופקי, saccule = אנכי. Semicircular = סיבוב.</li>\n<li>Lateral duct = \"לא\", anterior = \"כן\", posterior = הטיה.</li>\n<li>Otoliths עשויים calcium carbonate.</li>\n<li>Otosclerosis גורמת לחירשות <b>הולכה</b>; רעש ו-aspirin לחירשות <b>sensorineural</b>.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The 3 parts of the ear</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Part</th><th>Contains</th><th>Function</th></tr>\n<tr><td><b>External ear</b></td><td>Auricle (pinna), external acoustic meatus</td><td>Collects and directs sound waves</td></tr>\n<tr><td><b>Middle ear</b></td><td>Tympanic cavity, ossicles, Eustachian tube</td><td>Transmits and amplifies; in the petrous part of the temporal bone</td></tr>\n<tr><td><b>Internal ear</b></td><td>Cochlea, vestibule, semicircular canals</td><td>Organs of <b>hearing and balance</b></td></tr></table></div>\n\n<h3>The external ear</h3>\n<ul>\n<li><b>Auricle</b> – protects the opening and gives <b>directional sensitivity</b> (blocks sounds from behind).</li>\n<li><b>Ceruminous glands</b> in the canal secrete <b>cerumen</b> (wax) – blocks insects and foreign bodies and slows bacterial growth.</li>\n<li>The canal ends at the <b>tympanic membrane</b> (eardrum), which separates the external from the middle ear.</li>\n</ul>\n\n<h3>The middle ear</h3>\n<ul>\n<li>An <b>air-filled</b> cavity.</li>\n<li><b>Auditory (Eustachian) tube</b> – connects to the upper <b>pharynx</b> and <b>equalizes pressure</b> on both sides of the eardrum.</li>\n<li><b>3 ossicles</b>: <b>malleus</b> (attached to the eardrum at 3 points) → <b>incus</b> → <b>stapes</b> (attached to the <b>oval window</b>).</li>\n<li>They act like a <b>lever</b>: they concentrate force on the oval window → significant <b>amplification</b>.</li>\n<li>The joints between them are <b>the smallest synovial joints in the body</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Protective muscle</th><th>Attaches to</th><th>Action in loud noise</th></tr>\n<tr><td><b>Tensor tympani</b></td><td>The “handle” of the <b>malleus</b></td><td>Pulls the malleus inward → stiffens the eardrum</td></tr>\n<tr><td><b>Stapedius</b></td><td><b>Stapes</b></td><td>Reduces stapes movement at the oval window</td></tr></table></div>\n<div class=\"tip\">Mnemonic: <b>M</b>alleus → <b>I</b>ncus → <b>S</b>tapes = <b>MIS</b> (hammer, anvil, stirrup). Each muscle is named after the bone or the eardrum it tightens.</div>\n\n<h3>The internal ear</h3>\n<ul>\n<li><b>Bony labyrinth</b> – a dense bony shell. Inside it is the <b>membranous labyrinth</b> – delicate fluid-filled tubes with the receptors.</li>\n<li><b>Perilymph</b> – between the two labyrinths; similar to <b>CSF</b>.</li>\n<li><b>Endolymph</b> – inside the membranous labyrinth; an electrolyte composition <b>different</b> from ordinary body fluids.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Part</th><th>Sense</th></tr>\n<tr><td><b>Vestibule</b>: saccule + utricle</td><td><b>Gravity and linear acceleration</b></td></tr>\n<tr><td><b>3 semicircular canals</b> (with semicircular ducts)</td><td>Head <b>rotation</b></td></tr>\n<tr><td><b>Cochlea</b> (cochlear duct)</td><td><b>Hearing</b></td></tr></table></div>\n<p>Vestibule + semicircular canals = the <b>vestibular complex</b>.</p>\n\n<h3>Balance – rotation</h3>\n<ul>\n<li>Each duct has an <b>ampulla</b>, and in its wall a <b>crista</b> with hair cells, attached to a gelatinous <b>cupula</b>.</li>\n<li>Each hair cell has <b>80–100 stereocilia</b>.</li>\n<li>Head moves → <b>endolymph</b> moves → the cupula moves → stereocilia are stimulated. Active only during movement.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Movement</th><th>Duct</th></tr>\n<tr><td>“No” (horizontal rotation)</td><td><b>Lateral</b></td></tr>\n<tr><td>“Yes” (nodding)</td><td><b>Anterior</b></td></tr>\n<tr><td>Tilting the head side to side</td><td><b>Posterior</b></td></tr></table></div>\n\n<h3>Balance – linear acceleration</h3>\n<ul>\n<li>In the utricle and saccule the hair cells are grouped in <b>maculae</b>: utricle → <b>horizontal</b> movement; saccule → <b>vertical</b> movement.</li>\n<li>The hair cells sit in a gelatinous <b>otolithic membrane</b> topped with <b>calcium carbonate</b> crystals = <b>otoliths</b>.</li>\n<li>Gravity pulls the otoliths onto the stereocilia → a constant stream of signals. During acceleration the pressure changes → the brain infers direction and magnitude.</li>\n</ul>\n\n<h3>What is sound</h3>\n<ul>\n<li>Pressure waves in a medium (air, water): compressed and rarefied regions.</li>\n<li><b>Wavelength</b> – distance between two peaks. <b>Frequency</b> – cycles per second, in <b>Hz</b>. They are <b>inversely related</b>.</li>\n<li><b>Pitch</b> = our response to frequency. High: 10,000 Hz and above. Low: 100 Hz and below.</li>\n<li>Young children hear <b>20–20,000 Hz</b>; the range narrows with age.</li>\n<li><b>Amplitude</b> = energy → <b>loudness</b>. Measured in <b>decibels</b>.</li>\n</ul>\n\n<h3>The cochlea</h3>\n<ul>\n<li>A spiral tube like a snail shell. The <b>cochlear duct</b> (endolymph) lies between the <b>scala vestibuli</b> and the <b>scala tympani</b> (perilymph).</li>\n<li>The two scalae connect at the tip of the spiral – one continuous chamber: <b>oval window</b> → scala vestibuli → tip of the cochlea → scala tympani → <b>round window</b>.</li>\n<li><b>Spiral organ (organ of Corti)</b> – the receptor organ for hearing; rows of hair cells on the <b>basilar membrane</b>.</li>\n</ul>\n\n<h3>How hearing works</h3>\n<ol>\n<li>Sound waves enter the canal and vibrate the <b>eardrum</b>.</li>\n<li>The <b>ossicles</b> move → <b>amplification</b>.</li>\n<li>The <b>stapes</b> at the oval window creates pressure waves in the <b>perilymph</b> of the scala vestibuli.</li>\n<li>The waves distort the <b>basilar membrane</b> on their way to the round window. The location depends on frequency: <b>high frequency → near the oval window</b>; low frequency → farther away. Louder sound → bigger displacement.</li>\n<li>Hair cells in the spiral organ vibrate → stereocilia move → <b>NT</b> is released and stimulates sensory neurons.</li>\n<li><b>Bipolar</b> neurons carry the signal to the brain via the cochlear branch of <b>cranial nerve VIII</b>.</li>\n</ol>\n\n<h3>Disorders and solutions</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type of deafness</th><th>What is damaged</th><th>Causes</th></tr>\n<tr><td><b>Sensorineural</b></td><td>Hair cells in the cochlea or the cochlear branch of nerve VIII</td><td>Atherosclerosis, repeated loud noise, drugs (<b>aspirin, streptomycin</b>), genetics</td></tr>\n<tr><td><b>Conduction</b></td><td>The conducting structures of the external and middle ear</td><td><b>Otosclerosis</b> (new bone around the oval window), impacted wax, eardrum damage, age</td></tr></table></div>\n<ul>\n<li><b>Hearing aids</b> – amplify sound (microphone, chip, speaker, battery). Best for children and <b>mild to moderate sensorineural</b> loss.</li>\n<li><b>Cochlear implants</b> – bypass the damaged part and stimulate <b>the auditory nerve directly</b>. They don’t restore hearing, but give a sense of sound. External part (microphone, processor, transmitter) + internal part (receiver and electrodes), connected by a <b>magnet</b>.</li>\n<li><b>Otitis media</b> – bacterial infection of the middle ear, linked to nose and throat infections; pain, fever, red bulging eardrum. Common in children because the <b>Eustachian tube is nearly horizontal</b> → poor drainage. Recurrent cases: <b>tympanotomy</b> (a tube in the eardrum).</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li><b>High</b> frequency vibrates the basilar membrane <b>near the oval window</b>.</li>\n<li>Perilymph (similar to CSF) is in the scalae; endolymph is in the cochlear duct and membranous labyrinth.</li>\n<li>Utricle = horizontal, saccule = vertical. Semicircular = rotation.</li>\n<li>Lateral duct = “no”, anterior = “yes”, posterior = tilt.</li>\n<li>Otoliths are made of calcium carbonate.</li>\n<li>Otosclerosis causes <b>conduction</b> deafness; noise and aspirin cause <b>sensorineural</b> deafness.</li>\n</ul></div>",
+ "cards": [
+  [
+   "3 regions of the ear",
+   "External (collects sound), middle (transmits & amplifies), internal (hearing & equilibrium)"
+  ],
+  [
+   "Auricle (pinna)",
+   "Protects the canal opening; gives directional sensitivity"
+  ],
+  [
+   "Cerumen",
+   "Wax from ceruminous glands; blocks foreign objects & insects, slows microbes"
+  ],
+  [
+   "Tympanic membrane",
+   "Eardrum; separates the external ear from the middle ear"
+  ],
+  [
+   "Auditory (Eustachian) tube",
+   "Connects the middle ear to the pharynx; equalizes pressure"
+  ],
+  [
+   "Auditory ossicles",
+   "Malleus (on eardrum) → incus → stapes (on oval window)"
+  ],
+  [
+   "Function of the ossicles",
+   "Lever system → focuses force on the oval window → amplification"
+  ],
+  [
+   "Smallest synovial joints in the body",
+   "The joints between the auditory ossicles"
+  ],
+  [
+   "Tensor tympani",
+   "Inserts on the malleus; stiffens the eardrum in loud noise"
+  ],
+  [
+   "Stapedius",
+   "Inserts on the stapes; reduces stapes movement at the oval window"
+  ],
+  [
+   "Bony vs. Membranous labyrinth",
+   "Bony: dense bone shell\nMembranous: fluid-filled tubes with receptors"
+  ],
+  [
+   "Perilymph vs. Endolymph",
+   "Perilymph: between labyrinths, like CSF\nEndolymph: inside the membranous labyrinth, unusual electrolytes"
+  ],
+  [
+   "Vestibule",
+   "Saccule + utricle; gravity & linear acceleration"
+  ],
+  [
+   "Semicircular ducts",
+   "Rotational movements; active only during movement"
+  ],
+  [
+   "Ampulla, crista & cupula",
+   "Ampulla = expanded region; crista = receptor area with hair cells; cupula = gelatinous cap"
+  ],
+  [
+   "Stereocilia per hair cell",
+   "80–100"
+  ],
+  [
+   "Which duct for \"no\", \"yes\", tilt?",
+   "\"No\" → lateral; \"Yes\" → anterior; tilt → posterior"
+  ],
+  [
+   "Utricle vs. Saccule maculae",
+   "Utricle: horizontal movement\nSaccule: vertical movement"
+  ],
+  [
+   "Otoliths",
+   "Calcium carbonate crystals on the otolithic membrane"
+  ],
+  [
+   "Frequency & wavelength",
+   "Inversely related; frequency in Hz"
+  ],
+  [
+   "Pitch vs. Loudness",
+   "Pitch ← frequency; loudness ← amplitude (decibels)"
+  ],
+  [
+   "Hearing range of young children",
+   "20–20,000 Hz"
+  ],
+  [
+   "Cochlear chambers",
+   "Scala vestibuli & scala tympani (perilymph) around the cochlear duct (endolymph)"
+  ],
+  [
+   "Path of pressure waves in the cochlea",
+   "Oval window → scala vestibuli → tip → scala tympani → round window"
+  ],
+  [
+   "Spiral organ (organ of Corti)",
+   "Receptor organ for hearing; hair cells on the basilar membrane"
+  ],
+  [
+   "Where do high frequencies vibrate the basilar membrane?",
+   "Near the oval window (low frequencies – farther away)"
+  ],
+  [
+   "Nerve of hearing",
+   "Cochlear branch of cranial nerve VIII (vestibulocochlear)"
+  ],
+  [
+   "Sensorineural deafness",
+   "Hair cells or cochlear nerve; noise, atherosclerosis, aspirin, streptomycin, genetics"
+  ],
+  [
+   "Conduction deafness",
+   "External/middle ear; otosclerosis, impacted cerumen, eardrum injury, aging"
+  ],
+  [
+   "Cochlear implant",
+   "Bypasses damaged inner ear; directly stimulates the auditory nerve"
+  ],
+  [
+   "Otitis media",
+   "Bacterial middle-ear infection; common in children (horizontal Eustachian tube); tympanotomy"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The auditory (Eustachian) tube connects the middle ear with the:",
+   "o": [
+    "Pharynx",
+    "External acoustic meatus",
+    "Cochlea",
+    "Oval window"
+   ],
+   "a": 0,
+   "e": "הוא משווה את הלחץ משני צידי עור התוף.",
+   "eEn": "It equalizes the pressure on both sides of the eardrum."
+  },
+  {
+   "q": "The ossicle attached to the oval window is the:",
+   "o": [
+    "Malleus",
+    "Stapes",
+    "Cochlea",
+    "Incus"
+   ],
+   "a": 1,
+   "e": "ה-malleus מחובר לעור התוף, וה-incus מחבר ביניהם.",
+   "eEn": "The malleus is attached to the eardrum, and the incus connects them."
+  },
+  {
+   "q": "The main function of the auditory ossicles is to:",
+   "o": [
+    "Equalize pressure",
+    "Produce cerumen",
+    "Detect rotational movement",
+    "Act as a lever system that amplifies vibrations onto the oval window"
+   ],
+   "a": 3,
+   "e": "בזכותם אפשר לשמוע קולות חלשים מאוד.",
+   "eEn": "Thanks to them we can hear very faint sounds."
+  },
+  {
+   "q": "The tensor tympani muscle inserts on the ___ and ___.",
+   "o": [
+    "malleus; stiffens the eardrum",
+    "stapes; increases stapes movement",
+    "incus; opens the Eustachian tube",
+    "stapes; loosens the eardrum"
+   ],
+   "a": 0,
+   "e": "ה-stapedius נצמד ל-stapes ומפחית את התנועה שלו.",
+   "eEn": "The stapedius attaches to the stapes and reduces its movement."
+  },
+  {
+   "q": "Perilymph closely resembles:",
+   "o": [
+    "Cerebrospinal fluid",
+    "Cerumen",
+    "Endolymph",
+    "Blood plasma"
+   ],
+   "a": 0,
+   "e": "ל-endolymph יש ריכוז אלקטרוליטים חריג.",
+   "eEn": "Endolymph has an unusual electrolyte composition."
+  },
+  {
+   "q": "The receptors that sense rotational movements of the head are located in the:",
+   "o": [
+    "Tympanic membrane",
+    "Semicircular ducts",
+    "Utricle",
+    "Cochlea"
+   ],
+   "a": 1,
+   "e": "ה-utricle וה-saccule חשים כבידה ותאוצה קווית.",
+   "eEn": "The utricle and saccule sense gravity and linear acceleration."
+  },
+  {
+   "q": "Shaking your head \"no\" mainly stimulates receptors in the:",
+   "o": [
+    "Lateral semicircular duct",
+    "Posterior semicircular duct",
+    "Saccule",
+    "Anterior semicircular duct"
+   ],
+   "a": 0,
+   "e": "הנהון \"כן\" מגרה את ה-anterior, והטיה מצד לצד את ה-posterior.",
+   "eEn": "Nodding “yes” stimulates the anterior duct, and tilting side to side the posterior."
+  },
+  {
+   "q": "The macula of the saccule is sensitive to:",
+   "o": [
+    "Vertical movement",
+    "Rotation",
+    "Horizontal movement",
+    "Sound frequency"
+   ],
+   "a": 0,
+   "e": "ה-macula של ה-utricle רגישה לתנועה אופקית.",
+   "eEn": "The macula of the utricle is sensitive to horizontal movement."
+  },
+  {
+   "q": "Otoliths are crystals made of:",
+   "o": [
+    "Calcium carbonate",
+    "Calcium phosphate",
+    "Keratin",
+    "Sodium chloride"
+   ],
+   "a": 0,
+   "e": "הם יושבים על ה-otolithic membrane ולוחצים על ה-stereocilia בגלל הכבידה.",
+   "eEn": "They sit on the otolithic membrane and press on the stereocilia because of gravity."
+  },
+  {
+   "q": "In the semicircular ducts, the stereocilia are stimulated by:",
+   "o": [
+    "Vibration of the basilar membrane",
+    "Otoliths pressing on them",
+    "Movement of the cupula caused by endolymph flow",
+    "Air pressure in the middle ear"
+   ],
+   "a": 2,
+   "e": "otoliths קשורים ל-utricle ול-saccule.",
+   "eEn": "Otoliths belong to the utricle and saccule."
+  },
+  {
+   "q": "The pitch of a sound is our perception of its:",
+   "o": [
+    "Speed",
+    "Amplitude",
+    "Frequency",
+    "Decibel level"
+   ],
+   "a": 2,
+   "e": "האמפליטודה קובעת את העוצמה.",
+   "eEn": "Amplitude determines loudness."
+  },
+  {
+   "q": "Young children can typically hear sounds in the range of:",
+   "o": [
+    "100–10,000 Hz",
+    "200–200,000 Hz",
+    "2–2,000 Hz",
+    "20–20,000 Hz"
+   ],
+   "a": 3,
+   "e": "הטווח מצטמצם עם הגיל.",
+   "eEn": "The range narrows with age."
+  },
+  {
+   "q": "The cochlear duct is filled with ___, while the scala vestibuli and scala tympani contain ___.",
+   "o": [
+    "air; perilymph",
+    "perilymph; endolymph",
+    "CSF; blood",
+    "endolymph; perilymph"
+   ],
+   "a": 3,
+   "e": "שתי ה-scalae מחוברות בקצה השבלול.",
+   "eEn": "The two scalae are connected at the tip of the cochlea."
+  },
+  {
+   "q": "Pressure waves in the cochlea begin at the oval window and end at the:",
+   "o": [
+    "Eustachian tube",
+    "Ampulla",
+    "Tympanic membrane",
+    "Round window"
+   ],
+   "a": 3,
+   "e": "הנתיב: oval window ← scala vestibuli ← קצה השבלול ← scala tympani ← round window.",
+   "eEn": "The path: oval window → scala vestibuli → tip of the cochlea → scala tympani → round window."
+  },
+  {
+   "q": "High-frequency sounds cause maximum vibration of the basilar membrane:",
+   "o": [
+    "Near the oval window",
+    "Uniformly along its length",
+    "At the tip of the cochlea",
+    "In the semicircular canals"
+   ],
+   "a": 0,
+   "e": "ככל שהתדר נמוך יותר, הרטט המקסימלי רחוק יותר מה-oval window.",
+   "eEn": "The lower the frequency, the farther the maximal vibration is from the oval window."
+  },
+  {
+   "q": "Auditory information travels to the brain via the cochlear branch of cranial nerve:",
+   "o": [
+    "VIII",
+    "V",
+    "II",
+    "VII"
+   ],
+   "a": 0,
+   "e": "עצב VIII הוא ה-vestibulocochlear.",
+   "eEn": "Nerve VIII is the vestibulocochlear nerve."
+  },
+  {
+   "q": "Otosclerosis, the deposition of new bone around the oval window, causes:",
+   "o": [
+    "Vertigo only",
+    "Otitis media",
+    "Conduction deafness",
+    "Sensorineural deafness"
+   ],
+   "a": 2,
+   "e": "חירשות sensorineural נגרמת מפגיעה בתאי השערה או בעצב.",
+   "eEn": "Sensorineural deafness is caused by damage to the hair cells or the nerve."
+  },
+  {
+   "q": "Repeated exposure to loud noise causes deafness by:",
+   "o": [
+    "Blocking the Eustachian tube",
+    "Producing excess cerumen",
+    "Destroying hair cells of the spiral organ",
+    "Thickening the eardrum"
+   ],
+   "a": 2,
+   "e": "זו חירשות sensorineural.",
+   "eEn": "This is sensorineural deafness."
+  },
+  {
+   "q": "Children are more susceptible to otitis media because:",
+   "o": [
+    "They have more cerumen",
+    "Their eardrums are thicker",
+    "Their auditory tubes are almost horizontal, decreasing drainage",
+    "Their cochlea is smaller"
+   ],
+   "a": 2,
+   "e": "חיידקים עוברים מה-nasopharynx דרך ה-Eustachian tube.",
+   "eEn": "Bacteria pass from the nasopharynx through the Eustachian tube."
+  },
+  {
+   "q": "A cochlear implant works by:",
+   "o": [
+    "Directly stimulating the auditory nerve",
+    "Amplifying sound into the ear canal",
+    "Restoring hair cells",
+    "Replacing the ossicles"
+   ],
+   "a": 0,
+   "e": "השתל עוקף את החלק הפגוע. מכשיר שמיעה רק מגביר את הקול.",
+   "eEn": "The implant bypasses the damaged part. A hearing aid only amplifies sound."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "ear",
+    "t": "מבנה האוזן"
+   }
+  ],
+  "sort": [
+   {
+    "t": "איזה חלק של האוזן?",
+    "bins": {
+     "ex": "External ear",
+     "mi": "Middle ear",
+     "in": "Internal ear"
+    },
+    "items": [
+     [
+      "Auricle (pinna)",
+      "ex"
+     ],
+     [
+      "External acoustic meatus",
+      "ex"
+     ],
+     [
+      "Ceruminous glands",
+      "ex"
+     ],
+     [
+      "Malleus, incus and stapes",
+      "mi"
+     ],
+     [
+      "Eustachian tube",
+      "mi"
+     ],
+     [
+      "Tensor tympani and stapedius",
+      "mi"
+     ],
+     [
+      "Air-filled tympanic cavity",
+      "mi"
+     ],
+     [
+      "Cochlea",
+      "in"
+     ],
+     [
+      "Vestibule",
+      "in"
+     ],
+     [
+      "Semicircular canals",
+      "in"
+     ],
+     [
+      "Perilymph and endolymph",
+      "in"
+     ]
+    ]
+   },
+   {
+    "t": "שמיעה, סיבוב או תאוצה קווית?",
+    "bins": {
+     "h": "Hearing",
+     "r": "Rotation",
+     "l": "Linear acceleration"
+    },
+    "items": [
+     [
+      "Cochlear duct",
+      "h"
+     ],
+     [
+      "Spiral organ (organ of Corti)",
+      "h"
+     ],
+     [
+      "Basilar membrane",
+      "h"
+     ],
+     [
+      "Semicircular ducts",
+      "r"
+     ],
+     [
+      "Ampulla and crista",
+      "r"
+     ],
+     [
+      "Cupula",
+      "r"
+     ],
+     [
+      "Utricle",
+      "l",
+      "תנועה אופקית."
+     ],
+     [
+      "Saccule",
+      "l",
+      "תנועה אנכית."
+     ],
+     [
+      "Otoliths (calcium carbonate)",
+      "l"
+     ],
+     [
+      "Maculae",
+      "l"
+     ]
+    ]
+   },
+   {
+    "t": "איזה duct חש את התנועה?",
+    "bins": {
+     "la": "Lateral duct",
+     "an": "Anterior duct",
+     "po": "Posterior duct"
+    },
+    "items": [
+     [
+      "Shaking the head \"no\"",
+      "la"
+     ],
+     [
+      "Nodding \"yes\"",
+      "an"
+     ],
+     [
+      "Tilting the head side to side",
+      "po"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג חירשות?",
+    "bins": {
+     "sn": "Sensorineural",
+     "co": "Conduction"
+    },
+    "items": [
+     [
+      "Damage to hair cells in the cochlea",
+      "sn"
+     ],
+     [
+      "Damage to the cochlear branch of nerve VIII",
+      "sn"
+     ],
+     [
+      "Repeated loud noise",
+      "sn"
+     ],
+     [
+      "Aspirin or streptomycin",
+      "sn"
+     ],
+     [
+      "Otosclerosis",
+      "co"
+     ],
+     [
+      "Impacted earwax",
+      "co"
+     ],
+     [
+      "Damaged eardrum",
+      "co"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול הקול",
+    "steps": [
+     "Auricle",
+     "External acoustic meatus",
+     "Tympanic membrane",
+     "Malleus",
+     "Incus",
+     "Stapes",
+     "Oval window",
+     "Cochlea"
+    ],
+    "note": "ה-ossicles פועלים כמו מנוף ומגבירים את הרטט על ה-oval window."
+   },
+   {
+    "t": "בתוך השבלול",
+    "steps": [
+     "Oval window",
+     "Scala vestibuli",
+     "Apex of the cochlea",
+     "Scala tympani",
+     "Round window"
+    ],
+    "note": "שתי ה-scalae מחוברות בקצה הספירלה ומלאות perilymph. ה-cochlear duct שביניהן מלא endolymph."
+   }
+  ]
+ }
+}

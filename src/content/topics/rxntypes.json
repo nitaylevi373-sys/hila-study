@@ -1,0 +1,312 @@
+{
+ "id": "rxntypes",
+ "subject": "chem",
+ "group": "org",
+ "title": "סוגי תגובות אורגניות",
+ "en": "8.1 Types of Organic Reactions",
+ "summary": "\n<h3>ארבעה סוגי תגובות</h3>\n<p>רוב התגובות האורגניות שייכות לאחד מארבעה סוגים: <b>Addition</b>, <b>Elimination</b>, <b>Substitution</b>, <b>Rearrangement</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מה קורה</th><th>תבנית</th><th>דוגמה</th></tr>\n<tr><td><b>Addition</b> (סיפוח)</td><td>שני מגיבים מתחברים ל<b>מוצר אחד</b>, בלי אטומים \"עודפים\". בדרך כלל על <b>קשר כפול או משולש</b>, שנפתח</td><td>A + B → C</td><td>CH₂=CH₂ + H₂ → CH₃–CH₃<br>(ethylene → ethane)</td></tr>\n<tr><td><b>Elimination</b> (סילוק)</td><td>ההפך מסיפוח: <b>מגיב אחד</b> מתפרק לשניים או יותר. נוצר <b>קשר כפול</b> במקום קשר יחיד</td><td>A → B + C</td><td>CH₃–CH₂–OH → CH₂=CH₂ + H₂O<br>(H₂SO₄ catalyst)</td></tr>\n<tr><td><b>Substitution</b> (התמרה)</td><td>שני מגיבים <b>מחליפים חלקים</b> ונוצרים שני מוצרים חדשים</td><td>AB + C → AC + B</td><td>CH₄ + Cl₂ → CH₃Cl + HCl</td></tr>\n<tr><td><b>Rearrangement</b> (סידור מחדש)</td><td>הקשרים והאטומים מסתדרים מחדש ← <b>מוצר אחד שהוא איזומר</b> של המגיב</td><td>A → A′</td><td>cis-2-butene → trans-2-butene<br>CH₂=CH–OH → CH₃–CHO</td></tr></table></div>\n\n<h3>איך מזהים במבחן?</h3>\n<ul>\n<li>סופרים מגיבים ומוצרים: <b>2 ← 1</b> = addition. ‏<b>1 ← 2</b> = elimination. ‏<b>2 ← 2</b> = substitution. ‏<b>1 ← 1</b> (אותה נוסחה מולקולרית) = rearrangement.</li>\n<li>קשר כפול <b>נעלם</b> ← addition. קשר כפול <b>נוצר</b> ← elimination.</li>\n<li>אטום אחד <b>מוחלף</b> באחר (H ב-Cl, ‏Cl ב-OH) ← substitution.</li>\n</ul>\n\n<h3>שאלת המבחן מהשקפים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תגובה</th><th>סוג</th></tr>\n<tr><td>chlorocyclohexane + NaOH → cyclohexanol + NaCl</td><td><b>Substitution</b> (Cl הוחלף ב-OH)</td></tr>\n<tr><td>cyclohexanol → cyclohexene + H₂O ‏(H₂SO₄, 140 °C)</td><td><b>Elimination</b> (נוצר קשר כפול)</td></tr>\n<tr><td>methylcyclohexane + KMnO₄ → cyclohexanecarboxylic acid</td><td>Oxidation (עוד לא נלמד)</td></tr>\n<tr><td>methylcyclohexane + Br₂ ‏(hν) → 1-bromo-1-methylcyclohexane + HBr</td><td><b>Substitution</b> (H הוחלף ב-Br)</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Elimination ו-addition הם הפכים: אחד יוצר קשר כפול, השני פותח אותו.</li>\n<li>ב-addition אין אטומים \"עודפים\" – כל האטומים של שני המגיבים נמצאים במוצר האחד.</li>\n<li>ב-rearrangement המוצר הוא <b>איזומר</b> – אותה נוסחה מולקולרית, מבנה אחר.</li>\n<li>תגובה עם KMnO₄ היא חמצון – לא אחד מארבעת הסוגים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Four types of reactions</h3>\n<p>Most organic reactions belong to one of four types: <b>Addition</b>, <b>Elimination</b>, <b>Substitution</b>, <b>Rearrangement</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>What happens</th><th>Pattern</th><th>Example</th></tr>\n<tr><td><b>Addition</b></td><td>Two reactants join into <b>one product</b> with no “left over” atoms. Usually on a <b>double or triple bond</b>, which opens</td><td>A + B → C</td><td>CH₂=CH₂ + H₂ → CH₃–CH₃<br>(ethylene → ethane)</td></tr>\n<tr><td><b>Elimination</b></td><td>The opposite of addition: <b>one reactant</b> splits into two or more. A <b>double bond</b> forms instead of a single bond</td><td>A → B + C</td><td>CH₃–CH₂–OH → CH₂=CH₂ + H₂O<br>(H₂SO₄ catalyst)</td></tr>\n<tr><td><b>Substitution</b></td><td>Two reactants <b>exchange parts</b>, giving two new products</td><td>AB + C → AC + B</td><td>CH₄ + Cl₂ → CH₃Cl + HCl</td></tr>\n<tr><td><b>Rearrangement</b></td><td>Bonds and atoms rearrange → <b>one product that is an isomer</b> of the reactant</td><td>A → A′</td><td>cis-2-butene → trans-2-butene<br>CH₂=CH–OH → CH₃–CHO</td></tr></table></div>\n\n<h3>How to recognize them in the exam</h3>\n<ul>\n<li>Count reactants and products: <b>2 → 1</b> = addition. <b>1 → 2</b> = elimination. <b>2 → 2</b> = substitution. <b>1 → 1</b> (same molecular formula) = rearrangement.</li>\n<li>A double bond <b>disappears</b> → addition. A double bond <b>forms</b> → elimination.</li>\n<li>One atom is <b>replaced</b> by another (H by Cl, Cl by OH) → substitution.</li>\n</ul>\n\n<h3>The test question from the slides</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Reaction</th><th>Type</th></tr>\n<tr><td>chlorocyclohexane + NaOH → cyclohexanol + NaCl</td><td><b>Substitution</b> (Cl replaced by OH)</td></tr>\n<tr><td>cyclohexanol → cyclohexene + H₂O (H₂SO₄, 140 °C)</td><td><b>Elimination</b> (double bond created)</td></tr>\n<tr><td>methylcyclohexane + KMnO₄ → cyclohexanecarboxylic acid</td><td>Oxidation (not learned yet)</td></tr>\n<tr><td>methylcyclohexane + Br₂ (hν) → 1-bromo-1-methylcyclohexane + HBr</td><td><b>Substitution</b> (H replaced by Br)</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Elimination and addition are opposites: one creates a double bond, the other opens it.</li>\n<li>In addition there are no “left over” atoms – every atom of both reactants ends up in the single product.</li>\n<li>In rearrangement the product is an <b>isomer</b> – same molecular formula, different structure.</li>\n<li>A reaction with KMnO₄ is an oxidation – not one of the four types.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Four main types of organic reactions",
+   "Addition, elimination, substitution, rearrangement"
+  ],
+  [
+   "Addition reaction",
+   "Two reactants combine into ONE product with no leftover atoms (A + B → C)"
+  ],
+  [
+   "Addition – typical substrate",
+   "Molecules with double or triple bonds"
+  ],
+  [
+   "Addition example",
+   "CH₂=CH₂ + H₂ → CH₃–CH₃ (ethylene → ethane)"
+  ],
+  [
+   "Elimination reaction",
+   "One reactant splits into two or more products (A → B + C)"
+  ],
+  [
+   "Elimination – typical result",
+   "A double bond forms instead of a single bond"
+  ],
+  [
+   "Elimination example",
+   "CH₃CH₂OH → CH₂=CH₂ + H₂O (H₂SO₄ catalyst)"
+  ],
+  [
+   "Substitution reaction",
+   "Two reactants exchange parts to give two new products (AB + C → AC + B)"
+  ],
+  [
+   "Substitution example",
+   "CH₄ + Cl₂ → CH₃Cl + HCl"
+  ],
+  [
+   "Rearrangement reaction",
+   "Bonds and atoms rearrange to give ONE product that is an isomer of the reactant"
+  ],
+  [
+   "Rearrangement example",
+   "cis-2-butene → trans-2-butene (H₂SO₄ catalyst)"
+  ],
+  [
+   "What stays the same in a rearrangement?",
+   "The molecular formula (the product is an isomer)"
+  ],
+  [
+   "Addition vs. elimination",
+   "Opposites: addition removes a multiple bond, elimination creates one"
+  ],
+  [
+   "Cyclohexanol → cyclohexene + H₂O (H₂SO₄, 140 °C)",
+   "Elimination – a double bond is created"
+  ],
+  [
+   "Chlorocyclohexane + NaOH → cyclohexanol + NaCl",
+   "Substitution – Cl is replaced by OH"
+  ],
+  [
+   "Methylcyclohexane + KMnO₄ → cyclohexanecarboxylic acid",
+   "Oxidation (not one of the four types)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which equation displays an elimination reaction?",
+   "o": [
+    "Methylcyclohexane + KMnO₄ → cyclohexanecarboxylic acid",
+    "Methylcyclohexane + Br₂ → 1-bromo-1-methylcyclohexane + HBr (light)",
+    "Chlorocyclohexane + NaOH → cyclohexanol + NaCl",
+    "Cyclohexanol → cyclohexene + H₂O (H₂SO₄, 140 °C)"
+   ],
+   "a": 3,
+   "e": "מגיב אחד ← שני מוצרים, ונוצר קשר כפול. האפשרויות הראשונה והרביעית – התמרה; השלישית – חמצון.",
+   "eEn": "One reactant → two products, and a double bond forms. The first and fourth options are substitutions; the third is an oxidation."
+  },
+  {
+   "q": "A reaction in which two reactants combine to form a single product with no leftover atoms is called:",
+   "o": [
+    "Rearrangement",
+    "Elimination",
+    "Substitution",
+    "Addition"
+   ],
+   "a": 3,
+   "e": "A + B → C. בדרך כלל על קשר כפול או משולש.",
+   "eEn": "A + B → C. Usually on a double or triple bond."
+  },
+  {
+   "q": "CH₄ + Cl₂ → CH₃Cl + HCl is an example of:",
+   "o": [
+    "Addition",
+    "Substitution",
+    "Rearrangement",
+    "Elimination"
+   ],
+   "a": 1,
+   "e": "אטום H הוחלף באטום Cl – שני מגיבים ← שני מוצרים חדשים.",
+   "eEn": "An H atom was replaced by a Cl atom – two reactants → two new products."
+  },
+  {
+   "q": "The conversion of cis-2-butene into trans-2-butene is:",
+   "o": [
+    "An elimination reaction",
+    "A substitution reaction",
+    "A rearrangement reaction",
+    "An addition reaction"
+   ],
+   "a": 2,
+   "e": "מגיב אחד ← מוצר אחד שהוא איזומר שלו.",
+   "eEn": "One reactant → one product that is its isomer."
+  },
+  {
+   "q": "The product of a rearrangement reaction is:",
+   "o": [
+    "A molecule with extra hydrogen atoms",
+    "Two smaller molecules",
+    "An isomer of the reactant",
+    "Always an alkane"
+   ],
+   "a": 2,
+   "e": "אותה נוסחה מולקולרית, סידור אחר של הקשרים והאטומים.",
+   "eEn": "Same molecular formula, different arrangement of bonds and atoms."
+  },
+  {
+   "q": "Elimination reactions usually produce:",
+   "o": [
+    "A new single bond in place of a double bond",
+    "A new double bond",
+    "A single product only",
+    "A ring"
+   ],
+   "a": 1,
+   "e": "מגיב אחד מתפרק לשניים, ונוצר קשר כפול במקום קשר יחיד.",
+   "eEn": "One reactant splits in two, and a double bond replaces a single bond."
+  },
+  {
+   "q": "Which general equation describes a substitution reaction?",
+   "o": [
+    "A + B → C",
+    "A → A′ (isomer)",
+    "A → B + C",
+    "AB + C → AC + B"
+   ],
+   "a": 3,
+   "e": "B ו-C מחליפים מקום.",
+   "eEn": "B and C swap places."
+  },
+  {
+   "q": "CH₂=CH₂ + HBr → CH₃–CH₂Br is:",
+   "o": [
+    "Elimination",
+    "Substitution",
+    "Rearrangement",
+    "Addition"
+   ],
+   "a": 3,
+   "e": "שני מגיבים ← מוצר אחד; הקשר הכפול נפתח.",
+   "eEn": "Two reactants → one product; the double bond opens."
+  },
+  {
+   "q": "CH₃–CH₂–OH → CH₂=CH₂ + H₂O (H₂SO₄ catalyst) is:",
+   "o": [
+    "Substitution",
+    "Elimination",
+    "Addition",
+    "Rearrangement"
+   ],
+   "a": 1,
+   "e": "מגיב אחד ← שני מוצרים, ונוצר קשר כפול. זו בדיוק התגובה ההפוכה ל-hydration.",
+   "eEn": "One reactant → two products, and a double bond forms. It is exactly the reverse of hydration."
+  },
+  {
+   "q": "Chlorocyclohexane + NaOH → cyclohexanol + NaCl is:",
+   "o": [
+    "Oxidation",
+    "Addition",
+    "Substitution",
+    "Elimination"
+   ],
+   "a": 2,
+   "e": "ה-Cl הוחלף ב-OH.",
+   "eEn": "The Cl was replaced by OH."
+  },
+  {
+   "q": "HC≡CH + 2H₂ → CH₃–CH₃ is:",
+   "o": [
+    "Substitution",
+    "Addition",
+    "Elimination",
+    "Rearrangement"
+   ],
+   "a": 1,
+   "e": "שני מגיבים ← מוצר אחד, הקשר המשולש נפתח לגמרי.",
+   "eEn": "Two reactants → one product; the triple bond opens completely."
+  },
+  {
+   "q": "CH₂=CH–OH → CH₃–CHO is:",
+   "o": [
+    "Rearrangement",
+    "Elimination",
+    "Substitution",
+    "Addition"
+   ],
+   "a": 0,
+   "e": "אותה נוסחה מולקולרית (C₂H₄O); רק הקשרים זזו.",
+   "eEn": "Same molecular formula (C₂H₄O); only the bonds moved."
+  },
+  {
+   "q": "Addition reactions in organic chemistry most commonly involve:",
+   "o": [
+    "Only single bonds",
+    "Double or triple bonds",
+    "Ionic bonds",
+    "Hydrogen bonds"
+   ],
+   "a": 1,
+   "e": "הקשר הכפול/המשולש נפתח, ואטומים חדשים נקשרים לפחמנים.",
+   "eEn": "The double/triple bond opens and new atoms bond to the carbons."
+  },
+  {
+   "q": "Which statement is FALSE?",
+   "o": [
+    "A rearrangement gives an isomer of the reactant",
+    "In a substitution two reactants exchange parts",
+    "In an elimination two reactants combine into one product",
+    "Addition and elimination are opposite reactions"
+   ],
+   "a": 2,
+   "e": "זו הגדרה של addition. ב-elimination מגיב אחד מתפרק לשניים.",
+   "eEn": "That is the definition of addition. In elimination one reactant splits into two."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג תגובה?",
+    "bins": {
+     "add": "Addition",
+     "elim": "Elimination",
+     "sub": "Substitution",
+     "rearr": "Rearrangement"
+    },
+    "items": [
+     [
+      "CH₂=CH₂ + H₂ → CH₃–CH₃",
+      "add"
+     ],
+     [
+      "CH₂=CH₂ + Br₂ → BrCH₂–CH₂Br",
+      "add"
+     ],
+     [
+      "CH₂=CH₂ + H₂O → CH₃CH₂OH",
+      "add"
+     ],
+     [
+      "HC≡CH + 2HCl → CH₃–CHCl₂",
+      "add",
+      "שני מגיבים ← מוצר אחד; הקשר המשולש נפתח."
+     ],
+     [
+      "CH₃CH₂OH → CH₂=CH₂ + H₂O",
+      "elim",
+      "נוצר קשר כפול."
+     ],
+     [
+      "Cyclohexanol → cyclohexene + H₂O",
+      "elim"
+     ],
+     [
+      "CH₃–CH₂Br → CH₂=CH₂ + HBr",
+      "elim"
+     ],
+     [
+      "CH₄ + Cl₂ → CH₃Cl + HCl",
+      "sub"
+     ],
+     [
+      "Chlorocyclohexane + NaOH → cyclohexanol + NaCl",
+      "sub",
+      "Cl הוחלף ב-OH."
+     ],
+     [
+      "CH₃CH₂Br + OH⁻ → CH₃CH₂OH + Br⁻",
+      "sub"
+     ],
+     [
+      "cis-2-butene → trans-2-butene",
+      "rearr",
+      "מוצר אחד – איזומר של המגיב."
+     ],
+     [
+      "CH₂=CH–OH → CH₃–CHO",
+      "rearr"
+     ]
+    ]
+   }
+  ]
+ }
+}

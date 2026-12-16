@@ -1,0 +1,341 @@
+{
+ "id": "haloalkanes",
+ "subject": "chem",
+ "group": "org",
+ "title": "הלואלקנים",
+ "en": "8.4 Haloalkanes",
+ "summary": "\n<h3>מה זה הלואלקן?</h3>\n<p><b>Haloalkanes</b> (alkyl halides) – אלקנים שבהם יש אטום הלוגן: ‏F, ‏Cl, ‏Br, ‏I. נוצרים למשל מ-halogenation של אלקן (התמרה) או מסיפוח HX / X₂ לאלקן.</p>\n\n<h3>מתן שם</h3>\n<ol>\n<li>ההלוגן הוא <b>מתמיר</b> רגיל: <b>fluoro-</b>, ‏<b>chloro-</b>, ‏<b>bromo-</b>, ‏<b>iodo-</b>.</li>\n<li>להלוגנים ולקבוצות alkyl <b>אותה עדיפות</b>: ממספרים כך שהמתמיר <b>הראשון</b> (הלוגן או alkyl – לא משנה) יקבל את המספר <b>הנמוך</b>. תיקו ← ההסתעפות הבאה.</li>\n<li>עדיין תיקו (מולקולה סימטרית) ← המספר הנמוך הולך למתמיר <b>שמוקדם באלף-בית</b>.</li>\n<li>בשם הסופי – כל המתמירים <b>לפי אלף-בית</b> (bromo, chloro, ethyl, fluoro, iodo, methyl…).</li>\n</ol>\n<div class=\"formula\">2-chloro-3-methylbutane (c before m)   ·   1-ethyl-2-fluorocyclohexane (e before f)</div>\n<div class=\"formula\">2-bromo-4-ethylheptane   ·   (CH₃)₃CCl = 2-chloro-2-methylpropane</div>\n\n<h3>כמה קבוצות פונקציונליות – סדר עדיפויות</h3>\n<p>ל-IUPAC יש היררכיה ברורה. היא קובעת את שם הבסיס ואת <b>כיוון המספור</b>. עם אלקנים והלוגנים אין ויכוח על שם הבסיס, אבל המספור נקבע לפי:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>עדיפות</th><th>קבוצה</th><th>מה זה אומר</th></tr>\n<tr><td><b>1</b></td><td>Alkene (C=C)</td><td>הקשר הכפול מקבל את המספר הנמוך – גם אם הלוגן קרוב יותר לקצה השני</td></tr>\n<tr><td><b>2</b></td><td>Alkyne (C≡C)</td><td></td></tr>\n<tr><td><b>3</b></td><td>Halogens = Alkyl groups</td><td>רק אחרי שהקשר המרובה סודר</td></tr></table></div>\n<ul>\n<li>שרשרת הבסיס חייבת לכלול את הקשר הכפול.</li>\n<li><b>cis-1,2-dibromopropene</b>: ‏Br–CH=CBr–CH₃, שני ה-Br באותו צד. (propene – בלי \"1-\", זה מובן.)</li>\n<li><b>1-bromo-5,5,5-trichloro-2-pentene</b>: ‏BrCH₂–CH=CH–CH₂–CCl₃. הקשר הכפול קובע את המספור; ‏bromo לפני chloro.</li>\n<li><b>5-chloro-2-ethyl-1-pentene</b>: מספור מהקשר הכפול; ‏chloro לפני ethyl.</li>\n</ul>\n\n<h3>תכונות פיזיקליות</h3>\n<ul>\n<li>נקודת רתיחה <b>גבוהה יותר</b> מהאלקן המקביל – קשר C–X <b>קוטבי</b> ← כוחות <b>dipole–dipole</b>.</li>\n<li>נקודות רתיחה והיתוך <b>עולות מ-F ל-I</b> (הלוגן גדול יותר).</li>\n<li><b>אין קשרי מימן</b> (כל ה-H קשורים לפחמן) ← מסיסות במים <b>מוגבלת מאוד</b>.</li>\n<li><b>צפופים ממים</b> (בניגוד לרוב החומרים האורגניים): chloroalkanes עם <b>2 Cl ומעלה</b>, כל ה-<b>bromoalkanes</b> וכל ה-<b>iodoalkanes</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>\"1-bromide\", ‏\"methylene\" – לא שמות IUPAC של המכינה. הלוגן = bromo / chloro.</li>\n<li>לבדוק את אורך השרשרת! ‏2-bromo-4-ethylheptane ולא \"...hexane\".</li>\n<li>הקשר הכפול מנצח בכיוון המספור; אחר כך הלוגן ו-alkyl שווים.</li>\n<li>בשם עצמו – אלף-בית, לא סדר המספרים ולא סוג המתמיר.</li>\n<li>הלואלקנים לא יוצרים קשרי מימן.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is a haloalkane?</h3>\n<p><b>Haloalkanes</b> (alkyl halides) – alkanes containing a halogen atom: F, Cl, Br, I. They form, for example, by halogenation of an alkane (substitution) or by adding HX / X₂ to an alkene.</p>\n\n<h3>Naming</h3>\n<ol>\n<li>The halogen is an ordinary <b>substituent</b>: <b>fluoro-</b>, <b>chloro-</b>, <b>bromo-</b>, <b>iodo-</b>.</li>\n<li>Halogens and alkyl groups have <b>the same priority</b>: number so that the <b>first</b> substituent (halogen or alkyl – it does not matter) gets the <b>lowest</b> number. Tie → the next branch.</li>\n<li>Still a tie (symmetrical molecule) → the lower number goes to the substituent <b>earlier in the alphabet</b>.</li>\n<li>In the final name – all substituents in <b>alphabetical order</b> (bromo, chloro, ethyl, fluoro, iodo, methyl…).</li>\n</ol>\n<div class=\"formula\">2-chloro-3-methylbutane (c before m)   ·   1-ethyl-2-fluorocyclohexane (e before f)</div>\n<div class=\"formula\">2-bromo-4-ethylheptane   ·   (CH₃)₃CCl = 2-chloro-2-methylpropane</div>\n\n<h3>Several functional groups – order of priority</h3>\n<p>IUPAC has a clear hierarchy. It sets the base name and the <b>direction of numbering</b>. With alkenes and halogens there is no conflict over the base name, but numbering follows:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Priority</th><th>Group</th><th>What it means</th></tr>\n<tr><td><b>1</b></td><td>Alkene (C=C)</td><td>The double bond gets the low number – even if a halogen is closer to the other end</td></tr>\n<tr><td><b>2</b></td><td>Alkyne (C≡C)</td><td></td></tr>\n<tr><td><b>3</b></td><td>Halogens = Alkyl groups</td><td>Only after the multiple bond is settled</td></tr></table></div>\n<ul>\n<li>The base chain must include the double bond.</li>\n<li><b>cis-1,2-dibromopropene</b>: Br–CH=CBr–CH₃, both Br on the same side. (propene – no “1-”, it is obvious.)</li>\n<li><b>1-bromo-5,5,5-trichloro-2-pentene</b>: BrCH₂–CH=CH–CH₂–CCl₃. The double bond sets the numbering; bromo before chloro.</li>\n<li><b>5-chloro-2-ethyl-1-pentene</b>: numbered from the double bond; chloro before ethyl.</li>\n</ul>\n\n<h3>Physical properties</h3>\n<ul>\n<li>Boiling point <b>higher</b> than the corresponding alkane – the C–X bond is <b>polar</b> → <b>dipole–dipole</b> forces.</li>\n<li>Boiling and melting points <b>increase from F to I</b> (larger halogen).</li>\n<li><b>No hydrogen bonds</b> (all H are bonded to carbon) → <b>very limited</b> water solubility.</li>\n<li><b>Denser than water</b> (unlike most organic compounds): chloroalkanes with <b>2 or more Cl</b>, all <b>bromoalkanes</b> and all <b>iodoalkanes</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>“1-bromide” and “methylene” are not course IUPAC names. Halogen = bromo / chloro.</li>\n<li>Check the chain length! 2-bromo-4-ethylheptane, not “…hexane”.</li>\n<li>The double bond wins the numbering direction; after that, halogen and alkyl are equal.</li>\n<li>In the name itself – alphabetical, not by number and not by kind of substituent.</li>\n<li>Haloalkanes do not form hydrogen bonds.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Haloalkane (alkyl halide)",
+   "Alkane containing a halogen atom (F, Cl, Br or I)"
+  ],
+  [
+   "Halogen substituent names",
+   "fluoro-, chloro-, bromo-, iodo-"
+  ],
+  [
+   "Priority of halogens vs. alkyl groups in numbering",
+   "Equal – the first substituent of either kind gets the lowest number"
+  ],
+  [
+   "Symmetrical molecule – who gets the lower number?",
+   "The substituent that comes first alphabetically"
+  ],
+  [
+   "2-chloro-3-methylbutane – why number from the chloro side?",
+   "Tie in position; c comes before m"
+  ],
+  [
+   "Numbering priority with several functional groups",
+   "1. Alkene  2. Alkyne  3. Halogens = alkyl groups"
+  ],
+  [
+   "(CH₃)₃CCl",
+   "2-chloro-2-methylpropane"
+  ],
+  [
+   "BrCH₂–CH=CH–CH₂–CCl₃",
+   "1-bromo-5,5,5-trichloro-2-pentene"
+  ],
+  [
+   "Br–CH=CBr–CH₃ (both Br on the same side)",
+   "cis-1,2-dibromopropene"
+  ],
+  [
+   "Haloalkane vs. alkane boiling point",
+   "Higher – polar C–X bond gives dipole–dipole forces"
+  ],
+  [
+   "Boiling point trend from F to I",
+   "Increases with the size of the halogen"
+  ],
+  [
+   "Why are haloalkanes poorly soluble in water?",
+   "No hydrogen bonding – all H atoms are bonded to carbon"
+  ],
+  [
+   "Haloalkanes denser than water",
+   "Chloroalkanes with ≥2 Cl, bromoalkanes and iodoalkanes"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The correct IUPAC name for CH₃–CHBr–CH₂–CH(C₂H₅)–CH₂–CH₂–CH₃ is:",
+   "o": [
+    "4-ethyl-2-methyl-1-bromide",
+    "6-bromo-2-methyl-3-ethylhexane",
+    "2-bromo-3-ethyl-2-methylhexane",
+    "2-bromo-4-ethylheptane"
+   ],
+   "a": 3,
+   "e": "שרשרת של 7 (לא 6!). ‏Br על 2, ‏ethyl על 4; ‏bromo לפני ethyl.",
+   "eEn": "A 7-carbon chain (not 6!). Br on 2, ethyl on 4; bromo before ethyl."
+  },
+  {
+   "q": "Br–CH=CBr–CH₃ with both Br atoms on the same side of the double bond is named:",
+   "o": [
+    "trans-1,2-dibromopropene",
+    "trans-1,2-dibromo-1-methylethene",
+    "cis-1,2-dibromopropane",
+    "cis-1,2-dibromopropene"
+   ],
+   "a": 3,
+   "e": "3 פחמנים עם קשר כפול ← propene; ‏Br על 1 ועל 2; אותו צד ← cis.",
+   "eEn": "3 carbons with a double bond → propene; Br on 1 and 2; same side → cis."
+  },
+  {
+   "q": "Name BrCH₂–CH=CH–CH₂–CCl₃:",
+   "o": [
+    "1-bromo-5,5,5-trichloro-2-pentene",
+    "1,1,1-trichloro-5-bromo-3-pentyne",
+    "1,1,1-trichloro-5-bromo-3-pentene",
+    "1,1,1-trichloro-5-bromo-2-pentene"
+   ],
+   "a": 0,
+   "e": "מספור מהקצה הקרוב לקשר הכפול ← 2-pentene. ‏bromo לפני chloro באלף-בית.",
+   "eEn": "Number from the end nearest the double bond → 2-pentene. Bromo before chloro alphabetically."
+  },
+  {
+   "q": "The correct name of CH₂=C(CH₂CH₃)–CH₂–CH₂–CH₂Cl is:",
+   "o": [
+    "1-chloro-4-methylenehexane",
+    "2-ethyl-5-chloro-1-pentene",
+    "6-chloro-3-methylenehexane",
+    "5-chloro-2-ethyl-1-pentene"
+   ],
+   "a": 3,
+   "e": "הבסיס חייב לכלול את הקשר הכפול ← pentene; מספור מהקשר הכפול; ‏chloro לפני ethyl.",
+   "eEn": "The base must include the double bond → pentene; numbered from the double bond; chloro before ethyl."
+  },
+  {
+   "q": "What is the IUPAC name of (CH₃)₃CCl?",
+   "o": [
+    "2-chloro-2-methylpropane",
+    "Trimethyl chloride",
+    "2-methyl-2-isobutane",
+    "1-chloro-2,2-dimethylethane"
+   ],
+   "a": 0,
+   "e": "שרשרת של 3 ← propane; ‏Cl ו-CH₃ על פחמן 2.",
+   "eEn": "3-carbon chain → propane; Cl and CH₃ on carbon 2."
+  },
+  {
+   "q": "When numbering a chain with both an alkyl group and a halogen (and no multiple bonds):",
+   "o": [
+    "The halogen always gets the lowest number",
+    "The alkyl group always gets the lowest number",
+    "They have equal priority – the first substituent of either kind gets the lowest number",
+    "Numbering always starts from the left"
+   ],
+   "a": 2,
+   "e": "הלוגן ו-alkyl שווים. רק בתיקו מלא – אלף-בית.",
+   "eEn": "Halogen and alkyl are equal. Only in a full tie does the alphabet decide."
+  },
+  {
+   "q": "CH₃–CHCl–CH(CH₃)–CH₃ is named 2-chloro-3-methylbutane (not 3-chloro-2-methylbutane) because:",
+   "o": [
+    "The positions tie, and c comes before m alphabetically",
+    "The methyl group is smaller",
+    "Chlorine is heavier than carbon",
+    "Halogens always get number 2"
+   ],
+   "a": 0,
+   "e": "משני הכיוונים יוצא 2,3 – אז האלף-בית מכריע.",
+   "eEn": "Both directions give 2,3 – so the alphabet decides."
+  },
+  {
+   "q": "According to the course hierarchy, which group has the highest priority for numbering?",
+   "o": [
+    "Halogen",
+    "Alkene",
+    "Alkyne",
+    "Alkyl group"
+   ],
+   "a": 1,
+   "e": "1. Alkene · 2. Alkyne · 3. Halogens/Alkyl.",
+   "eEn": "1. Alkene · 2. Alkyne · 3. Halogens/Alkyl."
+  },
+  {
+   "q": "A cyclohexane has an ethyl on one carbon and a fluorine on the neighboring carbon. Its name is:",
+   "o": [
+    "2-ethyl-1-fluorocyclohexane",
+    "1-ethyl-2-fluorocyclohexane",
+    "1-fluoro-2-ethylcyclohexane",
+    "Ethylfluorocyclohexane"
+   ],
+   "a": 1,
+   "e": "e לפני f ← ה-ethyl מקבל את פחמן 1.",
+   "eEn": "e before f → the ethyl gets carbon 1."
+  },
+  {
+   "q": "The boiling points of haloalkanes are higher than those of the corresponding alkanes because:",
+   "o": [
+    "They have fewer electrons",
+    "They form hydrogen bonds",
+    "They are ionic",
+    "The polar C–X bond gives dipole–dipole interactions"
+   ],
+   "a": 3,
+   "e": "הקשר C–X קוטבי. אין קשרי מימן.",
+   "eEn": "The C–X bond is polar. There are no hydrogen bonds."
+  },
+  {
+   "q": "Which haloalkane has the highest boiling point?",
+   "o": [
+    "CH₃I",
+    "CH₃Br",
+    "CH₃F",
+    "CH₃Cl"
+   ],
+   "a": 0,
+   "e": "נקודת הרתיחה עולה מ-F ל-I עם גודל ההלוגן.",
+   "eEn": "Boiling point rises from F to I with the size of the halogen."
+  },
+  {
+   "q": "Haloalkanes have very limited solubility in water because:",
+   "o": [
+    "They react with water",
+    "They are ionic",
+    "They cannot form hydrogen bonds with water",
+    "They are lighter than water"
+   ],
+   "a": 2,
+   "e": "כל המימנים קשורים לפחמן ← אין קשרי מימן.",
+   "eEn": "All hydrogens are bonded to carbon → no hydrogen bonds."
+  },
+  {
+   "q": "Which of the following is denser than water?",
+   "o": [
+    "Ethene",
+    "CH₂Cl₂ (dichloromethane)",
+    "Octane",
+    "Hexane"
+   ],
+   "a": 1,
+   "e": "chloroalkanes עם 2 Cl ומעלה, bromo- ו-iodoalkanes – צפופים ממים. פחמימנים צפים.",
+   "eEn": "Chloroalkanes with 2+ Cl, bromo- and iodoalkanes are denser than water. Hydrocarbons float."
+  },
+  {
+   "q": "Which of these is the correct substituent name for iodine?",
+   "o": [
+    "Iodide",
+    "Iodine",
+    "Iodo",
+    "Iodyl"
+   ],
+   "a": 2,
+   "e": "fluoro, chloro, bromo, iodo.",
+   "eEn": "fluoro, chloro, bromo, iodo."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "צפוף ממים או צף?",
+    "bins": {
+     "d": "Denser than water",
+     "l": "Less dense – floats"
+    },
+    "items": [
+     [
+      "CH₂Cl₂",
+      "d",
+      "2 Cl ומעלה ← צפוף ממים."
+     ],
+     [
+      "CHCl₃",
+      "d"
+     ],
+     [
+      "CCl₄",
+      "d"
+     ],
+     [
+      "CH₃Br",
+      "d"
+     ],
+     [
+      "CH₃CH₂Br",
+      "d"
+     ],
+     [
+      "CH₃I",
+      "d"
+     ],
+     [
+      "Hexane",
+      "l"
+     ],
+     [
+      "Octane",
+      "l"
+     ],
+     [
+      "Ethene",
+      "l"
+     ],
+     [
+      "Cyclohexane",
+      "l"
+     ]
+    ]
+   },
+   {
+    "t": "מה גורם לזה?",
+    "bins": {
+     "dd": "Dipole–dipole (polar C–X)",
+     "nh": "No hydrogen bonds",
+     "sz": "Larger halogen"
+    },
+    "items": [
+     [
+      "Haloalkanes boil higher than the matching alkanes",
+      "dd"
+     ],
+     [
+      "Poor solubility of haloalkanes in water",
+      "nh"
+     ],
+     [
+      "CH₃I boils higher than CH₃F",
+      "sz"
+     ],
+     [
+      "All H atoms are bonded to carbon",
+      "nh"
+     ],
+     [
+      "Boiling point rises from F to I",
+      "sz"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מה מכריע את כיוון המספור? (מהראשון לאחרון)",
+    "steps": [
+     "Double bond (alkene)",
+     "Triple bond (alkyne)",
+     "First substituent – halogen or alkyl, equal priority",
+     "Next substituent (tie-breaker)",
+     "Alphabetical order (symmetrical molecule)"
+    ],
+    "note": "אחרי שהמספור נקבע – כותבים את כל המתמירים לפי אלף-בית."
+   },
+   {
+    "t": "מתן שם להלואלקן",
+    "steps": [
+     "Choose the longest chain (it must contain any double bond)",
+     "Number the chain by the priority rules",
+     "Name halogens fluoro / chloro / bromo / iodo",
+     "Add position numbers and di / tri",
+     "Write all substituents alphabetically + base name"
+    ],
+    "note": "הלוגן ו-alkyl שווים בעדיפות."
+   }
+  ]
+ }
+}

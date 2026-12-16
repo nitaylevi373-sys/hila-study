@@ -1,0 +1,363 @@
+{
+ "id": "plantanat",
+ "subject": "bio",
+ "group": "plant",
+ "title": "אנטומיה ופיזיולוגיה של צמחים",
+ "en": "7.1 Plant Anatomy and Physiology",
+ "summary": "\n<h3>גוף הצמח</h3>\n<ul>\n<li><b>Root system</b> (תת-קרקעי) – עיגון, ספיגת מים ומינרלים, אחסון מזון.</li>\n<li><b>Shoot system</b> (מעל הקרקע) – גבעול עם עלים; בצמחים פורחים גם פרחים ופירות. מבצע פוטוסינתזה.</li>\n</ul>\n<h3>3 מערכות רקמה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מערכת</th><th>תפקיד</th></tr>\n<tr><td><b>Ground tissue</b></td><td>רוב גוף הצמח; פוטוסינתזה, אחסון ותמיכה</td></tr>\n<tr><td><b>Vascular tissue</b></td><td>הולכת מים, מינרלים וסוכרים</td></tr>\n<tr><td><b>Dermal tissue (epidermis)</b></td><td>כיסוי חיצוני</td></tr></table></div>\n<ul><li>כל איבר (שורש, גבעול, עלה, פרח, פרי) מורכב מכל שלוש המערכות, והן רציפות בין האיברים.</li></ul>\n<h3>מבנה העלה</h3>\n<ul>\n<li><b>Epidermis</b> עליון ותחתון – רוב התאים ללא כלורופלסטים ושקופים. מפרישים <b>cuticle</b> (שכבת שעווה) המפחיתה איבוד מים.</li>\n<li><b>Stomata</b> בעיקר באפידרמיס התחתון – חילוף גזים. נפתחים ונסגרים ע\"י <b>guard cells</b>: <b>turgid</b> (נפוחים) ← פתוח; <b>flaccid</b> (רפויים) ← סגור.</li>\n<li><b>Mesophyll</b> (רקמת היסוד): <b>palisade</b> עליון – תאים עמודיים עמוסי כלורופלסטים, רוב הפוטוסינתזה; <b>spongy</b> תחתון – רופף, מאפשר חילוף גזים.</li>\n<li><b>Veins</b> – צרורות כלי הולכה מסועפים: <b>xylem</b> ו-<b>phloem</b>.</li>\n</ul>\n<h3>מערכות הולכה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Xylem</th><th>Phloem</th></tr>\n<tr><td>מוליך</td><td>מים ומינרלים</td><td>סוכרים מומסים</td></tr>\n<tr><td>כיוון</td><td><b>חד-כיווני</b> – מהשורש כלפי מעלה</td><td><b>דו-כיווני</b> – מ-<b>source</b> ל-<b>sink</b></td></tr>\n<tr><td>מבנה</td><td><b>tracheid</b> ו-<b>vessel elements</b></td><td><b>sieve tubes</b></td></tr></table></div>\n<ul>\n<li><b>עליית מים ב-xylem</b>: <b>cohesion</b> של מולקולות המים (קשרי מימן) יוצרת \"עמוד מים\" רציף; <b>לחץ אוסמוטי</b> מהשורשים דוחף אותו כלפי מעלה.</li>\n<li><b>Source</b> – מקום ייצור (פוטוסינתזה) או אחסון סוכר; <b>sink</b> – מקום הצורך. התפקידים משתנים (איבר אחסון – sink בשפע ו-source בבצורת) ולכן כיוון ההולכה משתנה.</li>\n<li><b>הולכה ב-phloem</b>: ב-source הסוכר נכנס לצינורית ב-<b>active transport</b> (דורש אנרגיה); בצינורית נע בגלל הפרשי לחץ; ב-sink יוצא ב-active transport.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Xylem = מים, חד-כיווני; phloem = סוכר, דו-כיווני.</li>\n<li>Guard cells turgid ← stoma פתוח.</li>\n<li>רוב הפוטוסינתזה ב-palisade; חילוף גזים יעיל ב-spongy.</li>\n<li>הכניסה והיציאה של סוכר מה-phloem – active transport; התנועה עצמה – הפרשי לחץ.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The plant body</h3>\n<ul>\n<li><b>Root system</b> (underground) – anchoring, absorbing water and minerals, storing food.</li>\n<li><b>Shoot system</b> (above ground) – stem bearing leaves; in flowering plants also flowers and fruit. Performs photosynthesis.</li>\n</ul>\n<h3>3 tissue systems</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>System</th><th>Function</th></tr>\n<tr><td><b>Ground tissue</b></td><td>Most of the plant body; photosynthesis, storage and support</td></tr>\n<tr><td><b>Vascular tissue</b></td><td>Conducts water, minerals and sugars</td></tr>\n<tr><td><b>Dermal tissue (epidermis)</b></td><td>Outer covering</td></tr></table></div>\n<ul><li>Every organ (root, stem, leaf, flower, fruit) contains all three systems, and they are continuous between organs.</li></ul>\n<h3>Leaf structure</h3>\n<ul>\n<li>Upper and lower <b>epidermis</b> – most cells have no chloroplasts and are transparent. They secrete a waxy <b>cuticle</b> that reduces water loss.</li>\n<li><b>Stomata</b> mainly in the lower epidermis – gas exchange. Opened and closed by <b>guard cells</b>: <b>turgid</b> (swollen) → open; <b>flaccid</b> (soft) → closed.</li>\n<li><b>Mesophyll</b> (ground tissue): upper <b>palisade</b> – columnar cells packed with chloroplasts, most photosynthesis; lower <b>spongy</b> – loosely arranged, efficient gas exchange.</li>\n<li><b>Veins</b> – branched bundles of conducting vessels: <b>xylem</b> and <b>phloem</b>.</li>\n</ul>\n<h3>Transport systems</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Xylem</th><th>Phloem</th></tr>\n<tr><td>Carries</td><td>Water and minerals</td><td>Dissolved sugars</td></tr>\n<tr><td>Direction</td><td><b>Unidirectional</b> – from roots upward</td><td><b>Bidirectional</b> – from <b>source</b> to <b>sink</b></td></tr>\n<tr><td>Structure</td><td><b>Tracheids</b> and <b>vessel elements</b></td><td><b>Sieve tubes</b></td></tr></table></div>\n<ul>\n<li><b>Water rising in the xylem</b>: <b>cohesion</b> of water molecules (hydrogen bonds) forms a continuous “water column”; <b>osmotic pressure</b> from the roots keeps pushing it up.</li>\n<li><b>Source</b> – where sugar is produced (photosynthesis) or stored; <b>sink</b> – where it is needed. Roles change (a storage organ is a sink in plenty and a source in drought), so the transport direction changes.</li>\n<li><b>Phloem transport</b>: at the source sugar enters the tube by <b>active transport</b> (needs energy); in the tube it moves due to pressure differences; at the sink it leaves by active transport.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Xylem = water, unidirectional; phloem = sugar, bidirectional.</li>\n<li>Turgid guard cells → stoma open.</li>\n<li>Most photosynthesis in the palisade; efficient gas exchange in the spongy layer.</li>\n<li>Loading and unloading of phloem – active transport; the flow itself – pressure differences.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Root system vs. shoot system",
+   "Root: underground; anchors, absorbs water/minerals, stores food\nShoot: above ground; stem, leaves, flowers, fruit; photosynthesis"
+  ],
+  [
+   "3 plant tissue systems",
+   "Ground, vascular, dermal"
+  ],
+  [
+   "Ground tissue function",
+   "Photosynthesis, storage and structural support"
+  ],
+  [
+   "Dermal tissue",
+   "Epidermis – covering of the plant body"
+  ],
+  [
+   "Leaf cuticle",
+   "Waxy layer secreted by epidermal cells; reduces water loss"
+  ],
+  [
+   "Stomata",
+   "Openings (mostly lower epidermis) for gas exchange"
+  ],
+  [
+   "Guard cells control of stomata",
+   "Turgid (swollen) → stoma open\nFlaccid → stoma closed"
+  ],
+  [
+   "Palisade mesophyll",
+   "Upper layer of columnar cells packed with chloroplasts; most photosynthesis"
+  ],
+  [
+   "Spongy mesophyll",
+   "Lower, loosely arranged layer; efficient gas exchange"
+  ],
+  [
+   "Leaf veins",
+   "Branched bundles of xylem and phloem"
+  ],
+  [
+   "Xylem",
+   "Unidirectional transport of water and minerals from roots up; tracheids and vessel elements"
+  ],
+  [
+   "Phloem",
+   "Bidirectional transport of dissolved sugars through sieve tubes"
+  ],
+  [
+   "Why can water rise in the xylem?",
+   "Cohesion (hydrogen bonds) forms a continuous water column; root osmotic pressure pushes it up"
+  ],
+  [
+   "Source vs. sink",
+   "Source: where sugar is made or stored\nSink: where sugar is needed"
+  ],
+  [
+   "Phloem loading mechanism",
+   "Active transport into the tube at the source; pressure-driven flow; active transport out at the sink"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which part of the plant performs most photosynthesis?",
+   "o": [
+    "Shoot system",
+    "Root system",
+    "Cuticle",
+    "Phloem only"
+   ],
+   "a": 0,
+   "e": "עלים וגבעול.",
+   "eEn": "Leaves and stem."
+  },
+  {
+   "q": "Which tissue system is the epidermis?",
+   "o": [
+    "Mesophyll",
+    "Ground",
+    "Vascular",
+    "Dermal"
+   ],
+   "a": 3,
+   "e": "כיסוי חיצוני.",
+   "eEn": "Outer covering."
+  },
+  {
+   "q": "The waxy cuticle:",
+   "o": [
+    "Performs photosynthesis",
+    "Transports sugar",
+    "Opens stomata",
+    "Reduces water loss"
+   ],
+   "a": 3,
+   "e": "מופרשת ע\"י תאי האפידרמיס.",
+   "eEn": "Secreted by epidermal cells."
+  },
+  {
+   "q": "When guard cells are turgid, the stoma is:",
+   "o": [
+    "Closed",
+    "Dead",
+    "Open",
+    "Waxy"
+   ],
+   "a": 2,
+   "e": "Flaccid – סגור.",
+   "eEn": "Flaccid – closed."
+  },
+  {
+   "q": "Where does most photosynthesis occur in the leaf?",
+   "o": [
+    "Spongy mesophyll",
+    "Upper epidermis",
+    "Cuticle",
+    "Palisade mesophyll"
+   ],
+   "a": 3,
+   "e": "עמוס כלורופלסטים.",
+   "eEn": "Packed with chloroplasts."
+  },
+  {
+   "q": "Efficient gas exchange in the leaf is supported by:",
+   "o": [
+    "Xylem",
+    "Loosely arranged spongy mesophyll",
+    "Palisade cells",
+    "Waxy cuticle"
+   ],
+   "a": 1,
+   "e": "רווחים בין תאים.",
+   "eEn": "Spaces between cells."
+  },
+  {
+   "q": "Which is a xylem cell type?",
+   "o": [
+    "Palisade cell",
+    "Sieve tube",
+    "Vessel element",
+    "Guard cell"
+   ],
+   "a": 2,
+   "e": "ו-tracheid.",
+   "eEn": "And tracheid."
+  },
+  {
+   "q": "Xylem transport is:",
+   "o": [
+    "Bidirectional",
+    "Downward only",
+    "Active only",
+    "Unidirectional, upward from the roots"
+   ],
+   "a": 3,
+   "e": "מים ומינרלים.",
+   "eEn": "Water and minerals."
+  },
+  {
+   "q": "Which property of water helps form a continuous column in the xylem?",
+   "o": [
+    "Cohesion",
+    "Insolubility",
+    "Evaporation only",
+    "Low polarity"
+   ],
+   "a": 0,
+   "e": "קשרי מימן.",
+   "eEn": "Hydrogen bonds."
+  },
+  {
+   "q": "A storage organ in a drought can act as a:",
+   "o": [
+    "Sink only",
+    "Source",
+    "Xylem",
+    "Stoma"
+   ],
+   "a": 1,
+   "e": "בשפע – sink.",
+   "eEn": "In plenty – a sink."
+  },
+  {
+   "q": "Sugar enters phloem at the source by:",
+   "o": [
+    "Transpiration",
+    "Diffusion only",
+    "Cohesion",
+    "Active transport"
+   ],
+   "a": 3,
+   "e": "דורש אנרגיה.",
+   "eEn": "Requires energy."
+  },
+  {
+   "q": "Phloem transport is:",
+   "o": [
+    "Only toward leaves",
+    "Only toward the roots",
+    "Unidirectional upward",
+    "Bidirectional, from source to sink"
+   ],
+   "a": 3,
+   "e": "לפי צורך הצמח.",
+   "eEn": "According to the plant’s needs."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג רקמה בצמח?",
+    "bins": {
+     "der": "Dermal",
+     "gro": "Ground",
+     "vas": "Vascular",
+     "mer": "Meristem"
+    },
+    "items": [
+     [
+      "Epidermis",
+      "der"
+     ],
+     [
+      "Cuticle",
+      "der"
+     ],
+     [
+      "Guard cells and stomata",
+      "der"
+     ],
+     [
+      "Parenchyma",
+      "gro"
+     ],
+     [
+      "Collenchyma",
+      "gro"
+     ],
+     [
+      "Sclerenchyma",
+      "gro"
+     ],
+     [
+      "Xylem",
+      "vas"
+     ],
+     [
+      "Phloem",
+      "vas"
+     ],
+     [
+      "Apical meristem",
+      "mer"
+     ],
+     [
+      "Lateral meristem",
+      "mer"
+     ]
+    ]
+   },
+   {
+    "t": "קסילם או פלואם?",
+    "bins": {
+     "xyl": "Xylem",
+     "phl": "Phloem"
+    },
+    "items": [
+     [
+      "Carries water and minerals",
+      "xyl"
+     ],
+     [
+      "Dead cells at maturity",
+      "xyl"
+     ],
+     [
+      "Tracheids and vessel elements",
+      "xyl"
+     ],
+     [
+      "Lignified walls",
+      "xyl"
+     ],
+     [
+      "Transport upward from the roots",
+      "xyl"
+     ],
+     [
+      "Carries sugars (sucrose)",
+      "phl"
+     ],
+     [
+      "Sieve tube elements",
+      "phl"
+     ],
+     [
+      "Companion cells",
+      "phl"
+     ],
+     [
+      "Living cells",
+      "phl"
+     ],
+     [
+      "Moves from source to sink",
+      "phl"
+     ]
+    ]
+   },
+   {
+    "t": "איבר הצמח",
+    "bins": {
+     "roo": "Root",
+     "ste": "Stem",
+     "lea": "Leaf"
+    },
+    "items": [
+     [
+      "Root hairs",
+      "roo"
+     ],
+     [
+      "Absorbs water and minerals",
+      "roo"
+     ],
+     [
+      "Anchors the plant",
+      "roo"
+     ],
+     [
+      "Nodes and internodes",
+      "ste"
+     ],
+     [
+      "Supports and transports",
+      "ste"
+     ],
+     [
+      "Mesophyll",
+      "lea"
+     ],
+     [
+      "Stomata",
+      "lea"
+     ],
+     [
+      "Photosynthesis",
+      "lea"
+     ]
+    ]
+   }
+  ]
+ }
+}

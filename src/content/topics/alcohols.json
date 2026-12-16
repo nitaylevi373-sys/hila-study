@@ -1,0 +1,403 @@
+{
+ "id": "alcohols",
+ "subject": "chem",
+ "group": "org",
+ "title": "כוהלים ותיולים",
+ "en": "8.5 Alcohols and Thiols",
+ "summary": "\n<h3>כוהלים (Alcohols)</h3>\n<ul>\n<li>קבוצה פונקציונלית: <b>–OH</b> (הידרוקסיל) הקשורה לפחמן רווי.</li>\n<li>סיווג לפי מספר הפחמנים הקשורים לפחמן שנושא את ה-OH:\n<b>ראשוני (1°)</b> – פחמן אחד (OH בקצה השרשרת); <b>שניוני (2°)</b> – שניים; <b>שלישוני (3°)</b> – שלושה.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>דוגמה</th></tr>\n<tr><td>ראשוני</td><td>CH₃CH₂CH₂OH (1-propanol)</td></tr>\n<tr><td>שניוני</td><td>CH₃CH(OH)CH₃ (2-propanol)</td></tr>\n<tr><td>שלישוני</td><td>(CH₃)₃C–OH (2-methyl-2-propanol)</td></tr></table></div>\n\n<h3>מתן שמות</h3>\n<ul>\n<li><b>שם נפוץ</b>: שם שאר המולקולה כקבוצת alkyl + המילה alcohol (methyl alcohol, isopropyl alcohol).</li>\n<li><b>IUPAC</b>: מחליפים את ה-<b>e</b> בסוף שם האלקן ב-<b>ol</b> (ethane → ethanol).</li>\n<li>לכוהל בן 1 או 2 פחמנים <b>אין צורך במספר</b> (methanol, ethanol). בשרשרת ארוכה יותר מספרים כך שה-OH יקבל את המספר הנמוך ביותר.</li>\n<li>ל-OH <b>עדיפות</b> על קשר כפול/משולש, על alkyl ועל הלוגן: הוא קובע את כיוון המספור.</li>\n<li><b>כוהל טבעתי</b>: cycloalkanol. פחמן 1 הוא תמיד זה שנושא את ה-OH, ולא כותבים \"1\": 4-methylcyclohexanol.</li>\n<li><b>דיולים וטריולים</b>: שתי קבוצות OH = <b>diol</b>, שלוש = <b>triol</b>. כאן ה-e נשאר (hexane<b>diol</b>) ויש שני מספרים (שלושה בטריול): <b>1,5-hexanediol</b>.</li>\n</ul>\n<div class=\"formula\">3-methyl-2-hexanol · 3,3-dimethyl-1-butanol · 4-methylcyclohexanol · 1,5-hexanediol</div>\n\n<h3>סדר עדיפויות כשיש כמה קבוצות</h3>\n<div class=\"formula\">alcohol › thiol › alkene › alkyne › halogen / alkyl</div>\n<ul>\n<li>הכוהל קובע את הבסיס ואת המספור. עם קשר כפול השם משקף את שניהם: 4-penten-2-ol.</li>\n<li>דוגמה: CH₃CH(OH)CH₂CH(CH₃)CH₂CHBrCH₃ = <b>6-bromo-4-methyl-2-heptanol</b> (ה-OH על פחמן 2, מספרים מימין).</li>\n</ul>\n\n<h3>כוהלים נפוצים</h3>\n<ul>\n<li><b>Methanol</b> (CH₃OH, \"כוהל עץ\"): רעיל מאוד. בכבד האנזים alcohol dehydrogenase מחמצן אותו ל-<b>formaldehyde</b> (עלול לגרום לעיוורון) ול-<b>formic acid</b> (גורם לחמצת – acidosis).</li>\n<li><b>Ethanol</b> (CH₃CH₂OH, \"כוהל דגנים\"): ה\"אלכוהול\" ביין, בבירה ובמשקאות חריפים.</li>\n<li><b>Isopropyl alcohol</b> ((CH₃)₂CHOH, \"כוהל לשפשוף\"): ממס לתרופות, חומר לעיקור מכשירים וניקוי העור לפני זריקה או נטילת דם.</li>\n</ul>\n\n<h3>תגובות של כוהלים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תגובה</th><th>תנאים</th><th>תוצר</th></tr>\n<tr><td><b>החלפה</b> (substitution)</td><td>HBr או HCl</td><td>הלואלקן + מים. ההלוגן מחליף את ה-OH: R–OH + HBr → R–Br + H₂O</td></tr>\n<tr><td><b>דהידרציה</b> (elimination)</td><td>חומצה חזקה, H₂SO₄, חום</td><td>אלקן + מים</td></tr>\n<tr><td><b>חמצון</b></td><td>מחמצן (KMnO₄)</td><td>ראשוני → אלדהיד (ואז חומצה קרבוקסילית); שניוני → <b>קטון</b>; שלישוני → <b>לא מגיב</b></td></tr>\n<tr><td><b>מתכות פעילות</b></td><td>Na</td><td>אלקוקסיד + H₂: 2CH₃OH + 2Na → 2CH₃ONa + H₂</td></tr>\n<tr><td><b>בעירה</b></td><td>O₂</td><td>CH₃CH₂OH + 3O₂ → 2CO₂ + 3H₂O + אנרגיה</td></tr></table></div>\n\n<h3>דהידרציה: איזה אלקן יהיה העיקרי?</h3>\n<ul>\n<li>כשאפשר ליצור יותר מאלקן אחד מתקבל <b>תערובת</b>. התוצר העיקרי הוא זה שבו <b>יותר קבוצות alkyl קשורות לפחמני הקשר הכפול</b>.</li>\n<li>2-butanol → <b>80% 2-butene</b> ורק 20% 1-butene.</li>\n<li>2,3-dimethyl-3-pentanol → העיקרי: <b>2,3-dimethyl-2-pentene</b>. 2-methylcyclohexanol → הקשר הכפול בין פחמן 1 לפחמן 2 (עם ה-CH₃).</li>\n</ul>\n\n<h3>חמצון והפחתה בכימיה אורגנית</h3>\n<ul>\n<li><b>חמצון</b> = פחמן מקבל חמצן או מאבד מימן. <b>חיזור</b> = מאבד חמצן או מקבל מימן.</li>\n<li>כוהל ראשוני → אלדהיד → חומצה. כוהל שניוני → קטון. בטבעת אין אלדהידים (cyclohexanol → cyclohexanone).</li>\n<li>כוהל שלישוני לא מחומצן בקלות כי <b>אין מימן על הפחמן שנושא את ה-OH</b>.</li>\n</ul>\n\n<h3>תכונות פיזיקליות</h3>\n<ul>\n<li>קבוצות ה-OH יוצרות <b>קשרי מימן</b> (גם תורם וגם מקבל), ולכן נקודת הרתיחה גבוהה בהרבה מזו של אלקנים, הלואלקנים ואתרים בגודל דומה.</li>\n<li>מסיסים במים בזכות קשרי מימן עם המים. <b>1–3 פחמנים: מסיסים</b>; 4: מסיס חלקית; <b>5 ומעלה: לא מסיסים</b>. ככל ששרשרת הפחמן ארוכה יותר המסיסות יורדת.</li>\n<li>כוהלים לא מתפרקים ליונים במים, ולכן הם <b>לא אלקטרוליטים</b>.</li>\n</ul>\n\n<h3>תיולים (Thiols)</h3>\n<ul>\n<li>קבוצה פונקציונלית <b>–SH</b> (גופרית). בשם הישן: mercaptan.</li>\n<li>שם IUPAC: שם האלקן + <b>thiol</b> (ה-e נשאר: propane<b>thiol</b>), ומספרים מהקצה הקרוב ל-SH. דוגמה: CH₃CH(CH₃)CH₂SH = <b>2-methyl-1-propanethiol</b>.</li>\n<li>בסדר העדיפויות התיול בא <b>מיד אחרי הכוהל</b>. כמתמיר: <b>mercapto</b>.</li>\n<li><b>ריח חזק</b> ולעיתים לא נעים: מוסיפים תיול לגז הטבעי (חסר ריח) כדי לזהות דליפות. trans-2-butene-1-thiol אחראי לריח של הבואש. Methanethiol הוא הריח של צדפות, גבינת צ'דר, בצל ושום.</li>\n</ul>\n\n<h3>חמצון של תיולים</h3>\n<ul>\n<li>שני תיולים מאבדים מימן ויוצרים <b>גשר דיסולפידי S–S</b>: 2R–SH → R–S–S–R. הפוך בעזרת מחזר [H].</li>\n<li>חשוב ביולוגית: חומצת האמינו <b>cysteine</b> היא תיול. גשרי S–S בין ציסטאינים מקפלים חלבונים לצורתם. חלבוני שיער עשירים בהם, וב\"פרמננט\" שוברים חלק מהגשרים ויוצרים אחרים.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>מספרים לפי ה-OH, לא לפי הקשר הכפול או ההלוגן.</li>\n<li>2-methyl-1-propane<b>thiol</b> (עם e), אבל \"propanthiol\" שגוי.</li>\n<li>כוהל שלישוני לא מתחמצן; כוהל שניוני נותן קטון, לא אלדהיד.</li>\n<li>בדהידרציה התוצר העיקרי הוא האלקן עם יותר קבוצות alkyl על הקשר הכפול.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Alcohols</h3>\n<ul>\n<li>Functional group: <b>–OH</b> (hydroxyl) attached to a saturated carbon.</li>\n<li>Classified by the number of carbons attached to the carbon that carries the OH:\n<b>primary (1°)</b> – one carbon (OH at the end of the chain); <b>secondary (2°)</b> – two; <b>tertiary (3°)</b> – three.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Example</th></tr>\n<tr><td>Primary</td><td>CH₃CH₂CH₂OH (1-propanol)</td></tr>\n<tr><td>Secondary</td><td>CH₃CH(OH)CH₃ (2-propanol)</td></tr>\n<tr><td>Tertiary</td><td>(CH₃)₃C–OH (2-methyl-2-propanol)</td></tr></table></div>\n\n<h3>Naming</h3>\n<ul>\n<li><b>Common name</b>: name the rest of the molecule as an alkyl group + the word alcohol (methyl alcohol, isopropyl alcohol).</li>\n<li><b>IUPAC</b>: replace the <b>e</b> at the end of the alkane name with <b>ol</b> (ethane → ethanol).</li>\n<li>An alcohol with 1 or 2 carbons <b>needs no number</b> (methanol, ethanol). In longer chains number so that the OH gets the lowest number.</li>\n<li>The OH has <b>priority</b> over double/triple bonds, alkyl groups and halogens: it sets the direction of numbering.</li>\n<li><b>Cyclic alcohol</b>: cycloalkanol. Carbon 1 is always the one bearing the OH, and the “1” is not written: 4-methylcyclohexanol.</li>\n<li><b>Diols and triols</b>: two OH groups = <b>diol</b>, three = <b>triol</b>. Here the e stays (hexane<b>diol</b>) and there are two numbers (three for a triol): <b>1,5-hexanediol</b>.</li>\n</ul>\n<div class=\"formula\">3-methyl-2-hexanol · 3,3-dimethyl-1-butanol · 4-methylcyclohexanol · 1,5-hexanediol</div>\n\n<h3>Priority when there are several groups</h3>\n<div class=\"formula\">alcohol › thiol › alkene › alkyne › halogen / alkyl</div>\n<ul>\n<li>The alcohol sets the base name and the numbering. With a double bond the name reflects both: 4-penten-2-ol.</li>\n<li>Example: CH₃CH(OH)CH₂CH(CH₃)CH₂CHBrCH₃ = <b>6-bromo-4-methyl-2-heptanol</b> (OH on carbon 2, numbered from the right).</li>\n</ul>\n\n<h3>Common alcohols</h3>\n<ul>\n<li><b>Methanol</b> (CH₃OH, “wood alcohol”): very toxic. In the liver the enzyme alcohol dehydrogenase oxidizes it to <b>formaldehyde</b> (can cause blindness) and <b>formic acid</b> (causes acidosis).</li>\n<li><b>Ethanol</b> (CH₃CH₂OH, “grain alcohol”): the “alcohol” in wine, beer and spirits.</li>\n<li><b>Isopropyl alcohol</b> ((CH₃)₂CHOH, “rubbing alcohol”): solvent for medicines, sterilant for instruments, and skin cleanser before an injection or drawing blood.</li>\n</ul>\n\n<h3>Reactions of alcohols</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Reaction</th><th>Conditions</th><th>Product</th></tr>\n<tr><td><b>Substitution</b></td><td>HBr or HCl</td><td>Haloalkane + water. The halogen replaces the OH: R–OH + HBr → R–Br + H₂O</td></tr>\n<tr><td><b>Dehydration</b> (elimination)</td><td>Strong acid, H₂SO₄, heat</td><td>Alkene + water</td></tr>\n<tr><td><b>Oxidation</b></td><td>Oxidizer (KMnO₄)</td><td>Primary → aldehyde (then carboxylic acid); secondary → <b>ketone</b>; tertiary → <b>no reaction</b></td></tr>\n<tr><td><b>Active metals</b></td><td>Na</td><td>Alkoxide + H₂: 2CH₃OH + 2Na → 2CH₃ONa + H₂</td></tr>\n<tr><td><b>Combustion</b></td><td>O₂</td><td>CH₃CH₂OH + 3O₂ → 2CO₂ + 3H₂O + energy</td></tr></table></div>\n\n<h3>Dehydration: which alkene is the major product?</h3>\n<ul>\n<li>When more than one alkene can form, you get a <b>mixture</b>. The major product has <b>more alkyl groups on the double-bond carbons</b>.</li>\n<li>2-butanol → <b>80% 2-butene</b> and only 20% 1-butene.</li>\n<li>2,3-dimethyl-3-pentanol → major: <b>2,3-dimethyl-2-pentene</b>. 2-methylcyclohexanol → the double bond forms between carbon 1 and carbon 2 (the one with the CH₃).</li>\n</ul>\n\n<h3>Oxidation and reduction in organic chemistry</h3>\n<ul>\n<li><b>Oxidation</b> = a carbon gains oxygen or loses hydrogen. <b>Reduction</b> = loses oxygen or gains hydrogen.</li>\n<li>Primary alcohol → aldehyde → acid. Secondary alcohol → ketone. In a ring there are no aldehydes (cyclohexanol → cyclohexanone).</li>\n<li>A tertiary alcohol is not readily oxidized because <b>there is no hydrogen on the carbon bearing the OH</b>.</li>\n</ul>\n\n<h3>Physical properties</h3>\n<ul>\n<li>OH groups form <b>hydrogen bonds</b> (both donor and acceptor), so the boiling point is much higher than that of alkanes, haloalkanes and ethers of similar size.</li>\n<li>Soluble in water thanks to hydrogen bonds with water. <b>1–3 carbons: soluble</b>; 4: slightly soluble; <b>5 or more: insoluble</b>. The longer the carbon chain, the lower the solubility.</li>\n<li>Alcohols do not dissociate into ions in water, so they are <b>non-electrolytes</b>.</li>\n</ul>\n\n<h3>Thiols</h3>\n<ul>\n<li>Functional group <b>–SH</b> (sulfur). Old name: mercaptan.</li>\n<li>IUPAC name: alkane name + <b>thiol</b> (the e stays: propane<b>thiol</b>), numbered from the end nearer the SH. Example: CH₃CH(CH₃)CH₂SH = <b>2-methyl-1-propanethiol</b>.</li>\n<li>In the priority order the thiol comes <b>right after the alcohol</b>. As a substituent: <b>mercapto</b>.</li>\n<li><b>Strong, sometimes unpleasant odor</b>: a thiol is added to natural gas (odorless) to detect leaks. trans-2-butene-1-thiol gives the skunk its smell. Methanethiol is the odor of oysters, cheddar cheese, onions and garlic.</li>\n</ul>\n\n<h3>Oxidation of thiols</h3>\n<ul>\n<li>Two thiols lose hydrogen and form a <b>disulfide bond S–S</b>: 2R–SH → R–S–S–R. Reversed with a reducing agent [H].</li>\n<li>Biologically important: the amino acid <b>cysteine</b> is a thiol. S–S bonds between cysteines fold proteins into their shape. Hair proteins are rich in them, and in a “perm” some bonds are broken and others formed.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Number by the OH, not by the double bond or halogen.</li>\n<li>2-methyl-1-propane<b>thiol</b> (with the e); “propanthiol” is wrong.</li>\n<li>A tertiary alcohol does not oxidize; a secondary alcohol gives a ketone, not an aldehyde.</li>\n<li>In dehydration the major product is the alkene with more alkyl groups on the double bond.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Alcohol functional group",
+   "–OH (hydroxyl) on a saturated carbon"
+  ],
+  [
+   "Primary / secondary / tertiary alcohol",
+   "The OH carbon is attached to 1 / 2 / 3 other carbons"
+  ],
+  [
+   "IUPAC name of an alcohol",
+   "Alkane name with the -e replaced by -ol (ethane → ethanol)"
+  ],
+  [
+   "Numbering an alcohol",
+   "Give the OH the lowest number; OH has priority over C=C, C≡C, halogens and alkyls"
+  ],
+  [
+   "Cyclic alcohol numbering",
+   "Carbon 1 is the carbon with the OH (the 1 is not written): 4-methylcyclohexanol"
+  ],
+  [
+   "Diol / triol",
+   "Two / three OH groups; the e stays: 1,5-hexanediol"
+  ],
+  [
+   "Priority order",
+   "Alcohol > thiol > alkene > alkyne > halogen/alkyl"
+  ],
+  [
+   "Methanol toxicity",
+   "Liver oxidizes it to formaldehyde (blindness) and formic acid (acidosis)"
+  ],
+  [
+   "Ethanol / isopropyl alcohol",
+   "Grain alcohol in drinks / rubbing alcohol (solvent, sterilant, skin cleanser)"
+  ],
+  [
+   "Alcohol + HBr",
+   "R–OH + HBr → R–Br + H₂O (substitution)"
+  ],
+  [
+   "Alcohol + H₂SO₄, heat",
+   "Dehydration (elimination) → alkene + H₂O; major product has more alkyl groups on the C=C"
+  ],
+  [
+   "Dehydration of 2-butanol",
+   "80% 2-butene, 20% 1-butene"
+  ],
+  [
+   "Oxidation of primary / secondary alcohol",
+   "Primary → aldehyde (then acid)\nSecondary → ketone"
+  ],
+  [
+   "Why tertiary alcohols do not oxidize",
+   "No hydrogen on the carbon bearing the OH"
+  ],
+  [
+   "Alcohol + sodium",
+   "2CH₃OH + 2Na → 2CH₃ONa + H₂"
+  ],
+  [
+   "Organic oxidation",
+   "Carbon gains oxygen or loses hydrogen (reduction is the opposite)"
+  ],
+  [
+   "Boiling point of alcohols",
+   "Much higher than alkanes, haloalkanes and ethers of similar size (hydrogen bonding)"
+  ],
+  [
+   "Solubility of alcohols in water",
+   "1–3 C soluble, 4 C slightly, 5+ C insoluble; non-electrolytes"
+  ],
+  [
+   "Thiol functional group",
+   "–SH; named alkane + thiol (propanethiol); older name mercaptan"
+  ],
+  [
+   "Why add thiol to natural gas?",
+   "Strong odor lets people detect gas leaks"
+  ],
+  [
+   "Oxidation of thiols",
+   "2 R–SH → R–S–S–R (disulfide bond); reversed by a reducing agent [H]"
+  ],
+  [
+   "Cysteine",
+   "Amino acid with an –SH group; S–S bonds fold proteins (hair perm)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is a primary alcohol?",
+   "o": [
+    "1-butanol",
+    "2-propanol",
+    "2-butanol",
+    "2-methyl-2-propanol"
+   ],
+   "a": 0,
+   "e": "ב-1-butanol ה-OH בקצה השרשרת והפחמן שלו קשור לפחמן אחד בלבד. 2-propanol ו-2-butanol שניוניים, ו-2-methyl-2-propanol שלישוני.",
+   "eEn": "In 1-butanol the OH is at the end of the chain, on a carbon attached to only one carbon. 2-propanol and 2-butanol are secondary, and 2-methyl-2-propanol is tertiary."
+  },
+  {
+   "q": "What is the IUPAC name of CH₃–CH(OH)–CH(CH₃)–CH₂–CH₂–CH₃?",
+   "o": [
+    "2-methyl-3-pentanol",
+    "3-methyl-2-hexanol",
+    "2-methyl-3-hexanol",
+    "5-methyl-4-hexanol"
+   ],
+   "a": 1,
+   "e": "שרשרת של 6 פחמנים. מתחילים מהקצה הקרוב ל-OH, כך שהוא על פחמן 2, ומתיל על פחמן 3: 3-methyl-2-hexanol.",
+   "eEn": "The chain has 6 carbons. We number from the end nearer the OH, so it is on carbon 2, with a methyl on carbon 3: 3-methyl-2-hexanol."
+  },
+  {
+   "q": "Which formula represents 3,3-dimethyl-1-butanol?",
+   "o": [
+    "CH₃–CH(OH)–C(CH₃)₃",
+    "HOCH₂–C(CH₃)₂–CH₂CH₃",
+    "(CH₃)₂C(OH)–CH₂CH₂CH₃",
+    "HOCH₂–CH₂–C(CH₃)₃"
+   ],
+   "a": 3,
+   "e": "שרשרת של 4 פחמנים, ה-OH על פחמן 1 ושני מתילים על פחמן 3. האפשרות השנייה היא 2,2-dimethyl-1-butanol, השלישית 3,3-dimethyl-2-butanol, והרביעית 2-methyl-2-pentanol.",
+   "eEn": "A 4-carbon chain with the OH on carbon 1 and two methyls on carbon 3. The second option is 2,2-dimethyl-1-butanol, the third is 3,3-dimethyl-2-butanol, and the fourth is 2-methyl-2-pentanol."
+  },
+  {
+   "q": "A cyclohexane ring carries an OH and a CH₃ on opposite carbons (positions 1 and 4). Its name is:",
+   "o": [
+    "1-methylcyclohexanol",
+    "cyclohexylmethanol",
+    "4-hydroxymethylcyclohexane",
+    "4-methylcyclohexanol"
+   ],
+   "a": 3,
+   "e": "בכוהל טבעתי פחמן 1 הוא הפחמן עם ה-OH, והמתיל על פחמן 4, ולכן 4-methylcyclohexanol.",
+   "eEn": "In a cyclic alcohol carbon 1 is the carbon with the OH, and the methyl is on carbon 4, so 4-methylcyclohexanol."
+  },
+  {
+   "q": "What is the IUPAC name of HOCH₂–CH₂–CH₂–CH₂–CH(OH)–CH₃?",
+   "o": [
+    "2,6-dihydroxyhexane",
+    "hexyl dialcohol",
+    "2,6-hexanediol",
+    "1,5-hexanediol"
+   ],
+   "a": 3,
+   "e": "שתי קבוצות OH, כלומר diol. מספרים מהקצה הקרוב ל-OH, כך שהמיקומים 1 ו-5, ולא 2 ו-6.",
+   "eEn": "Two OH groups means a diol. We number from the end nearer an OH, giving positions 1 and 5, not 2 and 6."
+  },
+  {
+   "q": "What is the IUPAC name of CH₃–CH(OH)–CH₂–CH(CH₃)–CH₂–CHBr–CH₃?",
+   "o": [
+    "6-bromo-4-methylheptanol",
+    "6-bromo-4-ethyl-2-heptanol",
+    "6-bromo-4-methyl-2-heptanol",
+    "2-bromo-4-methyl-6-heptanol"
+   ],
+   "a": 2,
+   "e": "הכוהל בעל העדיפות הגבוהה ולכן הוא קובע את המספור: 2-heptanol. אחר כך bromo על 6 ו-methyl על 4.",
+   "eEn": "The alcohol has the highest priority, so it sets the numbering: 2-heptanol. Then bromo on 6 and methyl on 4."
+  },
+  {
+   "q": "What is the IUPAC name of CH₂=CH–CH₂–CH(OH)–CH₃?",
+   "o": [
+    "2-hydroxy-4-pentene",
+    "3-penten-2-ol",
+    "4-penten-2-ol",
+    "1-penten-4-ol"
+   ],
+   "a": 2,
+   "e": "ל-OH עדיפות על הקשר הכפול, ולכן מספרים מהקצה הקרוב ל-OH: ה-OH על פחמן 2 והקשר הכפול על 4.",
+   "eEn": "The OH has priority over the double bond, so we number from the end nearer the OH: OH on carbon 2 and the double bond on carbon 4."
+  },
+  {
+   "q": "Methanol is dangerous because in the liver it is oxidized to:",
+   "o": [
+    "Acetone and CO₂",
+    "Formaldehyde and formic acid",
+    "Methane and water",
+    "Ethanol and acetic acid"
+   ],
+   "a": 1,
+   "e": "האנזים alcohol dehydrogenase מחמצן מתנול ל-formaldehyde (עיוורון) ול-formic acid (חמצת).",
+   "eEn": "The enzyme alcohol dehydrogenase oxidizes methanol to formaldehyde (blindness) and formic acid (acidosis)."
+  },
+  {
+   "q": "What is the major product of the dehydration of 2-butanol with H₂SO₄?",
+   "o": [
+    "1-butene",
+    "Butanal",
+    "Butane",
+    "2-butene"
+   ],
+   "a": 3,
+   "e": "התוצר העיקרי הוא האלקן עם יותר קבוצות alkyl על הקשר הכפול: 2-butene (כ-80%).",
+   "eEn": "The major product is the alkene with more alkyl groups on the double bond: 2-butene (about 80%)."
+  },
+  {
+   "q": "What is the major product of the dehydration of 2,3-dimethyl-3-pentanol?",
+   "o": [
+    "2,3-dimethyl-1-pentene",
+    "2-isopropyl-2-butene",
+    "3,4-dimethyl-2-pentene",
+    "2,3-dimethyl-2-pentene"
+   ],
+   "a": 3,
+   "e": "הקשר הכפול נוצר בין פחמן 2 לפחמן 3, כך שיש בו הכי הרבה קבוצות alkyl: 2,3-dimethyl-2-pentene. השם 2-isopropyl-2-butene שגוי (לא השרשרת הארוכה ביותר).",
+   "eEn": "The double bond forms between carbons 2 and 3, giving the most alkyl groups on it: 2,3-dimethyl-2-pentene. The name 2-isopropyl-2-butene is wrong (not the longest chain)."
+  },
+  {
+   "q": "What is formed when 2-pentanol is oxidized with KMnO₄?",
+   "o": [
+    "Predominantly 2-pentene",
+    "Predominantly 1-pentene",
+    "CH₃CH₂CH₂CH₂CHO (an aldehyde)",
+    "CH₃CH₂CH₂COCH₃ (a ketone)"
+   ],
+   "a": 3,
+   "e": "2-pentanol הוא כוהל שניוני. חמצון שלו נותן קטון, 2-pentanone.",
+   "eEn": "2-pentanol is a secondary alcohol. Its oxidation gives a ketone, 2-pentanone."
+  },
+  {
+   "q": "Which alcohol is NOT readily oxidized?",
+   "o": [
+    "2-butanol",
+    "Ethanol",
+    "2-methyl-2-propanol",
+    "1-butanol"
+   ],
+   "a": 2,
+   "e": "2-methyl-2-propanol שלישוני, ואין לו מימן על הפחמן עם ה-OH.",
+   "eEn": "2-methyl-2-propanol is tertiary and has no hydrogen on the carbon bearing the OH."
+  },
+  {
+   "q": "Which compound has the highest boiling point?",
+   "o": [
+    "CH₃CH₂Cl",
+    "CH₃CH₂OH",
+    "CH₃OCH₃",
+    "CH₃CH₂CH₃"
+   ],
+   "a": 1,
+   "e": "לאתנול יש קשרי מימן בין המולקולות (תורם ומקבל). לשאר אין.",
+   "eEn": "Ethanol forms hydrogen bonds between its molecules (donor and acceptor). The others cannot."
+  },
+  {
+   "q": "Which compound is most soluble in water?",
+   "o": [
+    "1-propanol",
+    "trans-2-butene",
+    "Propane",
+    "1-pentanol"
+   ],
+   "a": 0,
+   "e": "1-propanol יוצר קשרי מימן עם המים ושרשרתו קצרה (3 פחמנים). פנטנול ארוך יותר ולכן פחות מסיס, והאחרים לא קוטביים.",
+   "eEn": "1-propanol forms hydrogen bonds with water and has a short chain (3 carbons). Pentanol is longer, so less soluble, and the others are nonpolar."
+  },
+  {
+   "q": "What is the IUPAC name of CH₃–CH(CH₃)–CH₂–SH?",
+   "o": [
+    "2-methyl-1-propanthiol",
+    "sec-butyl mercaptan",
+    "isobutyl mercaptan",
+    "2-methyl-1-propanethiol"
+   ],
+   "a": 3,
+   "e": "שרשרת של 3 פחמנים ו-SH בפחמן 1, ומתיל על פחמן 2. הסיומת thiol באה אחרי ה-e של propane.",
+   "eEn": "A 3-carbon chain with the SH on carbon 1 and a methyl on carbon 2. The suffix thiol follows the e of propane."
+  },
+  {
+   "q": "Oxidation of two thiol groups gives:",
+   "o": [
+    "Two alcohols",
+    "A disulfide bond (S–S)",
+    "A sulfate ion",
+    "An ether"
+   ],
+   "a": 1,
+   "e": "שני תיולים מאבדים מימן ונוצר קשר S–S. כך נוצרים גשרים בין ציסטאינים בחלבונים.",
+   "eEn": "Two thiols lose hydrogen and form an S–S bond. This is how bridges form between cysteines in proteins."
+  },
+  {
+   "q": "Which statement about alcohols is correct?",
+   "o": [
+    "Alcohols with 5 or more carbons are very soluble in water",
+    "They are non-electrolytes",
+    "They are strong electrolytes",
+    "They dissociate into H⁺ and RO⁻ almost completely"
+   ],
+   "a": 1,
+   "e": "כוהלים לא מתפרקים ליונים במים ולכן אינם אלקטרוליטים, ומ-5 פחמנים ומעלה הם כמעט לא מסיסים.",
+   "eEn": "Alcohols do not dissociate into ions in water, so they are non-electrolytes, and from 5 carbons up they are almost insoluble."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג כוהל?",
+    "bins": {
+     "p": "Primary (1°)",
+     "s": "Secondary (2°)",
+     "t": "Tertiary (3°)"
+    },
+    "items": [
+     [
+      "1-propanol",
+      "p"
+     ],
+     [
+      "Ethanol",
+      "p"
+     ],
+     [
+      "2-propanol (isopropyl alcohol)",
+      "s"
+     ],
+     [
+      "2-butanol",
+      "s"
+     ],
+     [
+      "Cyclohexanol",
+      "s",
+      "הפחמן עם ה-OH קשור לשני פחמנים בטבעת."
+     ],
+     [
+      "2-methyl-2-propanol",
+      "t"
+     ],
+     [
+      "1-methylcyclohexanol",
+      "t"
+     ]
+    ]
+   },
+   {
+    "t": "מה נוצר בחמצון?",
+    "bins": {
+     "ald": "Aldehyde / acid",
+     "ket": "Ketone",
+     "non": "No reaction"
+    },
+    "items": [
+     [
+      "1-butanol + KMnO₄",
+      "ald"
+     ],
+     [
+      "Ethanol + KMnO₄",
+      "ald"
+     ],
+     [
+      "2-propanol + KMnO₄",
+      "ket"
+     ],
+     [
+      "Cyclohexanol + KMnO₄",
+      "ket",
+      "בטבעת מתקבל קטון (cyclohexanone)."
+     ],
+     [
+      "2-methyl-2-propanol + KMnO₄",
+      "non",
+      "אין מימן על הפחמן עם ה-OH."
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מתן שם לכוהל",
+    "steps": [
+     "Find the longest chain containing the carbon bearing the OH",
+     "Replace the -e of the alkane with -ol",
+     "Number so the OH gets the lowest number",
+     "Name and number the substituents",
+     "List substituents alphabetically before the parent name"
+    ],
+    "note": "OH has priority over C=C and halogens"
+   },
+   {
+    "t": "מנגנון הרעילות של מתנול",
+    "steps": [
+     "Methanol is swallowed",
+     "Liver alcohol dehydrogenase oxidizes it",
+     "Formaldehyde forms (blindness)",
+     "Formic acid forms (acidosis)"
+    ],
+    "note": "Ethanol is given as an antidote: it competes for the enzyme"
+   }
+  ]
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "id": "gen_radio",
+ "subject": "chem",
+ "group": "atom",
+ "title": "רדיואקטיביות (רשות)",
+ "en": "C1.7 Radioactivity (optional)",
+ "summary": "\n<h3>סוגי קרינה</h3>\n<ul>\n<li><b>Radioactivity</b> = גרעין פולט באופן ספונטני חלקיק או פוטון בעלי אנרגיה גבוהה.</li>\n<li>במהלך תגובה גרעינית נשמרים <b>המטען החשמלי</b> ו<b>מספר הנוקלאונים</b>.</li>\n<li>סדר <b>כוח החדירה</b> (penetration): α נמוך, β בינוני, γ גבוה מאוד. סדר <b>כוח היינון</b> הפוך: α גבוה ביותר, γ נמוך ביותר.</li>\n</ul>\n\n<div class=\"tw\"><table class=\"t\"><tr><th>תהליך</th><th>מה נפלט</th><th>השינוי בגרעין</th></tr>\n<tr><td><b>Alpha (α)</b></td><td>⁴₂He (גרעין הליום)</td><td>מספר אטומי <b>−2</b>, מסה <b>−4</b>. דוגמה: ²³⁸U → ²³⁴Th + ⁴He</td></tr>\n<tr><td><b>Beta (β⁻)</b></td><td>אלקטרון (⁰₋₁e)</td><td>נויטרון → פרוטון + אלקטרון. מספר אטומי <b>+1</b>, המסה לא משתנה</td></tr>\n<tr><td><b>Gamma (γ)</b></td><td>פוטון בעל אנרגיה גבוהה</td><td><b>אין טרנסמוטציה</b>. היסוד נשאר אותו הדבר</td></tr>\n<tr><td><b>Positron (β⁺)</b></td><td>פוזיטרון (אלקטרון חיובי)</td><td>פרוטון → נויטרון. מספר אטומי <b>−1</b>, המסה לא משתנה</td></tr>\n<tr><td><b>Electron capture</b></td><td>הגרעין קולט אלקטרון פנימי</td><td>פרוטון → נויטרון. מספר אטומי <b>−1</b>, המסה לא משתנה</td></tr></table></div>\n\n<h3>דוגמאות פתרון</h3>\n<ul>\n<li>אטום עם 98 פרוטונים ו-249 נוקלאונים, דעיכת α → <b>96 פרוטונים, 245 נוקלאונים</b>.</li>\n<li>⁸⁷₃₇Rb עובר דעיכת β → מספר אטומי 38, מסה 87: <b>⁸⁷Sr</b>.</li>\n<li>α ואז β⁺ על Z: Z−2 ואז Z−1 → <b>Z−3</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>בדעיכת β המסה לא משתנה אבל המספר האטומי עולה ב-1; בפוזיטרון הוא יורד ב-1.</li>\n<li>קרינת γ לא משנה את היסוד.</li>\n<li>חלקיק α חודר הכי פחות אבל מיננן הכי חזק.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Types of radiation</h3>\n<ul>\n<li><b>Radioactivity</b> = a nucleus spontaneously emits a high-energy particle or photon.</li>\n<li>In nuclear reactions both <b>electric charge</b> and the <b>number of nucleons</b> are conserved.</li>\n<li><b>Penetrating power</b>: α low, β medium, γ very high. <b>Ionizing power</b> is the reverse: α highest, γ lowest.</li>\n</ul>\n\n<div class=\"tw\"><table class=\"t\"><tr><th>Process</th><th>What is emitted</th><th>Change in the nucleus</th></tr>\n<tr><td><b>Alpha (α)</b></td><td>⁴₂He (helium nucleus)</td><td>Atomic number <b>−2</b>, mass <b>−4</b>. Example: ²³⁸U → ²³⁴Th + ⁴He</td></tr>\n<tr><td><b>Beta (β⁻)</b></td><td>electron (⁰₋₁e)</td><td>neutron → proton + electron. Atomic number <b>+1</b>, mass unchanged</td></tr>\n<tr><td><b>Gamma (γ)</b></td><td>high-energy photon</td><td><b>No transmutation</b>. The element stays the same</td></tr>\n<tr><td><b>Positron (β⁺)</b></td><td>positron (positive electron)</td><td>proton → neutron. Atomic number <b>−1</b>, mass unchanged</td></tr>\n<tr><td><b>Electron capture</b></td><td>nucleus absorbs an inner electron</td><td>proton → neutron. Atomic number <b>−1</b>, mass unchanged</td></tr></table></div>\n\n<h3>Worked examples</h3>\n<ul>\n<li>An atom with 98 protons and 249 nucleons undergoes α decay → <b>96 protons, 245 nucleons</b>.</li>\n<li>⁸⁷₃₇Rb undergoes β decay → atomic number 38, mass 87: <b>⁸⁷Sr</b>.</li>\n<li>α then β⁺ from Z: Z−2 then Z−1 → <b>Z−3</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>In β decay the mass is unchanged but the atomic number rises by 1; in positron emission it falls by 1.</li>\n<li>γ radiation does not change the element.</li>\n<li>An α particle penetrates least but ionizes most.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Alpha particle",
+   "⁴₂He nucleus; atomic number −2, mass −4; lowest penetration, highest ionizing power"
+  ],
+  [
+   "Beta (β⁻) decay",
+   "Neutron → proton + electron; atomic number +1, mass unchanged"
+  ],
+  [
+   "Gamma ray",
+   "High-energy photon; no change of element; highest penetration, lowest ionization"
+  ],
+  [
+   "Positron emission (β⁺)",
+   "Proton → neutron + positron; atomic number −1, mass unchanged"
+  ],
+  [
+   "Electron capture",
+   "Proton + inner electron → neutron; atomic number −1, mass unchanged"
+  ],
+  [
+   "Transmutation",
+   "Conversion of one element into another by nuclear decay (α, β)"
+  ],
+  [
+   "What is conserved in nuclear reactions?",
+   "Electric charge and number of nucleons"
+  ],
+  [
+   "Penetration order",
+   "α < β < γ"
+  ],
+  [
+   "Positron",
+   "The antiparticle of the electron: a positive electron (β⁺)"
+  ],
+  [
+   "Alpha decay example",
+   "²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "An atom has 98 protons and 249 nucleons. After alpha decay, the daughter nucleus has:",
+   "o": [
+    "96 protons, 247 nucleons",
+    "96 protons, 245 nucleons",
+    "94 protons, 247 nucleons",
+    "100 protons, 245 nucleons"
+   ],
+   "a": 1,
+   "e": "חלקיק α מוריד 2 פרוטונים ו-4 נוקלאונים: 98→96 ו-249→245.",
+   "eEn": "An α particle removes 2 protons and 4 nucleons: 98→96 and 249→245."
+  },
+  {
+   "q": "Rubidium-87 (atomic number 37) undergoes β decay. The product is:",
+   "o": [
+    "⁸⁷Kr (36)",
+    "⁸⁷Sr (38)",
+    "⁸⁶Sr (38)",
+    "⁸⁷Rb (37)"
+   ],
+   "a": 1,
+   "e": "ב-β המספר האטומי עולה ל-38 והמסה נשארת 87: ‏Sr-87.",
+   "eEn": "In β decay the atomic number rises to 38 and the mass stays 87: Sr-87."
+  },
+  {
+   "q": "A nuclide of atomic number Z emits an α particle, then a β⁺ particle. What is the final atomic number?",
+   "o": [
+    "Z − 3",
+    "Z + 1",
+    "Z − 1",
+    "Z − 2"
+   ],
+   "a": 0,
+   "e": "α: ‏Z−2. β⁺: ‏יורד ב-1 נוסף. סה״כ Z−3.",
+   "eEn": "α: Z−2. β⁺: another −1. Total Z−3."
+  },
+  {
+   "q": "Which radiation has the highest penetrating power?",
+   "o": [
+    "All equal",
+    "Beta",
+    "Alpha",
+    "Gamma"
+   ],
+   "a": 3,
+   "e": "קרינת γ חודרת הכי הרבה, α הכי פחות.",
+   "eEn": "Gamma rays penetrate the most, alpha the least."
+  },
+  {
+   "q": "Which decay does NOT change the element?",
+   "o": [
+    "Gamma",
+    "Beta",
+    "Positron emission",
+    "Alpha"
+   ],
+   "a": 0,
+   "e": "קרינת γ היא פוטון ואינה משנה את הגרעין.",
+   "eEn": "Gamma emission is a photon and does not change the nucleus identity."
+  },
+  {
+   "q": "In β⁻ decay, which conversion occurs inside the nucleus?",
+   "o": [
+    "Neutron → alpha particle",
+    "Proton → proton",
+    "Neutron → proton + electron",
+    "Proton → neutron"
+   ],
+   "a": 2,
+   "e": "נויטרון הופך לפרוטון ונפלט אלקטרון.",
+   "eEn": "A neutron turns into a proton and an electron is emitted."
+  },
+  {
+   "q": "Which decay lowers the atomic number by 1 without changing the mass?",
+   "o": [
+    "Alpha",
+    "Positron emission",
+    "Beta minus",
+    "Gamma"
+   ],
+   "a": 1,
+   "e": "פוזיטרון (וכן לכידת אלקטרון) הופך פרוטון לנויטרון.",
+   "eEn": "Positron emission (and electron capture) turns a proton into a neutron."
+  },
+  {
+   "q": "What is a positron?",
+   "o": [
+    "A proton emitted from the nucleus",
+    "A high-energy photon",
+    "The antiparticle of the electron, with a positive charge",
+    "A helium nucleus"
+   ],
+   "a": 2,
+   "e": "פוזיטרון הוא אלקטרון חיובי, האנטי-חלקיק של האלקטרון. הוא נפלט בדעיכת β⁺.",
+   "eEn": "A positron is a positive electron, the antiparticle of the electron. It is emitted in β⁺ decay."
+  },
+  {
+   "q": "What happens in electron capture?",
+   "o": [
+    "The nucleus emits a photon only",
+    "The nucleus emits a helium nucleus",
+    "The nucleus takes in an inner electron and a proton becomes a neutron",
+    "A neutron becomes a proton and an electron is emitted"
+   ],
+   "a": 2,
+   "e": "בלכידת אלקטרון הגרעין קולט אלקטרון פנימי והפרוטון הופך לנויטרון. המספר האטומי יורד ב-1 והמסה לא משתנה.",
+   "eEn": "In electron capture the nucleus absorbs an inner electron and a proton becomes a neutron. Z drops by 1 and the mass number is unchanged."
+  }
+ ],
+ "exam": [
+  {
+   "q": "Uranium-235 (atomic number 92) undergoes alpha decay. The daughter nucleus is:",
+   "o": [
+    "²³¹₉₀Th",
+    "²³¹₉₃Np",
+    "²³⁵₉₁Pa",
+    "²³⁹₉₄Pu"
+   ],
+   "a": 0,
+   "e": "דעיכת α מורידה 2 מהמספר האטומי (90) ו-4 מהמסה (231): ²³¹₉₀Th.",
+   "eEn": "Alpha decay lowers Z by 2 (90) and the mass number by 4 (231): ²³¹₉₀Th."
+  },
+  {
+   "q": "Carbon-14 (atomic number 6) undergoes β⁻ decay. The product is:",
+   "o": [
+    "¹⁰₄Be",
+    "¹⁴₇N",
+    "¹⁴₅B",
+    "¹³₆C"
+   ],
+   "a": 1,
+   "e": "בדעיכת β⁻ המספר האטומי עולה ב-1 (7) והמסה נשארת 14: חנקן-14.",
+   "eEn": "In β⁻ decay Z rises by 1 (7) and the mass stays 14: nitrogen-14."
+  },
+  {
+   "q": "A nucleus undergoes electron capture. What happens to its atomic number and mass number?",
+   "o": [
+    "Neither changes",
+    "Atomic number falls by 2, mass number falls by 4",
+    "Atomic number rises by 1, mass number unchanged",
+    "Atomic number falls by 1, mass number unchanged"
+   ],
+   "a": 3,
+   "e": "פרוטון הופך לנויטרון: המספר האטומי יורד ב-1 והמסה לא משתנה.",
+   "eEn": "A proton becomes a neutron: Z falls by 1 and the mass number does not change."
+  },
+  {
+   "q": "Which radiation consists of helium nuclei?",
+   "o": [
+    "Alpha",
+    "Gamma",
+    "Beta",
+    "Positron"
+   ],
+   "a": 0,
+   "e": "חלקיק α הוא גרעין הליום ⁴₂He.",
+   "eEn": "An alpha particle is a helium nucleus, ⁴₂He."
+  },
+  {
+   "q": "Which radiation has the lowest penetrating power but the highest ionizing power?",
+   "o": [
+    "Beta",
+    "Alpha",
+    "Gamma",
+    "All are equal"
+   ],
+   "a": 1,
+   "e": "α חודר הכי פחות ומיננן הכי חזק. γ הפוך.",
+   "eEn": "Alpha penetrates least and ionizes most. Gamma is the opposite."
+  },
+  {
+   "q": "A nuclide emits two β⁻ particles in a row. By how much does its atomic number change in total?",
+   "o": [
+    "0",
+    "+2",
+    "+1",
+    "−2"
+   ],
+   "a": 1,
+   "e": "כל דעיכת β⁻ מעלה את המספר האטומי ב-1, ולכן בשתיים הוא עולה ב-2.",
+   "eEn": "Each β⁻ decay raises Z by 1, so two of them raise it by 2."
+  },
+  {
+   "q": "Which statement about gamma emission is correct?",
+   "o": [
+    "The mass number falls by 4",
+    "A neutron becomes a proton",
+    "The atomic number rises by 1",
+    "The element stays the same"
+   ],
+   "a": 3,
+   "e": "בפליטת γ אין טרנסמוטציה: היסוד נשאר אותו הדבר.",
+   "eEn": "In gamma emission there is no transmutation: the element stays the same."
+  },
+  {
+   "q": "In positron emission, which conversion takes place inside the nucleus?",
+   "o": [
+    "Neutron → proton + electron",
+    "Proton → alpha particle",
+    "Proton → neutron + positron",
+    "Neutron → proton + positron"
+   ],
+   "a": 2,
+   "e": "בפליטת פוזיטרון (β⁺) פרוטון הופך לנויטרון ופוזיטרון, והמספר האטומי יורד ב-1.",
+   "eEn": "In positron (β⁺) emission a proton becomes a neutron and a positron, and Z falls by 1."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו קרינה?",
+    "bins": {
+     "a": "Alpha (α)",
+     "b": "Beta (β⁻)",
+     "g": "Gamma (γ)"
+    },
+    "items": [
+     [
+      "A helium nucleus",
+      "a"
+     ],
+     [
+      "A high-energy electron",
+      "b"
+     ],
+     [
+      "A high-energy photon",
+      "g"
+     ],
+     [
+      "Highest penetration",
+      "g"
+     ],
+     [
+      "Lowest penetration",
+      "a",
+      "נעצרת אפילו בדף נייר."
+     ],
+     [
+      "Atomic number falls by 2",
+      "a"
+     ],
+     [
+      "Atomic number rises by 1",
+      "b"
+     ],
+     [
+      "The element does not change",
+      "g"
+     ],
+     [
+      "A neutron becomes a proton",
+      "b"
+     ],
+     [
+      "Mass number falls by 4",
+      "a"
+     ],
+     [
+      "Needs thick lead or concrete to stop",
+      "g"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג דעיכה?",
+    "bins": {
+     "a": "Alpha",
+     "b": "Beta (β⁻)",
+     "bp": "Positron (β⁺)",
+     "ec": "Electron capture"
+    },
+    "items": [
+     [
+      "Z falls by 2 and A falls by 4",
+      "a"
+     ],
+     [
+      "²³⁸U → ²³⁴Th",
+      "a"
+     ],
+     [
+      "Z rises by 1, A unchanged",
+      "b"
+     ],
+     [
+      "¹⁴C → ¹⁴N",
+      "b"
+     ],
+     [
+      "A proton turns into a neutron and a positron is emitted",
+      "bp"
+     ],
+     [
+      "Z falls by 1, a positron leaves the nucleus",
+      "bp"
+     ],
+     [
+      "The nucleus absorbs an inner electron",
+      "ec",
+      "פרוטון + אלקטרון פנימי הופכים לנייטרון."
+     ],
+     [
+      "Z falls by 1 and nothing is emitted from the nucleus",
+      "ec"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "כוח חדירה מהנמוך לגבוה",
+    "steps": [
+     "Alpha",
+     "Beta",
+     "Gamma"
+    ],
+    "note": "הסדר: α, אחר כך β ואחר כך γ."
+   }
+  ]
+ }
+}

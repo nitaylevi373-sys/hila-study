@@ -1,0 +1,557 @@
+{
+ "id": "skin",
+ "subject": "bio",
+ "group": "neuro",
+ "title": "מערכת העור (רשות)",
+ "en": "4.x The Integumentary System (optional)",
+ "summary": "\n<h3>מבנה כללי</h3>\n<ul>\n<li>מערכת העור כוללת את <b>העור</b>, בלוטות השומן והזיעה, <b>השיער</b> ו<b>הציפורניים</b>.</li>\n<li>לעור יש <b>שטח הפנים הגדול ביותר</b> מכל איבר.</li>\n<li>שתי שכבות: <b>epidermis</b> (חיצונית) ו-<b>dermis</b> (פנימית). מתחתן ה-<b>hypodermis</b> (subcutaneous), רקמת חיבור רופפת ותאי שומן.</li>\n</ul>\n\n<h3>האפידרמיס (Epidermis)</h3>\n<ul>\n<li>4 או 5 שכבות של תאי אפיתל, לפי המקום בגוף.</li>\n<li><b>Thin skin</b>: ‏4 שכבות, רוב העור. ‏<b>Thick skin</b>: ‏5 שכבות, רק בכפות הידיים והרגליים.</li>\n<li>האפידרמיס <b>אווסקולרי</b>: אין בו כלי דם.</li>\n<li>התאים בכל השכבות (חוץ מ-stratum basale) הם <b>keratinocytes</b>, שמייצרים <b>keratin</b>: חלבון סיבי שנותן לשיער, לציפורניים ולעור קשיות ועמידות למים.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>שכבה (מבפנים החוצה)</th><th>מאפיינים</th></tr>\n<tr><td>1. <b>Stratum basale</b></td><td>השכבה העמוקה ביותר, שכבה אחת. ‏<b>basal cells</b> (תאי גזע) שמתחלקים כל הזמן. כאן גם <b>Merkel cells</b> (קולטני מגע) ו-<b>melanocytes</b> (מלנין, הגנה מ-UV)</td></tr>\n<tr><td>2. <b>Stratum spinosum</b></td><td>‏8–10 שכבות, מחוברות ב-<b>desmosomes</b>. מתחיל ייצור keratin וגליקוליפיד דוחה מים. כאן <b>Langerhans cells</b> שפועלים כמקרופאגים</td></tr>\n<tr><td>3. <b>Stratum granulosum</b></td><td>‏3–5 שכבות. התאים מפסיקים להתחלק ומייצרים keratin ו-<b>keratohyalin</b>. התאים משתטחים, האברונים מתפרקים והתאים מתים</td></tr>\n<tr><td>4. <b>Stratum lucidum</b></td><td>שכבה שקופה, <b>רק בעור עבה</b>. תאים מתים מלאים ב-<b>eleidin</b>, שמוסיף מחסום למים</td></tr>\n<tr><td>5. <b>Stratum corneum</b></td><td>השכבה החיצונית, ‏<b>15–30</b> שכבות של תאים מתים. מגינה מחיידקים, מהתייבשות ומשפשוף. מתחלפת כולה תוך כ-<b>4 שבועות</b></td></tr></table></div>\n<div class=\"tip\">דרך לזכור את הסדר מבפנים: <b>B</b>asale, ‏<b>S</b>pinosum, ‏<b>G</b>ranulosum, ‏<b>L</b>ucidum, ‏<b>C</b>orneum.</div>\n\n<h3>הדרמיס (Dermis)</h3>\n<p>מכיל כלי דם ולימפה, עצבים, זקיקי שיער ובלוטות זיעה. שתי שכבות של רקמת חיבור:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>שכבה</th><th>רקמה</th><th>מה יש בה</th></tr>\n<tr><td><b>Papillary layer</b> (שטחית)</td><td>רקמת חיבור <b>רופפת</b> (areolar)</td><td>פיברובלסטים, מעט תאי שומן, פגוציטים, כלי דם קטנים, נימי לימפה, סיבי עצב וקולטני מגע (<b>Meissner corpuscles</b>)</td></tr>\n<tr><td><b>Reticular layer</b> (עמוקה)</td><td>רקמת חיבור <b>צפופה לא מסודרת</b>, עבה בהרבה</td><td>כלי דם ועצבים רבים. ‏<b>Elastin</b> נותן גמישות, ‏<b>collagen</b> נותן מבנה וחוזק מתיחה ושומר על לחות</td></tr></table></div>\n\n<h3>ההיפודרמיס (Hypodermis)</h3>\n<p>מחבר את העור לפאסיה של העצמות והשרירים. לא נחשב לחלק מהעור עצמו. רקמת חיבור רופפת ורקמת שומן: אגירת שומן, <b>בידוד</b> וריפוד.</p>\n\n<h3>שיער</h3>\n<ul>\n<li>שיער הוא מבנה <b>לא חי</b>, עשוי בעיקר מתאים מתים עם keratin, שנוצר ב-<b>hair follicle</b>.</li>\n<li><b>Hair shaft</b>: החלק שמעל העור. ‏<b>Hair root</b>: מסתיים עמוק בדרמיס ב-<b>hair bulb</b>.</li>\n<li><b>Hair matrix</b>: שכבת basal cells בבסיס שמתחלקים ודוחפים את השיער החוצה.</li>\n<li>ה-bulb עוטף את ה-<b>hair papilla</b>: רקמת חיבור עם נימי דם וקצות עצבים.</li>\n<li>שכבות השיערה מבפנים: <b>medulla</b> ← <b>cortex</b> ← <b>cuticle</b> (קשה במיוחד).</li>\n<li><b>Root hair plexus</b>: עצבים סביב בסיס הזקיק, ולכן מרגישים תזוזה של שערה אחת.</li>\n<li><b>Arrector pili</b>: שריר <b>חלק</b> שמזקיף את השערה (\"עור ברווז\"), בתגובה לפחד או לקור.</li>\n<li>צבע השיער מ<b>מלנין</b> (מ-melanocytes ב-papilla). עם הגיל הייצור יורד והשיער מאפיר.</li>\n</ul>\n\n<h3>בלוטות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Eccrine</th><th>Apocrine</th><th>Sebaceous</th></tr>\n<tr><td>איפה</td><td>בכל העור, בעיקר כפות ידיים ורגליים ומצח</td><td>בית שחי, עטרת הפטמה, perineum, אוזן, עפעפיים</td><td>בכל הגוף, רובן מחוברות לזקיקי שיער</td></tr>\n<tr><td>הפרשה</td><td>ישירות על העור</td><td>לתוך זקיק השיער. סמיכה יותר</td><td><b>Sebum</b> (שומנים)</td></tr>\n<tr><td>תפקיד</td><td><b>ויסות חום</b></td><td>פעילות בלחץ ובעוררות מינית. ריח הזיעה נוצר מפירוק <b>חיידקי</b></td><td>סיכה, עמידות למים, אנטיבקטריאלי</td></tr>\n<tr><td>מתי פעילות</td><td>תמיד</td><td>מגיל ההתבגרות</td><td>בעיקר מגיל ההתבגרות (הורמונים)</td></tr></table></div>\n<p>בלוטות eccrine קטנות פי 10 מבלוטות apocrine.</p>\n\n<h3>מחלות עור</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה זה</th><th>פרטים</th></tr>\n<tr><td><b>Basal cell carcinoma</b></td><td>סרטן של basal cells, <b>הנפוץ ביותר</b></td><td>שמש וכוויות שמש. לא אגרסיבי, כמעט לא שולח גרורות</td></tr>\n<tr><td><b>Squamous cell carcinoma</b></td><td>סרטן של keratinocytes ב-stratum spinosum</td><td>אגרסיבי יותר, יכול לשלוח גרורות</td></tr>\n<tr><td><b>Melanoma</b></td><td>סרטן של melanocytes</td><td>לרוב מתפתח משומות. <b>הקטלני ביותר</b>, גרורתי מאוד, קשה לגילוי מוקדם</td></tr>\n<tr><td><b>Acne</b></td><td>זיהומים חוזרים, בעיקר בגיל ההתבגרות</td><td>Sebum סותם זקיקים. לבן שמשחיר בחמצון</td></tr>\n<tr><td><b>Burns</b></td><td>נזק ומוות של תאי עור, דרגות 1–4</td><td>חום, קרינה, חשמל, כימיקלים. התייבשות, חוסר איזון אלקטרוליטים, כשל כליות וזיהומים. טיפול: נוזלים בעירוי וחבישות</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>אין כלי דם באפידרמיס. כלי הדם בדרמיס.</li>\n<li>Stratum lucidum קיים רק בעור עבה (כפות ידיים ורגליים).</li>\n<li>Melanocytes ו-Merkel cells נמצאים ב-stratum basale. ‏Langerhans cells ב-stratum spinosum.</li>\n<li>ריח הזיעה לא מגיע מהזיעה עצמה, אלא מחיידקים שמפרקים את ההפרשה של בלוטות apocrine.</li>\n<li>BCC הוא הנפוץ ביותר, אבל melanoma הוא הקטלני ביותר.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>General structure</h3>\n<ul>\n<li>The integumentary system includes the <b>skin</b>, sebaceous and sweat glands, <b>hair</b> and <b>nails</b>.</li>\n<li>The skin has the <b>largest surface area</b> of any organ.</li>\n<li>Two layers: <b>epidermis</b> (outer) and <b>dermis</b> (inner). Beneath them is the <b>hypodermis</b> (subcutaneous), loose connective tissue and fat cells.</li>\n</ul>\n\n<h3>The epidermis</h3>\n<ul>\n<li>4 or 5 layers of epithelial cells, depending on the body region.</li>\n<li><b>Thin skin</b>: 4 layers, most of the skin. <b>Thick skin</b>: 5 layers, only on the palms and soles.</li>\n<li>The epidermis is <b>avascular</b>: it has no blood vessels.</li>\n<li>Cells in all layers (except the stratum basale) are <b>keratinocytes</b>, which make <b>keratin</b>: a fibrous protein that gives hair, nails and skin hardness and water resistance.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Layer (inside out)</th><th>Features</th></tr>\n<tr><td>1. <b>Stratum basale</b></td><td>The deepest layer, a single layer. <b>Basal cells</b> (stem cells) that divide constantly. Also <b>Merkel cells</b> (touch receptors) and <b>melanocytes</b> (melanin, UV protection)</td></tr>\n<tr><td>2. <b>Stratum spinosum</b></td><td>8–10 layers, joined by <b>desmosomes</b>. Keratin and a water-repelling glycolipid begin to be made. Contains <b>Langerhans cells</b>, which act as macrophages</td></tr>\n<tr><td>3. <b>Stratum granulosum</b></td><td>3–5 layers. Cells stop dividing and make keratin and <b>keratohyalin</b>. Cells flatten, organelles break down and the cells die</td></tr>\n<tr><td>4. <b>Stratum lucidum</b></td><td>A clear layer, <b>only in thick skin</b>. Dead cells filled with <b>eleidin</b>, adding a water barrier</td></tr>\n<tr><td>5. <b>Stratum corneum</b></td><td>The outer layer, <b>15–30</b> layers of dead cells. Protects against bacteria, dehydration and abrasion. Fully replaced in about <b>4 weeks</b></td></tr></table></div>\n<div class=\"tip\">Order from inside: <b>B</b>asale, <b>S</b>pinosum, <b>G</b>ranulosum, <b>L</b>ucidum, <b>C</b>orneum.</div>\n\n<h3>The dermis</h3>\n<p>Contains blood and lymph vessels, nerves, hair follicles and sweat glands. Two layers of connective tissue:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Layer</th><th>Tissue</th><th>Contents</th></tr>\n<tr><td><b>Papillary layer</b> (superficial)</td><td><b>Loose</b> (areolar) connective tissue</td><td>Fibroblasts, a few fat cells, phagocytes, small blood vessels, lymph capillaries, nerve fibers and touch receptors (<b>Meissner corpuscles</b>)</td></tr>\n<tr><td><b>Reticular layer</b> (deep)</td><td><b>Dense irregular</b> connective tissue, much thicker</td><td>Many blood vessels and nerves. <b>Elastin</b> gives elasticity, <b>collagen</b> gives structure and tensile strength and retains moisture</td></tr></table></div>\n\n<h3>The hypodermis</h3>\n<p>Connects the skin to the fascia of bones and muscles. Not considered part of the skin itself. Loose connective tissue and adipose tissue: fat storage, <b>insulation</b> and padding.</p>\n\n<h3>Hair</h3>\n<ul>\n<li>Hair is a <b>non-living</b> structure, made mostly of dead cells with keratin, formed in the <b>hair follicle</b>.</li>\n<li><b>Hair shaft</b>: the part above the skin. <b>Hair root</b>: ends deep in the dermis in the <b>hair bulb</b>.</li>\n<li><b>Hair matrix</b>: a layer of basal cells at the base that divide and push the hair outward.</li>\n<li>The bulb surrounds the <b>hair papilla</b>: connective tissue with capillaries and nerve endings.</li>\n<li>Hair layers from inside: <b>medulla</b> → <b>cortex</b> → <b>cuticle</b> (especially hard).</li>\n<li><b>Root hair plexus</b>: nerves around the base of the follicle, so you feel the movement of a single hair.</li>\n<li><b>Arrector pili</b>: a <b>smooth</b> muscle that raises the hair (“goosebumps”), in response to fear or cold.</li>\n<li>Hair color comes from <b>melanin</b> (from melanocytes in the papilla). With age production drops and hair turns gray.</li>\n</ul>\n\n<h3>Glands</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Eccrine</th><th>Apocrine</th><th>Sebaceous</th></tr>\n<tr><td>Where</td><td>All over the skin, mainly palms, soles and forehead</td><td>Armpits, areola, perineum, ear, eyelids</td><td>All over the body, mostly attached to hair follicles</td></tr>\n<tr><td>Secretion</td><td>Directly onto the skin</td><td>Into the hair follicle. Thicker</td><td><b>Sebum</b> (lipids)</td></tr>\n<tr><td>Function</td><td><b>Temperature regulation</b></td><td>Active in stress and sexual arousal. Sweat odor comes from <b>bacterial</b> breakdown</td><td>Lubrication, waterproofing, antibacterial</td></tr>\n<tr><td>When active</td><td>Always</td><td>From puberty</td><td>Mainly from puberty (hormones)</td></tr></table></div>\n<p>Eccrine glands are 10 times smaller than apocrine glands.</p>\n\n<h3>Skin disorders</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disorder</th><th>What it is</th><th>Details</th></tr>\n<tr><td><b>Basal cell carcinoma</b></td><td>Cancer of basal cells, <b>the most common</b></td><td>Sun and sunburn. Not aggressive, rarely metastasizes</td></tr>\n<tr><td><b>Squamous cell carcinoma</b></td><td>Cancer of keratinocytes in the stratum spinosum</td><td>More aggressive, can metastasize</td></tr>\n<tr><td><b>Melanoma</b></td><td>Cancer of melanocytes</td><td>Often develops from moles. <b>The most fatal</b>, highly metastatic, hard to detect early</td></tr>\n<tr><td><b>Acne</b></td><td>Recurrent infections, mainly in adolescence</td><td>Sebum clogs follicles. Whiteheads turn black when oxidized</td></tr>\n<tr><td><b>Burns</b></td><td>Damage and death of skin cells, degrees 1–4</td><td>Heat, radiation, electricity, chemicals. Dehydration, electrolyte imbalance, kidney failure and infections. Treatment: IV fluids and dressings</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>No blood vessels in the epidermis. The blood vessels are in the dermis.</li>\n<li>The stratum lucidum exists only in thick skin (palms and soles).</li>\n<li>Melanocytes and Merkel cells are in the stratum basale. Langerhans cells are in the stratum spinosum.</li>\n<li>Sweat odor does not come from the sweat itself, but from bacteria breaking down the apocrine secretion.</li>\n<li>BCC is the most common, but melanoma is the most fatal.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Integumentary system",
+   "Skin, oil and sweat glands, hair, nails"
+  ],
+  [
+   "Largest organ by surface area",
+   "The skin"
+  ],
+  [
+   "Two layers of the skin",
+   "Epidermis (external) and dermis (internal)"
+  ],
+  [
+   "Hypodermis",
+   "Subcutaneous layer below the dermis: loose connective tissue + adipose; insulation and cushioning"
+  ],
+  [
+   "Thin vs. thick skin",
+   "Thin: 4 epidermal layers (most of the body)\nThick: 5 layers (palms and soles)"
+  ],
+  [
+   "Blood supply of the epidermis",
+   "None – the epidermis is avascular"
+  ],
+  [
+   "Keratinocytes",
+   "Produce and store keratin – hardness and water resistance"
+  ],
+  [
+   "Epidermal layers (deep → superficial)",
+   "Basale → spinosum → granulosum → lucidum → corneum"
+  ],
+  [
+   "Stratum basale",
+   "Single layer of dividing basal (stem) cells; also Merkel cells and melanocytes"
+  ],
+  [
+   "Merkel cells",
+   "Touch receptors in the stratum basale"
+  ],
+  [
+   "Melanocytes",
+   "Produce melanin – skin and hair color, UV protection"
+  ],
+  [
+   "Stratum spinosum",
+   "8–10 layers joined by desmosomes; keratin synthesis begins; Langerhans cells"
+  ],
+  [
+   "Langerhans cells",
+   "Dendritic cells that act like macrophages in the epidermis"
+  ],
+  [
+   "Stratum granulosum",
+   "3–5 layers; keratin + keratohyalin; cells flatten and die"
+  ],
+  [
+   "Stratum lucidum",
+   "Translucent layer only in thick skin; dead cells with eleidin"
+  ],
+  [
+   "Stratum corneum",
+   "15–30 layers of dead cells; replaced about every 4 weeks"
+  ],
+  [
+   "Papillary layer of the dermis",
+   "Loose (areolar) connective tissue; Meissner corpuscles (touch)"
+  ],
+  [
+   "Reticular layer of the dermis",
+   "Dense irregular connective tissue; elastin (elasticity) and collagen (strength)"
+  ],
+  [
+   "Hair structure (inside → out)",
+   "Medulla → cortex → cuticle"
+  ],
+  [
+   "Hair matrix",
+   "Dividing basal cells at the base of the hair root"
+  ],
+  [
+   "Arrector pili",
+   "Smooth muscle that makes hair stand erect (goose bumps)"
+  ],
+  [
+   "Eccrine sweat glands",
+   "All over the body; secrete onto the skin; thermoregulation"
+  ],
+  [
+   "Apocrine sweat glands",
+   "Armpit, areola, perineum; into hair follicles; active from puberty; odor from bacteria"
+  ],
+  [
+   "Sebaceous glands",
+   "Secrete sebum: lubrication, waterproofing, antibacterial"
+  ],
+  [
+   "Most common skin cancer",
+   "Basal cell carcinoma"
+  ],
+  [
+   "Most fatal skin cancer",
+   "Melanoma (cancer of melanocytes)"
+  ],
+  [
+   "Squamous cell carcinoma",
+   "Cancer of keratinocytes in the stratum spinosum; may metastasize"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is NOT part of the integumentary system?",
+   "o": [
+    "Nails",
+    "Sweat glands",
+    "Skeletal muscle",
+    "Hair"
+   ],
+   "a": 2,
+   "e": "מערכת העור כוללת עור, בלוטות שומן וזיעה, שיער וציפורניים. שריר שלד לא שייך אליה.",
+   "eEn": "The integumentary system includes skin, sebaceous and sweat glands, hair and nails. Skeletal muscle is not part of it."
+  },
+  {
+   "q": "Thick skin, with five epidermal layers, is found:",
+   "o": [
+    "On the palms and soles",
+    "On the face",
+    "On the back",
+    "All over the body"
+   ],
+   "a": 0,
+   "e": "עור עבה נמצא רק בכפות הידיים והרגליים. בשאר הגוף יש עור דק עם 4 שכבות.",
+   "eEn": "Thick skin is found only on the palms and soles. The rest of the body has thin skin with 4 layers."
+  },
+  {
+   "q": "Which statement about the epidermis is correct?",
+   "o": [
+    "It contains sebaceous glands",
+    "It contains many blood vessels",
+    "It is made of dense connective tissue",
+    "It is avascular"
+   ],
+   "a": 3,
+   "e": "אין כלי דם באפידרמיס. התאים מקבלים חומרי הזנה מהדרמיס שמתחת.",
+   "eEn": "The epidermis has no blood vessels. Its cells get nutrients from the dermis below."
+  },
+  {
+   "q": "Which is the correct order of epidermal layers from deep to superficial?",
+   "o": [
+    "Corneum, lucidum, granulosum, spinosum, basale",
+    "Spinosum, basale, lucidum, granulosum, corneum",
+    "Basale, spinosum, granulosum, lucidum, corneum",
+    "Basale, granulosum, spinosum, corneum, lucidum"
+   ],
+   "a": 2,
+   "e": "מבפנים החוצה: basale, ‏spinosum, ‏granulosum, ‏lucidum, ‏corneum.",
+   "eEn": "From inside out: basale, spinosum, granulosum, lucidum, corneum."
+  },
+  {
+   "q": "All new keratinocytes are produced in the:",
+   "o": [
+    "Stratum corneum",
+    "Stratum basale",
+    "Reticular layer",
+    "Stratum lucidum"
+   ],
+   "a": 1,
+   "e": "ה-basal cells ב-stratum basale הם תאי הגזע שמתחלקים כל הזמן ודוחפים את התאים החדשים החוצה.",
+   "eEn": "Basal cells in the stratum basale are stem cells that keep dividing and push new cells outward."
+  },
+  {
+   "q": "Melanocytes and Merkel cells are found in the:",
+   "o": [
+    "Hypodermis",
+    "Stratum granulosum",
+    "Stratum corneum",
+    "Stratum basale"
+   ],
+   "a": 3,
+   "e": "שני סוגי התאים פזורים בין ה-basal cells ב-stratum basale.",
+   "eEn": "Both cell types are scattered among the basal cells in the stratum basale."
+  },
+  {
+   "q": "Langerhans cells function as:",
+   "o": [
+    "Touch receptors",
+    "Pigment producers",
+    "Stem cells",
+    "Macrophages that engulf bacteria and foreign particles"
+   ],
+   "a": 3,
+   "e": "תאי Langerhans ב-stratum spinosum הם תאים דנדריטיים שבולעים חיידקים, חלקיקים זרים ותאים פגועים.",
+   "eEn": "Langerhans cells in the stratum spinosum are dendritic cells that engulf bacteria, foreign particles and damaged cells."
+  },
+  {
+   "q": "The stratum lucidum is:",
+   "o": [
+    "Found only in thick skin",
+    "Made of living, dividing cells",
+    "Found in all skin",
+    "The deepest layer of the epidermis"
+   ],
+   "a": 0,
+   "e": "ה-stratum lucidum הוא שכבה שקופה של תאים מתים מלאים ב-eleidin, רק בכפות הידיים והרגליים.",
+   "eEn": "The stratum lucidum is a clear layer of dead cells filled with eleidin, only in the palms and soles."
+  },
+  {
+   "q": "The stratum corneum is completely replaced in about:",
+   "o": [
+    "24 hours",
+    "1 year",
+    "4 weeks",
+    "1 week"
+   ],
+   "a": 2,
+   "e": "התאים המתים נושרים ומוחלפים בתאים מהשכבות שמתחת, והשכבה כולה מתחלפת תוך כ-4 שבועות.",
+   "eEn": "The dead cells flake off and are replaced by cells from the layers below; the whole layer is replaced within about 4 weeks."
+  },
+  {
+   "q": "The reticular layer of the dermis is composed of:",
+   "o": [
+    "Dense irregular connective tissue",
+    "Loose areolar connective tissue",
+    "Stratified squamous epithelium",
+    "Adipose tissue only"
+   ],
+   "a": 0,
+   "e": "השכבה העמוקה של הדרמיס עבה ובנויה מרקמת חיבור צפופה לא מסודרת, עם elastin ו-collagen.",
+   "eEn": "The deep layer of the dermis is thick and made of dense irregular connective tissue, with elastin and collagen."
+  },
+  {
+   "q": "Meissner corpuscles (touch receptors) are found in the:",
+   "o": [
+    "Stratum corneum",
+    "Hair shaft",
+    "Papillary layer of the dermis",
+    "Hypodermis"
+   ],
+   "a": 2,
+   "e": "השכבה הפפילרית, השטחית של הדרמיס, מכילה כלי דם קטנים, סיבי עצב וקולטני Meissner.",
+   "eEn": "The papillary layer, the superficial dermis, contains small blood vessels, nerve fibers and Meissner receptors."
+  },
+  {
+   "q": "Contraction of the arrector pili muscle causes:",
+   "o": [
+    "Goose bumps (hair standing erect)",
+    "Hair growth",
+    "Sweating",
+    "Release of sebum"
+   ],
+   "a": 0,
+   "e": "השריר החלק מושך את הזקיק ומזקיף את השערה. זה קורה בתגובה לקור או לפחד.",
+   "eEn": "The smooth muscle pulls the follicle and raises the hair. This happens in response to cold or fear."
+  },
+  {
+   "q": "Which sweat glands are most important for thermoregulation?",
+   "o": [
+    "Apocrine",
+    "Mammary",
+    "Eccrine",
+    "Sebaceous"
+   ],
+   "a": 2,
+   "e": "בלוטות eccrine פזורות בכל העור, מפרישות ישירות על פני העור וחשובות לויסות החום.",
+   "eEn": "Eccrine glands are spread over all the skin, secrete directly onto the surface and are important for temperature regulation."
+  },
+  {
+   "q": "The unpleasant odor associated with sweating is caused by:",
+   "o": [
+    "Sebum oxidation",
+    "Dead keratinocytes",
+    "Eccrine sweat itself",
+    "Bacterial decomposition of apocrine secretions"
+   ],
+   "a": 3,
+   "e": "ההפרשה הסמיכה של בלוטות apocrine מזינה חיידקים, והפירוק שלה על ידם יוצר את הריח.",
+   "eEn": "The thick secretion of apocrine glands feeds bacteria, and its breakdown by them produces the odor."
+  },
+  {
+   "q": "Sebaceous glands secrete sebum, which:",
+   "o": [
+    "Produces skin pigment",
+    "Cools the body by evaporation",
+    "Lubricates and waterproofs the skin and has antibacterial properties",
+    "Makes the epidermis vascular"
+   ],
+   "a": 2,
+   "e": "Sebum הוא תערובת שומנים שמסככת את העור והשיער, מונעת איבוד מים, וחומצות השומן בו אנטיבקטריאליות.",
+   "eEn": "Sebum is a mix of lipids that lubricates skin and hair, prevents water loss, and its fatty acids are antibacterial."
+  },
+  {
+   "q": "The most common type of skin cancer is:",
+   "o": [
+    "Squamous cell carcinoma",
+    "Basal cell carcinoma",
+    "Kaposi sarcoma",
+    "Melanoma"
+   ],
+   "a": 1,
+   "e": "BCC הוא הנפוץ ביותר. הוא לא אגרסיבי וכמעט לא שולח גרורות.",
+   "eEn": "BCC is the most common. It is not aggressive and rarely metastasizes."
+  },
+  {
+   "q": "Which skin cancer is the most fatal and arises from pigment-producing cells?",
+   "o": [
+    "Acne",
+    "Melanoma",
+    "Basal cell carcinoma",
+    "Squamous cell carcinoma"
+   ],
+   "a": 1,
+   "e": "מלנומה היא סרטן של melanocytes, לרוב משומה. היא גרורתית מאוד וקשה לגלות אותה מוקדם.",
+   "eEn": "Melanoma is a cancer of melanocytes, often from a mole. It metastasizes readily and is hard to detect early."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "skin",
+    "t": "מבנה העור",
+    "ask": [
+     "corneum",
+     "basale",
+     "epi",
+     "pap",
+     "ret",
+     "dermis",
+     "hypo",
+     "shaft",
+     "follicle",
+     "bulb",
+     "arrector",
+     "seb",
+     "sweat",
+     "vessel",
+     "meissner",
+     "pacinian"
+    ]
+   }
+  ],
+  "sort": [
+   {
+    "t": "באיזו שכבה של העור?",
+    "bins": {
+     "ep": "Epidermis",
+     "de": "Dermis",
+     "hy": "Hypodermis"
+    },
+    "items": [
+     [
+      "Keratinocytes",
+      "ep"
+     ],
+     [
+      "Melanocytes",
+      "ep"
+     ],
+     [
+      "Merkel cells",
+      "ep"
+     ],
+     [
+      "Langerhans cells",
+      "ep"
+     ],
+     [
+      "Meissner corpuscles",
+      "de"
+     ],
+     [
+      "Hair follicles",
+      "de"
+     ],
+     [
+      "Sweat glands",
+      "de"
+     ],
+     [
+      "Blood vessels",
+      "de",
+      "באפידרמיס אין כלי דם."
+     ],
+     [
+      "Elastin and collagen fibers",
+      "de"
+     ],
+     [
+      "Adipose tissue",
+      "hy"
+     ],
+     [
+      "Insulation and cushioning",
+      "hy"
+     ],
+     [
+      "Connects the skin to the fascia",
+      "hy"
+     ]
+    ]
+   },
+   {
+    "t": "באיזו שכבה של האפידרמיס?",
+    "bins": {
+     "ba": "Stratum basale",
+     "sp": "Stratum spinosum",
+     "gr": "Stratum granulosum",
+     "lu": "Stratum lucidum",
+     "co": "Stratum corneum"
+    },
+    "items": [
+     [
+      "Dividing stem cells",
+      "ba"
+     ],
+     [
+      "Melanocytes",
+      "ba"
+     ],
+     [
+      "Merkel cells",
+      "ba"
+     ],
+     [
+      "8–10 layers joined by desmosomes",
+      "sp"
+     ],
+     [
+      "Langerhans cells",
+      "sp"
+     ],
+     [
+      "Keratohyalin; cells start to die",
+      "gr"
+     ],
+     [
+      "Eleidin; only in thick skin",
+      "lu"
+     ],
+     [
+      "15–30 layers of dead cells",
+      "co"
+     ],
+     [
+      "Replaced about every 4 weeks",
+      "co"
+     ]
+    ]
+   },
+   {
+    "t": "איזו בלוטה?",
+    "bins": {
+     "ec": "Eccrine",
+     "ap": "Apocrine",
+     "se": "Sebaceous"
+    },
+    "items": [
+     [
+      "Important for thermoregulation",
+      "ec"
+     ],
+     [
+      "Palms, soles and forehead",
+      "ec"
+     ],
+     [
+      "Secretes directly onto the skin",
+      "ec"
+     ],
+     [
+      "Armpit and areola",
+      "ap"
+     ],
+     [
+      "Thick secretion into the hair follicle",
+      "ap"
+     ],
+     [
+      "Its secretion feeds bacteria (odor)",
+      "ap"
+     ],
+     [
+      "Secretes sebum",
+      "se"
+     ],
+     [
+      "Lubricates and waterproofs skin and hair",
+      "se"
+     ],
+     [
+      "Blocked in acne",
+      "se"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סרטן עור?",
+    "bins": {
+     "bc": "Basal cell carcinoma",
+     "sc": "Squamous cell carcinoma",
+     "me": "Melanoma"
+    },
+    "items": [
+     [
+      "The most common skin cancer",
+      "bc"
+     ],
+     [
+      "Hardly ever metastasizes",
+      "bc"
+     ],
+     [
+      "Keratinocytes of the stratum spinosum",
+      "sc"
+     ],
+     [
+      "More aggressive than BCC",
+      "sc"
+     ],
+     [
+      "Cancer of melanocytes",
+      "me"
+     ],
+     [
+      "Often develops from moles",
+      "me"
+     ],
+     [
+      "The most fatal skin cancer",
+      "me"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "שכבות האפידרמיס מבפנים החוצה",
+    "steps": [
+     "Stratum basale",
+     "Stratum spinosum",
+     "Stratum granulosum",
+     "Stratum lucidum",
+     "Stratum corneum"
+    ],
+    "note": "Stratum lucidum קיים רק בעור עבה."
+   }
+  ]
+ }
+}

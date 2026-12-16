@@ -1,0 +1,254 @@
+{
+ "id": "gen_colligative",
+ "subject": "chem",
+ "group": "matter",
+ "title": "תכונות קוליגטיביות (רשות)",
+ "en": "C4.X Colligative Properties (optional)",
+ "summary": "\n<h3>מהי תכונה קוליגטיבית?</h3>\n<p>תכונה של תמיסה שתלויה <b>רק במספר חלקיקי המומס</b>, ולא בטיבם. שלוש תכונות: <b>הורדת נקודת קיפאון</b>, <b>העלאת נקודת רתיחה</b> ו<b>לחץ אוסמוטי</b>.</p>\n\n<h3>הורדת נקודת קיפאון</h3>\n<div class=\"formula\">ΔT_f = m × K_f</div>\n<ul>\n<li><b>m</b> = מולליות (mol לכל ק״ג ממס). K_f של מים = <b>1.86</b> (בשקף 1.868).</li>\n<li>נקודת הקיפאון החדשה = נקודת הקיפאון של הממס − ΔT_f.</li>\n<li>דוגמה: תמיסה 1.7 m של אתילן גליקול במים: ΔT = 1.7 × 1.868 ≈ 3.18 → קיפאון ב-<b>−3.18°C</b>.</li>\n</ul>\n\n<h3>העלאת נקודת רתיחה</h3>\n<div class=\"formula\">ΔT_b = m × K_b</div>\n<p>K_b של מים = <b>0.512</b>. נקודת הרתיחה החדשה = נקודת הרתיחה של הממס + ΔT_b. דוגמה: כדי להגיע ל-105°C ב-1 ק״ג מים צריך m = 5/0.512 = 9.77 molal.</p>\n\n<h3>מומסים יוניים: גורם ואן הוף</h3>\n<ul>\n<li>מלח יוני מתפרק לכמה חלקיקים, ולכן המולליות האפקטיבית גדולה פי מספר היונים. NaCl → <b>2</b> חלקיקים, Na₂SO₄ ו-CaCl₂ → <b>3</b>, K₃PO₄ → <b>4</b>.</li>\n<li>1 mol NaCl ב-1000 g מים מוריד את הקיפאון ב-2 × 1.868 = 3.73°C.</li>\n<li>מומס מולקולרי (גלוקוז, סוכרוז, אוריאה) = חלקיק אחד.</li>\n<li>לחשוב לפי <b>סך החלקיקים</b>: 0.15 m K₂CO₃ = 0.45 m חלקיקים, ולכן קיפאון נמוך יותר מ-0.35 m גלוקוז.</li>\n</ul>\n\n<h3>לחץ אוסמוטי</h3>\n<ul>\n<li><b>אוסמוזה</b>: מעבר נטו של ממס דרך ממברנה חדירה למחצה לכיוון הריכוז הגבוה יותר של מומס.</li>\n<li><b>לחץ אוסמוטי</b> = הלחץ המינימלי שיש להפעיל כדי לעצור את זרימת הממס.</li>\n</ul>\n<div class=\"formula\">π = c R T</div>\n<p>‏c = מולריות, ‏R = 0.082, ‏T בקלווין. עבור מלחים יוניים מכפילים בספירת החלקיקים. דוגמה: 1 mol Na₂SO₄ ב-5 L ב-25°C: π = (3/5) × 0.082 × 298 ≈ 14.7 atm.</p>\n\n<h3>קביעת מסה מולרית</h3>\n<p>אפשר לקבוע מסה מולרית של מומס לא ידוע מהלחץ האוסמוטי או מ-ΔT: מחשבים c או m, אחר כך מספר מולים, ואז M = m/n. דוגמה: 5.87 mg חלבון ב-10.0 mL, π = 2.45 atm ב-25°C: c = 0.1 mM, n = 1 µmol → M ≈ 5.9 kg/mol.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>לספור חלקיקים, לא ג׳ מולים: Al(NO₃)₃ = 4 חלקיקים.</li>\n<li>ΔT_f מחסירים מ-0°C (למים), ΔT_b מוסיפים ל-100°C.</li>\n<li>מולליות ≠ מולריות: מולליות לפי ק״ג ממס, מולריות לפי ליטר תמיסה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is a colligative property?</h3>\n<p>A property of a solution that depends <b>only on the number of solute particles</b>, not their nature. Three of them: <b>freezing-point depression</b>, <b>boiling-point elevation</b> and <b>osmotic pressure</b>.</p>\n\n<h3>Freezing-point depression</h3>\n<div class=\"formula\">ΔT_f = m × K_f</div>\n<ul>\n<li><b>m</b> = molality (mol per kg solvent). K_f of water = <b>1.86</b> (1.868 on the slide).</li>\n<li>New freezing point = solvent's freezing point − ΔT_f.</li>\n<li>Example: a 1.7 m solution of ethylene glycol in water: ΔT = 1.7 × 1.868 ≈ 3.18 → freezes at <b>−3.18°C</b>.</li>\n</ul>\n\n<h3>Boiling-point elevation</h3>\n<div class=\"formula\">ΔT_b = m × K_b</div>\n<p>K_b of water = <b>0.512</b>. New boiling point = solvent's boiling point + ΔT_b. Example: to reach 105°C in 1 kg of water you need m = 5/0.512 = 9.77 molal.</p>\n\n<h3>Ionic solutes: the van 't Hoff factor</h3>\n<ul>\n<li>An ionic salt breaks into several particles, so the effective molality is multiplied by the number of ions. NaCl → <b>2</b> particles, Na₂SO₄ and CaCl₂ → <b>3</b>, K₃PO₄ → <b>4</b>.</li>\n<li>1 mol NaCl in 1000 g water lowers the freezing point by 2 × 1.868 = 3.73°C.</li>\n<li>A molecular solute (glucose, sucrose, urea) = one particle.</li>\n<li>Think in <b>total particles</b>: 0.15 m K₂CO₃ = 0.45 m particles, so it freezes lower than 0.35 m glucose.</li>\n</ul>\n\n<h3>Osmotic pressure</h3>\n<ul>\n<li><b>Osmosis</b>: net movement of solvent through a semipermeable membrane toward the higher solute concentration.</li>\n<li><b>Osmotic pressure</b> = the minimum pressure that must be applied to stop the solvent flow.</li>\n</ul>\n<div class=\"formula\">π = c R T</div>\n<p>c = molarity, R = 0.082, T in kelvin. For ionic salts multiply by the number of particles. Example: 1 mol Na₂SO₄ in 5 L at 25°C: π = (3/5) × 0.082 × 298 ≈ 14.7 atm.</p>\n\n<h3>Finding molar mass</h3>\n<p>You can find the molar mass of an unknown solute from the osmotic pressure or from ΔT: compute c or m, then moles, then M = m/n. Example: 5.87 mg of a protein in 10.0 mL, π = 2.45 atm at 25°C: c = 0.1 mM, n = 1 µmol → M ≈ 5.9 kg/mol.</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Count particles, not moles of formula units: Al(NO₃)₃ = 4 particles.</li>\n<li>Subtract ΔT_f from 0°C (for water); add ΔT_b to 100°C.</li>\n<li>Molality ≠ molarity: molality is per kg solvent, molarity per liter of solution.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Colligative property",
+   "Depends only on the number of solute particles, not their identity"
+  ],
+  [
+   "Three colligative properties",
+   "Freezing-point depression, boiling-point elevation, osmotic pressure"
+  ],
+  [
+   "Freezing-point depression",
+   "ΔT_f = m × K_f (water K_f = 1.86)"
+  ],
+  [
+   "Boiling-point elevation",
+   "ΔT_b = m × K_b (water K_b = 0.512)"
+  ],
+  [
+   "Ionic solutes",
+   "Multiply m by the number of ions: NaCl 2, Na₂SO₄ 3, K₃PO₄ 4"
+  ],
+  [
+   "Osmosis",
+   "Net movement of solvent through a semipermeable membrane toward higher solute concentration"
+  ],
+  [
+   "Osmotic pressure",
+   "π = cRT (c in mol/L, R = 0.082, T in K)"
+  ],
+  [
+   "Molality",
+   "mol solute per kg solvent"
+  ],
+  [
+   "Use of colligative properties",
+   "Finding the molar mass of an unknown solute"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which aqueous solution has the lowest freezing point (100% dissociation)?",
+   "o": [
+    "0.15 m K₂CO₃",
+    "0.11 m Na₂SO₄",
+    "0.35 m glucose",
+    "0.18 m NaCl"
+   ],
+   "a": 0,
+   "e": "‏K₂CO₃: ‏0.15 × 3 = 0.45 m חלקיקים, הגבוה ביותר. ‏Na₂SO₄ 0.33, ‏NaCl 0.36, גלוקוז 0.35.",
+   "eEn": "K₂CO₃: 0.15 × 3 = 0.45 m particles, the highest. Na₂SO₄ 0.33, NaCl 0.36, glucose 0.35."
+  },
+  {
+   "q": "What is the freezing point of a 1.7 m aqueous solution of ethylene glycol (K_f = 1.868)?",
+   "o": [
+    "0°C",
+    "−1.1°C",
+    "−3.18°C",
+    "3.18°C"
+   ],
+   "a": 2,
+   "e": "‏ΔT = 1.7 × 1.868 = 3.18, ואת זה מחסירים מ-0°C.",
+   "eEn": "ΔT = 1.7 × 1.868 = 3.18, subtracted from 0°C."
+  },
+  {
+   "q": "What is the boiling point of 12.0 g urea (M = 60) in 165 g water? (K_b = 0.52)",
+   "o": [
+    "106.2°C",
+    "100.6°C",
+    "99.4°C",
+    "100.0°C"
+   ],
+   "a": 1,
+   "e": "‏n = 0.2 mol, ‏m = 0.2/0.165 = 1.21 molal, ‏ΔT = 0.63. סה״כ ‏100.6°C.",
+   "eEn": "n = 0.2 mol, m = 0.2/0.165 = 1.21 molal, ΔT = 0.63. Total 100.6°C."
+  },
+  {
+   "q": "A molecular solute (M = 50 g/mol) in 500 g water gives a boiling point of 101.53°C (K_b = 0.51). The mass of solute is:",
+   "o": [
+    "100 g",
+    "30 g",
+    "75 g",
+    "150 g"
+   ],
+   "a": 2,
+   "e": "‏ΔT = 1.53 → ‏m = 3.0 molal → ‏1.5 mol ב-0.5 kg → ‏1.5 × 50 = 75 g.",
+   "eEn": "ΔT = 1.53 → m = 3.0 molal → 1.5 mol in 0.5 kg → 1.5 × 50 = 75 g."
+  },
+  {
+   "q": "Which solution has the highest osmotic pressure at 25°C (100% dissociation)?",
+   "o": [
+    "0.20 M KI",
+    "0.15 M K₃PO₄",
+    "0.45 M sucrose",
+    "0.25 M K₂CO₃"
+   ],
+   "a": 3,
+   "e": "‏K₂CO₃: ‏0.25 × 3 = 0.75, ‏K₃PO₄: ‏0.60, ‏KI: ‏0.40, ‏סוכרוז: 0.45.",
+   "eEn": "K₂CO₃: 0.25 × 3 = 0.75; K₃PO₄: 0.60; KI: 0.40; sucrose: 0.45."
+  },
+  {
+   "q": "How many grams of sucrose (342.3 g/mol) are needed for 2.5 L of solution with π = 14 atm at 25°C (R = 0.0821)?",
+   "o": [
+    "0.57 g",
+    "6.8 g",
+    "2.0 × 10² g",
+    "4.9 × 10² g"
+   ],
+   "a": 3,
+   "e": "‏c = 14/(0.0821 × 298) = 0.572 M, ‏n = 1.43 mol, ‏× 342.3 ≈ 490 g.",
+   "eEn": "c = 14/(0.0821 × 298) = 0.572 M, n = 1.43 mol, × 342.3 ≈ 490 g."
+  },
+  {
+   "q": "Calcium nitrate, Ca(NO₃)₂, in water contributes how many particles per formula unit?",
+   "o": [
+    "3",
+    "5",
+    "1",
+    "2"
+   ],
+   "a": 0,
+   "e": "‏Ca(NO₃)₂ → ‏Ca²⁺ + 2NO₃⁻ = 3 חלקיקים.",
+   "eEn": "Ca(NO₃)₂ → Ca²⁺ + 2NO₃⁻ = 3 particles."
+  },
+  {
+   "q": "Osmotic pressure is defined as:",
+   "o": [
+    "The pressure of vapor above a solution",
+    "The pressure of the solute gas",
+    "The pressure at which a solution boils",
+    "The minimum pressure needed to stop net solvent flow through a semipermeable membrane"
+   ],
+   "a": 3,
+   "e": "זו ההגדרה של לחץ אוסמוטי.",
+   "eEn": "That is the definition of osmotic pressure."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "האם זו תכונה קוליגטיבית?",
+    "bins": {
+     "y": "Colligative property",
+     "n": "Not colligative"
+    },
+    "items": [
+     [
+      "Freezing-point depression",
+      "y"
+     ],
+     [
+      "Boiling-point elevation",
+      "y"
+     ],
+     [
+      "Osmotic pressure",
+      "y"
+     ],
+     [
+      "Vapor-pressure lowering",
+      "y"
+     ],
+     [
+      "The color of the solution",
+      "n",
+      "תכונה קוליגטיבית תלויה רק במספר החלקיקים, לא בזהותם."
+     ],
+     [
+      "The pH of the solution",
+      "n"
+     ],
+     [
+      "The density of the solution",
+      "n"
+     ],
+     [
+      "The taste of the solution",
+      "n"
+     ]
+    ]
+   },
+   {
+    "t": "כמה חלקיקים מתקבלים מיחידת נוסחה אחת?",
+    "bins": {
+     "1": "1 particle",
+     "2": "2 particles",
+     "3": "3 particles",
+     "4": "4 particles"
+    },
+    "items": [
+     [
+      "Glucose",
+      "1"
+     ],
+     [
+      "Ethanol",
+      "1"
+     ],
+     [
+      "Sucrose",
+      "1"
+     ],
+     [
+      "NaCl",
+      "2"
+     ],
+     [
+      "KBr",
+      "2"
+     ],
+     [
+      "MgSO₄",
+      "2"
+     ],
+     [
+      "Na₂SO₄",
+      "3"
+     ],
+     [
+      "CaCl₂",
+      "3"
+     ],
+     [
+      "K₃PO₄",
+      "4"
+     ],
+     [
+      "AlCl₃",
+      "4"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "ירידה בנקודת הקפיאה, מהקטנה לגדולה (תמיסות של 1 מולל)",
+    "steps": [
+     "Glucose",
+     "NaCl",
+     "CaCl₂",
+     "AlCl₃"
+    ],
+    "note": "הירידה פרופורציונית למספר החלקיקים: 1, 2, 3 ו-4."
+   }
+  ]
+ }
+}

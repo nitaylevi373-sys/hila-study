@@ -1,0 +1,495 @@
+{
+ "id": "proteins",
+ "subject": "bio",
+ "group": "basic",
+ "title": "חלבונים",
+ "en": "1.10 Proteins",
+ "summary": "\n<h3>מבוא</h3>\n<ul>\n<li>חלבונים = <b>יותר מ-50%</b> מהמסה היבשה של רוב התאים, ומעורבים כמעט בכל דבר.</li>\n<li>כולם בנויים מאותן <b>20 חומצות אמינו</b>. הקשר ביניהן = <b>peptide bond</b>. שרשרת לא מסועפת = <b>polypeptide</b>.</li>\n<li>חלבון = פוליפפטיד אחד או יותר, מקופלים למבנה <b>תלת-ממדי</b> מסוים.</li>\n</ul>\n\n<h3>חומצות אמינו</h3>\n<ul>\n<li>במרכז: <b>α-carbon</b>, ועליו <b>amino group</b> (NH₂), <b>carboxyl group</b> (COOH) ו<b>שרשרת צד (R group)</b> ייחודית.</li>\n<li>לפי שרשרת הצד: <b>nonpolar</b> = הידרופובית · <b>polar</b> = הידרופילית · <b>acidic</b> = שלילית (COOH בשרשרת) · <b>basic</b> = חיובית (NH₂ בשרשרת).</li>\n<li><b>Essential</b> – חייבים לקבל מהמזון. יש <b>9</b>: histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine. <b>Non-essential</b> – הגוף מייצר.</li>\n<li>במים: האמינו מקבל H⁺ ← <b>NH₃⁺</b> (בסיס); הקרבוקסיל מאבד H⁺ ← <b>COO⁻</b> (חומצה).</li>\n</ul>\n<div class=\"tip\">טריק ל-9 החיוניות: <b>PVT TIM HaLL</b> – Phenylalanine, Valine, Threonine, Tryptophan, Isoleucine, Methionine, Histidine, Leucine, Lysine.</div>\n\n<h3>פוליפפטידים</h3>\n<ul>\n<li>קשר פפטידי נוצר ב<b>דהידרציה</b> בין COOH של חומצה אחת ל-NH₂ של הבאה. פירוק – <b>הידרוליזה</b>.</li>\n<li>השלד: ⋯N–C–C–N–C–C⋯; שרשראות הצד בולטות ממנו.</li>\n<li>קצה עם NH₂ חופשי = <b>N-terminus</b>; קצה עם COOH חופשי = <b>C-terminus</b>.</li>\n</ul>\n\n<h3>ארבע רמות המבנה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>רמה</th><th>מה זה</th><th>מה מחזיק</th></tr>\n<tr><td><b>Primary</b></td><td><b>רצף</b> חומצות האמינו; כותבים מ-N ל-C</td><td>קשרים פפטידיים</td></tr>\n<tr><td><b>Secondary</b></td><td><b>α-helix</b> (קשר מימן כל חומצת אמינו רביעית) ו-<b>β-sheet</b> (קטעים זה לצד זה)</td><td><b>קשרי מימן</b> בין חלקי <b>השלד</b> באזור מקומי</td></tr>\n<tr><td><b>Tertiary</b></td><td><b>הצורה הכוללת</b> של פוליפפטיד</td><td>אינטראקציות בין <b>שרשראות הצד</b>: הידרופוביות (בליבה), Van der Waals, קשרי מימן, יוניים, <b>disulfide bridges</b> (S–S בין שני <b>cysteine</b>)</td></tr>\n<tr><td><b>Quaternary</b></td><td>כמה פוליפפטידים יחד (<b>dimer</b> = 2, <b>tetramer</b> = 4)</td><td>אותם כוחות כמו ב-tertiary</td></tr></table></div>\n\n<h3>חלבונים כדוריים וסיביים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Globular</th><th>Fibrous</th></tr>\n<tr><td>צורה</td><td>כדורית, מורכבת</td><td>ארוכה וצרה</td></tr>\n<tr><td>תפקיד</td><td><b>תפקודי</b> (מטבולי) – זרזים, הובלה</td><td><b>מבני</b></td></tr>\n<tr><td>רצף</td><td>לא סדיר</td><td>חוזר</td></tr>\n<tr><td>מסיסות</td><td><b>מסיסים</b> (שרשראות הידרופיליות בחוץ)</td><td>לא מסיסים</td></tr>\n<tr><td>רגישות ל-pH וחום</td><td><b>רגישים</b></td><td>לא מאוד</td></tr>\n<tr><td>דוגמאות</td><td>אנזימים, הורמונים, <b>hemoglobin</b></td><td>myosin, actin, <b>keratin</b>, elastin, <b>collagen</b></td></tr></table></div>\n\n<h3>Chaperones ו-Denaturation</h3>\n<ul>\n<li><b>Chaperones</b> – עוזרים לקיפול. רבים הם <b>heat-shock proteins</b> – מיוצרים הרבה אחרי חשיפה לחום.</li>\n<li><b>Denaturation</b> – ב-pH קיצוני או בחום, החלבון <b>מאבד את המבנה</b> ← מאבד את <b>התפקוד</b>.</li>\n</ul>\n\n<h3>תפקידי חלבונים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>דוגמה</th></tr>\n<tr><td><b>Enzymatic</b> – זרזים</td><td>אנזימי עיכול</td></tr>\n<tr><td><b>Defensive</b> – הגנה</td><td><b>Antibodies</b></td></tr>\n<tr><td><b>Storage</b> – אגירת חומצות אמינו</td><td><b>Ovalbumin</b> (חלבון הביצה)</td></tr>\n<tr><td><b>Transport</b></td><td><b>Hemoglobin</b> – מוביל חמצן</td></tr>\n<tr><td><b>Hormonal</b> – תיאום</td><td><b>Insulin</b> – מווסת סוכר בדם</td></tr>\n<tr><td><b>Receptor</b> – תגובה לגירוי</td><td>קולטנים בקרום תאי עצב</td></tr>\n<tr><td><b>Contractile / motor</b></td><td><b>Actin + myosin</b></td></tr>\n<tr><td><b>Structural</b> – תמיכה</td><td><b>Keratin</b> (שיער, ציפורניים, נוצות, קרניים)</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Secondary = קשרי מימן ב<b>שלד</b>; tertiary = אינטראקציות בין <b>שרשראות הצד</b>.</li>\n<li>Disulfide bridge – בין שני <b>cysteine</b>.</li>\n<li>Quaternary רק בחלבון עם <b>יותר מפוליפפטיד אחד</b>.</li>\n<li>Globular = מסיס ורגיש; fibrous = לא מסיס ויציב.</li>\n<li>Denaturation פוגע במבנה ולכן בתפקוד – לא ברצף (primary).</li>\n<li>9 חומצות אמינו חיוניות.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Introduction</h3>\n<ul>\n<li>Proteins = <b>more than 50%</b> of the dry mass of most cells, and take part in almost everything.</li>\n<li>All are built from the same <b>20 amino acids</b>. The bond between them = a <b>peptide bond</b>. An unbranched chain = a <b>polypeptide</b>.</li>\n<li>A protein = one or more polypeptides, folded into a specific <b>3D</b> structure.</li>\n</ul>\n\n<h3>Amino acids</h3>\n<ul>\n<li>In the center: the <b>α-carbon</b>, bearing an <b>amino group</b> (NH₂), a <b>carboxyl group</b> (COOH) and a unique <b>side chain (R group)</b>.</li>\n<li>By side chain: <b>nonpolar</b> = hydrophobic · <b>polar</b> = hydrophilic · <b>acidic</b> = negative (COOH in the chain) · <b>basic</b> = positive (NH₂ in the chain).</li>\n<li><b>Essential</b> – must come from the diet. There are <b>9</b>: histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine. <b>Non-essential</b> – made by the body.</li>\n<li>In water: the amino group gains H⁺ → <b>NH₃⁺</b> (base); the carboxyl loses H⁺ → <b>COO⁻</b> (acid).</li>\n</ul>\n<div class=\"tip\">Trick for the 9 essentials: <b>PVT TIM HaLL</b> – Phenylalanine, Valine, Threonine, Tryptophan, Isoleucine, Methionine, Histidine, Leucine, Lysine.</div>\n\n<h3>Polypeptides</h3>\n<ul>\n<li>A peptide bond forms by <b>dehydration</b> between the COOH of one amino acid and the NH₂ of the next. Breakdown – <b>hydrolysis</b>.</li>\n<li>The backbone: ⋯N–C–C–N–C–C⋯; side chains extend from it.</li>\n<li>The end with a free NH₂ = <b>N-terminus</b>; the end with a free COOH = <b>C-terminus</b>.</li>\n</ul>\n\n<h3>The four levels of structure</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Level</th><th>What it is</th><th>What holds it</th></tr>\n<tr><td><b>Primary</b></td><td>The <b>sequence</b> of amino acids; written N → C</td><td>Peptide bonds</td></tr>\n<tr><td><b>Secondary</b></td><td><b>α-helix</b> (H bond every fourth amino acid) and <b>β-sheet</b> (segments side by side)</td><td><b>Hydrogen bonds</b> between parts of the <b>backbone</b> in a local region</td></tr>\n<tr><td><b>Tertiary</b></td><td>The <b>overall shape</b> of a polypeptide</td><td>Interactions between <b>side chains</b>: hydrophobic (in the core), Van der Waals, hydrogen bonds, ionic, <b>disulfide bridges</b> (S–S between two <b>cysteines</b>)</td></tr>\n<tr><td><b>Quaternary</b></td><td>Several polypeptides together (<b>dimer</b> = 2, <b>tetramer</b> = 4)</td><td>The same forces as tertiary</td></tr></table></div>\n\n<h3>Globular and fibrous proteins</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Globular</th><th>Fibrous</th></tr>\n<tr><td>Shape</td><td>Round, complex</td><td>Long and narrow</td></tr>\n<tr><td>Role</td><td><b>Functional</b> (metabolic) – catalysis, transport</td><td><b>Structural</b></td></tr>\n<tr><td>Sequence</td><td>Irregular</td><td>Repetitive</td></tr>\n<tr><td>Solubility</td><td><b>Soluble</b> (hydrophilic side chains outside)</td><td>Insoluble</td></tr>\n<tr><td>Sensitivity to pH and heat</td><td><b>Sensitive</b></td><td>Not very</td></tr>\n<tr><td>Examples</td><td>Enzymes, hormones, <b>hemoglobin</b></td><td>Myosin, actin, <b>keratin</b>, elastin, <b>collagen</b></td></tr></table></div>\n\n<h3>Chaperones and denaturation</h3>\n<ul>\n<li><b>Chaperones</b> – help folding. Many are <b>heat-shock proteins</b> – made in large amounts after heat exposure.</li>\n<li><b>Denaturation</b> – at extreme pH or high temperature the protein <b>loses its structure</b> → loses its <b>function</b>.</li>\n</ul>\n\n<h3>Protein functions</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Example</th></tr>\n<tr><td><b>Enzymatic</b> – catalysis</td><td>Digestive enzymes</td></tr>\n<tr><td><b>Defensive</b> – protection</td><td><b>Antibodies</b></td></tr>\n<tr><td><b>Storage</b> – storing amino acids</td><td><b>Ovalbumin</b> (egg white)</td></tr>\n<tr><td><b>Transport</b></td><td><b>Hemoglobin</b> – carries oxygen</td></tr>\n<tr><td><b>Hormonal</b> – coordination</td><td><b>Insulin</b> – regulates blood sugar</td></tr>\n<tr><td><b>Receptor</b> – response to stimuli</td><td>Receptors in nerve cell membranes</td></tr>\n<tr><td><b>Contractile / motor</b></td><td><b>Actin + myosin</b></td></tr>\n<tr><td><b>Structural</b> – support</td><td><b>Keratin</b> (hair, nails, feathers, horns)</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Secondary = hydrogen bonds in the <b>backbone</b>; tertiary = interactions between <b>side chains</b>.</li>\n<li>A disulfide bridge – between two <b>cysteines</b>.</li>\n<li>Quaternary exists only in proteins with <b>more than one polypeptide</b>.</li>\n<li>Globular = soluble and sensitive; fibrous = insoluble and stable.</li>\n<li>Denaturation damages the shape and so the function – not the sequence (primary).</li>\n<li>9 essential amino acids.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Share of proteins in cell dry mass",
+   "More than 50%"
+  ],
+  [
+   "Number of amino acids in proteins",
+   "20"
+  ],
+  [
+   "Peptide bond",
+   "Bond between amino acids, formed by dehydration"
+  ],
+  [
+   "Polypeptide",
+   "An unbranched polymer of amino acids"
+  ],
+  [
+   "Amino acid structure",
+   "α-carbon with an amino group, a carboxyl group, H and an R side chain"
+  ],
+  [
+   "Side-chain groups of amino acids",
+   "Nonpolar (hydrophobic), polar (hydrophilic), acidic (−), basic (+)"
+  ],
+  [
+   "Essential amino acids",
+   "9 that must come from the diet: His, Ile, Leu, Lys, Met, Phe, Thr, Trp, Val"
+  ],
+  [
+   "Amino acids in water",
+   "Amino group → NH₃⁺; carboxyl group → COO⁻"
+  ],
+  [
+   "N-terminus and C-terminus",
+   "N-terminus: free amino end\nC-terminus: free carboxyl end"
+  ],
+  [
+   "Primary structure",
+   "The amino acid sequence, written N → C"
+  ],
+  [
+   "Secondary structure",
+   "α-helix and β-sheet held by backbone hydrogen bonds"
+  ],
+  [
+   "α-helix",
+   "Coil held by hydrogen bonds between every fourth amino acid"
+  ],
+  [
+   "Tertiary structure",
+   "Overall 3D shape from side-chain interactions"
+  ],
+  [
+   "Disulfide bridge",
+   "Covalent S–S bond between two cysteine side chains"
+  ],
+  [
+   "Quaternary structure",
+   "Aggregation of two or more polypeptide subunits (dimer, tetramer)"
+  ],
+  [
+   "Globular proteins",
+   "Round, soluble, functional, sensitive to pH and heat (enzymes, hemoglobin)"
+  ],
+  [
+   "Fibrous proteins",
+   "Long, insoluble, structural, repetitive sequence (keratin, collagen, actin)"
+  ],
+  [
+   "Chaperones",
+   "Molecules that help proteins fold; many are heat-shock proteins"
+  ],
+  [
+   "Denaturation",
+   "Loss of protein structure (and function) at extreme pH or high temperature"
+  ],
+  [
+   "Ovalbumin",
+   "Storage protein of egg white"
+  ],
+  [
+   "Hemoglobin",
+   "Transport protein carrying oxygen"
+  ],
+  [
+   "Insulin",
+   "Hormonal protein that regulates blood sugar"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "All proteins are built from a set of how many amino acids?",
+   "o": [
+    "64",
+    "9",
+    "4",
+    "20"
+   ],
+   "a": 3,
+   "e": "20 חומצות אמינו.",
+   "eEn": "20 amino acids."
+  },
+  {
+   "q": "The bond between two amino acids is a:",
+   "o": [
+    "Phosphodiester bond",
+    "Peptide bond",
+    "Glycosidic bond",
+    "Ester bond"
+   ],
+   "a": 1,
+   "e": "קשר פפטידי, נוצר בדהידרציה.",
+   "eEn": "A peptide bond, formed by dehydration."
+  },
+  {
+   "q": "What makes each amino acid unique?",
+   "o": [
+    "The amino group",
+    "The side chain (R group)",
+    "The α-carbon",
+    "The carboxyl group"
+   ],
+   "a": 1,
+   "e": "שרשרת הצד קובעת את התכונות.",
+   "eEn": "The side chain determines its properties."
+  },
+  {
+   "q": "Amino acids with nonpolar side chains are:",
+   "o": [
+    "Negatively charged",
+    "Hydrophobic",
+    "Hydrophilic",
+    "Positively charged"
+   ],
+   "a": 1,
+   "e": "שרשרת לא-קוטבית ← הידרופובית.",
+   "eEn": "Nonpolar side chain → hydrophobic."
+  },
+  {
+   "q": "Acidic amino acids have side chains that are generally:",
+   "o": [
+    "Negative, due to a carboxyl group",
+    "Uncharged",
+    "Nonpolar",
+    "Positive"
+   ],
+   "a": 0,
+   "e": "COOH בשרשרת הצד ← מטען שלילי.",
+   "eEn": "COOH in the side chain → negative charge."
+  },
+  {
+   "q": "How many essential amino acids are there?",
+   "o": [
+    "12",
+    "20",
+    "9",
+    "5"
+   ],
+   "a": 2,
+   "e": "9 – חייבים לקבל מהמזון.",
+   "eEn": "9 – must come from the diet."
+  },
+  {
+   "q": "In water, the amino group of an amino acid becomes:",
+   "o": [
+    "NH₄⁻",
+    "NH₂⁻",
+    "COO⁻",
+    "NH₃⁺"
+   ],
+   "a": 3,
+   "e": "האמינו מקבל H⁺ ← NH₃⁺.",
+   "eEn": "The amino group gains H⁺ → NH₃⁺."
+  },
+  {
+   "q": "The end of a polypeptide with a free amino group is the:",
+   "o": [
+    "C-terminus",
+    "α-terminus",
+    "N-terminus",
+    "R-terminus"
+   ],
+   "a": 2,
+   "e": "N-terminus; הקצה השני – C-terminus.",
+   "eEn": "N-terminus; the other end – C-terminus."
+  },
+  {
+   "q": "The primary structure of a protein is:",
+   "o": [
+    "Its sequence of amino acids",
+    "Its α-helices",
+    "Its overall 3D shape",
+    "Its subunits"
+   ],
+   "a": 0,
+   "e": "Primary = הרצף.",
+   "eEn": "Primary = the sequence."
+  },
+  {
+   "q": "α-helices and β-sheets are examples of:",
+   "o": [
+    "Quaternary structure",
+    "Secondary structure",
+    "Primary structure",
+    "Tertiary structure"
+   ],
+   "a": 1,
+   "e": "מבנה שניוני – קשרי מימן בשלד.",
+   "eEn": "Secondary structure – backbone hydrogen bonds."
+  },
+  {
+   "q": "Secondary structure is held together mainly by:",
+   "o": [
+    "Peptide bonds only",
+    "Disulfide bridges",
+    "Ionic bonds between side chains",
+    "Hydrogen bonds between backbone groups"
+   ],
+   "a": 3,
+   "e": "קשרי מימן בין חלקים מקומיים של השלד.",
+   "eEn": "Hydrogen bonds between local parts of the backbone."
+  },
+  {
+   "q": "Tertiary structure results from:",
+   "o": [
+    "Interactions between side chains",
+    "Several polypeptides aggregating",
+    "The amino acid sequence only",
+    "Backbone hydrogen bonds only"
+   ],
+   "a": 0,
+   "e": "אינטראקציות בין שרשראות הצד.",
+   "eEn": "Interactions between side chains."
+  },
+  {
+   "q": "Disulfide bridges form between two molecules of:",
+   "o": [
+    "Methionine",
+    "Glycine",
+    "Cysteine",
+    "Lysine"
+   ],
+   "a": 2,
+   "e": "ל-cysteine יש SH; שני S יוצרים S–S.",
+   "eEn": "Cysteine has SH; two S atoms form S–S."
+  },
+  {
+   "q": "In tertiary structure, hydrophobic amino acids usually cluster:",
+   "o": [
+    "In the quaternary interface only",
+    "In the core of the protein, away from water",
+    "On the surface, facing water",
+    "At the N-terminus"
+   ],
+   "a": 1,
+   "e": "הם מתרחקים מהמים לליבת החלבון.",
+   "eEn": "They move away from water into the protein core."
+  },
+  {
+   "q": "A protein made of four polypeptide subunits shows quaternary structure and is called a:",
+   "o": [
+    "Tetramer",
+    "Monomer",
+    "Trimer",
+    "Dimer"
+   ],
+   "a": 0,
+   "e": "Tetramer = 4; dimer = 2.",
+   "eEn": "Tetramer = 4; dimer = 2."
+  },
+  {
+   "q": "Which is a property of globular proteins?",
+   "o": [
+    "Mainly structural",
+    "Sensitive to pH and temperature",
+    "Insoluble in water",
+    "Repetitive amino acid sequences"
+   ],
+   "a": 1,
+   "e": "כדוריים – מסיסים, תפקודיים ורגישים.",
+   "eEn": "Globular – soluble, functional and sensitive."
+  },
+  {
+   "q": "Which is a fibrous protein?",
+   "o": [
+    "Hemoglobin",
+    "Collagen",
+    "An enzyme",
+    "Insulin"
+   ],
+   "a": 1,
+   "e": "Collagen, keratin, actin, myosin, elastin – סיביים.",
+   "eEn": "Collagen, keratin, actin, myosin, elastin – fibrous."
+  },
+  {
+   "q": "Many chaperones are called heat-shock proteins because:",
+   "o": [
+    "They work only in hot animals",
+    "They are produced in large quantities after exposure to high temperature",
+    "They are destroyed by heat",
+    "They produce heat"
+   ],
+   "a": 1,
+   "e": "הם מיוצרים הרבה אחרי חשיפה לחום, כדי לתקן קיפול.",
+   "eEn": "They are made in large amounts after heat, to fix folding."
+  },
+  {
+   "q": "Denaturation of a protein:",
+   "o": [
+    "Adds new peptide bonds",
+    "Only happens in fibrous proteins",
+    "Causes loss of structure and therefore loss of function",
+    "Breaks the amino acid sequence"
+   ],
+   "a": 2,
+   "e": "חום או pH קיצוני ← אובדן המבנה והתפקוד.",
+   "eEn": "Heat or extreme pH → loss of shape and function."
+  },
+  {
+   "q": "Hemoglobin is an example of which protein function?",
+   "o": [
+    "Structural",
+    "Storage",
+    "Hormonal",
+    "Transport"
+   ],
+   "a": 3,
+   "e": "המוגלובין מוביל חמצן.",
+   "eEn": "Hemoglobin carries oxygen."
+  },
+  {
+   "q": "Ovalbumin in egg white is an example of a:",
+   "o": [
+    "Receptor protein",
+    "Defensive protein",
+    "Contractile protein",
+    "Storage protein"
+   ],
+   "a": 3,
+   "e": "אוגר חומצות אמינו לעובר.",
+   "eEn": "It stores amino acids for the embryo."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו רמת מבנה?",
+    "bins": {
+     "p": "Primary",
+     "s": "Secondary",
+     "t": "Tertiary",
+     "q": "Quaternary"
+    },
+    "items": [
+     [
+      "Sequence of amino acids",
+      "p"
+     ],
+     [
+      "Written from N- to C-terminus",
+      "p"
+     ],
+     [
+      "α-helix",
+      "s"
+     ],
+     [
+      "β-sheet",
+      "s"
+     ],
+     [
+      "Hydrogen bonds between backbone groups",
+      "s"
+     ],
+     [
+      "Disulfide bridges between cysteines",
+      "t"
+     ],
+     [
+      "Hydrophobic side chains clustered in the core",
+      "t"
+     ],
+     [
+      "Overall 3D shape of one polypeptide",
+      "t"
+     ],
+     [
+      "Hemoglobin’s four subunits",
+      "q"
+     ],
+     [
+      "A dimer of two polypeptides",
+      "q"
+     ]
+    ]
+   },
+   {
+    "t": "כדורי או סיבי?",
+    "bins": {
+     "g": "Globular",
+     "f": "Fibrous"
+    },
+    "items": [
+     [
+      "Enzymes",
+      "g"
+     ],
+     [
+      "Hemoglobin",
+      "g"
+     ],
+     [
+      "Insulin",
+      "g"
+     ],
+     [
+      "Soluble in water",
+      "g"
+     ],
+     [
+      "Sensitive to pH and heat",
+      "g"
+     ],
+     [
+      "Keratin",
+      "f"
+     ],
+     [
+      "Collagen",
+      "f"
+     ],
+     [
+      "Actin",
+      "f"
+     ],
+     [
+      "Repetitive amino acid sequence",
+      "f"
+     ]
+    ]
+   },
+   {
+    "t": "מה התפקיד של החלבון?",
+    "bins": {
+     "en": "Enzymatic",
+     "de": "Defensive",
+     "st": "Storage",
+     "tr": "Transport",
+     "ho": "Hormonal",
+     "co": "Contractile",
+     "su": "Structural"
+    },
+    "items": [
+     [
+      "Digestive enzymes",
+      "en"
+     ],
+     [
+      "Antibodies",
+      "de"
+     ],
+     [
+      "Ovalbumin",
+      "st"
+     ],
+     [
+      "Hemoglobin",
+      "tr"
+     ],
+     [
+      "Insulin",
+      "ho"
+     ],
+     [
+      "Myosin",
+      "co"
+     ],
+     [
+      "Keratin in hair",
+      "su"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "id": "meiosis",
+ "subject": "bio",
+ "group": "cell",
+ "title": "מיוזה",
+ "en": "2.11 Meiosis",
+ "summary": "\n<h3>רבייה א-מינית מול מינית</h3>\n<ul>\n<li><b>Asexual</b> – הורה אחד; חלוקה מיטוטית; הצאצאים הם <b>clones</b> – עותק מדויק.</li>\n<li><b>Sexual</b> – שני הורים; לכל צאצא שילוב גנים ייחודי, שונה מההורים ומהאחים.</li>\n</ul>\n\n<h3>סוגי כרומוזומים באדם</h3>\n<ul>\n<li>בכל תא סומטי <b>46</b> כרומוזומים (ה-<b>karyotype</b>): 23 מהאם ו-23 מהאב.</li>\n<li><b>Homologous chromosomes</b> – 23 זוגות; בשני בני הזוג יש גנים לאותן תכונות.</li>\n<li><b>Sex chromosomes</b> – X ו-Y. נקבה XX, זכר XY. רק חלקים קטנים מ-X ו-Y הומולוגיים.</li>\n<li><b>Autosomes</b> – כל השאר: <b>22 זוגות</b>.</li>\n</ul>\n\n<h3>הפלואידי ודיפלואידי</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Diploid (2n)</th><th>Haploid (n)</th></tr>\n<tr><td>סטים</td><td>שניים</td><td>אחד</td></tr>\n<tr><td>באדם</td><td>2n = 46</td><td>n = 23</td></tr>\n<tr><td>תאים</td><td>תאים סומטיים, zygote</td><td>gametes: ova (ביצית), sperm (זרע)</td></tr></table></div>\n<div class=\"tip\">אחרי שכפול DNA התא <b>עדיין 2n</b> – יש בו רק שני סטים של מידע, פשוט כל אחד מועתק.</div>\n\n<h3>מחזור החיים</h3>\n<ul>\n<li>זרע (n) + ביצית (n) ← <b>fertilization</b> ← <b>zygote</b> (2n) ← הרבה חלוקות מיטוזה ← אדם שלם.</li>\n<li>הגונדות (שחלות, אשכים) מייצרות גמטות ב-<b>meiosis</b>, שמורידה מ-2n ל-n.</li>\n<li>אם הגמטות לא היו הפלואידיות, ההפריה הייתה יוצרת 4n (92 כרומוזומים).</li>\n</ul>\n\n<h3>מיוזה I – מפרידה הומולוגים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>שלב</th><th>מה קורה</th></tr>\n<tr><td><b>Prophase I</b></td><td>מעטפת מתפרקת, כרומוזומים מתעבים; הומולוגים מתחברים (<b>synapsis</b>) ומחליפים קטעים (<b>crossing over</b>) באזורי X שנקראים <b>chiasmata</b></td></tr>\n<tr><td><b>Prometaphase I</b></td><td>מיקרוטובולים נקשרים; כל הומולוג פונה לקוטב אחר; המעטפת מתפרקת לגמרי</td></tr>\n<tr><td><b>Metaphase I</b></td><td><b>זוגות</b> הומולוגים על ה-metaphase plate; שתי הכרומטידות של הומולוג קשורות לאותו קוטב</td></tr>\n<tr><td><b>Anaphase I</b></td><td>ההומולוגים נפרדים (<b>segregation</b>); <b>האחיות נשארות מחוברות</b></td></tr>\n<tr><td><b>Telophase I + cytokinesis</b></td><td>שני תאים <b>הפלואידיים</b> (23), אבל כל כרומוזום עדיין עשוי משתי כרומטידות – <b>לא זהות</b> בגלל crossing over</td></tr></table></div>\n<p><b>אין שכפול DNA בין מיוזה I למיוזה II!</b></p>\n\n<h3>מיוזה II – כמו מיטוזה</h3>\n<p>אותו תהליך כמו מיטוזה (prophase II ← prometaphase II ← metaphase II ← anaphase II ← telophase II), עם שני הבדלים: התא <b>הפלואידי</b>, והאחיות <b>לא זהות</b>. ב-anaphase II האחיות נפרדות.</p>\n<p>בסוף: <b>4 תאים הפלואידיים</b>, עם כרומוזומים לא מוכפלים, כולם שונים גנטית זה מזה ומתא האם.</p>\n\n<h3>מיטוזה מול מיוזה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Mitosis</th><th>Meiosis</th></tr>\n<tr><td>חלוקות</td><td>1</td><td>2</td></tr>\n<tr><td>תאי בת</td><td>2, דיפלואידיים</td><td>4, הפלואידיים</td></tr>\n<tr><td>גנטית</td><td>זהים להורה</td><td>שונים</td></tr>\n<tr><td>Synapsis + crossing over</td><td>אין</td><td>ב-prophase I</td></tr>\n<tr><td>על ה-metaphase plate</td><td>כרומוזומים בודדים</td><td>זוגות הומולוגים (metaphase I)</td></tr>\n<tr><td>מה נפרד ב-anaphase</td><td>כרומטידות אחיות</td><td>הומולוגים (I), אחיות (II)</td></tr></table></div>\n\n<h3>3 מקורות לשונות גנטית</h3>\n<ol>\n<li><b>Independent assortment</b> – כל זוג הומולוגים מתחלק אקראית (50%) ובאופן בלתי תלוי. מספר הצירופים: <b>2ⁿ</b>.</li>\n<li><b>Crossing over</b> – בממוצע <b>1–3</b> אירועים לכל זוג כרומוזומים.</li>\n<li><b>Random fertilization</b> – כל זרע יכול להפרות כל ביצית.</li>\n</ol>\n<div class=\"formula\">n = 3 → 2³ = 8 · humans: 2²³ ≈ 8.4 million gametes · 2²³ × 2²³ ≈ 70 trillion zygotes</div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>ב-anaphase I נפרדים <b>הומולוגים</b>, לא אחיות.</li>\n<li>אחרי S התא עדיין 2n; אחרי מיוזה I הוא כבר n (למרות שהכרומוזומים מוכפלים).</li>\n<li>2ⁿ – כאשר n הוא המספר ה<b>הפלואידי</b> (23 באדם, לא 46).</li>\n<li>22 זוגות אוטוזומים + זוג אחד של כרומוזומי מין = 23 זוגות.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Asexual vs sexual reproduction</h3>\n<ul>\n<li><b>Asexual</b> – one parent; mitotic division; offspring are <b>clones</b> – exact copies.</li>\n<li><b>Sexual</b> – two parents; each offspring has a unique gene combination, different from its parents and siblings.</li>\n</ul>\n\n<h3>Types of human chromosomes</h3>\n<ul>\n<li>Every somatic cell has <b>46</b> chromosomes (the <b>karyotype</b>): 23 from the mother and 23 from the father.</li>\n<li><b>Homologous chromosomes</b> – 23 pairs; both members carry genes for the same traits.</li>\n<li><b>Sex chromosomes</b> – X and Y. Female XX, male XY. Only small parts of X and Y are homologous.</li>\n<li><b>Autosomes</b> – all the rest: <b>22 pairs</b>.</li>\n</ul>\n\n<h3>Haploid and diploid</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Diploid (2n)</th><th>Haploid (n)</th></tr>\n<tr><td>Sets</td><td>Two</td><td>One</td></tr>\n<tr><td>In humans</td><td>2n = 46</td><td>n = 23</td></tr>\n<tr><td>Cells</td><td>Somatic cells, zygote</td><td>Gametes: ova (eggs), sperm</td></tr></table></div>\n<div class=\"tip\">After DNA replication the cell is <b>still 2n</b> – it has only two sets of information, each simply copied.</div>\n\n<h3>The life cycle</h3>\n<ul>\n<li>Sperm (n) + egg (n) → <b>fertilization</b> → <b>zygote</b> (2n) → many mitotic divisions → a whole person.</li>\n<li>The gonads (ovaries, testes) produce gametes by <b>meiosis</b>, which reduces 2n to n.</li>\n<li>If gametes were not haploid, fertilization would produce 4n (92 chromosomes).</li>\n</ul>\n\n<h3>Meiosis I – separates homologs</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Phase</th><th>What happens</th></tr>\n<tr><td><b>Prophase I</b></td><td>Envelope breaks down, chromosomes condense; homologs pair up (<b>synapsis</b>) and exchange segments (<b>crossing over</b>) at X-shaped regions called <b>chiasmata</b></td></tr>\n<tr><td><b>Prometaphase I</b></td><td>Microtubules attach; each homolog faces a different pole; the envelope is fully gone</td></tr>\n<tr><td><b>Metaphase I</b></td><td>Homologous <b>pairs</b> on the metaphase plate; both chromatids of a homolog attach to the same pole</td></tr>\n<tr><td><b>Anaphase I</b></td><td>Homologs separate (<b>segregation</b>); <b>sister chromatids stay attached</b></td></tr>\n<tr><td><b>Telophase I + cytokinesis</b></td><td>Two <b>haploid</b> cells (23), but each chromosome still has two chromatids – <b>not identical</b> because of crossing over</td></tr></table></div>\n<p><b>No DNA replication between meiosis I and meiosis II!</b></p>\n\n<h3>Meiosis II – like mitosis</h3>\n<p>The same process as mitosis (prophase II → prometaphase II → metaphase II → anaphase II → telophase II), with two differences: the cell is <b>haploid</b>, and the sisters are <b>not identical</b>. In anaphase II the sisters separate.</p>\n<p>At the end: <b>4 haploid cells</b> with unduplicated chromosomes, all genetically different from each other and from the parent cell.</p>\n\n<h3>Mitosis vs meiosis</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Mitosis</th><th>Meiosis</th></tr>\n<tr><td>Divisions</td><td>1</td><td>2</td></tr>\n<tr><td>Daughter cells</td><td>2, diploid</td><td>4, haploid</td></tr>\n<tr><td>Genetically</td><td>Identical to parent</td><td>Different</td></tr>\n<tr><td>Synapsis + crossing over</td><td>None</td><td>In prophase I</td></tr>\n<tr><td>On the metaphase plate</td><td>Single chromosomes</td><td>Homologous pairs (metaphase I)</td></tr>\n<tr><td>What separates in anaphase</td><td>Sister chromatids</td><td>Homologs (I), sisters (II)</td></tr></table></div>\n\n<h3>3 sources of genetic variation</h3>\n<ol>\n<li><b>Independent assortment</b> – each homologous pair sorts randomly (50%) and independently. Number of combinations: <b>2ⁿ</b>.</li>\n<li><b>Crossing over</b> – on average <b>1–3</b> events per chromosome pair.</li>\n<li><b>Random fertilization</b> – any sperm can fertilize any egg.</li>\n</ol>\n<div class=\"formula\">n = 3 → 2³ = 8 · humans: 2²³ ≈ 8.4 million gametes · 2²³ × 2²³ ≈ 70 trillion zygotes</div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>In anaphase I <b>homologs</b> separate, not sisters.</li>\n<li>After S the cell is still 2n; after meiosis I it is already n (even though the chromosomes are duplicated).</li>\n<li>2ⁿ – where n is the <b>haploid</b> number (23 in humans, not 46).</li>\n<li>22 pairs of autosomes + one pair of sex chromosomes = 23 pairs.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Asexual reproduction",
+   "One parent; mitotic division; offspring are clones"
+  ],
+  [
+   "Sexual reproduction",
+   "Two parents; offspring have unique gene combinations"
+  ],
+  [
+   "Karyotype",
+   "All 46 chromosomes of a human somatic cell"
+  ],
+  [
+   "Homologous chromosomes",
+   "A pair (one maternal, one paternal) carrying genes for the same traits; 23 pairs in humans"
+  ],
+  [
+   "Sex chromosomes",
+   "X and Y; females XX, males XY; only small parts are homologous"
+  ],
+  [
+   "Autosomes",
+   "Non-sex chromosomes; 22 pairs in humans"
+  ],
+  [
+   "Diploid vs. Haploid",
+   "Diploid (2n = 46): somatic cells\nHaploid (n = 23): gametes"
+  ],
+  [
+   "Is a cell after S phase still diploid?",
+   "Yes – still 2n (two sets, each just copied)"
+  ],
+  [
+   "Zygote",
+   "Diploid cell formed by fertilization of a haploid egg by a haploid sperm"
+  ],
+  [
+   "Meiosis – result",
+   "2 divisions → 4 haploid cells, genetically different"
+  ],
+  [
+   "Prophase I",
+   "Synapsis of homologs + crossing over at chiasmata"
+  ],
+  [
+   "Chiasmata",
+   "X-shaped regions where crossing over occurs"
+  ],
+  [
+   "Metaphase I",
+   "PAIRS of homologs on the metaphase plate"
+  ],
+  [
+   "Anaphase I",
+   "Homologs separate (segregation); sister chromatids stay attached"
+  ],
+  [
+   "After telophase I",
+   "2 haploid cells; chromosomes still duplicated, sisters not identical"
+  ],
+  [
+   "DNA replication between meiosis I and II?",
+   "No"
+  ],
+  [
+   "Meiosis II vs. mitosis",
+   "Same process, but cells are haploid and sisters are not identical"
+  ],
+  [
+   "Anaphase II",
+   "Sister chromatids separate"
+  ],
+  [
+   "3 events unique to meiosis I",
+   "1) Synapsis & crossing over\n2) Homolog pairs on the metaphase plate\n3) Separation of homologs"
+  ],
+  [
+   "3 sources of genetic variation",
+   "Independent assortment, crossing over, random fertilization"
+  ],
+  [
+   "Independent assortment – formula",
+   "2ⁿ combinations (n = haploid number)\nHumans: 2²³ ≈ 8.4 million"
+  ],
+  [
+   "Crossover events per chromosome pair",
+   "About 1–3"
+  ],
+  [
+   "Random fertilization – zygote combinations",
+   "2²³ × 2²³ ≈ 70 trillion"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A human gamete contains:",
+   "o": [
+    "46 chromosomes (2n)",
+    "22 chromosomes",
+    "23 chromosomes (n)",
+    "92 chromosomes (4n)"
+   ],
+   "a": 2,
+   "e": "גמטות הפלואידיות: n = 23.",
+   "eEn": "Gametes are haploid: n = 23."
+  },
+  {
+   "q": "How many pairs of autosomes are found in a human somatic cell?",
+   "o": [
+    "22",
+    "46",
+    "23",
+    "44 pairs"
+   ],
+   "a": 0,
+   "e": "22 זוגות אוטוזומים ועוד זוג אחד של כרומוזומי מין.",
+   "eEn": "22 pairs of autosomes plus one pair of sex chromosomes."
+  },
+  {
+   "q": "After DNA replication (end of S phase), a human somatic cell is:",
+   "o": [
+    "Haploid",
+    "Triploid",
+    "Diploid",
+    "Tetraploid (4n)"
+   ],
+   "a": 2,
+   "e": "יש בו עדיין רק שני סטים של מידע, כל אחד מועתק, ולכן הוא 2n.",
+   "eEn": "It still has only two sets of information, each copied, so it is 2n."
+  },
+  {
+   "q": "Synapsis and crossing over occur during:",
+   "o": [
+    "Prophase of mitosis",
+    "Metaphase II",
+    "Anaphase I",
+    "Prophase I"
+   ],
+   "a": 3,
+   "e": "ההומולוגים מתחברים ומחליפים קטעים באזורי ה-chiasmata.",
+   "eEn": "Homologs pair up and exchange segments at the chiasmata."
+  },
+  {
+   "q": "In anaphase I of meiosis:",
+   "o": [
+    "The DNA is replicated",
+    "Sister chromatids separate",
+    "Homologous chromosomes separate",
+    "Four nuclei form"
+   ],
+   "a": 2,
+   "e": "האחיות נשארות מחוברות עד anaphase II.",
+   "eEn": "Sister chromatids stay attached until anaphase II."
+  },
+  {
+   "q": "At metaphase I, the metaphase plate is occupied by:",
+   "o": [
+    "Single chromatids",
+    "Unreplicated chromosomes",
+    "Pairs of homologous chromosomes",
+    "Single chromosomes"
+   ],
+   "a": 2,
+   "e": "במיטוזה ובמטאפאזה II יש שם כרומוזומים בודדים.",
+   "eEn": "In mitosis and metaphase II, single chromosomes line up there."
+  },
+  {
+   "q": "At the end of telophase I, each daughter cell is:",
+   "o": [
+    "Diploid, with unreplicated chromosomes",
+    "Haploid, with each chromosome still made of two chromatids",
+    "Diploid and identical to the parent",
+    "Haploid, with unreplicated chromosomes"
+   ],
+   "a": 1,
+   "e": "בכל תא 23 כרומוזומים, וכל אחד עדיין עשוי משתי כרומטידות (לא זהות בגלל crossing over).",
+   "eEn": "Each cell has 23 chromosomes, each still made of two chromatids (not identical, because of crossing over)."
+  },
+  {
+   "q": "Between meiosis I and meiosis II:",
+   "o": [
+    "Crossing over occurs",
+    "The cell enters G0",
+    "There is no DNA replication",
+    "DNA is replicated again"
+   ],
+   "a": 2,
+   "e": "ה-DNA של כל תא הפלואידי כבר מוכפל.",
+   "eEn": "The DNA of each haploid cell is already duplicated."
+  },
+  {
+   "q": "Meiosis II differs from mitosis in that:",
+   "o": [
+    "It has no anaphase",
+    "It separates homologs",
+    "It forms a zygote",
+    "The dividing cells are haploid and sister chromatids are not identical"
+   ],
+   "a": 3,
+   "e": "התהליך עצמו זהה למיטוזה.",
+   "eEn": "The process itself is the same as mitosis."
+  },
+  {
+   "q": "The final products of meiosis are:",
+   "o": [
+    "2 haploid identical cells",
+    "4 diploid cells",
+    "2 diploid identical cells",
+    "4 haploid, genetically distinct cells"
+   ],
+   "a": 3,
+   "e": "4 תאים הפלואידיים שונים זה מזה ומתא האם.",
+   "eEn": "4 haploid cells, different from each other and from the parent cell."
+  },
+  {
+   "q": "An organism has a haploid number n = 4. How many chromosome combinations are possible in its gametes from independent assortment alone?",
+   "o": [
+    "4",
+    "8",
+    "64",
+    "16"
+   ],
+   "a": 3,
+   "e": "2ⁿ = 2⁴ = 16.",
+   "eEn": "2ⁿ = 2⁴ = 16."
+  },
+  {
+   "q": "In humans, independent assortment alone can produce about ___ different gametes.",
+   "o": [
+    "46",
+    "23",
+    "70 trillion",
+    "8.4 million"
+   ],
+   "a": 3,
+   "e": "2²³ ≈ 8.4 מיליון. ‏70 טריליון זה מספר הצירופים בזיגוטה.",
+   "eEn": "2²³ ≈ 8.4 million. 70 trillion is the number of combinations in a zygote."
+  },
+  {
+   "q": "Which is NOT a source of genetic variation in sexual reproduction?",
+   "o": [
+    "Cytokinesis",
+    "Independent assortment",
+    "Crossing over",
+    "Random fertilization"
+   ],
+   "a": 0,
+   "e": "שלושת המקורות: independent assortment, crossing over והפריה אקראית.",
+   "eEn": "The three sources: independent assortment, crossing over and random fertilization."
+  },
+  {
+   "q": "Gametes must be haploid because otherwise fertilization would produce:",
+   "o": [
+    "A haploid zygote",
+    "A cell without sex chromosomes",
+    "A clone of the mother",
+    "A cell with 4n (92) chromosomes"
+   ],
+   "a": 3,
+   "e": "n + n = 2n. אם הגמטות היו 2n, הזיגוטה הייתה 4n.",
+   "eEn": "n + n = 2n. If gametes were 2n, the zygote would be 4n."
+  },
+  {
+   "q": "On average, how many crossover events occur per human chromosome pair?",
+   "o": [
+    "10–20",
+    "23",
+    "0",
+    "1–3"
+   ],
+   "a": 3,
+   "e": "תלוי בגודל הכרומוזום ובמיקום הצנטרומר.",
+   "eEn": "Depends on the chromosome size and the position of the centromere."
+  },
+  {
+   "q": "Which statement about the X and Y chromosomes is correct?",
+   "o": [
+    "They are fully homologous",
+    "Only small parts of them are homologous",
+    "They are autosomes",
+    "Females are XY"
+   ],
+   "a": 1,
+   "e": "לרוב הגנים על X אין מקבילה על Y, ול-Y יש גנים שאין על X.",
+   "eEn": "Most genes on X have no counterpart on Y, and Y has genes not found on X."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "Haploid או Diploid?",
+    "bins": {
+     "n": "Haploid (n)",
+     "d": "Diploid (2n)"
+    },
+    "items": [
+     [
+      "Sperm",
+      "n"
+     ],
+     [
+      "Egg (ovum)",
+      "n"
+     ],
+     [
+      "Zygote",
+      "d"
+     ],
+     [
+      "Skin cell",
+      "d"
+     ],
+     [
+      "A somatic cell right after DNA replication",
+      "d",
+      "עדיין רק שני סטים של מידע, פשוט מועתקים."
+     ],
+     [
+      "Each cell after meiosis I",
+      "n",
+      "23 כרומוזומים, כל אחד עדיין עם שתי כרומטידות."
+     ],
+     [
+      "Human: 23 chromosomes",
+      "n"
+     ],
+     [
+      "Human: 46 chromosomes",
+      "d"
+     ]
+    ]
+   },
+   {
+    "t": "Mitosis או Meiosis?",
+    "bins": {
+     "mi": "Mitosis",
+     "me": "Meiosis"
+    },
+    "items": [
+     [
+      "One division",
+      "mi"
+     ],
+     [
+      "Two divisions",
+      "me"
+     ],
+     [
+      "2 identical diploid cells",
+      "mi"
+     ],
+     [
+      "4 different haploid cells",
+      "me"
+     ],
+     [
+      "Synapsis and crossing over",
+      "me"
+     ],
+     [
+      "Homologous pairs line up on the plate",
+      "me"
+     ],
+     [
+      "Growth and repair of the body",
+      "mi"
+     ],
+     [
+      "Produces gametes",
+      "me"
+     ]
+    ]
+   },
+   {
+    "t": "Meiosis I או Meiosis II?",
+    "bins": {
+     "i": "Meiosis I",
+     "ii": "Meiosis II"
+    },
+    "items": [
+     [
+      "Homologous chromosomes separate",
+      "i"
+     ],
+     [
+      "Sister chromatids separate",
+      "ii"
+     ],
+     [
+      "Crossing over at the chiasmata",
+      "i"
+     ],
+     [
+      "Synapsis",
+      "i"
+     ],
+     [
+      "Looks just like mitosis",
+      "ii"
+     ],
+     [
+      "Ends with 4 haploid cells",
+      "ii"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "שלבי מיוזה I",
+    "steps": [
+     "Prophase I",
+     "Prometaphase I",
+     "Metaphase I",
+     "Anaphase I",
+     "Telophase I + cytokinesis"
+    ],
+    "note": "אין שכפול DNA בין מיוזה I למיוזה II."
+   }
+  ]
+ }
+}

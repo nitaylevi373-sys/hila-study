@@ -1,0 +1,229 @@
+{
+ "id": "gen_molarity",
+ "subject": "chem",
+ "group": "stoich",
+ "title": "מולריות",
+ "en": "C4.7 Molarity",
+ "summary": "\n<h3>ריכוז</h3>\n<ul>\n<li>ריכוז = כמות מומס / כמות <b>תמיסה</b> (לא ממס). תמיסה מרוכזת: הרבה מומס; מדוללת: מעט.</li>\n<li>רלוונטי לתמיסות נוזליות. המומס יכול להיות מוצק, נוזל או גז.</li>\n</ul>\n<div class=\"formula\">c = n / V &nbsp;&nbsp;(mol/L = M)</div>\n<ul>\n<li><b>V בליטרים תמיד!</b> 300 mL = 0.3 L.</li>\n<li>0.2 M KNO₃ = 0.2 mol של KNO₃ בליטר אחד של תמיסה.</li>\n</ul>\n\n<h3>דוגמאות</h3>\n<ul>\n<li>5 mol HCl ב-2 L → c = <b>2.5 M</b>.</li>\n<li>מולים הדרושים ל-300 mL של 2 M: n = 2 × 0.3 = <b>0.6 mol</b>.</li>\n<li>נפח תמיסה עם 3 mol בריכוז 30 M: V = 3/30 = <b>0.1 L</b> (100 mL).</li>\n</ul>\n\n<h3>ריכוז יונים</h3>\n<p>מלח יוני מתפרק, ולכן ריכוז היונים תלוי בנוסחה. AlCl₃ 0.02 M → Al³⁺ = 0.02 M ו-Cl⁻ = <b>0.06 M</b>. Na₂SO₄ 0.1 M → Na⁺ = 0.2 M, SO₄²⁻ = 0.1 M.</p>\n\n<h3>דילול</h3>\n<div class=\"formula\">M₁V₁ = M₂V₂</div>\n<p>מספר המולים לא משתנה. 50 mL של 2 M שמדללים ל-200 mL → 0.5 M.</p>\n<div class=\"trap\"><b class=\"h\">מלכודות</b> הנפח הוא נפח <b>התמיסה הסופית</b>, לא נפח הממס שנוסף.</div>",
+ "summaryEn": "\n<h3>Concentration</h3>\n<ul>\n<li>Concentration = amount of solute / amount of <b>solution</b> (not solvent). Concentrated solution: a lot of solute; dilute: a little.</li>\n<li>Relevant for liquid solutions. The solute can be a solid, liquid or gas.</li>\n</ul>\n<div class=\"formula\">c = n / V &nbsp;&nbsp;(mol/L = M)</div>\n<ul>\n<li><b>V always in liters!</b> 300 mL = 0.3 L.</li>\n<li>0.2 M KNO₃ = 0.2 mol of KNO₃ in 1 liter of solution.</li>\n</ul>\n\n<h3>Examples</h3>\n<ul>\n<li>5 mol HCl in 2 L → c = <b>2.5 M</b>.</li>\n<li>Moles needed for 300 mL of 2 M: n = 2 × 0.3 = <b>0.6 mol</b>.</li>\n<li>Volume of solution with 3 mol at 30 M: V = 3/30 = <b>0.1 L</b> (100 mL).</li>\n</ul>\n\n<h3>Ion concentration</h3>\n<p>An ionic salt dissociates, so ion concentration depends on the formula. AlCl₃ 0.02 M → Al³⁺ = 0.02 M and Cl⁻ = <b>0.06 M</b>. Na₂SO₄ 0.1 M → Na⁺ = 0.2 M, SO₄²⁻ = 0.1 M.</p>\n\n<h3>Dilution</h3>\n<div class=\"formula\">M₁V₁ = M₂V₂</div>\n<p>The number of moles does not change. 50 mL of 2 M diluted to 200 mL → 0.5 M.</p>\n<div class=\"trap\"><b class=\"h\">Traps</b> The volume is that of the <b>final solution</b>, not of the solvent added.</div>",
+ "cards": [
+  [
+   "Molarity formula",
+   "c = n / V (mol per liter of solution)"
+  ],
+  [
+   "Unit of volume in molarity",
+   "Liters (never mL)"
+  ],
+  [
+   "0.2 M KNO₃ means…",
+   "0.2 mol of KNO₃ in 1 L of solution"
+  ],
+  [
+   "Dilution equation",
+   "M₁V₁ = M₂V₂ (moles stay constant)"
+  ],
+  [
+   "Cl⁻ in 0.02 M AlCl₃",
+   "0.06 M"
+  ],
+  [
+   "Concentrated vs. dilute",
+   "Concentrated: a lot of solute per volume; dilute: little"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What is the molarity of 5 mol HCl in 2 L of solution?",
+   "o": [
+    "10 M",
+    "0.4 M",
+    "2.5 M",
+    "7 M"
+   ],
+   "a": 2,
+   "e": "‏c = 5/2 = 2.5 M.",
+   "eEn": "c = 5/2 = 2.5 M."
+  },
+  {
+   "q": "How many moles of NaCl are needed to make 300 mL of 2 M solution?",
+   "o": [
+    "0.6",
+    "600",
+    "0.15",
+    "6"
+   ],
+   "a": 0,
+   "e": "‏n = c×V = 2 × 0.3 = 0.6 mol.",
+   "eEn": "n = c×V = 2 × 0.3 = 0.6 mol."
+  },
+  {
+   "q": "A 0.02 M solution of AlCl₃ has a chloride concentration of:",
+   "o": [
+    "0.02 M",
+    "0.06 M",
+    "0.08 M",
+    "0.04 M"
+   ],
+   "a": 1,
+   "e": "לכל AlCl₃ יש 3 Cl⁻: 3 × 0.02 = 0.06 M.",
+   "eEn": "Each AlCl₃ gives 3 Cl⁻: 3 × 0.02 = 0.06 M."
+  },
+  {
+   "q": "50 mL of 2 M solution is diluted to 200 mL. The new molarity is:",
+   "o": [
+    "0.5 M",
+    "4 M",
+    "8 M",
+    "0.25 M"
+   ],
+   "a": 0,
+   "e": "‏M₂ = 2×50/200 = 0.5 M.",
+   "eEn": "M₂ = 2×50/200 = 0.5 M."
+  },
+  {
+   "q": "A solution is labeled 0.2 M KNO₃. This means:",
+   "o": [
+    "0.2 molecules in 1 L",
+    "0.2 mol in 1 L of solution",
+    "0.2 g in 1 L of water",
+    "0.2 g in 100 mL"
+   ],
+   "a": 1,
+   "e": "מולריות = מולים לליטר תמיסה.",
+   "eEn": "Molarity = moles per liter of solution."
+  },
+  {
+   "q": "What mass of NaOH (M = 40) is in 250 mL of 0.5 M solution?",
+   "o": [
+    "2.5 g",
+    "20 g",
+    "5 g",
+    "10 g"
+   ],
+   "a": 2,
+   "e": "‏n = 0.5×0.25 = 0.125 mol, ‏× 40 = 5 g.",
+   "eEn": "n = 0.5×0.25 = 0.125 mol, × 40 = 5 g."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה המולריות?",
+    "bins": {
+     "a": "0.1 M",
+     "b": "0.5 M",
+     "c": "1 M",
+     "d": "2 M"
+    },
+    "items": [
+     [
+      "0.1 mol in 1 L",
+      "a"
+     ],
+     [
+      "0.2 mol in 2 L",
+      "a"
+     ],
+     [
+      "0.05 mol in 0.5 L",
+      "a"
+     ],
+     [
+      "0.5 mol in 1 L",
+      "b"
+     ],
+     [
+      "1 mol in 2 L",
+      "b"
+     ],
+     [
+      "0.25 mol in 500 mL",
+      "b",
+      "נפח תמיד בליטרים: 500 mL = 0.5 L."
+     ],
+     [
+      "1 mol in 1 L",
+      "c"
+     ],
+     [
+      "0.5 mol in 500 mL",
+      "c"
+     ],
+     [
+      "100 mmol in 100 mL",
+      "c"
+     ],
+     [
+      "2 mol in 1 L",
+      "d"
+     ],
+     [
+      "4 mol in 2 L",
+      "d"
+     ],
+     [
+      "2 mol in 1000 mL",
+      "d"
+     ]
+    ]
+   },
+   {
+    "t": "מה ריכוז יון הכלוריד בתמיסה של 0.1 M מהמלח?",
+    "bins": {
+     "1": "0.1 M",
+     "2": "0.2 M",
+     "3": "0.3 M"
+    },
+    "items": [
+     [
+      "NaCl",
+      "1"
+     ],
+     [
+      "KCl",
+      "1"
+     ],
+     [
+      "HCl",
+      "1"
+     ],
+     [
+      "CaCl₂",
+      "2"
+     ],
+     [
+      "MgCl₂",
+      "2"
+     ],
+     [
+      "BaCl₂",
+      "2"
+     ],
+     [
+      "AlCl₃",
+      "3",
+      "כל יחידת נוסחה נותנת 3 יוני כלוריד."
+     ],
+     [
+      "FeCl₃",
+      "3"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "הכנת תמיסה מדוללת",
+    "steps": [
+     "Calculate the volume of stock solution from M₁V₁ = M₂V₂",
+     "Measure that volume of stock solution",
+     "Transfer it to a volumetric flask",
+     "Add solvent up to the final volume mark",
+     "Mix well"
+    ],
+    "note": "מספר המולים נשאר קבוע בדילול."
+   }
+  ]
+ }
+}

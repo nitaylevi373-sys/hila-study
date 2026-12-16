@@ -1,0 +1,830 @@
+{
+ "id": "endocrine",
+ "subject": "bio",
+ "group": "endo",
+ "title": "המערכת האנדוקרינית",
+ "en": "4.3 The Endocrine System",
+ "summary": "\n<h3>סקירה</h3>\n<ul>\n<li>אוסף של תאים, רקמות ואיברים, כולל <b>בלוטות אנדוקריניות</b> שמפרישות <b>הורמונים</b> – שליחים כימיים שמווסתים תהליכים.</li>\n<li>הורמונים עוברים לרוב <b>בדם</b>, ופועלים רק אחרי קשירה ל<b>קולטנים ספציפיים</b> בתאי המטרה.</li>\n<li>תאי המטרה יכולים להיות קרובים או רחוקים, בבלוטה אחרת או באיבר אחר (עצם, כליה).</li>\n</ul>\n\n<h3>סוגי בלוטות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Exocrine</th><th>Endocrine</th></tr>\n<tr><td>לאן מפרישות</td><td>ל<b>צינורות</b> (ducts) ← חללים, חלל איבר, פני הגוף</td><td>ל<b>נוזל הבין-תאי</b> (בלי צינור) ← ומשם לדם</td></tr>\n<tr><td>דוגמאות</td><td>זיעה, sebaceous, ריר, בלוטות עיכול</td><td>pituitary, thyroid, parathyroid, adrenal, pineal</td></tr></table></div>\n<p>איברים נוספים עם תאים מפרישי הורמונים: hypothalamus, thymus, pancreas, שחלות, אשכים, כליות, קיבה, כבד, מעי דק, עור, לב, רקמת שומן, שליה.</p>\n\n<h3>4 סוגי הורמונים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצה</th><th>דוגמאות</th></tr>\n<tr><td><b>Fatty acid derivatives</b></td><td>prostaglandins</td></tr>\n<tr><td><b>Steroids</b> – מסיסים בשומן, מ-<b>cholesterol</b></td><td>cortisol (adrenal cortex), testosterone, progesterone, estrogen</td></tr>\n<tr><td><b>Amino acid derivatives</b> – הפשוטים ביותר</td><td>T₃ ו-T₄ (tyrosine + iodide); epinephrine ו-norepinephrine (מ-tyrosine); <b>melatonin</b> (מ-<b>tryptophan</b>)</td></tr>\n<tr><td><b>Peptides/proteins</b> – הקבוצה <b>הגדולה</b>; <b>מסיסים במים</b></td><td>glucagon, secretin, ACTH, calcitonin (~30 aa); <b>insulin</b> (2 שרשראות + קשרי disulfide); GH, TSH, gonadotropins (גדולים)</td></tr></table></div>\n\n<h3>סוגי איתות</h3>\n<ul>\n<li><b>Classical endocrine</b> – הורמון בדם לתאי מטרה. סטרואידים והורמוני תריס נישאים <b>קשורים לחלבוני פלזמה</b>; פפטידים מסיסים בפלזמה.</li>\n<li><b>Neuroendocrine</b> – <b>נוירונים</b> משחררים <b>neurohormones</b>.</li>\n<li><b>Autocrine</b> – ההורמון פועל על <b>התא שייצר אותו</b>.</li>\n<li><b>Paracrine</b> – ההורמון מתפזר בנוזל הבין-תאי ופועל על <b>תאים קרובים</b>.</li>\n</ul>\n\n<h3>מנגנוני פעולה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מסיסים בשומן (סטרואידים)</th><th>מסיסים במים (פפטידים)</th></tr>\n<tr><td>עוברים את הממברנה ← קולטן ב<b>ציטופלזמה/גרעין</b> ← hormone–receptor complex = <b>transcription factor</b> ← הפעלה/דיכוי של mRNA. <b>איטי</b> (שעות). יש גם מסלולים מהירים (קולטן estrogen בממברנת ה-ER – דקות/שניות)</td><td>לא נכנסים לתא ← קולטן <b>בממברנה</b> (בעיקר <b>G protein</b>) ← GTP מחליף GDP ← <b>adenylyl cyclase</b>: ATP ← <b>cAMP</b> ← <b>protein kinases</b> מזרחנים חלבונים</td></tr></table></div>\n\n<h3>Hypothalamus ו-Pituitary</h3>\n<ul>\n<li>ה-<b>hypothalamus</b> שולט (ישירות או בעקיפין) ברוב הפעילות האנדוקרינית; <b>מקשר בין מערכת העצבים לאנדוקרינית</b>. מקבל קלט בעיקר מה-<b>brainstem</b>.</li>\n<li>ה-<b>pituitary</b> נמצא מתחת להיפותלמוס; \"<b>master gland</b>\". שתי אונות:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Posterior (neurohypophysis)</th><th>Anterior (adenohypophysis)</th></tr>\n<tr><td>מקור עוברי</td><td><b>רקמת מוח</b></td><td><b>תאי אפיתל</b></td></tr>\n<tr><td>הורמונים</td><td><b>Oxytocin</b>, <b>ADH</b> (vasopressin) – מיוצרים ב<b>היפותלמוס</b>!</td><td><b>GH, ACTH, TSH, gonadotropins, prolactin</b></td></tr>\n<tr><td>מנגנון</td><td>ההורמונים בשלפוחיות יורדים ב<b>אקסונים</b> ונאגרים בקצות האקסון עד גירוי, ואז לנימים</td><td>releasing/inhibiting hormones מההיפותלמוס ← <b>portal veins</b> ← רשת נימים שנייה ← הפרשה ← hypophyseal veins ← מחזור הדם</td></tr></table></div>\n<ul>\n<li><b>ADH</b> – ספיגה חוזרת של <b>מים בכליות</b>.</li>\n<li><b>Oxytocin</b> – <b>צירי לידה</b>; יציאת <b>חלב</b> בהנקה (יניקה ← נוירונים ← pituitary); <b>קשר אם-תינוק</b>, אמון, זיהוי פנים.</li>\n</ul>\n\n<h3>Growth Hormone (GH)</h3>\n<ul>\n<li>מופרש ב<b>פולסים</b> לאורך היום. ההיפותלמוס מווסת: <b>GHRH</b> (מעודד), <b>GHIH = somatostatin</b> (מעכב).</li>\n<li>השפעה <b>עקיפה</b> על השלד: GH ← <b>כבד</b> מייצר <b>IGFs</b> ← גדילה של השלד, הרקמות והאיברים.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>הפרעה</th><th>סיבה</th><th>מה קורה</th></tr>\n<tr><td><b>Pituitary dwarfism</b></td><td>חוסר GH בילדות (או חוסר IGF / אין תגובה ל-IGF)</td><td>נמוך, אבל <b>אינטליגנציה תקינה</b> ופרופורציות תקינות</td></tr>\n<tr><td><b>Gigantism</b></td><td>עודף GH <b>בילדות</b></td><td>גובה חריג</td></tr>\n<tr><td><b>Acromegaly</b></td><td>עודף GH <b>בבגרות</b></td><td>לא גדלים לגובה; עצמות בידיים, רגליים ופנים מתעבות</td></tr></table></div>\n\n<h3>Adrenal glands</h3>\n<p>על הקצה העליון של הכליות. <b>Medulla</b> (פנים), <b>cortex</b> (חוץ, גדול), <b>capsule</b>. מקור עוברי שונה – מתפקדות כשתי בלוטות שונות.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cortex – לחץ <b>כרוני</b></th><th>Medulla – לחץ <b>חריף</b></th></tr>\n<tr><td>סטרואידים מ-cholesterol:<br><b>Zona glomerulosa</b> ← mineralocorticoids (<b>aldosterone</b>: מאזן <b>נתרן</b> ונוזלים)<br><b>Zona fasciculata</b> ← glucocorticoids (<b>cortisol</b>: דלק/גלוקוז בעת לחץ; <b>אנטי-דלקתי</b>)<br><b>Zona reticularis</b> ← קודמנים להורמוני מין (androgens)</td><td>מקור <b>עצבי</b>; נשלטת ב<b>עצבים סימפתטיים</b> (משחררים <b>acetylcholine</b>)<br>מפרישה <b>epinephrine</b> ו-<b>norepinephrine</b> (catecholamines)<br>תגובת <b>alarm</b>: מטבוליזם עד +100%, דם למוח/שרירים/לב (מעור וכליות פחות), דופק ולחץ דם עולים, הסימפונות מתרחבים, כוח השריר עולה, העיכול מדוכא, עירנות, גלוקוז וחומצות שומן בדם עולים</td></tr></table></div>\n<div class=\"formula\">stress → hypothalamus: CRH → anterior pituitary: ACTH → adrenal cortex: cortisol + aldosterone</div>\n<p>בלי לחץ: <b>cortisol גבוה מעכב</b> CRH ו-ACTH (<b>negative feedback</b>).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cushing’s syndrome</th><th>Addison disease</th></tr>\n<tr><td><b>עודף</b> glucocorticoids. שומן סביב הגו, פני \"ירח מלא\" (בצקת), גלוקוז עד +50% ← <b>adrenal diabetes</b>; תאי β יכולים \"להישחק\" ← סוכרת קבועה</td><td><b>חוסר</b> glucocorticoids (hyposecretion). עייפות, חולשה, מצב רוח ירוד, ירידה בתיאבון ובמשקל, צמא, כאבי בטן. החמרה בעקבות לחץ = <b>Addisonian crisis</b>; בלי טיפול – קטלני</td></tr></table></div>\n\n<h3>Thyroid</h3>\n<ul>\n<li>בצוואר, לפני ה-trachea ומתחת ל-larynx. הורמונים חיוניים לגדילה ומעלים את <b>קצב המטבוליזם</b>.</li>\n<li><b>T₄ (thyroxine)</b> – 4 אטומי יוד; <b>T₃ (triiodothyronine)</b> – 3. מ-<b>tyrosine + iodine</b>.</li>\n</ul>\n<div class=\"formula\">cold → hypothalamus: TRH → anterior pituitary: TSH → thyroid: T₃ + T₄ → metabolism & heat ↑</div>\n<p><b>Negative feedback</b>: T₃/T₄ מעכבים TRH ו-TSH.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>הפרעה</th><th>מאפיינים</th></tr>\n<tr><td><b>Hypothyroidism</b></td><td>ישנוניות, חוסר אנרגיה, איטיות; מטבוליזם עד <b>−40%</b></td></tr>\n<tr><td><b>Cretinism</b></td><td>היפותירואידיזם קיצוני ב<b>ינקות/ילדות</b>: מוגבלות שכלית והתפתחות פיזית פגועה</td></tr>\n<tr><td><b>Hyperthyroidism</b></td><td>מטבוליזם <b>+60%</b> ומעלה; רעב ואוכלים יותר אבל <b>יורדים במשקל</b>; עצבנות</td></tr>\n<tr><td><b>Graves’ disease</b></td><td>הצורה הנפוצה של hyper; <b>אוטואימונית</b>: נוגדנים <b>מפעילים</b> את קולטני TSH. <b>Goiter</b>; ~30% <b>exophthalmos</b>. נפוץ בנשים ומתחת לגיל 40</td></tr></table></div>\n\n<h3>Parathyroid, Pineal</h3>\n<ul>\n<li><b>Parathyroid</b> – בתוך רקמת החיבור סביב התירואיד. <b>Chief cells</b> מפרישים <b>PTH</b> (פוליפפטיד) – מווסת <b>סידן</b> בדם.</li>\n<li><b>Pineal</b> – <b>pinealocytes</b> מייצרים <b>melatonin</b> מ-<b>serotonin</b>. נמוך ביום, <b>גבוה בלילה</b> ← <b>circadian rhythms</b>. עודף בחושך – אולי סיבה ל-<b>SAD</b> (דיכאון חורפי בארצות צפוניות).</li>\n</ul>\n\n<h3>Pancreas ורמת הסוכר</h3>\n<ul>\n<li><b>Islets of Langerhans</b> (~מיליון): <b>β cells ← insulin</b>, <b>α cells ← glucagon</b>.</li>\n<li><b>Insulin ↓ גלוקוז</b>: תאי כבד, שריר ושומן קולטים גלוקוז; הכבד מפסיק לשחרר גלוקוז; פחות שימוש בחומצות שומן ויותר אגירה בשומן.</li>\n<li><b>Glucagon ↑ גלוקוז</b>: glycogen ← glucose בכבד; <b>gluconeogenesis</b> (גלוקוז ממקורות לא-פחמימתיים).</li>\n<li>אחרי ארוחה: גלוקוז עולה ← יותר insulin. בצום: מ-<b>90</b> ל-<b>70 mg/100 mL</b> ← α cells מפרישים glucagon.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type 1</th><th>Type 2</th></tr>\n<tr><td><b>אוטואימונית</b>: T cells הורסים β cells ← <b>חוסר insulin</b> ← זריקות. לרוב <b>לפני 30</b>, הרבה בילדות. גנטיקה + סביבה</td><td><b>מעל 90%</b> מהחולים; מתפתחת בהדרגה, לרוב בעודף משקל. <b>Insulin resistance</b> – יש insulin אבל התאים לא מגיבים. טיפול: דיאטה ← כדורים ← שליש צריכים insulin</td></tr></table></div>\n<p>סוכרת = ההפרעה האנדוקרינית <b>הנפוצה ביותר</b>; הגורם המוביל לאי-ספיקת כליות, קטיעות ועיוורון חדש.</p>\n\n<h3>Leptin</h3>\n<p>רקמת שומן משחררת <b>leptin</b> אחרי אכילה ← נקשר לנוירונים ב<b>היפותלמוס</b> ← <b>תחושת שובע</b>. אצל רוב האנשים עם השמנה הקולטנים פגומים, ולכן תוספת leptin לא עוזרת.</p>\n\n<h3>עצבים מול הורמונים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Nervous</th><th>Endocrine</th></tr>\n<tr><td>מולקולות</td><td>נוירוטרנסמיטורים, מקומית</td><td>הורמונים בדם לכל הגוף</td></tr>\n<tr><td>אתר פעולה</td><td>קרוב, בסינפסה</td><td>לרוב רחוק</td></tr>\n<tr><td>תאי מטרה</td><td>שריר, בלוטות, נוירונים</td><td>תאים בכל הגוף</td></tr>\n<tr><td>זמן התחלה</td><td><b>מילישניות</b></td><td>שניות עד ימים</td></tr>\n<tr><td>משך</td><td>קצר</td><td>ארוך</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Oxytocin ו-ADH <b>מיוצרים בהיפותלמוס</b> ורק <b>משתחררים</b> מה-posterior pituitary.</li>\n<li>Posterior = רקמת מוח; Anterior = אפיתל.</li>\n<li>Gigantism = ילדות; Acromegaly = בגרות.</li>\n<li>Cortex = כרוני וסטרואידים; Medulla = חריף ו-catecholamines.</li>\n<li>Glomerulosa ← aldosterone; Fasciculata ← cortisol; Reticularis ← androgens (סדר מבחוץ פנימה: <b>GFR</b>).</li>\n<li>Cushing = עודף; Addison = חוסר.</li>\n<li>Graves: נוגדנים <b>מפעילים</b> קולטן TSH ← hyper.</li>\n<li>Melatonin מ-serotonin (שמגיע מ-tryptophan).</li>\n<li>β = insulin; α = glucagon.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Overview</h3>\n<ul>\n<li>A collection of cells, tissues and organs, including <b>endocrine glands</b> that secrete <b>hormones</b> – chemical messengers that regulate processes.</li>\n<li>Hormones usually travel <b>in the blood</b>, and act only after binding <b>specific receptors</b> on target cells.</li>\n<li>Target cells can be near or far, in another gland or in another organ (bone, kidney).</li>\n</ul>\n\n<h3>Types of glands</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Exocrine</th><th>Endocrine</th></tr>\n<tr><td>Secrete into</td><td><b>Ducts</b> → body cavities, organ lumens, body surface</td><td>The <b>interstitial fluid</b> (no duct) → then the blood</td></tr>\n<tr><td>Examples</td><td>Sweat, sebaceous, mucous, digestive glands</td><td>Pituitary, thyroid, parathyroid, adrenal, pineal</td></tr></table></div>\n<p>Other organs with hormone-secreting cells: hypothalamus, thymus, pancreas, ovaries, testes, kidneys, stomach, liver, small intestine, skin, heart, adipose tissue, placenta.</p>\n\n<h3>4 types of hormones</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Group</th><th>Examples</th></tr>\n<tr><td><b>Fatty acid derivatives</b></td><td>Prostaglandins</td></tr>\n<tr><td><b>Steroids</b> – lipid soluble, from <b>cholesterol</b></td><td>Cortisol (adrenal cortex), testosterone, progesterone, estrogen</td></tr>\n<tr><td><b>Amino acid derivatives</b> – the simplest</td><td>T₃ and T₄ (tyrosine + iodide); epinephrine and norepinephrine (from tyrosine); <b>melatonin</b> (from <b>tryptophan</b>)</td></tr>\n<tr><td><b>Peptides/proteins</b> – the <b>largest</b> group; <b>water soluble</b></td><td>Glucagon, secretin, ACTH, calcitonin (~30 aa); <b>insulin</b> (2 chains + disulfide bonds); GH, TSH, gonadotropins (large)</td></tr></table></div>\n\n<h3>Types of signaling</h3>\n<ul>\n<li><b>Classical endocrine</b> – a hormone in the blood to target cells. Steroids and thyroid hormones are carried <b>bound to plasma proteins</b>; peptides dissolve in plasma.</li>\n<li><b>Neuroendocrine</b> – <b>neurons</b> release <b>neurohormones</b>.</li>\n<li><b>Autocrine</b> – the hormone acts on <b>the cell that made it</b>.</li>\n<li><b>Paracrine</b> – the hormone diffuses through interstitial fluid and acts on <b>nearby cells</b>.</li>\n</ul>\n\n<h3>Mechanisms of action</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Lipid soluble (steroids)</th><th>Water soluble (peptides)</th></tr>\n<tr><td>Cross the membrane → receptor in the <b>cytoplasm/nucleus</b> → hormone–receptor complex = <b>transcription factor</b> → activates/represses mRNA. <b>Slow</b> (hours). Faster pathways also exist (estrogen receptor in the ER membrane – minutes/seconds)</td><td>Don’t enter the cell → receptor <b>in the membrane</b> (mainly <b>G protein</b>) → GTP replaces GDP → <b>adenylyl cyclase</b>: ATP → <b>cAMP</b> → <b>protein kinases</b> phosphorylate proteins</td></tr></table></div>\n\n<h3>Hypothalamus and pituitary</h3>\n<ul>\n<li>The <b>hypothalamus</b> controls (directly or indirectly) most endocrine activity; it <b>links the nervous and endocrine systems</b>. It receives input mainly from the <b>brainstem</b>.</li>\n<li>The <b>pituitary</b> lies below the hypothalamus; the “<b>master gland</b>”. Two lobes:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Posterior (neurohypophysis)</th><th>Anterior (adenohypophysis)</th></tr>\n<tr><td>Embryonic origin</td><td><b>Brain tissue</b></td><td><b>Epithelial cells</b></td></tr>\n<tr><td>Hormones</td><td><b>Oxytocin</b>, <b>ADH</b> (vasopressin) – made in the <b>hypothalamus</b>!</td><td><b>GH, ACTH, TSH, gonadotropins, prolactin</b></td></tr>\n<tr><td>Mechanism</td><td>Hormones in vesicles travel down <b>axons</b> and are stored in the axon terminals until stimulation, then released into capillaries</td><td>Releasing/inhibiting hormones from the hypothalamus → <b>portal veins</b> → second capillary bed → secretion → hypophyseal veins → circulation</td></tr></table></div>\n<ul>\n<li><b>ADH</b> – <b>water reabsorption in the kidneys</b>.</li>\n<li><b>Oxytocin</b> – <b>labor contractions</b>; <b>milk</b> release during nursing (suckling → neurons → pituitary); <b>mother–infant bonding</b>, trust, face recognition.</li>\n</ul>\n\n<h3>Growth hormone (GH)</h3>\n<ul>\n<li>Secreted in <b>pulses</b> throughout the day. The hypothalamus regulates it: <b>GHRH</b> (stimulates), <b>GHIH = somatostatin</b> (inhibits).</li>\n<li><b>Indirect</b> effect on the skeleton: GH → the <b>liver</b> makes <b>IGFs</b> → growth of skeleton, tissues and organs.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disorder</th><th>Cause</th><th>What happens</th></tr>\n<tr><td><b>Pituitary dwarfism</b></td><td>GH deficiency in childhood (or IGF deficiency / no response to IGF)</td><td>Short, but <b>normal intelligence</b> and proportions</td></tr>\n<tr><td><b>Gigantism</b></td><td>Excess GH <b>in childhood</b></td><td>Abnormal height</td></tr>\n<tr><td><b>Acromegaly</b></td><td>Excess GH <b>in adulthood</b></td><td>No growth in height; bones of the hands, feet and face thicken</td></tr></table></div>\n\n<h3>Adrenal glands</h3>\n<p>On top of the kidneys. <b>Medulla</b> (inner), <b>cortex</b> (outer, larger), <b>capsule</b>. Different embryonic origins – they function as two different glands.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cortex – <b>chronic</b> stress</th><th>Medulla – <b>acute</b> stress</th></tr>\n<tr><td>Steroids from cholesterol:<br><b>Zona glomerulosa</b> → mineralocorticoids (<b>aldosterone</b>: <b>sodium</b> and fluid balance)<br><b>Zona fasciculata</b> → glucocorticoids (<b>cortisol</b>: fuel/glucose under stress; <b>anti-inflammatory</b>)<br><b>Zona reticularis</b> → sex hormone precursors (androgens)</td><td><b>Neural</b> origin; controlled by <b>sympathetic nerves</b> (release <b>acetylcholine</b>)<br>Secretes <b>epinephrine</b> and <b>norepinephrine</b> (catecholamines)<br><b>Alarm</b> reaction: metabolism up to +100%, blood to brain/muscles/heart (less to skin and kidneys), heart rate and blood pressure rise, bronchioles dilate, muscle strength rises, digestion is suppressed, alertness, blood glucose and fatty acids rise</td></tr></table></div>\n<div class=\"formula\">stress → hypothalamus: CRH → anterior pituitary: ACTH → adrenal cortex: cortisol + aldosterone</div>\n<p>Without stress: <b>high cortisol inhibits</b> CRH and ACTH (<b>negative feedback</b>).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cushing’s syndrome</th><th>Addison disease</th></tr>\n<tr><td><b>Excess</b> glucocorticoids. Fat around the trunk, “moon face” (edema), glucose up to +50% → <b>adrenal diabetes</b>; β cells can “burn out” → permanent diabetes</td><td><b>Deficiency</b> of glucocorticoids (hyposecretion). Fatigue, weakness, low mood, loss of appetite and weight, thirst, abdominal pain. Worsening after stress = <b>Addisonian crisis</b>; untreated – fatal</td></tr></table></div>\n\n<h3>Thyroid</h3>\n<ul>\n<li>In the neck, in front of the trachea and below the larynx. Its hormones are essential for growth and raise the <b>metabolic rate</b>.</li>\n<li><b>T₄ (thyroxine)</b> – 4 iodine atoms; <b>T₃ (triiodothyronine)</b> – 3. From <b>tyrosine + iodine</b>.</li>\n</ul>\n<div class=\"formula\">cold → hypothalamus: TRH → anterior pituitary: TSH → thyroid: T₃ + T₄ → metabolism & heat ↑</div>\n<p><b>Negative feedback</b>: T₃/T₄ inhibit TRH and TSH.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disorder</th><th>Features</th></tr>\n<tr><td><b>Hypothyroidism</b></td><td>Sleepiness, low energy, slowness; metabolism down to <b>−40%</b></td></tr>\n<tr><td><b>Cretinism</b></td><td>Extreme hypothyroidism in <b>infancy/childhood</b>: intellectual disability and impaired physical development</td></tr>\n<tr><td><b>Hyperthyroidism</b></td><td>Metabolism <b>+60%</b> or more; hungry and eat more but <b>lose weight</b>; nervousness</td></tr>\n<tr><td><b>Graves’ disease</b></td><td>The common form of hyper; <b>autoimmune</b>: antibodies <b>activate</b> TSH receptors. <b>Goiter</b>; ~30% have <b>exophthalmos</b>. More common in women and under 40</td></tr></table></div>\n\n<h3>Parathyroid, pineal</h3>\n<ul>\n<li><b>Parathyroid</b> – embedded in the connective tissue around the thyroid. <b>Chief cells</b> secrete <b>PTH</b> (a polypeptide) – regulates blood <b>calcium</b>.</li>\n<li><b>Pineal</b> – <b>pinealocytes</b> make <b>melatonin</b> from <b>serotonin</b>. Low during the day, <b>high at night</b> → <b>circadian rhythms</b>. Excess in darkness – possibly a cause of <b>SAD</b> (winter depression in northern countries).</li>\n</ul>\n\n<h3>Pancreas and blood sugar</h3>\n<ul>\n<li><b>Islets of Langerhans</b> (~a million): <b>β cells → insulin</b>, <b>α cells → glucagon</b>.</li>\n<li><b>Insulin lowers glucose</b>: liver, muscle and fat cells take up glucose; the liver stops releasing glucose; less use of fatty acids and more fat storage.</li>\n<li><b>Glucagon raises glucose</b>: glycogen → glucose in the liver; <b>gluconeogenesis</b> (glucose from non-carbohydrate sources).</li>\n<li>After a meal: glucose rises → more insulin. Fasting: from <b>90</b> to <b>70 mg/100 mL</b> → α cells secrete glucagon.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type 1</th><th>Type 2</th></tr>\n<tr><td><b>Autoimmune</b>: T cells destroy β cells → <b>no insulin</b> → injections. Usually <b>before 30</b>, often in childhood. Genetics + environment</td><td><b>Over 90%</b> of patients; develops gradually, usually with excess weight. <b>Insulin resistance</b> – insulin is present but cells don’t respond. Treatment: diet → pills → a third need insulin</td></tr></table></div>\n<p>Diabetes = the <b>most common</b> endocrine disorder; the leading cause of kidney failure, amputations and new blindness.</p>\n\n<h3>Leptin</h3>\n<p>Adipose tissue releases <b>leptin</b> after eating → binds neurons in the <b>hypothalamus</b> → <b>feeling of fullness</b>. In most people with obesity the receptors are defective, so added leptin doesn’t help.</p>\n\n<h3>Nerves vs hormones</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Nervous</th><th>Endocrine</th></tr>\n<tr><td>Molecules</td><td>Neurotransmitters, locally</td><td>Hormones in the blood to the whole body</td></tr>\n<tr><td>Site of action</td><td>Close, at the synapse</td><td>Usually far</td></tr>\n<tr><td>Target cells</td><td>Muscle, glands, neurons</td><td>Cells throughout the body</td></tr>\n<tr><td>Onset</td><td><b>Milliseconds</b></td><td>Seconds to days</td></tr>\n<tr><td>Duration</td><td>Short</td><td>Long</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Oxytocin and ADH are <b>made in the hypothalamus</b> and only <b>released</b> from the posterior pituitary.</li>\n<li>Posterior = brain tissue; anterior = epithelium.</li>\n<li>Gigantism = childhood; acromegaly = adulthood.</li>\n<li>Cortex = chronic and steroids; medulla = acute and catecholamines.</li>\n<li>Glomerulosa → aldosterone; fasciculata → cortisol; reticularis → androgens (order from outside in: <b>GFR</b>).</li>\n<li>Cushing = excess; Addison = deficiency.</li>\n<li>Graves: antibodies <b>activate</b> the TSH receptor → hyper.</li>\n<li>Melatonin from serotonin (which comes from tryptophan).</li>\n<li>β = insulin; α = glucagon.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Hormones",
+   "Chemical messengers secreted by endocrine glands, usually carried by the blood, act only via specific receptors"
+  ],
+  [
+   "Exocrine glands",
+   "Secrete into DUCTS (e.g., sweat, sebaceous, mucous, digestive glands)"
+  ],
+  [
+   "Endocrine glands",
+   "Secrete into the interstitial fluid (no ducts) → blood (pituitary, thyroid, parathyroid, adrenal, pineal)"
+  ],
+  [
+   "4 chemical groups of hormones",
+   "Fatty acid derivatives, steroids, amino acid derivatives, peptides/proteins"
+  ],
+  [
+   "Fatty acid derivative hormone – example",
+   "Prostaglandins"
+  ],
+  [
+   "Steroid hormones",
+   "Lipid soluble, derived from cholesterol (cortisol, testosterone, estrogen, progesterone)"
+  ],
+  [
+   "Amino acid derivative hormones",
+   "T₃/T₄ and epinephrine/norepinephrine (from tyrosine); melatonin (from tryptophan)"
+  ],
+  [
+   "Peptide/protein hormones",
+   "Largest group, water soluble (glucagon, ACTH, calcitonin, insulin, GH, TSH)"
+  ],
+  [
+   "Insulin structure",
+   "Small protein: two peptide chains joined by disulfide bonds"
+  ],
+  [
+   "How are steroid and thyroid hormones carried in blood?",
+   "Bound to plasma proteins"
+  ],
+  [
+   "Autocrine signaling",
+   "Hormone acts on the same cell that produced it"
+  ],
+  [
+   "Paracrine signaling",
+   "Hormone diffuses through interstitial fluid to nearby cells"
+  ],
+  [
+   "Neuroendocrine signaling",
+   "Neurons release neurohormones"
+  ],
+  [
+   "Lipid-soluble hormone mechanism",
+   "Enters cell → receptor in cytoplasm/nucleus → acts as transcription factor → gene expression (hours)"
+  ],
+  [
+   "Water-soluble hormone mechanism",
+   "Membrane G protein receptor → adenylyl cyclase → cAMP → protein kinases"
+  ],
+  [
+   "Hypothalamus role",
+   "Controls most endocrine activity; links nervous and endocrine systems"
+  ],
+  [
+   "Master gland",
+   "Pituitary gland"
+  ],
+  [
+   "Posterior pituitary – other name & origin",
+   "Neurohypophysis; develops from brain tissue"
+  ],
+  [
+   "Posterior pituitary hormones",
+   "Oxytocin and ADH (vasopressin) – produced in the HYPOTHALAMUS, released from the posterior pituitary"
+  ],
+  [
+   "ADH",
+   "Stimulates water reabsorption in the kidneys"
+  ],
+  [
+   "Oxytocin – functions",
+   "Uterine contractions in labor, milk release, mother–infant bonding, trust"
+  ],
+  [
+   "Anterior pituitary – other name & origin",
+   "Adenohypophysis; develops from epithelial cells"
+  ],
+  [
+   "Anterior pituitary hormones",
+   "GH, ACTH, TSH, gonadotropins, prolactin"
+  ],
+  [
+   "How do hypothalamic hormones reach the anterior pituitary?",
+   "Through portal veins to a second capillary bed"
+  ],
+  [
+   "GHRH / GHIH",
+   "Growth hormone–releasing hormone / inhibiting hormone (somatostatin)"
+  ],
+  [
+   "IGFs",
+   "Insulin-like growth factors made by the liver in response to GH; promote skeletal and tissue growth"
+  ],
+  [
+   "Pituitary dwarfism",
+   "GH deficiency in childhood – small but normal intelligence and proportions"
+  ],
+  [
+   "Gigantism vs acromegaly",
+   "Excess GH: in childhood → gigantism; in adulthood → acromegaly (thick bones of hands, feet, face)"
+  ],
+  [
+   "Adrenal cortex vs medulla",
+   "Cortex – chronic stress (steroids); Medulla – acute stress (catecholamines)"
+  ],
+  [
+   "Zona glomerulosa",
+   "Mineralocorticoids – aldosterone (sodium and fluid balance)"
+  ],
+  [
+   "Zona fasciculata",
+   "Glucocorticoids – cortisol (glucose supply under stress, anti-inflammatory)"
+  ],
+  [
+   "Zona reticularis",
+   "Sex hormone precursors (androgens)"
+  ],
+  [
+   "Stress axis",
+   "Hypothalamus CRH → anterior pituitary ACTH → adrenal cortex cortisol & aldosterone"
+  ],
+  [
+   "Cortisol feedback",
+   "High cortisol inhibits CRH and ACTH (negative feedback)"
+  ],
+  [
+   "Cushing’s syndrome",
+   "Excess glucocorticoids – trunk fat, moon face, high glucose (adrenal diabetes)"
+  ],
+  [
+   "Addison disease",
+   "Too little glucocorticoids – fatigue, weakness, weight loss; Addisonian crisis under stress"
+  ],
+  [
+   "Adrenal medulla – control and hormones",
+   "Sympathetic nerves (acetylcholine) → epinephrine and norepinephrine"
+  ],
+  [
+   "Alarm reaction effects",
+   "Metabolism ↑ up to 100%, HR & BP ↑, bronchioles dilate, digestion ↓, glucose & fatty acids ↑"
+  ],
+  [
+   "T₄ vs T₃",
+   "Thyroxine – 4 iodine atoms; triiodothyronine – 3 iodine atoms (from tyrosine + iodine)"
+  ],
+  [
+   "Thyroid axis",
+   "Cold → TRH → TSH → T₃ & T₄ → metabolism and heat ↑; T₃/T₄ inhibit TRH and TSH"
+  ],
+  [
+   "Hypothyroidism",
+   "Low thyroid activity – sleepy, low energy; metabolism ↓ ~40%"
+  ],
+  [
+   "Cretinism",
+   "Extreme hypothyroidism in infancy/childhood – intellectual disability, impaired development"
+  ],
+  [
+   "Hyperthyroidism",
+   "Metabolism ↑ 60%+; hungry but lose weight; nervous, irritable"
+  ],
+  [
+   "Graves’ disease",
+   "Autoimmune: antibodies ACTIVATE TSH receptors → hyperthyroidism, goiter, exophthalmos"
+  ],
+  [
+   "Parathyroid hormone (PTH)",
+   "Secreted by chief cells; regulates blood calcium"
+  ],
+  [
+   "Melatonin",
+   "Made by pinealocytes from serotonin; high at night; circadian rhythms; linked to SAD"
+  ],
+  [
+   "Islets of Langerhans",
+   "β cells → insulin; α cells → glucagon"
+  ],
+  [
+   "Insulin action",
+   "Lowers blood glucose – cells take up glucose, liver stops releasing it, fat storage ↑"
+  ],
+  [
+   "Glucagon action",
+   "Raises blood glucose – glycogen → glucose in liver, gluconeogenesis"
+  ],
+  [
+   "Gluconeogenesis",
+   "Production of glucose from non-carbohydrates"
+  ],
+  [
+   "When is glucagon secreted?",
+   "When fasting glucose drops from ~90 to ~70 mg/100 mL"
+  ],
+  [
+   "Type 1 diabetes",
+   "Autoimmune destruction of β cells → no insulin; usually before age 30"
+  ],
+  [
+   "Type 2 diabetes",
+   ">90% of cases; insulin resistance; related to obesity and inactivity"
+  ],
+  [
+   "Leptin",
+   "Released by adipose tissue after eating; acts on the hypothalamus → satiety"
+  ],
+  [
+   "Nervous vs endocrine – onset",
+   "Nervous: milliseconds; endocrine: seconds to days"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Endocrine glands differ from exocrine glands in that endocrine glands:",
+   "o": [
+    "Are found only in the brain",
+    "Secrete hormones into the interstitial fluid, from where they enter the blood",
+    "Secrete only digestive enzymes",
+    "Secrete their products into ducts"
+   ],
+   "a": 1,
+   "e": "אנדוקריניות = בלי צינור. אקסוקריניות = לצינורות (זיעה, ריר, עיכול).",
+   "eEn": "Endocrine = no duct. Exocrine = into ducts (sweat, mucus, digestion)."
+  },
+  {
+   "q": "Which of the following is an exocrine gland?",
+   "o": [
+    "Thyroid",
+    "Pituitary",
+    "Sweat gland",
+    "Adrenal gland"
+   ],
+   "a": 2,
+   "e": "בלוטת זיעה מפרישה לצינור.",
+   "eEn": "A sweat gland secretes into a duct."
+  },
+  {
+   "q": "Steroid hormones are derived from:",
+   "o": [
+    "Tyrosine",
+    "Fatty acids",
+    "Cholesterol",
+    "Tryptophan"
+   ],
+   "a": 2,
+   "e": "סטרואידים = מסיסים בשומן ומיוצרים מכולסטרול.",
+   "eEn": "Steroids are lipid soluble and made from cholesterol."
+  },
+  {
+   "q": "Melatonin is synthesized from the amino acid:",
+   "o": [
+    "Glutamate",
+    "Glycine",
+    "Tyrosine",
+    "Tryptophan"
+   ],
+   "a": 3,
+   "e": "Melatonin מ-tryptophan (דרך serotonin). הורמוני התריס והקטכולאמינים מ-tyrosine.",
+   "eEn": "Melatonin is made from tryptophan (via serotonin). Thyroid hormones and catecholamines come from tyrosine."
+  },
+  {
+   "q": "The largest and water-soluble group of hormones is:",
+   "o": [
+    "Steroids",
+    "Fatty acid derivatives",
+    "Amino acid derivatives",
+    "Peptides/proteins"
+   ],
+   "a": 3,
+   "e": "פפטידים וחלבונים, כמו insulin, glucagon, ACTH.",
+   "eEn": "Peptides and proteins, such as insulin, glucagon, ACTH."
+  },
+  {
+   "q": "A hormone that acts on the very cell that produced it is an example of:",
+   "o": [
+    "Paracrine signaling",
+    "Classical endocrine signaling",
+    "Neuroendocrine signaling",
+    "Autocrine signaling"
+   ],
+   "a": 3,
+   "e": "Autocrine = על עצמו. Paracrine = על תאים קרובים.",
+   "eEn": "Autocrine = on itself. Paracrine = on nearby cells."
+  },
+  {
+   "q": "Lipid-soluble hormones act mainly by:",
+   "o": [
+    "Activating adenylyl cyclase",
+    "Binding membrane G protein receptors",
+    "Forming a hormone–receptor complex that regulates gene transcription",
+    "Opening ion channels"
+   ],
+   "a": 2,
+   "e": "עוברים את הממברנה, נקשרים לקולטן תוך-תאי שפועל כ-transcription factor.",
+   "eEn": "They cross the membrane and bind an intracellular receptor that acts as a transcription factor."
+  },
+  {
+   "q": "In the action of water-soluble hormones, adenylyl cyclase converts:",
+   "o": [
+    "cAMP to AMP",
+    "ATP to cAMP",
+    "ADP to ATP",
+    "GTP to GDP"
+   ],
+   "a": 1,
+   "e": "cAMP מפעיל protein kinases.",
+   "eEn": "cAMP activates protein kinases."
+  },
+  {
+   "q": "Oxytocin and ADH are produced in the:",
+   "o": [
+    "Posterior pituitary",
+    "Adrenal medulla",
+    "Anterior pituitary",
+    "Hypothalamus"
+   ],
+   "a": 3,
+   "e": "הם מיוצרים בנוירונים של ההיפותלמוס ורק נאגרים ומשתחררים מה-posterior pituitary.",
+   "eEn": "They are made by hypothalamic neurons and only stored in and released from the posterior pituitary."
+  },
+  {
+   "q": "ADH (vasopressin) stimulates:",
+   "o": [
+    "Uterine contractions",
+    "Water reabsorption in the kidneys",
+    "Bone growth",
+    "Milk production"
+   ],
+   "a": 1,
+   "e": "Antidiuretic = מונע השתנה; ספיגה חוזרת של מים.",
+   "eEn": "Antidiuretic = prevents urination; water reabsorption."
+  },
+  {
+   "q": "The anterior pituitary develops from:",
+   "o": [
+    "Brain tissue",
+    "Epithelial cells",
+    "Muscle tissue",
+    "Neural crest"
+   ],
+   "a": 1,
+   "e": "Anterior (adenohypophysis) מאפיתל; posterior (neurohypophysis) מרקמת מוח.",
+   "eEn": "Anterior (adenohypophysis) from epithelium; posterior (neurohypophysis) from brain tissue."
+  },
+  {
+   "q": "Which hormone is NOT secreted by the anterior pituitary?",
+   "o": [
+    "TSH",
+    "Oxytocin",
+    "Prolactin",
+    "Growth hormone"
+   ],
+   "a": 1,
+   "e": "Oxytocin משתחרר מה-posterior pituitary.",
+   "eEn": "Oxytocin is released from the posterior pituitary."
+  },
+  {
+   "q": "Hypothalamic releasing hormones reach the anterior pituitary through:",
+   "o": [
+    "Axons",
+    "Ducts",
+    "Lymph vessels",
+    "Portal veins"
+   ],
+   "a": 3,
+   "e": "דרך ורידי portal לרשת נימים שנייה בפיטואיטרי הקדמי.",
+   "eEn": "Through portal veins to a second capillary bed in the anterior pituitary."
+  },
+  {
+   "q": "Most of the effects of GH on skeletal growth are mediated by:",
+   "o": [
+    "Somatostatin",
+    "Thyroxine",
+    "IGFs produced by the liver",
+    "Cortisol"
+   ],
+   "a": 2,
+   "e": "GH מגרה את הכבד לייצר insulin-like growth factors.",
+   "eEn": "GH stimulates the liver to make insulin-like growth factors."
+  },
+  {
+   "q": "Hypersecretion of GH in adulthood causes:",
+   "o": [
+    "Pituitary dwarfism",
+    "Cretinism",
+    "Gigantism",
+    "Acromegaly"
+   ],
+   "a": 3,
+   "e": "במבוגר אי אפשר לגדול לגובה, ולכן העצמות מתעבות (ידיים, רגליים, פנים).",
+   "eEn": "An adult can no longer grow taller, so the bones thicken (hands, feet, face)."
+  },
+  {
+   "q": "Aldosterone is secreted by the:",
+   "o": [
+    "Zona fasciculata",
+    "Adrenal medulla",
+    "Zona reticularis",
+    "Zona glomerulosa"
+   ],
+   "a": 3,
+   "e": "Glomerulosa ← mineralocorticoids (aldosterone) שמווסתים נתרן.",
+   "eEn": "Glomerulosa → mineralocorticoids (aldosterone), which regulate sodium."
+  },
+  {
+   "q": "Cortisol is produced in the:",
+   "o": [
+    "Adrenal medulla",
+    "Anterior pituitary",
+    "Zona glomerulosa",
+    "Zona fasciculata"
+   ],
+   "a": 3,
+   "e": "Fasciculata ← glucocorticoids.",
+   "eEn": "Fasciculata → glucocorticoids."
+  },
+  {
+   "q": "Which statement about the adrenal medulla is correct?",
+   "o": [
+    "It is controlled by sympathetic nerves and secretes epinephrine",
+    "It helps the body deal with chronic stress",
+    "It secretes steroid hormones",
+    "It develops from epithelial tissue"
+   ],
+   "a": 0,
+   "e": "ה-medulla מקורה עצבי, מטפלת בלחץ חריף ומפרישה catecholamines.",
+   "eEn": "The medulla is of neural origin, handles acute stress and secretes catecholamines."
+  },
+  {
+   "q": "During the alarm reaction caused by epinephrine:",
+   "o": [
+    "Blood vessels to the skin dilate",
+    "Heart rate decreases",
+    "Digestion increases",
+    "Bronchioles dilate"
+   ],
+   "a": 3,
+   "e": "הסימפונות מתרחבים; כלי הדם לעור ולכליות מתכווצים והעיכול מדוכא.",
+   "eEn": "The bronchioles dilate; vessels to the skin and kidneys constrict and digestion is suppressed."
+  },
+  {
+   "q": "A patient with a “moon face”, fat around the trunk and high blood glucose most likely has:",
+   "o": [
+    "Addison disease",
+    "Type 1 diabetes",
+    "Cushing’s syndrome",
+    "Hypothyroidism"
+   ],
+   "a": 2,
+   "e": "Cushing = עודף glucocorticoids.",
+   "eEn": "Cushing = excess glucocorticoids."
+  },
+  {
+   "q": "Addison disease results from:",
+   "o": [
+    "Excess thyroid hormone",
+    "Excess glucocorticoids",
+    "Too little glucocorticoids",
+    "Excess GH"
+   ],
+   "a": 2,
+   "e": "Hyposecretion; החמרה בעת לחץ נקראת Addisonian crisis.",
+   "eEn": "Hyposecretion; worsening under stress is called an Addisonian crisis."
+  },
+  {
+   "q": "High cortisol levels in a non-stressed body inhibit:",
+   "o": [
+    "TSH and TRH",
+    "CRH and ACTH",
+    "Insulin and glucagon",
+    "GH and IGF"
+   ],
+   "a": 1,
+   "e": "Negative feedback על ההיפותלמוס והפיטואיטרי.",
+   "eEn": "Negative feedback on the hypothalamus and pituitary."
+  },
+  {
+   "q": "T₃ differs from T₄ in that T₃ contains:",
+   "o": [
+    "3 tyrosine molecules",
+    "3 peptide chains",
+    "3 iodine atoms",
+    "3 phosphate groups"
+   ],
+   "a": 2,
+   "e": "T₄ = 4 אטומי יוד; T₃ = 3.",
+   "eEn": "T₄ = 4 iodine atoms; T₃ = 3."
+  },
+  {
+   "q": "Exposure to cold leads to increased secretion of:",
+   "o": [
+    "GHIH",
+    "ADH",
+    "CRH",
+    "TRH"
+   ],
+   "a": 3,
+   "e": "TRH ← TSH ← T₃/T₄ ← מטבוליזם וחום עולים.",
+   "eEn": "TRH → TSH → T₃/T₄ → metabolism and heat rise."
+  },
+  {
+   "q": "In Graves’ disease:",
+   "o": [
+    "Antibodies destroy the thyroid gland",
+    "The pituitary stops secreting TSH",
+    "Antibodies bind and activate TSH receptors",
+    "Iodine is missing from the diet"
+   ],
+   "a": 2,
+   "e": "נוגדנים מפעילים את הקולטן ← יותר הורמוני תריס ← hyperthyroidism, goiter.",
+   "eEn": "Antibodies activate the receptor → more thyroid hormone → hyperthyroidism, goiter."
+  },
+  {
+   "q": "Extreme hypothyroidism during infancy is called:",
+   "o": [
+    "Graves’ disease",
+    "Acromegaly",
+    "Addison disease",
+    "Cretinism"
+   ],
+   "a": 3,
+   "e": "Cretinism: מוגבלות שכלית והתפתחות פיזית פגועה.",
+   "eEn": "Cretinism: intellectual disability and impaired physical development."
+  },
+  {
+   "q": "Parathyroid hormone (PTH) regulates the blood level of:",
+   "o": [
+    "Glucose",
+    "Sodium",
+    "Iodine",
+    "Calcium"
+   ],
+   "a": 3,
+   "e": "PTH מופרש מ-chief cells ומווסת סידן.",
+   "eEn": "PTH is secreted by chief cells and regulates calcium."
+  },
+  {
+   "q": "Melatonin secretion is:",
+   "o": [
+    "Highest at night",
+    "Highest during daylight",
+    "Constant all day",
+    "Controlled by insulin"
+   ],
+   "a": 0,
+   "e": "גבוה בלילה, ולכן קשור לשעון הביולוגי ול-SAD.",
+   "eEn": "High at night, so it is linked to the biological clock and SAD."
+  },
+  {
+   "q": "Insulin is secreted by:",
+   "o": [
+    "Pinealocytes",
+    "β cells",
+    "Chief cells",
+    "α cells"
+   ],
+   "a": 1,
+   "e": "β = insulin, α = glucagon, באיי לנגרהנס.",
+   "eEn": "β = insulin, α = glucagon, in the islets of Langerhans."
+  },
+  {
+   "q": "Glucagon raises blood glucose by:",
+   "o": [
+    "Stimulating conversion of glycogen to glucose in the liver",
+    "Stimulating fat storage",
+    "Stimulating glucose uptake into muscle",
+    "Inhibiting gluconeogenesis"
+   ],
+   "a": 0,
+   "e": "Glucagon גם מעודד gluconeogenesis.",
+   "eEn": "Glucagon also stimulates gluconeogenesis."
+  },
+  {
+   "q": "Type 2 diabetes typically begins as:",
+   "o": [
+    "Insulin resistance",
+    "Leptin deficiency",
+    "Autoimmune destruction of β cells",
+    "Excess glucagon secretion"
+   ],
+   "a": 0,
+   "e": "יש insulin בדם, אבל התאים לא מגיבים אליו. יותר מ-90% מהחולים.",
+   "eEn": "There is insulin in the blood, but the cells do not respond to it. More than 90% of patients."
+  },
+  {
+   "q": "Leptin is secreted by adipose tissue and acts on the hypothalamus to:",
+   "o": [
+    "Increase water reabsorption",
+    "Increase appetite",
+    "Suppress appetite",
+    "Raise blood glucose"
+   ],
+   "a": 2,
+   "e": "Leptin ← תחושת שובע. אצל רוב האנשים עם השמנה הקולטנים פגומים.",
+   "eEn": "Leptin → feeling of fullness. In most people with obesity the receptors are defective."
+  },
+  {
+   "q": "Compared with the nervous system, the endocrine system’s effects are generally:",
+   "o": [
+    "Limited to the synapse",
+    "Slower in onset and longer lasting",
+    "Limited to muscle cells",
+    "Faster and shorter"
+   ],
+   "a": 1,
+   "e": "עצבים: מילישניות, קצר. הורמונים: שניות עד ימים, ארוך.",
+   "eEn": "Nerves: milliseconds, short. Hormones: seconds to days, long."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מאיפה ההורמון?",
+    "bins": {
+     "ap": "Anterior pituitary",
+     "pp": "Posterior pituitary (מההיפותלמוס)",
+     "ac": "Adrenal cortex",
+     "am": "Adrenal medulla",
+     "th": "Thyroid",
+     "pa": "Pancreas",
+     "pi": "Pineal"
+    },
+    "items": [
+     [
+      "Growth hormone",
+      "ap"
+     ],
+     [
+      "ACTH",
+      "ap"
+     ],
+     [
+      "TSH",
+      "ap"
+     ],
+     [
+      "Prolactin",
+      "ap"
+     ],
+     [
+      "Oxytocin",
+      "pp"
+     ],
+     [
+      "ADH (vasopressin)",
+      "pp"
+     ],
+     [
+      "Cortisol",
+      "ac"
+     ],
+     [
+      "Aldosterone",
+      "ac"
+     ],
+     [
+      "Epinephrine",
+      "am"
+     ],
+     [
+      "Norepinephrine",
+      "am"
+     ],
+     [
+      "T₃ and T₄",
+      "th"
+     ],
+     [
+      "Insulin",
+      "pa"
+     ],
+     [
+      "Glucagon",
+      "pa"
+     ],
+     [
+      "Melatonin",
+      "pi"
+     ]
+    ]
+   },
+   {
+    "t": "עודף או חוסר?",
+    "bins": {
+     "hi": "עודף הורמון",
+     "lo": "חוסר הורמון"
+    },
+    "items": [
+     [
+      "Gigantism",
+      "hi"
+     ],
+     [
+      "Acromegaly",
+      "hi"
+     ],
+     [
+      "Pituitary dwarfism",
+      "lo"
+     ],
+     [
+      "Cushing’s syndrome",
+      "hi"
+     ],
+     [
+      "Addison disease",
+      "lo"
+     ],
+     [
+      "Graves’ disease",
+      "hi"
+     ],
+     [
+      "Cretinism",
+      "lo"
+     ],
+     [
+      "Type 1 diabetes",
+      "lo"
+     ]
+    ]
+   },
+   {
+    "t": "סוג ההורמון",
+    "bins": {
+     "st": "Steroid",
+     "aa": "Amino acid derivative",
+     "pe": "Peptide / protein",
+     "fa": "Fatty acid derivative"
+    },
+    "items": [
+     [
+      "Cortisol",
+      "st"
+     ],
+     [
+      "Testosterone",
+      "st"
+     ],
+     [
+      "Estrogen",
+      "st"
+     ],
+     [
+      "T₄",
+      "aa"
+     ],
+     [
+      "Epinephrine",
+      "aa"
+     ],
+     [
+      "Melatonin",
+      "aa"
+     ],
+     [
+      "Insulin",
+      "pe"
+     ],
+     [
+      "Glucagon",
+      "pe"
+     ],
+     [
+      "ACTH",
+      "pe"
+     ],
+     [
+      "Prostaglandins",
+      "fa"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "ציר הלחץ",
+    "steps": [
+     "Stress",
+     "Hypothalamus: CRH",
+     "Anterior pituitary: ACTH",
+     "Adrenal cortex",
+     "Cortisol and aldosterone"
+    ],
+    "note": "בלי לחץ, cortisol גבוה מעכב CRH ו-ACTH."
+   },
+   {
+    "t": "ציר התירואיד בקור",
+    "steps": [
+     "Cold",
+     "Hypothalamus: TRH",
+     "Anterior pituitary: TSH",
+     "Thyroid: T₃ + T₄",
+     "Metabolism and heat ↑"
+    ],
+    "note": "T₃ ו-T₄ מעכבים את TRH ו-TSH (משוב שלילי)."
+   },
+   {
+    "t": "שכבות בלוטת האדרנל מבחוץ פנימה",
+    "steps": [
+     "Capsule",
+     "Zona glomerulosa",
+     "Zona fasciculata",
+     "Zona reticularis",
+     "Medulla"
+    ],
+    "note": "GFR: aldosterone, cortisol, androgens."
+   }
+  ]
+ }
+}

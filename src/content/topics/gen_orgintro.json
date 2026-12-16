@@ -1,0 +1,299 @@
+{
+ "id": "gen_orgintro",
+ "subject": "chem",
+ "group": "bond",
+ "title": "מבוא לכימיה אורגנית",
+ "en": "C2.4 Introduction to Organic Chemistry",
+ "summary": "\n<h3>מהי כימיה אורגנית?</h3>\n<ul>\n<li>חקר ה<b>פחמימנים</b> (תרכובות של C ו-H) ונגזרותיהם. כל שאר החומרים = כימיה אי-אורגנית.</li>\n<li>קיימות כ-<b>10 מיליון</b> תרכובות אורגניות ורק כ-1.7 מיליון אי-אורגניות.</li>\n<li>פחמן בקבוצה 4A: <b>4 אלקטרוני ערכיות</b> ולכן <b>4 קשרים קוולנטיים</b>. מסוגל ליצור שרשראות וטבעות ארוכות.</li>\n<li>4 הקשרים יכולים להיות: 4 בודדים; 2 בודדים + 1 כפול; 2 כפולים או (1 משולש + 1 בודד).</li>\n</ul>\n\n<h3>פחמימנים ונגזרות</h3>\n<ul>\n<li><b>פחמימן</b>: רק C ו-H. <b>נגזרת</b>: גם יסודות כמו O, N, S, P, F, Cl, Br.</li>\n<li><b>רווי (saturated)</b>: רק קשרים בודדים בין פחמנים. <b>בלתי רווי (unsaturated)</b>: לפחות קשר כפול או משולש בין פחמנים.</li>\n</ul>\n\n<h3>קבוצות פונקציונליות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>סיומת / קידומת</th><th>נוסחה בכתיבה מקוצרת</th></tr>\n<tr><td>Alkane (בלי קבוצה)</td><td>-ane</td><td>CH₃CH₂CH₃</td></tr>\n<tr><td>Alkene (C=C)</td><td>-ene</td><td></td></tr>\n<tr><td>Alkyne (C≡C)</td><td>-yne</td><td></td></tr>\n<tr><td>Alcohol</td><td>-ol</td><td>–OH</td></tr>\n<tr><td>Aldehyde</td><td>-al</td><td>–CHO</td></tr>\n<tr><td>Ketone</td><td>-one</td><td>–CO– (בין שני פחמנים)</td></tr>\n<tr><td>Carboxylic acid</td><td>-oic acid</td><td>–COOH</td></tr>\n<tr><td>Ester</td><td>-oate</td><td>–COO– (בין שני פחמנים)</td></tr>\n<tr><td>Ether</td><td>ether</td><td>–O– (בין שני פחמנים)</td></tr>\n<tr><td>Amine</td><td>-amine</td><td>–NH₂</td></tr>\n<tr><td>Amide</td><td>-amide</td><td>–CONH₂</td></tr>\n<tr><td>Haloalkane</td><td>halo-</td><td>–X (F, Cl, Br, I)</td></tr></table></div>\n\n<h3>ייצוגים של מולקולות</h3>\n<ul>\n<li><b>Expanded</b>: כל האטומים וכל הקשרים. <b>Condensed</b>: קבוצות אטומים (CH₃CH₂CH₂CH₃). <b>Line-angle</b>: קו = קשר C–C, פחמן בכל פינה או קצה, מימנים לא כתובים.</li>\n<li>תלת-ממד: <b>Dash-wedge</b> (קו מקווקו = מאחורי הדף, טריז = קדימה) ו-<b>ball-and-stick</b>.</li>\n</ul>\n<p>דוגמאות: CH₃COCH₃ ketone (אצטון); CH₃CH₂OCH₃ ether; CH₃COOCH₃ ester; CH₃CHO aldehyde; R–CH₂–CO–NH₂ amide.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>הבחנה בין קטון, אסתר ואתר: <b>CO</b> = קטון, <b>COO</b> = אסתר, <b>O</b> בלבד = אתר.</li>\n<li>בבוטנון (CH₃COCH₂CH₃) הקבוצה היא קטון, לא אלדהיד.</li>\n<li>בכתיבה line-angle יש פחמן בכל פינה ובקצה, ומספר המימנים משלים ל-4 קשרים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is organic chemistry?</h3>\n<ul>\n<li>The study of <b>hydrocarbons</b> (compounds of C and H) and their derivatives. All other substances = inorganic chemistry.</li>\n<li>There are about <b>10 million</b> organic compounds and only about 1.7 million inorganic ones.</li>\n<li>Carbon is in group 4A: <b>4 valence electrons</b>, so <b>4 covalent bonds</b>. It can form long chains and rings.</li>\n<li>The 4 bonds can be: 4 single; 2 single + 1 double; 2 double or (1 triple + 1 single).</li>\n</ul>\n\n<h3>Hydrocarbons and derivatives</h3>\n<ul>\n<li><b>Hydrocarbon</b>: only C and H. <b>Derivative</b>: also elements such as O, N, S, P, F, Cl, Br.</li>\n<li><b>Saturated</b>: only single bonds between carbons. <b>Unsaturated</b>: at least one double or triple C–C bond.</li>\n</ul>\n\n<h3>Functional groups</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Suffix / prefix</th><th>In condensed formulas</th></tr>\n<tr><td>Alkane (no group)</td><td>-ane</td><td>CH₃CH₂CH₃</td></tr>\n<tr><td>Alkene (C=C)</td><td>-ene</td><td></td></tr>\n<tr><td>Alkyne (C≡C)</td><td>-yne</td><td></td></tr>\n<tr><td>Alcohol</td><td>-ol</td><td>–OH</td></tr>\n<tr><td>Aldehyde</td><td>-al</td><td>–CHO</td></tr>\n<tr><td>Ketone</td><td>-one</td><td>–CO– (between two carbons)</td></tr>\n<tr><td>Carboxylic acid</td><td>-oic acid</td><td>–COOH</td></tr>\n<tr><td>Ester</td><td>-oate</td><td>–COO– (between two carbons)</td></tr>\n<tr><td>Ether</td><td>ether</td><td>–O– (between two carbons)</td></tr>\n<tr><td>Amine</td><td>-amine</td><td>–NH₂</td></tr>\n<tr><td>Amide</td><td>-amide</td><td>–CONH₂</td></tr>\n<tr><td>Haloalkane</td><td>halo-</td><td>–X (F, Cl, Br, I)</td></tr></table></div>\n\n<h3>Representations of molecules</h3>\n<ul>\n<li><b>Expanded</b>: all atoms and all bonds. <b>Condensed</b>: groups of atoms (CH₃CH₂CH₂CH₃). <b>Line-angle</b>: a line = a C–C bond, a carbon at every corner or end, hydrogens not drawn.</li>\n<li>3D: <b>dash-wedge</b> (dashed = behind the page, wedge = toward you) and <b>ball-and-stick</b>.</li>\n</ul>\n<p>Examples: CH₃COCH₃ ketone (acetone); CH₃CH₂OCH₃ ether; CH₃COOCH₃ ester; CH₃CHO aldehyde; R–CH₂–CO–NH₂ amide.</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Telling ketone, ester and ether apart: <b>CO</b> = ketone, <b>COO</b> = ester, <b>O</b> alone = ether.</li>\n<li>Butanone (CH₃COCH₂CH₃) is a ketone, not an aldehyde.</li>\n<li>In line-angle drawings there is a carbon at every corner and end, and hydrogens fill each carbon up to 4 bonds.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Organic chemistry",
+   "Study of hydrocarbons (C and H) and their derivatives"
+  ],
+  [
+   "Why does carbon form so many compounds?",
+   "4 valence electrons → 4 covalent bonds; can form long chains and rings"
+  ],
+  [
+   "Saturated vs. unsaturated hydrocarbon",
+   "Saturated: only C–C single bonds\nUnsaturated: at least one double or triple C–C bond"
+  ],
+  [
+   "Hydrocarbon derivative",
+   "Contains C, H and other elements (O, N, S, P, halogens)"
+  ],
+  [
+   "Functional group",
+   "A group of atoms that determines the characteristic reactions of a molecule"
+  ],
+  [
+   "Alcohol / aldehyde / carboxylic acid",
+   "–OH / –CHO / –COOH"
+  ],
+  [
+   "Ketone vs. ester vs. ether",
+   "Ketone: –CO– (CH₃COCH₃)\nEster: –COO– (CH₃COOCH₃)\nEther: –O– (CH₃CH₂OCH₃)"
+  ],
+  [
+   "Amine vs. amide",
+   "Amine: –NH₂ on carbon chain\nAmide: –CO–NH₂"
+  ],
+  [
+   "Suffixes: alkene, alkyne, aldehyde, ketone",
+   "-ene, -yne, -al, -one"
+  ],
+  [
+   "Line-angle formula",
+   "Lines = C–C bonds; carbon at each corner and end; H atoms not drawn"
+  ],
+  [
+   "Dash-wedge structure",
+   "Dash: bond behind the page; wedge: bond toward you; line: in the plane"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Butanone may be classified as:",
+   "o": [
+    "Aldehyde",
+    "Ether",
+    "Ketone",
+    "Carboxylic acid"
+   ],
+   "a": 2,
+   "e": "בקטון קבוצת C=O נמצאת בין שני פחמנים. סיומת -one.",
+   "eEn": "In a ketone the C=O group lies between two carbons. The suffix -one."
+  },
+  {
+   "q": "Which formula is of an aldehyde?",
+   "o": [
+    "CH₃CHO",
+    "CH₃COOH",
+    "CH₃OCH₃",
+    "CH₃COCH₃"
+   ],
+   "a": 0,
+   "e": "‏–CHO הוא אלדהיד. ‏CH₃OCH₃ אתר, ‏CH₃COCH₃ קטון, ו-CH₃COOH חומצה קרבוקסילית.",
+   "eEn": "–CHO is an aldehyde. CH₃OCH₃ is an ether, CH₃COCH₃ a ketone and CH₃COOH a carboxylic acid."
+  },
+  {
+   "q": "The compound R–CH₂–CO–NH₂ is a(n):",
+   "o": [
+    "Ester",
+    "Amino acid",
+    "Amine",
+    "Amide"
+   ],
+   "a": 3,
+   "e": "קבוצת CO–NH₂ היא אמיד.",
+   "eEn": "The CO–NH₂ group is an amide."
+  },
+  {
+   "q": "Which formula represents an ester?",
+   "o": [
+    "CH₃COCH₃",
+    "CH₃CH₂OCH₃",
+    "CH₃CH₂OH",
+    "CH₃COOCH₃"
+   ],
+   "a": 3,
+   "e": "‏COO בין שני פחמנים = אסתר.",
+   "eEn": "COO between two carbons = ester."
+  },
+  {
+   "q": "CH₃CH₂OCH₃ is a(n):",
+   "o": [
+    "Ketone",
+    "Alcohol",
+    "Ester",
+    "Ether"
+   ],
+   "a": 3,
+   "e": "‏–O– בין שני פחמנים (ללא C=O) הוא אתר.",
+   "eEn": "–O– between two carbons (with no C=O) is an ether."
+  },
+  {
+   "q": "Which statement describes a saturated hydrocarbon?",
+   "o": [
+    "It is always a ring",
+    "It contains oxygen",
+    "It has at least one C=C bond",
+    "It has only C–C single bonds"
+   ],
+   "a": 3,
+   "e": "פחמימן רווי מכיל רק קשרים בודדים בין פחמנים.",
+   "eEn": "A saturated hydrocarbon has only single bonds between carbons."
+  },
+  {
+   "q": "How many bonds does each carbon atom form in organic compounds?",
+   "o": [
+    "Varies from 1 to 8",
+    "3",
+    "2",
+    "4"
+   ],
+   "a": 3,
+   "e": "פחמן בקבוצה 4A ויוצר תמיד 4 קשרים.",
+   "eEn": "Carbon is in group 4A and always forms 4 bonds."
+  },
+  {
+   "q": "The suffix “-oic acid” indicates which functional group?",
+   "o": [
+    "Alcohol",
+    "Amine",
+    "Carboxylic acid",
+    "Aldehyde"
+   ],
+   "a": 2,
+   "e": "‏-oic acid מציין חומצה קרבוקסילית.",
+   "eEn": "-oic acid indicates a carboxylic acid."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו קבוצה פונקציונלית? (1)",
+    "bins": {
+     "oh": "Alcohol",
+     "al": "Aldehyde",
+     "ke": "Ketone",
+     "ac": "Carboxylic acid"
+    },
+    "items": [
+     [
+      "–OH on a carbon chain",
+      "oh"
+     ],
+     [
+      "CH₃CH₂OH",
+      "oh"
+     ],
+     [
+      "–CHO",
+      "al"
+     ],
+     [
+      "CH₃CHO",
+      "al"
+     ],
+     [
+      "–CO– between two carbons",
+      "ke"
+     ],
+     [
+      "CH₃COCH₃",
+      "ke"
+     ],
+     [
+      "–COOH",
+      "ac"
+     ],
+     [
+      "CH₃COOH",
+      "ac"
+     ],
+     [
+      "Name ends with -al",
+      "al"
+     ],
+     [
+      "Name ends with -one",
+      "ke"
+     ]
+    ]
+   },
+   {
+    "t": "איזו קבוצה פונקציונלית? (2)",
+    "bins": {
+     "es": "Ester",
+     "et": "Ether",
+     "am": "Amine",
+     "amd": "Amide"
+    },
+    "items": [
+     [
+      "–COO–",
+      "es"
+     ],
+     [
+      "CH₃COOCH₃",
+      "es"
+     ],
+     [
+      "–O– between two carbons",
+      "et"
+     ],
+     [
+      "CH₃CH₂OCH₃",
+      "et"
+     ],
+     [
+      "–NH₂ on a carbon chain",
+      "am"
+     ],
+     [
+      "CH₃NH₂",
+      "am"
+     ],
+     [
+      "–CO–NH₂",
+      "amd",
+      "אמיד כולל קרבוניל (C=O) ו-NH₂. אמין הוא NH₂ בלבד."
+     ],
+     [
+      "CH₃CONH₂",
+      "amd"
+     ]
+    ]
+   },
+   {
+    "t": "רווי או בלתי רווי? ואיזו סיומת?",
+    "bins": {
+     "sat": "Saturated (only C–C single bonds)",
+     "uns": "Unsaturated (C=C or C≡C)"
+    },
+    "items": [
+     [
+      "Methane",
+      "sat"
+     ],
+     [
+      "Ethane",
+      "sat"
+     ],
+     [
+      "Propane",
+      "sat"
+     ],
+     [
+      "Butane",
+      "sat"
+     ],
+     [
+      "Hexane",
+      "sat"
+     ],
+     [
+      "Ethene",
+      "uns",
+      "סיומת -ene: קשר כפול."
+     ],
+     [
+      "Propene",
+      "uns"
+     ],
+     [
+      "Ethyne",
+      "uns",
+      "סיומת -yne: קשר משולש."
+     ],
+     [
+      "1-Butyne",
+      "uns"
+     ]
+    ]
+   }
+  ]
+ }
+}

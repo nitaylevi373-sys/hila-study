@@ -1,0 +1,354 @@
+{
+ "id": "bioenerg",
+ "subject": "bio",
+ "group": "cell",
+ "title": "מבוא לביואנרגטיקה",
+ "en": "2.13 Introduction to Bioenergetics",
+ "summary": "\n<h3>מטבוליזם</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מושג</th><th>מה זה</th><th>אנרגיה</th></tr>\n<tr><td><b>Metabolism</b></td><td>כל התגובות הכימיות בתא</td><td>—</td></tr>\n<tr><td><b>Catabolism</b></td><td>פירוק מולקולות מורכבות לקטנות</td><td><b>משחרר</b> אנרגיה</td></tr>\n<tr><td><b>Anabolism</b></td><td>בניית מולקולות מורכבות מפשוטות</td><td><b>דורש</b> אנרגיה</td></tr></table></div>\n<div class=\"tip\">טריק: <b>A</b>nabolism = <b>A</b>ssemble (בונה). Catabolism = <b>C</b>ut.</div>\n\n<h3>ATP – Adenosine triphosphate</h3>\n<ul>\n<li>מורכב מ: <b>ribose</b> (סוכר 5 פחמנים) + <b>adenine</b> (שתי טבעות פחמן-חנקן) + <b>3 פוספטים</b> המחוברים בקשרי <b>phosphoanhydride</b>.</li>\n<li>למה יש בו אנרגיה? הפוספטים <b>טעונים שלילית</b> ודוחים זה את זה ← הקשרים לא יציבים ← בהידרוליזה משתחררת הרבה אנרגיה.</li>\n<li>בדרך כלל רק <b>הקשר האחרון</b> מתפרק: ATP → ADP + Pi.</li>\n<li>ATP <b>לא מתאים לאגירה לטווח ארוך</b>; הריכוז שלו בתא נמוך תמיד.</li>\n<li>ADP ממוחזר מהר ל-ATP. היחס ATP:ADP הוא <b>לפחות 10:1</b>.</li>\n</ul>\n<div class=\"formula\">ATP → ADP + Pi + energy</div>\n\n<h3>3 סוגי עבודה של ATP</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>עבודה</th><th>דוגמה</th></tr>\n<tr><td><b>Chemical</b></td><td>בניית מקרומולקולות (אנבוליזם)</td></tr>\n<tr><td><b>Transport</b></td><td>הובלת חומרים בתא ודרך הממברנה</td></tr>\n<tr><td><b>Mechanical</b></td><td>התכווצות שריר, תנועת cilia ו-flagella, הזזת כרומוזומים</td></tr></table></div>\n<p><b>Coupled reaction</b> – האנרגיה שמשתחררת מפירוק ATP משמשת להנעת תגובה אחרת.</p>\n\n<h3>נשאי אלקטרונים</h3>\n<p>משתתפים בתגובות <b>redox</b> ומעבירים אלקטרונים בין תגובות. לכל אחד יש צורה <b>מחומצנת</b> וצורה <b>מחוזרת</b>, והמעבר הפיך.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>נשא</th><th>מחומצן</th><th>מחוזר</th><th>ויטמין</th><th>הערות</th></tr>\n<tr><td><b>NAD</b></td><td>NAD⁺</td><td>NADH</td><td><b>B3</b> (niacin)</td><td>dinucleotide – שני נוקלאוטידים דרך הפוספטים; NAD⁺ מקבל H⁺ + 2e⁻</td></tr>\n<tr><td><b>NADP</b></td><td>NADP⁺</td><td>NADPH</td><td>—</td><td>כמו NAD עם <b>פוספט נוסף</b> בעמדה <b>2'</b> של הריבוז</td></tr>\n<tr><td><b>FAD</b></td><td>FAD</td><td>FADH ← FADH₂</td><td><b>B2</b> (riboflavin)</td><td><b>3 צורות</b>; בכל שלב מקבל אלקטרון אחד ופרוטון אחד</td></tr></table></div>\n<div class=\"tip\">OIL RIG: <b>O</b>xidation <b>I</b>s <b>L</b>oss, <b>R</b>eduction <b>I</b>s <b>G</b>ain (של אלקטרונים). NADH, שקיבל אלקטרונים, הוא הצורה המחוזרת.</div>\n\n<h3>נשימה תאית ותסיסה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תהליך</th><th>חמצן</th><th>מי מבצע</th></tr>\n<tr><td><b>Aerobic respiration</b></td><td>צריך O₂</td><td><b>מיטוכונדריה</b></td></tr>\n<tr><td><b>Anaerobic respiration</b></td><td>בלי O₂</td><td>חלק מהפרוקריוטים (bacteria, archaea) בסביבות דלות חמצן</td></tr>\n<tr><td><b>Fermentation</b></td><td>בלי O₂, ספציפית לפירוק <b>גלוקוז</b></td><td>שמרים, חיידקים, וגם תאים בגוף האדם</td></tr></table></div>\n\n<h3>אוטוטרופים והטרוטרופים</h3>\n<ul>\n<li><b>Autotrophs</b> – מייצרים מזון בעצמם:\n<ul><li><b>Photosynthesis</b> – אנרגיה מהשמש: צמחים, אצות, phytoplankton, חלק מהחיידקים.</li>\n<li><b>Chemosynthesis</b> – אנרגיה מתגובות כימיות: חיידקים בהרי געש, ארובות הידרותרמיות, מעיינות חמים.</li></ul></li>\n<li><b>Heterotrophs</b> – תלויים באורגניזמים אחרים. <b>כל בעלי החיים</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>קטבוליזם משחרר אנרגיה; אנבוליזם צורך.</li>\n<li>NAD⁺ = מחומצן, NADH = מחוזר. אל תתבלבלי בגלל ה\"פלוס\".</li>\n<li>NAD מ-B3, FAD מ-B2.</li>\n<li>ל-FAD יש 3 צורות (FAD, FADH, FADH₂).</li>\n<li>ATP הוא \"מטבע\" אנרגיה, לא מחסן.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Metabolism</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>What it is</th><th>Energy</th></tr>\n<tr><td><b>Metabolism</b></td><td>All the chemical reactions in the cell</td><td>—</td></tr>\n<tr><td><b>Catabolism</b></td><td>Breaking complex molecules into small ones</td><td><b>Releases</b> energy</td></tr>\n<tr><td><b>Anabolism</b></td><td>Building complex molecules from simple ones</td><td><b>Requires</b> energy</td></tr></table></div>\n<div class=\"tip\">Mnemonic: <b>A</b>nabolism = <b>A</b>ssemble. Catabolism = <b>C</b>ut.</div>\n\n<h3>ATP – Adenosine triphosphate</h3>\n<ul>\n<li>Made of: <b>ribose</b> (5-carbon sugar) + <b>adenine</b> (two carbon–nitrogen rings) + <b>3 phosphates</b> joined by <b>phosphoanhydride</b> bonds.</li>\n<li>Why does it hold energy? The phosphates are <b>negatively charged</b> and repel each other → the bonds are unstable → hydrolysis releases a lot of energy.</li>\n<li>Usually only the <b>last bond</b> is broken: ATP → ADP + Pi.</li>\n<li>ATP is <b>not suited for long-term storage</b>; its concentration in the cell is always low.</li>\n<li>ADP is quickly recycled to ATP. The ATP:ADP ratio is <b>at least 10:1</b>.</li>\n</ul>\n<div class=\"formula\">ATP → ADP + Pi + energy</div>\n\n<h3>3 kinds of ATP work</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Work</th><th>Example</th></tr>\n<tr><td><b>Chemical</b></td><td>Building macromolecules (anabolism)</td></tr>\n<tr><td><b>Transport</b></td><td>Moving substances within the cell and across the membrane</td></tr>\n<tr><td><b>Mechanical</b></td><td>Muscle contraction, movement of cilia and flagella, moving chromosomes</td></tr></table></div>\n<p><b>Coupled reaction</b> – energy released by ATP breakdown drives another reaction.</p>\n\n<h3>Electron carriers</h3>\n<p>They take part in <b>redox</b> reactions and shuttle electrons between reactions. Each has an <b>oxidized</b> and a <b>reduced</b> form, and the change is reversible.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Carrier</th><th>Oxidized</th><th>Reduced</th><th>Vitamin</th><th>Notes</th></tr>\n<tr><td><b>NAD</b></td><td>NAD⁺</td><td>NADH</td><td><b>B3</b> (niacin)</td><td>Dinucleotide – two nucleotides joined through their phosphates; NAD⁺ accepts H⁺ + 2e⁻</td></tr>\n<tr><td><b>NADP</b></td><td>NADP⁺</td><td>NADPH</td><td>—</td><td>Like NAD with an <b>extra phosphate</b> at the <b>2'</b> position of ribose</td></tr>\n<tr><td><b>FAD</b></td><td>FAD</td><td>FADH → FADH₂</td><td><b>B2</b> (riboflavin)</td><td><b>3 forms</b>; each step gains one electron and one proton</td></tr></table></div>\n<div class=\"tip\">OIL RIG: <b>O</b>xidation <b>I</b>s <b>L</b>oss, <b>R</b>eduction <b>I</b>s <b>G</b>ain (of electrons). NADH, which gained electrons, is the reduced form.</div>\n\n<h3>Cellular respiration and fermentation</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Process</th><th>Oxygen</th><th>Where / who</th></tr>\n<tr><td><b>Aerobic respiration</b></td><td>Needs O₂</td><td><b>Mitochondria</b></td></tr>\n<tr><td><b>Anaerobic respiration</b></td><td>No O₂</td><td>Some prokaryotes (bacteria, archaea) in low-oxygen environments</td></tr>\n<tr><td><b>Fermentation</b></td><td>No O₂, specifically breaking down <b>glucose</b></td><td>Yeast, bacteria, and also cells in the human body</td></tr></table></div>\n\n<h3>Autotrophs and heterotrophs</h3>\n<ul>\n<li><b>Autotrophs</b> – make their own food:\n<ul><li><b>Photosynthesis</b> – energy from the sun: plants, algae, phytoplankton, some bacteria.</li>\n<li><b>Chemosynthesis</b> – energy from chemical reactions: bacteria in volcanoes, hydrothermal vents, hot springs.</li></ul></li>\n<li><b>Heterotrophs</b> – depend on other organisms. <b>All animals</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Catabolism releases energy; anabolism uses it.</li>\n<li>NAD⁺ = oxidized, NADH = reduced. Don’t get confused by the “plus”.</li>\n<li>NAD from B3, FAD from B2.</li>\n<li>FAD has 3 forms (FAD, FADH, FADH₂).</li>\n<li>ATP is an energy “currency”, not a warehouse.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Metabolism",
+   "The sum of all chemical reactions in a cell"
+  ],
+  [
+   "Catabolism vs. Anabolism",
+   "Catabolism: breaks down molecules, RELEASES energy\nAnabolism: builds molecules, REQUIRES energy"
+  ],
+  [
+   "ATP – 3 components",
+   "Ribose (5-C sugar) + adenine + 3 phosphates (phosphoanhydride bonds)"
+  ],
+  [
+   "Why does ATP hold energy?",
+   "Negatively charged phosphates repel → unstable bonds → hydrolysis releases energy"
+  ],
+  [
+   "Which ATP bond is usually hydrolyzed?",
+   "Only the last one: ATP → ADP + Pi"
+  ],
+  [
+   "ATP:ADP ratio in the cell",
+   "At least 10:1"
+  ],
+  [
+   "Is ATP a long-term energy store?",
+   "No – its concentration is always low; ADP is recycled quickly"
+  ],
+  [
+   "3 types of cellular work",
+   "Chemical (anabolism), transport (across membranes), mechanical (muscle, cilia, chromosomes)"
+  ],
+  [
+   "Coupled reaction",
+   "Energy from ATP → ADP + Pi drives another reaction"
+  ],
+  [
+   "Electron carriers",
+   "Carry electrons in redox reactions; reversible oxidized ⇌ reduced forms"
+  ],
+  [
+   "NAD⁺ / NADH",
+   "NAD⁺ = oxidized (accepts H⁺ + 2e⁻)\nNADH = reduced; from vitamin B3 (niacin)"
+  ],
+  [
+   "NADP vs. NAD",
+   "NADP has an extra phosphate at the 2′ position of the ribose"
+  ],
+  [
+   "FAD – 3 forms",
+   "FAD (oxidized) → FADH → FADH₂ (fully reduced); from vitamin B2 (riboflavin)"
+  ],
+  [
+   "Aerobic vs. Anaerobic respiration",
+   "Aerobic: needs O₂, in mitochondria\nAnaerobic: no O₂, some prokaryotes"
+  ],
+  [
+   "Fermentation",
+   "Anaerobic breakdown of glucose; yeast, bacteria, human cells"
+  ],
+  [
+   "Autotrophs",
+   "Make their own food: photosynthesis (sun) or chemosynthesis (chemical reactions)"
+  ],
+  [
+   "Heterotrophs",
+   "Rely on other organisms for food – all animals"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Breaking down complex molecules into simpler ones, with release of energy, is called:",
+   "o": [
+    "Anabolism",
+    "Chemosynthesis",
+    "Catabolism",
+    "Photosynthesis"
+   ],
+   "a": 2,
+   "e": "אנבוליזם הוא הבנייה, והוא דורש אנרגיה.",
+   "eEn": "Anabolism is building up, and it requires energy."
+  },
+  {
+   "q": "ATP is composed of:",
+   "o": [
+    "Ribose, guanine and three phosphates",
+    "Glucose, adenine and one phosphate",
+    "Deoxyribose, adenine and two phosphates",
+    "Ribose, adenine and three phosphates"
+   ],
+   "a": 3,
+   "e": "הפוספטים מחוברים בקשרי phosphoanhydride.",
+   "eEn": "The phosphates are linked by phosphoanhydride bonds."
+  },
+  {
+   "q": "The bonds between the phosphate groups of ATP are unstable because:",
+   "o": [
+    "They contain nitrogen",
+    "They are ionic bonds with Mg²⁺",
+    "The negatively charged phosphates repel each other",
+    "They are hydrogen bonds"
+   ],
+   "a": 2,
+   "e": "הדחייה הזאת היא הסיבה לאנרגיה הרבה שמשתחררת בהידרוליזה.",
+   "eEn": "This repulsion is why so much energy is released in hydrolysis."
+  },
+  {
+   "q": "In most cases, ATP hydrolysis produces:",
+   "o": [
+    "AMP + PPi",
+    "NADH",
+    "ADP + Pi",
+    "Adenosine + 3 Pi"
+   ],
+   "a": 2,
+   "e": "רק הקשר האחרון מתפרק.",
+   "eEn": "Only the last bond is broken."
+  },
+  {
+   "q": "Why is ATP NOT used for long-term energy storage?",
+   "o": [
+    "It cannot be hydrolyzed",
+    "It is found only in plants",
+    "It is too stable",
+    "Its concentration in the cell is always low and it is recycled quickly"
+   ],
+   "a": 3,
+   "e": "התא שומר על יחס ATP:ADP של לפחות 10:1, אבל הכמות הכוללת קטנה.",
+   "eEn": "The cell keeps an ATP:ADP ratio of at least 10:1, but the total amount is small."
+  },
+  {
+   "q": "Muscle contraction and the beating of cilia are examples of ATP-powered:",
+   "o": [
+    "Chemical work",
+    "Redox work",
+    "Mechanical work",
+    "Transport work"
+   ],
+   "a": 2,
+   "e": "עבודה כימית = בניית מקרומולקולות; עבודת הובלה = העברת חומרים דרך ממברנות.",
+   "eEn": "Chemical work = building macromolecules; transport work = moving substances across membranes."
+  },
+  {
+   "q": "Which is the REDUCED form of nicotinamide adenine dinucleotide?",
+   "o": [
+    "NAD⁺",
+    "NADP⁺",
+    "FAD",
+    "NADH"
+   ],
+   "a": 3,
+   "e": "NAD⁺ מקבל H⁺ ושני אלקטרונים והופך ל-NADH.",
+   "eEn": "NAD⁺ accepts H⁺ and two electrons and becomes NADH."
+  },
+  {
+   "q": "NAD is derived from vitamin ___, and FAD from vitamin ___.",
+   "o": [
+    "B12; B6",
+    "B3; B2",
+    "B2; B3",
+    "C; B12"
+   ],
+   "a": 1,
+   "e": "NAD מ-B3 (niacin), ‏FAD מ-B2 (riboflavin).",
+   "eEn": "NAD from B3 (niacin), FAD from B2 (riboflavin)."
+  },
+  {
+   "q": "NADP differs from NAD by:",
+   "o": [
+    "Being a mononucleotide",
+    "Carrying only one electron",
+    "Having no adenine",
+    "An extra phosphate at the 2′ position of the ribose"
+   ],
+   "a": 3,
+   "e": "מבנה כמעט זהה, רק עם פוספט נוסף.",
+   "eEn": "Almost identical structure, just with an extra phosphate."
+  },
+  {
+   "q": "How many forms (oxidation states) does FAD have?",
+   "o": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "a": 3,
+   "e": "FAD, ‏FADH ו-FADH₂. בכל שלב הוא מקבל אלקטרון אחד ופרוטון אחד.",
+   "eEn": "FAD, FADH and FADH₂. At each step it gains one electron and one proton."
+  },
+  {
+   "q": "Aerobic respiration takes place mainly in the:",
+   "o": [
+    "Nucleus",
+    "Chloroplast",
+    "Ribosome",
+    "Mitochondria"
+   ],
+   "a": 3,
+   "e": "נשימה אנאירובית מתבצעת אצל חלק מהפרוקריוטים.",
+   "eEn": "Anaerobic respiration is carried out by some prokaryotes."
+  },
+  {
+   "q": "Bacteria living near hydrothermal vents that produce food using energy from chemical reactions are:",
+   "o": [
+    "Heterotrophs using fermentation",
+    "Heterotrophs using respiration",
+    "Autotrophs using chemosynthesis",
+    "Autotrophs using photosynthesis"
+   ],
+   "a": 2,
+   "e": "כימוסינתזה משתמשת באנרגיה כימית במקום באור.",
+   "eEn": "Chemosynthesis uses chemical energy instead of light."
+  },
+  {
+   "q": "Which statement is correct?",
+   "o": [
+    "All animals are heterotrophs",
+    "All animals are autotrophs",
+    "Fermentation requires oxygen",
+    "Plants are heterotrophs"
+   ],
+   "a": 0,
+   "e": "בעלי חיים לא מייצרים את המזון שלהם.",
+   "eEn": "Animals do not make their own food."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "קטבוליזם או אנבוליזם?",
+    "bins": {
+     "c": "Catabolism",
+     "a": "Anabolism"
+    },
+    "items": [
+     [
+      "Breaks down complex molecules",
+      "c"
+     ],
+     [
+      "Builds complex molecules",
+      "a"
+     ],
+     [
+      "Releases energy",
+      "c"
+     ],
+     [
+      "Requires energy",
+      "a"
+     ],
+     [
+      "Digesting starch into glucose",
+      "c"
+     ],
+     [
+      "Building a protein from amino acids",
+      "a"
+     ],
+     [
+      "Cellular respiration",
+      "c"
+     ],
+     [
+      "Photosynthesis",
+      "a"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג עבודה של ATP?",
+    "bins": {
+     "ch": "Chemical",
+     "tr": "Transport",
+     "me": "Mechanical"
+    },
+    "items": [
+     [
+      "Building macromolecules",
+      "ch"
+     ],
+     [
+      "Anabolic reactions",
+      "ch"
+     ],
+     [
+      "Pumping ions across the membrane",
+      "tr"
+     ],
+     [
+      "Moving substances inside the cell",
+      "tr"
+     ],
+     [
+      "Muscle contraction",
+      "me"
+     ],
+     [
+      "Beating of cilia and flagella",
+      "me"
+     ],
+     [
+      "Moving chromosomes",
+      "me"
+     ]
+    ]
+   },
+   {
+    "t": "מחומצן או מחוזר?",
+    "bins": {
+     "o": "Oxidized form",
+     "r": "Reduced form"
+    },
+    "items": [
+     [
+      "NAD⁺",
+      "o"
+     ],
+     [
+      "NADH",
+      "r",
+      "קיבל אלקטרונים, ולכן מחוזר."
+     ],
+     [
+      "NADP⁺",
+      "o"
+     ],
+     [
+      "NADPH",
+      "r"
+     ],
+     [
+      "FAD",
+      "o"
+     ],
+     [
+      "FADH₂",
+      "r"
+     ]
+    ]
+   }
+  ]
+ }
+}

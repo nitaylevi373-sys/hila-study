@@ -1,0 +1,548 @@
+{
+ "id": "skeletal",
+ "subject": "bio",
+ "group": "anat",
+ "title": "מערכת השלד",
+ "en": "1.4 The Skeletal System",
+ "summary": "\n<h3>שלד צירי ושלד גפי</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Axial skeleton – <b>80</b></th><th>עצמות</th><th>Appendicular skeleton – <b>126</b></th><th>עצמות</th></tr>\n<tr><td>Skull</td><td>22</td><td>Pectoral girdles</td><td>4</td></tr>\n<tr><td>Hyoid</td><td>1</td><td>Upper limbs</td><td>60</td></tr>\n<tr><td>Auditory ossicles</td><td>6</td><td>Pelvic girdle</td><td>2</td></tr>\n<tr><td>Vertebral column</td><td>26</td><td>Lower limbs</td><td>60</td></tr>\n<tr><td>Thorax</td><td>25</td><td></td><td></td></tr></table></div>\n<div class=\"formula\">80 + 126 = 206 bones</div>\n\n<h3>הגולגולת – 22 עצמות</h3>\n<ul>\n<li><b>8 cranial bones</b> (יוצרות את חלל הגולגולת ומגינות על המוח): frontal, ‏<b>2</b> parietal, ‏<b>2</b> temporal, occipital, sphenoid, ethmoid.</li>\n<li><b>14 facial bones</b>: ‏2 nasal, ‏2 maxillae, ‏<b>mandible</b>, ‏2 zygomatic, ‏2 lacrimal, ‏2 palatine, ‏2 inferior nasal conchae, ‏<b>vomer</b>.</li>\n</ul>\n\n<h3>עצם הלשון – Hyoid</h3>\n<p>ייחודית: <b>לא מתחברת לאף עצם אחרת</b>. תלויה מבליטה של עצמות ה-temporal ברצועות ושרירים; תומכת בלשון ומשמשת נקודת חיבור לשרירי הלשון, הצוואר והלוע.</p>\n\n<h3>עמוד השדרה – 26 חוליות</h3>\n<ul>\n<li>כ-<b>שתי חמישיות</b> מהגובה.</li>\n<li><b>7</b> צוואריות (cervical) · <b>12</b> חזיות (thoracic) · <b>5</b> מותניות (lumbar) · <b>sacrum</b> אחד (5 מאוחות) · <b>coccyx</b> אחד (בדרך כלל 4 מאוחות).</li>\n<li>4 עקמומיות: <b>cervical ו-lumbar – קמורות</b> קדימה; <b>thoracic ו-sacral – קעורות</b>.</li>\n</ul>\n<div class=\"tip\">ארוחת בוקר ב-7, צהריים ב-12, ערב ב-5 ← 7 צוואר, 12 חזה, 5 מותן.</div>\n\n<h3>בית החזה</h3>\n<ul>\n<li><b>Sternum</b> + <b>12 זוגות צלעות</b> + סחוסי הצלעות (costal cartilages). כל צלע מתחברת מאחור לחוליה החזית שלה.</li>\n<li><b>True ribs (1–7)</b> – מתחברות <b>ישירות</b> לסטרנום בסחוס היאליני ← <b>sternocostal joints</b>.</li>\n<li><b>False ribs (8–10)</b> – מתחברות <b>בעקיפין</b>.</li>\n<li><b>Floating ribs (11–12)</b> – <b>לא</b> מתחברות לסטרנום כלל, רק מאחור.</li>\n</ul>\n\n<h3>חגורת הכתפיים והגפה העליונה</h3>\n<ul>\n<li>כל חגורת כתף: <b>clavicle</b> (בריח) + <b>scapula</b> (שכמה). הבריח – לסטרנום (sternoclavicular joint). השכמה – לבריח (<b>AC joint</b>) ולעצם הזרוע (<b>glenohumeral</b> = מפרק הכתף).</li>\n<li>הגפה העליונה – <b>30 עצמות</b>.</li>\n<li><b>Humerus</b> – העצם הארוכה והגדולה ביותר בגפה העליונה; מתחברת לשכמה (כתף) ולשתי עצמות האמה (מרפק).</li>\n<li><b>Ulna</b> – בצד <b>הזרת</b> (medial), <b>ארוכה יותר</b>. <b>Radius</b> – בצד <b>האגודל</b> (lateral).</li>\n<li>כף יד: <b>8 carpals</b> (שתי שורות של 4) · <b>5 metacarpals</b> (I–V מהאגודל; ה\"מפרקים\" = knuckles) · <b>14 phalanges</b> (לאגודל 2, לשאר 3).</li>\n</ul>\n\n<h3>חגורת האגן והגפה התחתונה</h3>\n<ul>\n<li>שתי <b>עצמות אגן</b> (coxal). ביילוד כל אחת = <b>ilium + pubis + ischium</b> עם סחוס; מתאחות עד גיל <b>23</b>.</li>\n<li>מקדימה – <b>pubic symphysis</b>; מאחור – ה-<b>sacrum</b> ב-<b>sacroiliac joints</b>.</li>\n<li>הגפה התחתונה – <b>30 עצמות</b>.</li>\n<li><b>Femur</b> – העצם <b>הארוכה, הכבדה והחזקה ביותר</b> בגוף. <b>Patella</b> – עצם משולשת לפני הברך.</li>\n<li><b>Tibia</b> (שוקה) – גדולה, medial, <b>נושאת משקל</b>. <b>Fibula</b> (שוקית) – דקה, lateral, <b>לא מתחברת לעצם הירך</b>.</li>\n<li>כף רגל: <b>7 tarsals</b> (כולל <b>talus</b> – קרסול, <b>calcaneus</b> – עקב, navicular, ‏3 cuneiform, cuboid) · <b>5 metatarsals</b> (I–V מהבוהן, medial ← lateral) · <b>14 phalanges</b> (לבוהן 2, לשאר 3).</li>\n</ul>\n\n<h3>סוגי עצמות לפי צורה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מאפיין</th><th>דוגמאות</th></tr>\n<tr><td><b>Long</b></td><td>ארוכות, מעט מעוקלות לחוזק</td><td>femur, tibia, fibula, humerus, ulna, radius, phalanges</td></tr>\n<tr><td><b>Short</b></td><td>אורך ≈ רוחב</td><td>רוב ה-<b>carpals</b> וה-<b>tarsals</b></td></tr>\n<tr><td><b>Flat</b></td><td>דקות, שטח רב לחיבור שרירים</td><td>עצמות הגולגולת, sternum, צלעות, scapulae</td></tr>\n<tr><td><b>Irregular</b></td><td>צורה מורכבת</td><td><b>חוליות</b>, עצמות אגן, חלק מעצמות הפנים, <b>calcaneus</b></td></tr>\n<tr><td><b>Sesamoid</b></td><td>מתפתחות <b>בתוך גידים</b> באזורי חיכוך ולחץ; מספר משתנה, קטנות</td><td>כפות ידיים ורגליים; החריג הגדול – <b>patellae</b></td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>צירי 80 + גפי 126 = 206.</li>\n<li>הגולגולת: 8 עצמות גולגולת + 14 פנים = 22. ה-mandible היא עצם פנים.</li>\n<li>Hyoid – העצם היחידה שלא מתחברת לעצם אחרת.</li>\n<li>7-12-5: צוואר, חזה, מותן. סה״כ 26 (כולל sacrum ו-coccyx).</li>\n<li>צלעות אמיתיות 1–7, מזויפות 8–10, צפות 11–12.</li>\n<li>Ulna בצד הזרת ו<b>ארוכה</b> יותר; radius בצד האגודל.</li>\n<li>Fibula לא מתחברת לפמור; tibia נושאת את המשקל.</li>\n<li>Patella היא sesamoid; calcaneus היא irregular; carpals ו-tarsals הן short.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Axial and appendicular skeleton</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Axial skeleton – <b>80</b></th><th>Bones</th><th>Appendicular skeleton – <b>126</b></th><th>Bones</th></tr>\n<tr><td>Skull</td><td>22</td><td>Pectoral girdles</td><td>4</td></tr>\n<tr><td>Hyoid</td><td>1</td><td>Upper limbs</td><td>60</td></tr>\n<tr><td>Auditory ossicles</td><td>6</td><td>Pelvic girdle</td><td>2</td></tr>\n<tr><td>Vertebral column</td><td>26</td><td>Lower limbs</td><td>60</td></tr>\n<tr><td>Thorax</td><td>25</td><td></td><td></td></tr></table></div>\n<div class=\"formula\">80 + 126 = 206 bones</div>\n\n<h3>The skull – 22 bones</h3>\n<ul>\n<li><b>8 cranial bones</b> (form the cranial cavity and protect the brain): frontal, <b>2</b> parietal, <b>2</b> temporal, occipital, sphenoid, ethmoid.</li>\n<li><b>14 facial bones</b>: 2 nasal, 2 maxillae, the <b>mandible</b>, 2 zygomatic, 2 lacrimal, 2 palatine, 2 inferior nasal conchae, the <b>vomer</b>.</li>\n</ul>\n\n<h3>The hyoid bone</h3>\n<p>Unique: it <b>does not articulate with any other bone</b>. It hangs from a projection of the temporal bones by ligaments and muscles; it supports the tongue and is an attachment site for tongue, neck and pharynx muscles.</p>\n\n<h3>The vertebral column – 26 vertebrae</h3>\n<ul>\n<li>About <b>two-fifths</b> of total height.</li>\n<li><b>7</b> cervical · <b>12</b> thoracic · <b>5</b> lumbar · one <b>sacrum</b> (5 fused) · one <b>coccyx</b> (usually 4 fused).</li>\n<li>4 curves: <b>cervical and lumbar – convex</b> toward the front; <b>thoracic and sacral – concave</b>.</li>\n</ul>\n<div class=\"tip\">Breakfast at 7, lunch at 12, dinner at 5 → 7 cervical, 12 thoracic, 5 lumbar.</div>\n\n<h3>The thoracic cage</h3>\n<ul>\n<li><b>Sternum</b> + <b>12 pairs of ribs</b> + costal cartilages. Each rib articulates at the back with its thoracic vertebra.</li>\n<li><b>True ribs (1–7)</b> – attach <b>directly</b> to the sternum by hyaline cartilage → <b>sternocostal joints</b>.</li>\n<li><b>False ribs (8–10)</b> – attach <b>indirectly</b>.</li>\n<li><b>Floating ribs (11–12)</b> – <b>do not</b> attach to the sternum at all, only at the back.</li>\n</ul>\n\n<h3>Pectoral girdle and upper limb</h3>\n<ul>\n<li>Each pectoral girdle: <b>clavicle</b> + <b>scapula</b>. The clavicle meets the sternum (sternoclavicular joint). The scapula meets the clavicle (<b>AC joint</b>) and the humerus (<b>glenohumeral</b> = shoulder joint).</li>\n<li>The upper limb – <b>30 bones</b>.</li>\n<li><b>Humerus</b> – the longest and largest bone of the upper limb; joins the scapula (shoulder) and both forearm bones (elbow).</li>\n<li><b>Ulna</b> – on the <b>little-finger</b> side (medial), <b>longer</b>. <b>Radius</b> – on the <b>thumb</b> side (lateral).</li>\n<li>Hand: <b>8 carpals</b> (two rows of 4) · <b>5 metacarpals</b> (I–V from the thumb; “knuckles”) · <b>14 phalanges</b> (thumb 2, others 3).</li>\n</ul>\n\n<h3>Pelvic girdle and lower limb</h3>\n<ul>\n<li>Two <b>hip bones</b> (coxal). In a newborn each = <b>ilium + pubis + ischium</b> separated by cartilage; fused by age <b>23</b>.</li>\n<li>In front – the <b>pubic symphysis</b>; at the back – the <b>sacrum</b> at the <b>sacroiliac joints</b>.</li>\n<li>The lower limb – <b>30 bones</b>.</li>\n<li><b>Femur</b> – the <b>longest, heaviest and strongest</b> bone in the body. <b>Patella</b> – a triangular bone in front of the knee.</li>\n<li><b>Tibia</b> (shin) – large, medial, <b>weight-bearing</b>. <b>Fibula</b> – thin, lateral, <b>does not connect with the femur</b>.</li>\n<li>Foot: <b>7 tarsals</b> (incl. <b>talus</b> – ankle, <b>calcaneus</b> – heel, navicular, 3 cuneiforms, cuboid) · <b>5 metatarsals</b> (I–V from the big toe, medial → lateral) · <b>14 phalanges</b> (big toe 2, others 3).</li>\n</ul>\n\n<h3>Bone types by shape</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Feature</th><th>Examples</th></tr>\n<tr><td><b>Long</b></td><td>Long, slightly curved for strength</td><td>Femur, tibia, fibula, humerus, ulna, radius, phalanges</td></tr>\n<tr><td><b>Short</b></td><td>Length ≈ width</td><td>Most <b>carpals</b> and <b>tarsals</b></td></tr>\n<tr><td><b>Flat</b></td><td>Thin, large area for muscle attachment</td><td>Cranial bones, sternum, ribs, scapulae</td></tr>\n<tr><td><b>Irregular</b></td><td>Complex shapes</td><td><b>Vertebrae</b>, hip bones, some facial bones, <b>calcaneus</b></td></tr>\n<tr><td><b>Sesamoid</b></td><td>Develop <b>within tendons</b> where there is friction and stress; variable number, small</td><td>Palms and soles; the big exception – the <b>patellae</b></td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Axial 80 + appendicular 126 = 206.</li>\n<li>The skull: 8 cranial + 14 facial = 22. The mandible is a facial bone.</li>\n<li>Hyoid – the only bone that does not articulate with another bone.</li>\n<li>7-12-5: cervical, thoracic, lumbar. Total 26 (including sacrum and coccyx).</li>\n<li>True ribs 1–7, false 8–10, floating 11–12.</li>\n<li>The ulna is on the little-finger side and is <b>longer</b>; the radius is on the thumb side.</li>\n<li>The fibula does not connect to the femur; the tibia bears the weight.</li>\n<li>The patella is sesamoid; the calcaneus is irregular; carpals and tarsals are short.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Axial vs. appendicular skeleton",
+   "Axial: 80 bones (skull, hyoid, ossicles, spine, thorax)\nAppendicular: 126 bones (girdles and limbs)"
+  ],
+  [
+   "Total bones in the adult skeleton",
+   "206"
+  ],
+  [
+   "Bones of the skull",
+   "22: 8 cranial + 14 facial"
+  ],
+  [
+   "The 8 cranial bones",
+   "Frontal, 2 parietal, 2 temporal, occipital, sphenoid, ethmoid"
+  ],
+  [
+   "Facial bones",
+   "2 nasal, 2 maxillae, mandible, 2 zygomatic, 2 lacrimal, 2 palatine, 2 inferior nasal conchae, vomer"
+  ],
+  [
+   "Hyoid bone",
+   "Does not articulate with any other bone; supports the tongue"
+  ],
+  [
+   "Vertebrae (adult)",
+   "26: 7 cervical, 12 thoracic, 5 lumbar, sacrum (5 fused), coccyx (4 fused)"
+  ],
+  [
+   "Spinal curves",
+   "Cervical and lumbar convex (anteriorly); thoracic and sacral concave"
+  ],
+  [
+   "Thoracic cage",
+   "Sternum, 12 pairs of ribs and costal cartilages"
+  ],
+  [
+   "True, false and floating ribs",
+   "True 1–7 (directly to sternum), false 8–10 (indirectly), floating 11–12 (not attached)"
+  ],
+  [
+   "Pectoral girdle",
+   "Clavicle + scapula"
+  ],
+  [
+   "Glenohumeral joint",
+   "Shoulder joint between the scapula and the humerus"
+  ],
+  [
+   "Bones of the upper limb",
+   "30 per limb"
+  ],
+  [
+   "Ulna vs. radius",
+   "Ulna: medial (little finger), longer\nRadius: lateral (thumb side)"
+  ],
+  [
+   "Bones of the hand",
+   "8 carpals, 5 metacarpals, 14 phalanges"
+  ],
+  [
+   "Hip bone in a newborn",
+   "Ilium, pubis and ischium – fused by age 23"
+  ],
+  [
+   "Pubic symphysis / sacroiliac joints",
+   "Front joint between the hip bones / back joints with the sacrum"
+  ],
+  [
+   "Femur",
+   "Longest, heaviest and strongest bone in the body"
+  ],
+  [
+   "Tibia vs. fibula",
+   "Tibia: medial, weight-bearing\nFibula: lateral, thinner, not connected to the femur"
+  ],
+  [
+   "Bones of the foot",
+   "7 tarsals (incl. talus and calcaneus), 5 metatarsals, 14 phalanges"
+  ],
+  [
+   "Long bones – examples",
+   "Femur, tibia, fibula, humerus, ulna, radius, phalanges"
+  ],
+  [
+   "Short bones – examples",
+   "Most carpals and tarsals"
+  ],
+  [
+   "Flat bones – examples",
+   "Cranial bones, sternum, ribs, scapulae"
+  ],
+  [
+   "Irregular bones – examples",
+   "Vertebrae, hip bones, some facial bones, calcaneus"
+  ],
+  [
+   "Sesamoid bones",
+   "Develop within tendons under stress; e.g. the patellae"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "How many bones are in the axial skeleton?",
+   "o": [
+    "80",
+    "126",
+    "206",
+    "60"
+   ],
+   "a": 0,
+   "e": "הצירי 80, הגפי 126, סה״כ 206.",
+   "eEn": "Axial 80, appendicular 126, total 206."
+  },
+  {
+   "q": "Which belongs to the appendicular skeleton?",
+   "o": [
+    "Vertebral column",
+    "Skull",
+    "Hyoid bone",
+    "Pectoral girdle"
+   ],
+   "a": 3,
+   "e": "חגורות וגפיים – גפי.",
+   "eEn": "Girdles and limbs – appendicular."
+  },
+  {
+   "q": "The skull contains:",
+   "o": [
+    "14 bones",
+    "8 bones",
+    "22 bones",
+    "26 bones"
+   ],
+   "a": 2,
+   "e": "8 עצמות גולגולת + 14 עצמות פנים.",
+   "eEn": "8 cranial + 14 facial."
+  },
+  {
+   "q": "Which is a cranial bone?",
+   "o": [
+    "Occipital",
+    "Zygomatic",
+    "Maxilla",
+    "Mandible"
+   ],
+   "a": 0,
+   "e": "Occipital – עצם גולגולת; השאר עצמות פנים.",
+   "eEn": "Occipital – a cranial bone; the others are facial."
+  },
+  {
+   "q": "The bone that does not articulate with any other bone is the:",
+   "o": [
+    "Coccyx",
+    "Vomer",
+    "Hyoid",
+    "Patella"
+   ],
+   "a": 2,
+   "e": "Hyoid – תלויה ברצועות ושרירים.",
+   "eEn": "The hyoid – suspended by ligaments and muscles."
+  },
+  {
+   "q": "How many cervical vertebrae are there?",
+   "o": [
+    "7",
+    "26",
+    "12",
+    "5"
+   ],
+   "a": 0,
+   "e": "7 צוואריות, 12 חזיות, 5 מותניות.",
+   "eEn": "7 cervical, 12 thoracic, 5 lumbar."
+  },
+  {
+   "q": "The adult vertebral column contains how many vertebrae?",
+   "o": [
+    "33",
+    "26",
+    "24",
+    "12"
+   ],
+   "a": 1,
+   "e": "26: ‏7 + 12 + 5 + sacrum + coccyx.",
+   "eEn": "26: 7 + 12 + 5 + sacrum + coccyx."
+  },
+  {
+   "q": "Which spinal curves are concave relative to the front of the body?",
+   "o": [
+    "Lumbar and sacral",
+    "Cervical and thoracic",
+    "Cervical and lumbar",
+    "Thoracic and sacral"
+   ],
+   "a": 3,
+   "e": "Thoracic ו-sacral קעורות; cervical ו-lumbar קמורות.",
+   "eEn": "Thoracic and sacral are concave; cervical and lumbar convex."
+  },
+  {
+   "q": "Ribs 8–10 are called:",
+   "o": [
+    "False ribs",
+    "Sternal ribs",
+    "True ribs",
+    "Floating ribs"
+   ],
+   "a": 0,
+   "e": "8–10 מתחברות בעקיפין – false ribs.",
+   "eEn": "8–10 attach indirectly – false ribs."
+  },
+  {
+   "q": "Floating ribs:",
+   "o": [
+    "Do not attach to the sternum at all",
+    "Are ribs 1–7",
+    "Attach directly to the sternum",
+    "Attach indirectly to the sternum"
+   ],
+   "a": 0,
+   "e": "11–12 מתחברות רק מאחור.",
+   "eEn": "11–12 attach only at the back."
+  },
+  {
+   "q": "The pectoral girdle consists of:",
+   "o": [
+    "Radius and ulna",
+    "Humerus and scapula",
+    "Clavicle and scapula",
+    "Clavicle and sternum"
+   ],
+   "a": 2,
+   "e": "בריח + שכמה.",
+   "eEn": "Clavicle + scapula."
+  },
+  {
+   "q": "Which forearm bone is on the little-finger side and is longer?",
+   "o": [
+    "Radius",
+    "Humerus",
+    "Fibula",
+    "Ulna"
+   ],
+   "a": 3,
+   "e": "Ulna – medial וארוכה יותר.",
+   "eEn": "Ulna – medial and longer."
+  },
+  {
+   "q": "How many carpal bones are in each wrist?",
+   "o": [
+    "14",
+    "8",
+    "5",
+    "7"
+   ],
+   "a": 1,
+   "e": "8 carpals בשתי שורות של 4.",
+   "eEn": "8 carpals in two rows of 4."
+  },
+  {
+   "q": "The thumb has how many phalanges?",
+   "o": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "a": 3,
+   "e": "לאגודל 2, לשאר האצבעות 3.",
+   "eEn": "The thumb has 2, the other fingers 3."
+  },
+  {
+   "q": "In a newborn, each hip bone is made of:",
+   "o": [
+    "Tibia and fibula",
+    "Sacrum and coccyx",
+    "Femur and patella",
+    "Ilium, pubis and ischium"
+   ],
+   "a": 3,
+   "e": "שלוש עצמות שמתאחות עד גיל 23.",
+   "eEn": "Three bones that fuse by age 23."
+  },
+  {
+   "q": "The longest, heaviest and strongest bone in the body is the:",
+   "o": [
+    "Fibula",
+    "Tibia",
+    "Humerus",
+    "Femur"
+   ],
+   "a": 3,
+   "e": "Femur – עצם הירך.",
+   "eEn": "The femur – the thigh bone."
+  },
+  {
+   "q": "Which leg bone does NOT connect with the femur?",
+   "o": [
+    "Talus",
+    "Fibula",
+    "Tibia",
+    "Patella"
+   ],
+   "a": 1,
+   "e": "Fibula – דקה ו-lateral, לא מתחברת לפמור.",
+   "eEn": "The fibula – thin and lateral, not connected to the femur."
+  },
+  {
+   "q": "The calcaneus is the:",
+   "o": [
+    "Heel bone",
+    "Kneecap",
+    "Big toe",
+    "Ankle bone"
+   ],
+   "a": 0,
+   "e": "Calcaneus = עקב; talus = קרסול.",
+   "eEn": "Calcaneus = heel; talus = ankle."
+  },
+  {
+   "q": "Most carpal and tarsal bones are classified as:",
+   "o": [
+    "Short bones",
+    "Flat bones",
+    "Long bones",
+    "Sesamoid bones"
+   ],
+   "a": 0,
+   "e": "אורך ≈ רוחב ← short.",
+   "eEn": "Length ≈ width → short."
+  },
+  {
+   "q": "The vertebrae and the calcaneus are examples of:",
+   "o": [
+    "Sesamoid bones",
+    "Irregular bones",
+    "Flat bones",
+    "Long bones"
+   ],
+   "a": 1,
+   "e": "צורה מורכבת ← irregular.",
+   "eEn": "Complex shape → irregular."
+  },
+  {
+   "q": "The patella is an example of a:",
+   "o": [
+    "Short bone",
+    "Sesamoid bone",
+    "Flat bone",
+    "Irregular bone"
+   ],
+   "a": 1,
+   "e": "מתפתחת בתוך גיד ← sesamoid.",
+   "eEn": "It develops within a tendon → sesamoid."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "צירי או גפי?",
+    "bins": {
+     "ax": "Axial",
+     "ap": "Appendicular"
+    },
+    "items": [
+     [
+      "Skull",
+      "ax"
+     ],
+     [
+      "Hyoid",
+      "ax"
+     ],
+     [
+      "Auditory ossicles",
+      "ax"
+     ],
+     [
+      "Vertebrae",
+      "ax"
+     ],
+     [
+      "Ribs",
+      "ax"
+     ],
+     [
+      "Sternum",
+      "ax"
+     ],
+     [
+      "Clavicle",
+      "ap"
+     ],
+     [
+      "Scapula",
+      "ap"
+     ],
+     [
+      "Humerus",
+      "ap"
+     ],
+     [
+      "Hip bones",
+      "ap"
+     ],
+     [
+      "Femur",
+      "ap"
+     ],
+     [
+      "Phalanges",
+      "ap"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג עצם?",
+    "bins": {
+     "lo": "Long",
+     "sh": "Short",
+     "fl": "Flat",
+     "ir": "Irregular",
+     "se": "Sesamoid"
+    },
+    "items": [
+     [
+      "Femur",
+      "lo"
+     ],
+     [
+      "Humerus",
+      "lo"
+     ],
+     [
+      "Phalanges",
+      "lo"
+     ],
+     [
+      "Most carpals",
+      "sh"
+     ],
+     [
+      "Most tarsals",
+      "sh"
+     ],
+     [
+      "Sternum",
+      "fl"
+     ],
+     [
+      "Scapula",
+      "fl"
+     ],
+     [
+      "Cranial bones",
+      "fl"
+     ],
+     [
+      "Vertebrae",
+      "ir"
+     ],
+     [
+      "Calcaneus",
+      "ir"
+     ],
+     [
+      "Hip bones",
+      "ir"
+     ],
+     [
+      "Patella",
+      "se"
+     ]
+    ]
+   },
+   {
+    "t": "צלע אמיתית, מזויפת או צפה?",
+    "bins": {
+     "tr": "True rib",
+     "fa": "False rib",
+     "fl": "Floating rib"
+    },
+    "items": [
+     [
+      "Rib 1",
+      "tr"
+     ],
+     [
+      "Rib 4",
+      "tr"
+     ],
+     [
+      "Rib 7",
+      "tr"
+     ],
+     [
+      "Attaches directly to the sternum",
+      "tr"
+     ],
+     [
+      "Rib 8",
+      "fa"
+     ],
+     [
+      "Rib 10",
+      "fa"
+     ],
+     [
+      "Attaches indirectly",
+      "fa"
+     ],
+     [
+      "Rib 11",
+      "fl"
+     ],
+     [
+      "Rib 12",
+      "fl"
+     ],
+     [
+      "Not attached to the sternum",
+      "fl"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "אזורי עמוד השדרה מלמעלה למטה",
+    "steps": [
+     "Cervical – 7 vertebrae",
+     "Thoracic – 12 vertebrae",
+     "Lumbar – 5 vertebrae",
+     "Sacrum – 5 fused",
+     "Coccyx – 4 fused"
+    ]
+   }
+  ]
+ }
+}

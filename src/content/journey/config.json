@@ -1,0 +1,174 @@
+{
+ "kinds": {
+  "light": [
+   "יום קל",
+   "Light day",
+   "☁️"
+  ],
+  "full": [
+   "יום מלא",
+   "Full day",
+   "💪"
+  ],
+  "exam": [
+   "מבחן",
+   "Exam",
+   "🎯"
+  ],
+  "mock": [
+   "מבחן דמה",
+   "Mock exam",
+   "✍️"
+  ],
+  "review": [
+   "יום חזרה",
+   "Review day",
+   "🔁"
+  ]
+ },
+ "tasks": {
+  "light": [
+   "עשיתי את המשימה הקלה של היום",
+   "I did today’s light task"
+  ],
+  "mock": [
+   "עשיתי את מבחן הדמה",
+   "I did the mock exam"
+  ],
+  "review": [
+   "עשיתי את החזרה של היום",
+   "I did today’s review"
+  ],
+  "exam": [
+   "ניגשתי למבחן!",
+   "I took the exam!"
+  ]
+ },
+ "exams": [
+  "2026-12-13",
+  "2026-12-27",
+  "2027-01-21"
+ ],
+ "points": {
+  "lesson": 10,
+  "task": 30,
+  "exam": 50,
+  "day": 20,
+  "quiz": 15
+ },
+ "levels": [
+  [
+   0,
+   "מתחילה את המסע",
+   "Starting the journey"
+  ],
+  [
+   150,
+   "סטודנטית סקרנית",
+   "Curious student"
+  ],
+  [
+   400,
+   "חוקרת מתחילה",
+   "Junior researcher"
+  ],
+  [
+   750,
+   "כוכבת המעבדה",
+   "Lab star"
+  ],
+  [
+   1200,
+   "מלכת הסיכומים",
+   "Queen of summaries"
+  ],
+  [
+   1800,
+   "אשפית השאלות",
+   "Question wizard"
+  ],
+  [
+   2400,
+   "דוקטורית לעתיד",
+   "Future doctor"
+  ],
+  [
+   3000,
+   "ד״ר הילה 🩺",
+   "Dr. Hila 🩺"
+  ]
+ ],
+ "cheers": [
+  [
+   "יש! עוד אחד ביד",
+   "Yes! One more done"
+  ],
+  [
+   "כל הכבוד!",
+   "Well done!"
+  ],
+  [
+   "איזו אלופה",
+   "What a champ"
+  ],
+  [
+   "ממשיכות ככה!",
+   "Keep it up!"
+  ],
+  [
+   "גאה בך",
+   "So proud of you"
+  ],
+  [
+   "עוד צעד במסע",
+   "Another step on the journey"
+  ]
+ ],
+ "flowers": [
+  [
+   "tulip",
+   "טוליפ",
+   "Tulip"
+  ],
+  [
+   "peony",
+   "אדמונית (פיוני)",
+   "Peony"
+  ],
+  [
+   "lily",
+   "לילי",
+   "Lily"
+  ],
+  [
+   "hydrangea",
+   "הידרנגאה",
+   "Hydrangea"
+  ]
+ ],
+ "dogNames": {
+  "leo": [
+   "ליאו",
+   "Leo"
+  ],
+  "leni": [
+   "לני",
+   "Leni"
+  ],
+  "buddy": [
+   "באדי",
+   "Buddy"
+  ]
+ },
+ "startWear": {
+  "leo": {
+   "body": "stripes"
+  },
+  "leni": {
+   "body": "coatRed"
+  },
+  "buddy": {
+   "body": "coatBrown"
+  }
+ }
+}

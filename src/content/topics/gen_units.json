@@ -1,0 +1,273 @@
+{
+ "id": "gen_units",
+ "subject": "chem",
+ "group": "stoich",
+ "title": "יחידות והמרות",
+ "en": "C4.2 Units and Unit Conversion",
+ "summary": "\n<h3>מערכות יחידות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>גודל</th><th>מטרי</th><th>SI</th></tr>\n<tr><td>אורך</td><td>מטר (m)</td><td>מטר (m)</td></tr>\n<tr><td>נפח</td><td>ליטר (L)</td><td>מטר מעוקב (m³)</td></tr>\n<tr><td>זמן</td><td>שנייה (s)</td><td>שנייה (s)</td></tr>\n<tr><td>מסה</td><td>גרם (g)</td><td>קילוגרם (kg)</td></tr>\n<tr><td>טמפרטורה</td><td>מעלות צלזיוס (°C)</td><td>קלווין (K)</td></tr></table></div>\n\n<h3>קידומות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>קידומת</th><th>סימן</th><th>ערך</th></tr>\n<tr><td>tera</td><td>T</td><td>10¹²</td></tr>\n<tr><td>giga</td><td>G</td><td>10⁹</td></tr>\n<tr><td>mega</td><td>M</td><td>10⁶</td></tr>\n<tr><td>kilo</td><td>k</td><td>10³</td></tr>\n<tr><td>deci</td><td>d</td><td>10⁻¹</td></tr>\n<tr><td>centi</td><td>c</td><td>10⁻²</td></tr>\n<tr><td>milli</td><td>m</td><td>10⁻³</td></tr>\n<tr><td>micro</td><td>μ</td><td>10⁻⁶</td></tr>\n<tr><td>nano</td><td>n</td><td>10⁻⁹</td></tr>\n<tr><td>pico</td><td>p</td><td>10⁻¹²</td></tr></table></div>\n\n<h3>המרות נפוצות</h3>\n<ul>\n<li>kg → g → mg: בכל צעד <b>כפל ב-1000</b> (כשעוברים ליחידה קטנה יותר), ו<b>חילוק ב-1000</b> בכיוון ההפוך.</li>\n<li>L → mL: ×1000. mL → L: ÷1000.</li>\n<li>דוגמאות: 1.3 kg = 1300 g · 20 mg = 0.02 g · 500 mL = 0.5 L.</li>\n<li>טמפרטורה: K = °C + 273.</li>\n<li>1 mL = 1 cm³ ו-1 L = 1 dm³.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודת</b> בנוסחאות של כימיה (מולריות, גזים) תמיד עוברים ל<b>ליטרים</b> ול<b>קלווין</b> לפני ההצבה.</div>",
+ "summaryEn": "\n<h3>Unit systems</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Quantity</th><th>Metric</th><th>SI</th></tr>\n<tr><td>Length</td><td>meter (m)</td><td>meter (m)</td></tr>\n<tr><td>Volume</td><td>liter (L)</td><td>cubic meter (m³)</td></tr>\n<tr><td>Time</td><td>second (s)</td><td>second (s)</td></tr>\n<tr><td>Mass</td><td>gram (g)</td><td>kilogram (kg)</td></tr>\n<tr><td>Temperature</td><td>degrees Celsius (°C)</td><td>kelvin (K)</td></tr></table></div>\n\n<h3>Prefixes</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Prefix</th><th>Symbol</th><th>Value</th></tr>\n<tr><td>tera</td><td>T</td><td>10¹²</td></tr>\n<tr><td>giga</td><td>G</td><td>10⁹</td></tr>\n<tr><td>mega</td><td>M</td><td>10⁶</td></tr>\n<tr><td>kilo</td><td>k</td><td>10³</td></tr>\n<tr><td>deci</td><td>d</td><td>10⁻¹</td></tr>\n<tr><td>centi</td><td>c</td><td>10⁻²</td></tr>\n<tr><td>milli</td><td>m</td><td>10⁻³</td></tr>\n<tr><td>micro</td><td>μ</td><td>10⁻⁶</td></tr>\n<tr><td>nano</td><td>n</td><td>10⁻⁹</td></tr>\n<tr><td>pico</td><td>p</td><td>10⁻¹²</td></tr></table></div>\n\n<h3>Common conversions</h3>\n<ul>\n<li>kg → g → mg: each step to a smaller unit is <b>× 1000</b>, and <b>÷ 1000</b> in the other direction.</li>\n<li>L → mL: ×1000. mL → L: ÷1000.</li>\n<li>Examples: 1.3 kg = 1300 g · 20 mg = 0.02 g · 500 mL = 0.5 L.</li>\n<li>Temperature: K = °C + 273.</li>\n<li>1 mL = 1 cm³ and 1 L = 1 dm³.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Trap</b> In chemistry formulas (molarity, gases) always convert to <b>liters</b> and <b>kelvin</b> before plugging in.</div>",
+ "cards": [
+  [
+   "SI unit of mass",
+   "Kilogram (kg)"
+  ],
+  [
+   "SI unit of temperature",
+   "Kelvin (K); K = °C + 273"
+  ],
+  [
+   "kilo / milli / micro / nano",
+   "10³ / 10⁻³ / 10⁻⁶ / 10⁻⁹"
+  ],
+  [
+   "centi / deci",
+   "10⁻² / 10⁻¹"
+  ],
+  [
+   "mega / giga",
+   "10⁶ / 10⁹"
+  ],
+  [
+   "Convert mL to L",
+   "Divide by 1000 (500 mL = 0.5 L)"
+  ],
+  [
+   "Convert mg to g",
+   "Divide by 1000 (20 mg = 0.02 g)"
+  ],
+  [
+   "Convert kg to g",
+   "Multiply by 1000 (1.3 kg = 1300 g)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "500 mL is equal to:",
+   "o": [
+    "5 L",
+    "0.05 L",
+    "0.5 L",
+    "50 L"
+   ],
+   "a": 2,
+   "e": "מחלקים ב-1000: 500/1000 = 0.5 L.",
+   "eEn": "Divide by 1000: 500/1000 = 0.5 L."
+  },
+  {
+   "q": "20 mg is:",
+   "o": [
+    "0.2 g",
+    "0.02 g",
+    "2 g",
+    "20 g"
+   ],
+   "a": 1,
+   "e": "‏1 mg = 0.001 g, לכן 20 mg = 0.02 g.",
+   "eEn": "1 mg = 0.001 g, so 20 mg = 0.02 g."
+  },
+  {
+   "q": "The prefix “micro” (μ) means:",
+   "o": [
+    "10⁻³",
+    "10⁻⁶",
+    "10⁶",
+    "10⁻⁹"
+   ],
+   "a": 1,
+   "e": "מיקרו = מיליונית = 10⁻⁶.",
+   "eEn": "Micro = one millionth = 10⁻⁶."
+  },
+  {
+   "q": "How many grams are in 1.3 kg?",
+   "o": [
+    "130 g",
+    "13 g",
+    "13000 g",
+    "1300 g"
+   ],
+   "a": 3,
+   "e": "‏1.3 × 1000 = 1300 g.",
+   "eEn": "1.3 × 1000 = 1300 g."
+  },
+  {
+   "q": "25 °C in kelvin is about:",
+   "o": [
+    "373 K",
+    "298 K",
+    "25 K",
+    "248 K"
+   ],
+   "a": 1,
+   "e": "‏25 + 273 = 298 K.",
+   "eEn": "25 + 273 = 298 K."
+  },
+  {
+   "q": "Which unit is the largest?",
+   "o": [
+    "μg",
+    "g",
+    "mg",
+    "kg"
+   ],
+   "a": 3,
+   "e": "קילוגרם הוא 1000 גרם.",
+   "eEn": "A kilogram is 1000 grams."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה ערך מייצגת הקידומת?",
+    "bins": {
+     "k": "10³",
+     "m": "10⁻³",
+     "u": "10⁻⁶",
+     "n": "10⁻⁹",
+     "M": "10⁶",
+     "G": "10⁹"
+    },
+    "items": [
+     [
+      "kilo-",
+      "k"
+     ],
+     [
+      "milli-",
+      "m"
+     ],
+     [
+      "micro-",
+      "u"
+     ],
+     [
+      "nano-",
+      "n"
+     ],
+     [
+      "mega-",
+      "M"
+     ],
+     [
+      "giga-",
+      "G"
+     ],
+     [
+      "The prefix in kg",
+      "k"
+     ],
+     [
+      "The prefix in mL",
+      "m"
+     ],
+     [
+      "The prefix in μg",
+      "u"
+     ],
+     [
+      "The prefix in nm",
+      "n"
+     ],
+     [
+      "The prefix in MHz",
+      "M"
+     ],
+     [
+      "The prefix in GHz",
+      "G"
+     ]
+    ]
+   },
+   {
+    "t": "האם זו יחידת בסיס של SI?",
+    "bins": {
+     "si": "SI base unit",
+     "no": "Not an SI base unit"
+    },
+    "items": [
+     [
+      "Kilogram",
+      "si",
+      "היחידה הבסיסית של מסה היא קילוגרם, לא גרם."
+     ],
+     [
+      "Meter",
+      "si"
+     ],
+     [
+      "Second",
+      "si"
+     ],
+     [
+      "Kelvin",
+      "si"
+     ],
+     [
+      "Mole",
+      "si"
+     ],
+     [
+      "Gram",
+      "no"
+     ],
+     [
+      "Liter",
+      "no"
+     ],
+     [
+      "Celsius",
+      "no"
+     ],
+     [
+      "Milliliter",
+      "no"
+     ],
+     [
+      "Centimeter",
+      "no"
+     ]
+    ]
+   },
+   {
+    "t": "כופלים או מחלקים ב-1000?",
+    "bins": {
+     "mul": "Multiply by 1000",
+     "div": "Divide by 1000"
+    },
+    "items": [
+     [
+      "mL to L",
+      "div"
+     ],
+     [
+      "mg to g",
+      "div"
+     ],
+     [
+      "g to kg",
+      "div"
+     ],
+     [
+      "m to km",
+      "div"
+     ],
+     [
+      "kg to g",
+      "mul"
+     ],
+     [
+      "L to mL",
+      "mul"
+     ],
+     [
+      "g to mg",
+      "mul"
+     ],
+     [
+      "km to m",
+      "mul"
+     ]
+    ]
+   }
+  ]
+ }
+}

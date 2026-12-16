@@ -1,0 +1,381 @@
+{
+ "id": "popgen",
+ "subject": "bio",
+ "group": "gen",
+ "title": "גנטיקה של אוכלוסיות",
+ "en": "5.8 Population Genetics",
+ "summary": "\n<h3>מושגים</h3>\n<ul>\n<li><b>Population</b> – פרטים מאותו מין, באותו אזור, שמזדווגים ומעמידים צאצאים פוריים.</li>\n<li><b>Population genetics</b> – חקר המגוון הגנטי באוכלוסייה ושינויי שכיחות האללים לאורך זמן.</li>\n<li><b>Gene pool</b> – כל הגנים באוכלוסייה.</li>\n</ul>\n\n<h3>שלושה סוגי שכיחות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>שכיחות</th><th>מה זה</th><th>דוגמה (1000 פרטים: 490 AA, ‏420 Aa, ‏90 aa)</th></tr>\n<tr><td><b>Genotype frequency</b></td><td>החלק של כל גנוטיפ; הסכום = 1</td><td>AA 0.49 · Aa 0.42 · aa 0.09</td></tr>\n<tr><td><b>Phenotype frequency</b></td><td>החלק של כל פנוטיפ</td><td>דומיננטי 0.91 · רצסיבי 0.09</td></tr>\n<tr><td><b>Allele frequency</b></td><td>החלק של כל אלל מכל האללים (לכל פרט <b>2</b> אללים)</td><td>A = (980+420)/2000 = <b>0.7</b> · a = (180+420)/2000 = <b>0.3</b></td></tr></table></div>\n\n<h3>ספירת אללים (כשהגנוטיפים ידועים)</h3>\n<div class=\"formula\">p = (2·AA + Aa) / (2·N)   ·   q = (2·aa + Aa) / (2·N)</div>\n<p>דוגמה: 520 AA, ‏320 Aa, ‏160 aa ‏(N = 1000) ← A = (1040 + 320)/2000 = <b>0.68</b>, ‏a = <b>0.32</b>.</p>\n\n<h3>עיקרון Hardy-Weinberg</h3>\n<ul>\n<li>אוכלוסייה ששכיחויות האללים והגנוטיפים בה לא משתנות = <b>genetic equilibrium</b>.</li>\n<li>באוכלוסייה גדולה, <b>התורשה לבדה לא משנה</b> את שכיחות האללים.</li>\n<li><b>p</b> = שכיחות האלל הדומיננטי, <b>q</b> = הרצסיבי.</li>\n</ul>\n<div class=\"formula\">p + q = 1   ·   p² + 2pq + q² = 1</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>ביטוי</th><th>משמעות</th></tr>\n<tr><td><b>p²</b></td><td>הומוזיגוטים דומיננטיים (AA)</td></tr>\n<tr><td><b>2pq</b></td><td>הטרוזיגוטים (Aa) – <b>נשאים</b></td></tr>\n<tr><td><b>q²</b></td><td>הומוזיגוטים רצסיביים (aa) – <b>הפנוטיפ הרצסיבי</b></td></tr></table></div>\n\n<h3>חמשת התנאים לשיווי משקל</h3>\n<ol>\n<li><b>Random mating</b> – הזדווגות אקראית.</li>\n<li><b>No mutations</b> – מוטציות לא משנות את השכיחויות.</li>\n<li><b>Large population</b> – בלי תנודות מקריות.</li>\n<li><b>No migration</b> – אין מעבר אללים מאוכלוסיות אחרות.</li>\n<li><b>No natural selection</b> – אף פנוטיפ לא מועדף.</li>\n</ol>\n<p>כלומר: האוכלוסייה <b>לא עוברת אבולוציה</b>. זה מצב אידאלי שכמעט לא קורה בטבע – אבל מודל שימושי.</p>\n\n<h3>מתי להשתמש בכל שיטה?</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מה נתון</th><th>מה עושים</th></tr>\n<tr><td>כתוב במפורש שהאוכלוסייה ב-H-W</td><td>משתמשים במשוואה</td></tr>\n<tr><td><b>כל הגנוטיפים</b> ידועים</td><td><b>לא</b> H-W – <b>סופרים אללים</b></td></tr>\n<tr><td>רק <b>פנוטיפים</b> ידועים</td><td>מניחים H-W: <b>q = √(שכיחות הפנוטיפ הרצסיבי)</b>, ואז p = 1 − q</td></tr></table></div>\n\n<h3>דוגמאות פתורות</h3>\n<ul>\n<li>900 כבשים, 9 שחורות (רצסיבי): q² = 9/900 = 0.01 ← <b>q = 0.1</b>, ‏p = 0.9.</li>\n<li>p = 0.19, ‏q = 0.81: הטרוזיגוטים 2pq = <b>30.8%</b>; רצסיביים q² = <b>65.6%</b>.</li>\n<li>Tay-Sachs, ‏q = 0.1, ‏N = 3600: חולים q² = 0.01 ← <b>36</b>; נשאים 2pq = 0.18 ← <b>648</b>.</li>\n<li>ארנבים, BB = 0.36: ‏p = 0.6, ‏q = 0.4, ‏2pq = <b>0.48</b>.</li>\n<li>20 פטוניות, 15 אדומות (דומיננטי): לבנות 0.25 ← q = 0.5 ← p = 0.5; הטרוזיגוטים 0.5 ← <b>10</b> פרחים; AA = 0.25 ← <b>5</b> פרחים.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>q = √(שכיחות <b>הרצסיבי</b>), לא √ של הדומיננטי. הפנוטיפ הדומיננטי כולל גם AA וגם Aa.</li>\n<li>אם כל הגנוטיפים ידועים – סופרים אללים, בלי H-W.</li>\n<li>לכל פרט <b>2</b> אללים – מחלקים ב-2N.</li>\n<li>2pq = נשאים (הטרוזיגוטים).</li>\n<li>אם BB = 0.36 ← p = √0.36 = 0.6.</li>\n<li>H-W = אין אבולוציה (אין מוטציות, הגירה, ברירה; אוכלוסייה גדולה; הזדווגות אקראית).</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Concepts</h3>\n<ul>\n<li><b>Population</b> – individuals of one species, in the same area, that interbreed and produce fertile offspring.</li>\n<li><b>Population genetics</b> – the study of genetic diversity in populations and changes in allele frequencies over time.</li>\n<li><b>Gene pool</b> – all the genes in a population.</li>\n</ul>\n\n<h3>Three kinds of frequency</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Frequency</th><th>What it is</th><th>Example (1000 individuals: 490 AA, 420 Aa, 90 aa)</th></tr>\n<tr><td><b>Genotype frequency</b></td><td>The fraction of each genotype; the sum = 1</td><td>AA 0.49 · Aa 0.42 · aa 0.09</td></tr>\n<tr><td><b>Phenotype frequency</b></td><td>The fraction of each phenotype</td><td>Dominant 0.91 · recessive 0.09</td></tr>\n<tr><td><b>Allele frequency</b></td><td>The fraction of each allele among all alleles (each individual has <b>2</b>)</td><td>A = (980+420)/2000 = <b>0.7</b> · a = (180+420)/2000 = <b>0.3</b></td></tr></table></div>\n\n<h3>Counting alleles (genotypes known)</h3>\n<div class=\"formula\">p = (2·AA + Aa) / (2·N)   ·   q = (2·aa + Aa) / (2·N)</div>\n<p>Example: 520 AA, 320 Aa, 160 aa (N = 1000) → A = (1040 + 320)/2000 = <b>0.68</b>, a = <b>0.32</b>.</p>\n\n<h3>The Hardy-Weinberg principle</h3>\n<ul>\n<li>A population whose allele and genotype frequencies do not change = <b>genetic equilibrium</b>.</li>\n<li>In a large population, <b>inheritance alone does not change</b> allele frequencies.</li>\n<li><b>p</b> = frequency of the dominant allele, <b>q</b> = the recessive one.</li>\n</ul>\n<div class=\"formula\">p + q = 1   ·   p² + 2pq + q² = 1</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>Meaning</th></tr>\n<tr><td><b>p²</b></td><td>Homozygous dominant (AA)</td></tr>\n<tr><td><b>2pq</b></td><td>Heterozygotes (Aa) – <b>carriers</b></td></tr>\n<tr><td><b>q²</b></td><td>Homozygous recessive (aa) – <b>the recessive phenotype</b></td></tr></table></div>\n\n<h3>The five conditions for equilibrium</h3>\n<ol>\n<li><b>Random mating</b>.</li>\n<li><b>No mutations</b> changing the frequencies.</li>\n<li><b>Large population</b> – no random fluctuations.</li>\n<li><b>No migration</b> – no allele exchange with other populations.</li>\n<li><b>No natural selection</b> – no phenotype is favored.</li>\n</ol>\n<p>In short: the population is <b>not evolving</b>. An ideal state that rarely occurs in nature – but a useful model.</p>\n\n<h3>Which method when?</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>What is given</th><th>What to do</th></tr>\n<tr><td>Explicitly told the population is in H-W</td><td>Use the equation</td></tr>\n<tr><td><b>All genotypes</b> known</td><td><b>Not</b> H-W – <b>count alleles</b></td></tr>\n<tr><td>Only <b>phenotypes</b> known</td><td>Assume H-W: <b>q = √(recessive phenotype frequency)</b>, then p = 1 − q</td></tr></table></div>\n\n<h3>Worked examples</h3>\n<ul>\n<li>900 sheep, 9 black (recessive): q² = 9/900 = 0.01 → <b>q = 0.1</b>, p = 0.9.</li>\n<li>p = 0.19, q = 0.81: heterozygotes 2pq = <b>30.8%</b>; recessives q² = <b>65.6%</b>.</li>\n<li>Tay-Sachs, q = 0.1, N = 3600: affected q² = 0.01 → <b>36</b>; carriers 2pq = 0.18 → <b>648</b>.</li>\n<li>Rabbits, BB = 0.36: p = 0.6, q = 0.4, 2pq = <b>0.48</b>.</li>\n<li>20 petunias, 15 red (dominant): white 0.25 → q = 0.5 → p = 0.5; heterozygotes 0.5 → <b>10</b> flowers; AA = 0.25 → <b>5</b> flowers.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>q = √(<b>recessive</b> frequency), not √ of the dominant one. The dominant phenotype includes both AA and Aa.</li>\n<li>If all genotypes are known – count alleles, no H-W.</li>\n<li>Each individual has <b>2</b> alleles – divide by 2N.</li>\n<li>2pq = carriers (heterozygotes).</li>\n<li>If BB = 0.36 → p = √0.36 = 0.6.</li>\n<li>H-W = no evolution (no mutation, migration or selection; large population; random mating).</li>\n</ul></div>",
+ "cards": [
+  [
+   "Population",
+   "Individuals of one species in one area that interbreed and produce fertile offspring"
+  ],
+  [
+   "Gene pool",
+   "All the genes in a population"
+  ],
+  [
+   "Genotype frequency",
+   "Fraction of individuals with a given genotype; all add up to 1"
+  ],
+  [
+   "Phenotype frequency",
+   "Fraction of individuals with a given phenotype"
+  ],
+  [
+   "Allele frequency",
+   "Fraction of one allele among all alleles (2 per individual)"
+  ],
+  [
+   "Counting allele A from genotypes",
+   "(2 × AA + Aa) / (2 × N)"
+  ],
+  [
+   "Genetic equilibrium",
+   "Allele and genotype frequencies do not change over time"
+  ],
+  [
+   "Hardy-Weinberg principle",
+   "In a large population, inheritance alone does not change allele frequencies"
+  ],
+  [
+   "p and q",
+   "p = dominant allele frequency, q = recessive; p + q = 1"
+  ],
+  [
+   "Hardy-Weinberg equation",
+   "p² + 2pq + q² = 1"
+  ],
+  [
+   "p², 2pq, q²",
+   "Homozygous dominant, heterozygous (carriers), homozygous recessive"
+  ],
+  [
+   "Five H-W conditions",
+   "Random mating, no mutations, large population, no migration, no natural selection"
+  ],
+  [
+   "When NOT to use H-W",
+   "When all genotype numbers are known – just count alleles"
+  ],
+  [
+   "Finding q from phenotypes",
+   "q = √(frequency of the recessive phenotype), then p = 1 − q"
+  ],
+  [
+   "900 sheep, 9 black (recessive)",
+   "q² = 0.01 → q = 0.1, p = 0.9"
+  ],
+  [
+   "Tay-Sachs, q = 0.1, N = 3600",
+   "Affected: q²N = 36\nCarriers: 2pqN = 648"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A group of individuals of the same species living in the same area and interbreeding is a:",
+   "o": [
+    "Gene pool",
+    "Genotype",
+    "Community",
+    "Population"
+   ],
+   "a": 3,
+   "e": "Population – אותו מין, אותו אזור, צאצאים פוריים.",
+   "eEn": "Population – same species, same area, fertile offspring."
+  },
+  {
+   "q": "The set of all genes in a population is its:",
+   "o": [
+    "Phenotype",
+    "Gene pool",
+    "Karyotype",
+    "Genome"
+   ],
+   "a": 1,
+   "e": "Gene pool = כל הגנים באוכלוסייה.",
+   "eEn": "Gene pool = all the genes in a population."
+  },
+  {
+   "q": "In a population of 1000 with 490 AA, 420 Aa and 90 aa, the frequency of allele A is:",
+   "o": [
+    "0.49",
+    "0.70",
+    "0.30",
+    "0.91"
+   ],
+   "a": 1,
+   "e": "(980 + 420) / 2000 = 0.7.",
+   "eEn": "(980 + 420) / 2000 = 0.7."
+  },
+  {
+   "q": "In the same population (A dominant), the frequency of the dominant phenotype is:",
+   "o": [
+    "0.42",
+    "0.70",
+    "0.91",
+    "0.49"
+   ],
+   "a": 2,
+   "e": "AA + Aa = 490 + 420 = 910 ← 0.91.",
+   "eEn": "AA + Aa = 490 + 420 = 910 → 0.91."
+  },
+  {
+   "q": "A population of 1000 has 520 AA, 320 Aa and 160 aa. The frequency of A is:",
+   "o": [
+    "0.52",
+    "0.32",
+    "0.68",
+    "0.84"
+   ],
+   "a": 2,
+   "e": "(1040 + 320) / 2000 = 0.68.",
+   "eEn": "(1040 + 320) / 2000 = 0.68."
+  },
+  {
+   "q": "In the Hardy-Weinberg equation, 2pq represents:",
+   "o": [
+    "Homozygous recessive individuals",
+    "Heterozygous individuals",
+    "The dominant allele frequency",
+    "Homozygous dominant individuals"
+   ],
+   "a": 1,
+   "e": "2pq = הטרוזיגוטים (נשאים).",
+   "eEn": "2pq = heterozygotes (carriers)."
+  },
+  {
+   "q": "In a sample of 900 sheep in H-W equilibrium, 9 are black (recessive). The frequency of the recessive allele is:",
+   "o": [
+    "0.99",
+    "0.01",
+    "0.1",
+    "0.9"
+   ],
+   "a": 2,
+   "e": "q² = 9/900 = 0.01 ← q = 0.1.",
+   "eEn": "q² = 9/900 = 0.01 → q = 0.1."
+  },
+  {
+   "q": "Allele frequencies are 0.19 (A) and 0.81 (a), in H-W equilibrium. The percentage of heterozygotes is:",
+   "o": [
+    "30.8%",
+    "19%",
+    "65.6%",
+    "3.6%"
+   ],
+   "a": 0,
+   "e": "2 × 0.19 × 0.81 = 0.308.",
+   "eEn": "2 × 0.19 × 0.81 = 0.308."
+  },
+  {
+   "q": "With the same frequencies (A = 0.19, a = 0.81), the percentage of homozygous recessives is:",
+   "o": [
+    "3.6%",
+    "81%",
+    "65.6%",
+    "30.8%"
+   ],
+   "a": 2,
+   "e": "q² = 0.81² = 0.656.",
+   "eEn": "q² = 0.81² = 0.656."
+  },
+  {
+   "q": "The Tay-Sachs allele frequency is 0.1 in a population of 3600. How many people are expected to have Tay-Sachs?",
+   "o": [
+    "360",
+    "36",
+    "324",
+    "648"
+   ],
+   "a": 1,
+   "e": "q² = 0.01 × 3600 = 36.",
+   "eEn": "q² = 0.01 × 3600 = 36."
+  },
+  {
+   "q": "In the same population, how many carriers of Tay-Sachs are expected?",
+   "o": [
+    "324",
+    "648",
+    "3240",
+    "36"
+   ],
+   "a": 1,
+   "e": "2pq = 2 × 0.9 × 0.1 = 0.18 × 3600 = 648.",
+   "eEn": "2pq = 2 × 0.9 × 0.1 = 0.18 × 3600 = 648."
+  },
+  {
+   "q": "In rabbits, the frequency of BB is 0.36 (H-W). The frequency of heterozygous rabbits is:",
+   "o": [
+    "0.48",
+    "0.24",
+    "0.16",
+    "0.64"
+   ],
+   "a": 0,
+   "e": "p = 0.6, ‏q = 0.4 ← 2pq = 0.48.",
+   "eEn": "p = 0.6, q = 0.4 → 2pq = 0.48."
+  },
+  {
+   "q": "In 20 petunias (red dominant), 15 are red. Assuming H-W, how many are heterozygous?",
+   "o": [
+    "10",
+    "15",
+    "2",
+    "5"
+   ],
+   "a": 0,
+   "e": "לבנות 0.25 ← q = 0.5, ‏p = 0.5 ← 2pq = 0.5 × 20 = 10.",
+   "eEn": "White 0.25 → q = 0.5, p = 0.5 → 2pq = 0.5 × 20 = 10."
+  },
+  {
+   "q": "Which is NOT one of the conditions for Hardy-Weinberg equilibrium?",
+   "o": [
+    "No migration",
+    "Random mating",
+    "Large population",
+    "Strong natural selection"
+   ],
+   "a": 3,
+   "e": "צריך שלא תהיה ברירה טבעית. התנאים: הזדווגות אקראית, אין מוטציות, אוכלוסייה גדולה, אין הגירה, אין ברירה.",
+   "eEn": "There must be no natural selection. Conditions: random mating, no mutations, large population, no migration, no selection."
+  },
+  {
+   "q": "If all genotype counts in a population are known, allele frequencies should be found by:",
+   "o": [
+    "Guessing p = q = 0.5",
+    "Assuming Hardy-Weinberg",
+    "Counting alleles directly",
+    "Taking the square root of the dominant phenotype"
+   ],
+   "a": 2,
+   "e": "גנוטיפים ידועים ← סופרים אללים, בלי להניח H-W.",
+   "eEn": "Known genotypes → count alleles, without assuming H-W."
+  },
+  {
+   "q": "When only phenotypes are known, q is calculated as:",
+   "o": [
+    "√(recessive phenotype frequency)",
+    "The dominant phenotype frequency",
+    "1 − dominant phenotype frequency",
+    "2 × recessive phenotype frequency"
+   ],
+   "a": 0,
+   "e": "הפנוטיפ הרצסיבי = q², לכן q = שורש.",
+   "eEn": "The recessive phenotype = q², so q = its square root."
+  },
+  {
+   "q": "A population in Hardy-Weinberg equilibrium is:",
+   "o": [
+    "Under strong selection",
+    "Always small",
+    "Not undergoing evolution",
+    "Evolving rapidly"
+   ],
+   "a": 2,
+   "e": "שיווי משקל = אין שינוי בשכיחויות = אין אבולוציה.",
+   "eEn": "Equilibrium = no change in frequencies = no evolution."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "לאיזה ביטוי ב-Hardy-Weinberg זה מתאים?",
+    "bins": {
+     "p2": "p²",
+     "pq": "2pq",
+     "q2": "q²"
+    },
+    "items": [
+     [
+      "Homozygous dominant (AA)",
+      "p2"
+     ],
+     [
+      "Frequency of BB rabbits (0.36)",
+      "p2"
+     ],
+     [
+      "Heterozygotes (Aa)",
+      "pq"
+     ],
+     [
+      "Carriers of Tay-Sachs",
+      "pq"
+     ],
+     [
+      "Homozygous recessive (aa)",
+      "q2"
+     ],
+     [
+      "Frequency of the recessive phenotype",
+      "q2"
+     ],
+     [
+      "Black sheep (9 of 900)",
+      "q2"
+     ]
+    ]
+   },
+   {
+    "t": "תנאי לשיווי משקל, או משהו שמפר אותו?",
+    "bins": {
+     "ok": "Needed for H-W",
+     "bad": "Breaks H-W"
+    },
+    "items": [
+     [
+      "Random mating",
+      "ok"
+     ],
+     [
+      "Large population",
+      "ok"
+     ],
+     [
+      "No migration",
+      "ok"
+     ],
+     [
+      "No mutations",
+      "ok"
+     ],
+     [
+      "No natural selection",
+      "ok"
+     ],
+     [
+      "Individuals choose mates with the same phenotype",
+      "bad"
+     ],
+     [
+      "A small isolated population",
+      "bad"
+     ],
+     [
+      "Individuals arriving from another population",
+      "bad"
+     ],
+     [
+      "One phenotype survives better",
+      "bad"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "פתרון שאלה כשרק הפנוטיפים ידועים",
+    "steps": [
+     "Find the recessive phenotype frequency (= q²)",
+     "Take the square root to get q",
+     "Calculate p = 1 − q",
+     "Heterozygotes = 2pq, homozygous dominant = p²",
+     "Multiply by the population size for numbers"
+    ],
+    "note": "אם כל הגנוטיפים ידועים – סופרים אללים במקום."
+   }
+  ]
+ }
+}

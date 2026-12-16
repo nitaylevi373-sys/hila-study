@@ -1,0 +1,483 @@
+{
+ "id": "innate",
+ "subject": "bio",
+ "group": "cardio",
+ "title": "מערכת החיסון המולדת",
+ "en": "2.2B The Innate Immune System",
+ "summary": "\n<h3>Innate מול Adaptive</h3>\n<ul>\n<li><b>Immunity</b> = יכולת להרוג או להסיר חומרים זרים, פתוגנים ותאי סרטן.</li>\n<li><b>Innate</b> (מולדת/טבעית) – נולדים איתה; <b>מהירה ולא ספציפית</b> (לא מגיבה אחרת לפי סוג החיידק או הווירוס).</li>\n<li><b>Adaptive</b> (נרכשת) – ספציפית לפתוגן מסוים, <b>לא מיידית</b>; לפעמים פוקעת אחרי זמן, לפעמים נשארת לכל החיים.</li>\n<li>4 רכיבים של innate: מחסומים, phagocytes ו-NK, תגובה דלקתית, חלבונים מגנים.</li>\n</ul>\n<h3>מחסומי כניסה</h3>\n<ul>\n<li><b>עור</b> – מחסום פיזי; הפרשות ה-<b>sebaceous glands</b> חומציות ופוגעות בחיידקים.</li>\n<li><b>Mucous membranes</b> בדרכי הנשימה, העיכול, הרבייה והשתן. ב-upper respiratory tract ה-<b>cilia</b> מטאטאים ריר וחלקיקים לגרון.</li>\n<li>אוזניים – שעוות; עיניים – דמעות עם <b>lysozyme</b> (מפרק דופן חיידקית; נמצא גם ברוק).</li>\n<li><b>חומציות הקיבה</b> והנרתיק (וקירות עבים) מעכבות פתוגנים.</li>\n</ul>\n<h3>Phagocytes</h3>\n<ul>\n<li>WBC שבולעים חיידקים, חלקיקים ותאים גוססים ב-<b>phagocytosis</b>: הפתוגן נכנס ל-<b>phagosome</b> שמתמזג עם <b>lysosomes</b> ונהרס.</li>\n<li>זיהוי באמצעות <b>Toll-like receptors (TLRs)</b> – 11 בבני אדם:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>TLR</th><th>נקשר ל-</th></tr>\n<tr><td><b>TLR2</b></td><td>zymosan (פטריות)</td></tr>\n<tr><td><b>TLR4</b></td><td>LPS של חיידקים Gram-negative</td></tr>\n<tr><td><b>TLR5</b></td><td>flagellin (שוטונים)</td></tr>\n<tr><td><b>TLR7</b></td><td>RNA חד-גדילי של וירוסים</td></tr></table></div>\n<p>3 קבוצות: <b>monocytes/macrophages</b>, <b>dendritic cells</b>, <b>granulocytes</b>.</p>\n<ul>\n<li><b>Monocytes</b> בדם; ברקמה נפגעת הופכים ל-<b>macrophages</b> – האוכלוסייה הקבועה העיקרית של phagocytes ברקמות.</li>\n<li><b>Dendritic cells</b> – החוליה בין innate ל-adaptive: דוגמים פתוגנים, בולעים, מבשילים, נודדים ל-lymph node או לטחול ו<b>מציגים antigen ל-T cell</b> ← מפעילים תגובה adaptive.</li>\n<li><b>Granulocytes</b>: <b>neutrophils</b> – הכי phagocytic והכי שכיחים, מגיעים ראשונים לזיהום חריף; <b>eosinophils</b> – טפילים רב-תאיים; <b>basophils</b> – תגובות אלרגיות.</li>\n</ul>\n<h3>Natural Killer (NK) cells</h3>\n<ul>\n<li>סוג של lymphocyte; הורגים תאים נגועים בווירוס (בערך ביום 3 לזיהום) ותאי סרטן.</li>\n<li>מזהים תא עם רכיבים חריגים בממברנה ← מתקרבים ← מפרישים (exocytosis) שלפוחיות עם <b>perforins</b> ← נוצרים <b>נקבים</b> בממברנת המטרה ← היא לא שומרת על הסביבה הפנימית ← <b>lysis</b> (מות בקריעת ממברנה).</li>\n</ul>\n<h3>Interferons ו-Cytokines</h3>\n<ul>\n<li><b>Interferons (IFNs)</b> – חלבונים קטנים מ-lymphocytes ו-macrophages פעילים ומתאי רקמה נגועים בווירוס. נקשרים לקולטנים בתאים אחרים ומעוררים ייצור <b>חלבונים אנטי-ויראליים</b> שמפריעים לשכפול הווירוס; מגבירים פעילות macrophages ו-NK.</li>\n<li>IFNs הם <b>cytokines</b> – שליחים כימיים שמתאמים פעילות מקומית ומווסתים התבגרות, גדילה ותגובתיות של תאי חיסון.</li>\n</ul>\n<h3>התגובה הדלקתית</h3>\n<div class=\"formula\">4 סימנים: Redness · Heat · Swelling · Pain</div>\n<ul>\n<li><b>Histamine</b> (מתאי רקמה פגועים ו-<b>mast cells</b>) ← הרחבת נימים והגברת חדירותם.</li>\n<li>עודף דם ← אדמומיות וחום (החום גם מעכב חלק מהפתוגנים ומביא עוד WBC). חדירות ← גורמי קרישה נכנסים לרקמה, ונוזל לוחץ על קצות עצבים ← כאב.</li>\n<li><b>Neutrophils</b> מגיעים ראשונים; כשמתים בכמות גדולה הם <b>pus</b>.</li>\n<li>אם הם מוצפים – מפרישים cytokines שמגייסים <b>monocytes</b> ← macrophages (חזקים יותר, ארוכי חיים) שמגייסים lymphocytes להגנה ספציפית.</li>\n</ul>\n<h3>Complement system</h3>\n<ul>\n<li>חלבוני פלזמה <b>C1, C2…</b> שפועלים ב-<b>cascade</b> (כל אחד מפעיל את הבא).</li>\n<li>קושרים mast cells ← שחרור histamine; מצפים פתוגנים שמצופים ב-antibodies ← phagocytosis יעילה (opsonization).</li>\n<li>חלקם יוצרים <b>membrane attack complex</b> – חורים בפני החיידק ← נוזלים נכנסים עד שהוא מתפוצץ.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Innate = מהירה, לא ספציפית, ללא זיכרון; adaptive = ספציפית ואיטית.</li>\n<li>Dendritic cell = הגשר ל-adaptive (מציגה antigen ל-T cell).</li>\n<li>Perforin נוצר ב-NK cell ויוצר נקבים בתא המטרה.</li>\n<li>Histamine מגיע מ-mast cells ומתאים פגועים; מרחיב נימים ומגביר חדירות.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Innate vs. adaptive</h3>\n<ul>\n<li><b>Immunity</b> = the ability to kill or remove foreign substances, pathogens and cancer cells.</li>\n<li><b>Innate</b> (genetic/natural) – present from birth; <b>fast and non-specific</b> (does not respond differently to different bacteria or viruses).</li>\n<li><b>Adaptive</b> (acquired) – specific to a pathogen, <b>not immediate</b>; may expire after a time, or last a lifetime.</li>\n<li>4 innate components: barriers, phagocytes and NK cells, inflammatory response, protective proteins.</li>\n</ul>\n<h3>Barriers of entry</h3>\n<ul>\n<li><b>Skin</b> – physical barrier; acidic <b>sebaceous gland</b> secretions weaken bacteria.</li>\n<li><b>Mucous membranes</b> of the respiratory, digestive, reproductive and urinary tracts. In the upper respiratory tract <b>cilia</b> sweep mucus and trapped particles to the throat.</li>\n<li>Ears – wax; eyes – tears containing <b>lysozyme</b> (digests bacterial cell walls; also in saliva).</li>\n<li><b>Stomach acidity</b> and the acidic, thick-walled vagina discourage pathogens.</li>\n</ul>\n<h3>Phagocytes</h3>\n<ul>\n<li>WBCs that engulf bacteria, particles and dying cells by <b>phagocytosis</b>: the pathogen enters a <b>phagosome</b> that fuses with <b>lysosomes</b> and is destroyed.</li>\n<li>Recognition by <b>Toll-like receptors (TLRs)</b> – 11 in humans:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>TLR</th><th>Binds</th></tr>\n<tr><td><b>TLR2</b></td><td>zymosan (fungi)</td></tr>\n<tr><td><b>TLR4</b></td><td>LPS of Gram-negative bacteria</td></tr>\n<tr><td><b>TLR5</b></td><td>flagellin (flagella)</td></tr>\n<tr><td><b>TLR7</b></td><td>single-stranded viral RNA</td></tr></table></div>\n<p>3 groups: <b>monocytes/macrophages</b>, <b>dendritic cells</b>, <b>granulocytes</b>.</p>\n<ul>\n<li><b>Monocytes</b> circulate in blood; in infected or inflamed tissue they become <b>macrophages</b> – the main resident phagocyte population in tissues.</li>\n<li><b>Dendritic cells</b> – the link between innate and adaptive immunity: sample pathogens, phagocytose, mature, migrate to a lymph node or the spleen and <b>present antigen to a T cell</b> → can start an adaptive response.</li>\n<li><b>Granulocytes</b>: <b>neutrophils</b> – most phagocytic and most abundant, first to arrive in acute infection; <b>eosinophils</b> – multicellular parasites; <b>basophils</b> – allergic responses.</li>\n</ul>\n<h3>Natural Killer (NK) cells</h3>\n<ul>\n<li>A type of lymphocyte; kill virus-infected cells (about day 3 of infection) and cancer cells.</li>\n<li>Recognize a cell with unusual membrane components → approach → release (exocytosis) vesicles with <b>perforins</b> → perforins form <b>pores</b> in the target membrane → the cell cannot keep its internal environment → <b>lysis</b> (death by membrane rupture).</li>\n</ul>\n<h3>Interferons and cytokines</h3>\n<ul>\n<li><b>Interferons (IFNs)</b> – small proteins released by activated lymphocytes and macrophages and by virus-infected tissue cells. They bind to receptors on other cells and trigger <b>antiviral proteins</b> that interfere with viral replication; they also stimulate macrophages and NK cells.</li>\n<li>IFNs are <b>cytokines</b> – chemical messengers that coordinate local activity and regulate maturation, growth and responsiveness of immune cells.</li>\n</ul>\n<h3>Inflammatory response</h3>\n<div class=\"formula\">4 signs: Redness · Heat · Swelling · Pain</div>\n<ul>\n<li><b>Histamine</b> (from damaged tissue cells and <b>mast cells</b>) → capillaries dilate and become more permeable.</li>\n<li>Extra blood → redness and heat (heat also inhibits some pathogens and brings more WBCs). Permeability → clotting factors enter tissue, and excess fluid presses on nerve endings → pain.</li>\n<li><b>Neutrophils</b> arrive first; large numbers of dead ones form <b>pus</b>.</li>\n<li>If overwhelmed, they secrete cytokines that recruit <b>monocytes</b> → macrophages (more powerful, longer-lived) which enlist lymphocytes for specific defense.</li>\n</ul>\n<h3>Complement system</h3>\n<ul>\n<li>Plasma proteins <b>C1, C2…</b> acting in a <b>cascade</b> (each activates the next).</li>\n<li>Bind mast cells → histamine release; coat pathogens already covered in antibodies → efficient phagocytosis (opsonization).</li>\n<li>Some form the <b>membrane attack complex</b> – holes in the bacterial surface → fluid enters until the cell bursts.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Innate = fast, non-specific, no memory; adaptive = specific and slower.</li>\n<li>The dendritic cell is the bridge to adaptive immunity (presents antigen to T cells).</li>\n<li>Perforin is made by NK cells and makes pores in the target cell.</li>\n<li>Histamine comes from mast cells and damaged cells; it dilates capillaries and increases permeability.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Innate immunity – 2 key features",
+   "Present from birth; fast and non-specific"
+  ],
+  [
+   "Adaptive immunity – 2 key features",
+   "Specific to a pathogen; not immediate (may expire or last a lifetime)"
+  ],
+  [
+   "4 components of innate immunity",
+   "Barriers of entry\nPhagocytes and NK cells\nInflammatory response\nProtective proteins"
+  ],
+  [
+   "Chemical barrier of the skin",
+   "Acidic secretions of the sebaceous glands"
+  ],
+  [
+   "Cilia of the upper respiratory tract",
+   "Sweep mucus and trapped particles up to the throat"
+  ],
+  [
+   "Lysozyme",
+   "Enzyme in tears and saliva that digests bacterial cell walls"
+  ],
+  [
+   "Phagocytosis – steps",
+   "Bind pathogen → internalize in a phagosome → phagosome fuses with lysosomes → contents destroyed"
+  ],
+  [
+   "Toll-like receptors (TLRs)",
+   "Membrane receptors that recognize pathogen molecules; 11 in humans"
+  ],
+  [
+   "TLR2 / TLR4 binds…",
+   "TLR2: zymosan (fungi)\nTLR4: LPS of Gram-negative bacteria"
+  ],
+  [
+   "TLR5 / TLR7 binds…",
+   "TLR5: flagellin\nTLR7: single-stranded viral RNA"
+  ],
+  [
+   "3 groups of phagocytes",
+   "Monocytes and macrophages, dendritic cells, granulocytes"
+  ],
+  [
+   "Monocyte → ?",
+   "Leaves the blood into tissue and differentiates into a macrophage"
+  ],
+  [
+   "Dendritic cells – role",
+   "Link innate and adaptive immunity: phagocytose, migrate to a lymph node/spleen, present antigen to a T cell"
+  ],
+  [
+   "Most abundant and most phagocytic WBC",
+   "Neutrophil; first inflammatory cell to reach an acute infection"
+  ],
+  [
+   "NK cells – targets",
+   "Virus-infected cells (~day 3) and cancer cells"
+  ],
+  [
+   "How do NK cells kill?",
+   "Release perforins by exocytosis → pores in target membrane → lysis"
+  ],
+  [
+   "Lysis",
+   "Cell death by rupture of its cell membrane"
+  ],
+  [
+   "Interferons (IFNs)",
+   "Cytokines from lymphocytes/macrophages/infected cells; trigger antiviral proteins, boost macrophages and NK cells"
+  ],
+  [
+   "Cytokines",
+   "Chemical messengers that coordinate local activity of tissue and immune cells"
+  ],
+  [
+   "4 signs of inflammation",
+   "Redness, heat, swelling, pain"
+  ],
+  [
+   "Histamine in inflammation",
+   "From damaged cells and mast cells; dilates capillaries and increases permeability"
+  ],
+  [
+   "Why is there pain in inflammation?",
+   "Excess fluid presses on nerve endings"
+  ],
+  [
+   "What is pus?",
+   "Large numbers of dead neutrophils"
+  ],
+  [
+   "If neutrophils are overwhelmed…",
+   "They secrete cytokines recruiting monocytes → macrophages (stronger, longer-lived)"
+  ],
+  [
+   "Complement system",
+   "Plasma proteins C1, C2… acting as a cascade"
+  ],
+  [
+   "Membrane attack complex",
+   "Complement proteins forming holes in bacteria → fluid enters → cell bursts"
+  ],
+  [
+   "Complement and antibodies",
+   "Complement coats antibody-bound pathogens → ensures phagocytosis by neutrophils/macrophages"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which feature characterizes innate immunity?",
+   "o": [
+    "Develops only after vaccination",
+    "Different response to each pathogen",
+    "Fast and non-specific",
+    "Slow and specific"
+   ],
+   "a": 2,
+   "e": "Innate – מהירה ולא ספציפית. Adaptive – ספציפית ולא מיידית.",
+   "eEn": "Innate is fast and non-specific; adaptive is specific and not immediate."
+  },
+  {
+   "q": "Which is a chemical barrier against infection?",
+   "o": [
+    "Skin keratin layer",
+    "Lysozyme in tears",
+    "Cilia",
+    "Hair in the nose"
+   ],
+   "a": 1,
+   "e": "Lysozyme מפרק דופן חיידקית. השאר מחסומים פיזיים.",
+   "eEn": "Lysozyme digests bacterial cell walls; the others are physical barriers."
+  },
+  {
+   "q": "The ciliated cells of the upper respiratory tract protect by:",
+   "o": [
+    "Sweeping mucus with trapped particles toward the throat",
+    "Releasing histamine",
+    "Secreting antibodies",
+    "Phagocytosing bacteria"
+   ],
+   "a": 0,
+   "e": "ה-cilia מזיזים ריר וחלקיקים לגרון.",
+   "eEn": "Cilia move mucus and trapped particles up to the throat."
+  },
+  {
+   "q": "A phagosome fuses with ___ to destroy its contents.",
+   "o": [
+    "Ribosomes",
+    "Golgi vesicles",
+    "Peroxisomes only",
+    "Lysosomes"
+   ],
+   "a": 3,
+   "e": "פתוגן ב-phagosome מתמזג עם lysosome ומתפרק.",
+   "eEn": "The phagosome fuses with a lysosome and the contents are digested."
+  },
+  {
+   "q": "Which TLR binds LPS of Gram-negative bacteria?",
+   "o": [
+    "TLR4",
+    "TLR7",
+    "TLR2",
+    "TLR5"
+   ],
+   "a": 0,
+   "e": "TLR2 – zymosan, TLR5 – flagellin, TLR7 – RNA ויראלי.",
+   "eEn": "TLR2 – zymosan, TLR5 – flagellin, TLR7 – viral RNA."
+  },
+  {
+   "q": "Which TLR recognizes single-stranded viral RNA?",
+   "o": [
+    "TLR4",
+    "TLR5",
+    "TLR2",
+    "TLR7"
+   ],
+   "a": 3,
+   "e": "TLR7 קושר RNA חד-גדילי של וירוסים.",
+   "eEn": "TLR7 binds single-stranded viral RNA."
+  },
+  {
+   "q": "The cell that links the innate and adaptive immune systems by presenting antigen to T cells is the:",
+   "o": [
+    "NK cell",
+    "Neutrophil",
+    "Dendritic cell",
+    "Basophil"
+   ],
+   "a": 2,
+   "e": "Dendritic cells נודדים ל-lymph node ומציגים antigen.",
+   "eEn": "Dendritic cells migrate to lymph nodes and present antigen."
+  },
+  {
+   "q": "The most abundant white blood cell and first to reach an infection site is the:",
+   "o": [
+    "Monocyte",
+    "Eosinophil",
+    "Basophil",
+    "Neutrophil"
+   ],
+   "a": 3,
+   "e": "Neutrophils – הכי שכיחים ומגיעים ראשונים.",
+   "eEn": "Neutrophils are the most abundant and arrive first."
+  },
+  {
+   "q": "Monocytes that enter infected tissue differentiate into:",
+   "o": [
+    "Neutrophils",
+    "Plasma cells",
+    "Platelets",
+    "Macrophages"
+   ],
+   "a": 3,
+   "e": "ב-tissue הם הופכים ל-macrophages.",
+   "eEn": "In tissue they become macrophages."
+  },
+  {
+   "q": "NK cells kill their targets using:",
+   "o": [
+    "Histamine",
+    "Perforins that form pores in the target membrane",
+    "Lysozyme",
+    "Antibodies"
+   ],
+   "a": 1,
+   "e": "Perforin יוצר נקבים ← lysis של תא המטרה.",
+   "eEn": "Perforin forms pores → lysis of the target cell."
+  },
+  {
+   "q": "Which substance triggers antiviral proteins in neighboring cells?",
+   "o": [
+    "Complement C3",
+    "Perforin",
+    "Histamine",
+    "Interferon"
+   ],
+   "a": 3,
+   "e": "Interferons הם cytokines שמעוררים חלבונים אנטי-ויראליים.",
+   "eEn": "Interferons are cytokines that trigger antiviral proteins."
+  },
+  {
+   "q": "Which is NOT one of the four classic signs of inflammation?",
+   "o": [
+    "Redness",
+    "Swelling",
+    "Pain",
+    "Fever"
+   ],
+   "a": 3,
+   "e": "הארבעה: אדמומיות, חום מקומי (heat), נפיחות וכאב.",
+   "eEn": "The four: redness, (local) heat, swelling, pain."
+  },
+  {
+   "q": "Histamine causes:",
+   "o": [
+    "Capillary constriction",
+    "Antibody production",
+    "Platelet destruction",
+    "Capillary dilation and increased permeability"
+   ],
+   "a": 3,
+   "e": "Histamine מרחיב נימים ומגביר חדירות.",
+   "eEn": "Histamine dilates capillaries and increases permeability."
+  },
+  {
+   "q": "Pus consists mainly of:",
+   "o": [
+    "Dead macrophages only",
+    "Dead neutrophils",
+    "Platelets",
+    "Plasma cells"
+   ],
+   "a": 1,
+   "e": "Neutrophils מתים בכמות גדולה = pus.",
+   "eEn": "Large numbers of dead neutrophils = pus."
+  },
+  {
+   "q": "Complement proteins act in a:",
+   "o": [
+    "Feedback loop with antibodies only",
+    "Cascade, each activating the next",
+    "Single step",
+    "Process inside the nucleus"
+   ],
+   "a": 1,
+   "e": "חלבוני C1, C2… מפעילים זה את זה.",
+   "eEn": "C1, C2… activate one another."
+  },
+  {
+   "q": "The membrane attack complex:",
+   "o": [
+    "Activates T cells",
+    "Secretes histamine",
+    "Engulfs bacteria",
+    "Makes holes in bacterial surfaces so they burst"
+   ],
+   "a": 3,
+   "e": "חורים ← כניסת נוזלים ← התפוצצות.",
+   "eEn": "Holes → fluid enters → the bacterium bursts."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "חיסון מולד או נרכש?",
+    "bins": {
+     "in": "Innate",
+     "ad": "Adaptive"
+    },
+    "items": [
+     [
+      "Present from birth",
+      "in"
+     ],
+     [
+      "Fast and non-specific",
+      "in"
+     ],
+     [
+      "Phagocytes",
+      "in"
+     ],
+     [
+      "NK cells",
+      "in"
+     ],
+     [
+      "Inflammation",
+      "in"
+     ],
+     [
+      "Skin barrier",
+      "in"
+     ],
+     [
+      "Toll-like receptors",
+      "in"
+     ],
+     [
+      "Specific to a pathogen",
+      "ad"
+     ],
+     [
+      "Has memory",
+      "ad"
+     ],
+     [
+      "B cells",
+      "ad"
+     ],
+     [
+      "T cells",
+      "ad"
+     ],
+     [
+      "Antibodies",
+      "ad"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג מחסום או מנגנון?",
+    "bins": {
+     "phy": "Physical barrier",
+     "che": "Chemical barrier",
+     "cel": "Cellular defense"
+    },
+    "items": [
+     [
+      "Intact skin",
+      "phy"
+     ],
+     [
+      "Mucus",
+      "phy"
+     ],
+     [
+      "Cilia of the airways",
+      "phy"
+     ],
+     [
+      "Acidic secretions of the skin",
+      "che"
+     ],
+     [
+      "Lysozyme in tears",
+      "che"
+     ],
+     [
+      "Stomach acid",
+      "che"
+     ],
+     [
+      "Interferons",
+      "che"
+     ],
+     [
+      "Macrophages",
+      "cel"
+     ],
+     [
+      "Neutrophils",
+      "cel"
+     ],
+     [
+      "NK cells",
+      "cel"
+     ],
+     [
+      "Dendritic cells",
+      "cel"
+     ]
+    ]
+   },
+   {
+    "t": "מה ה-TLR קושר?",
+    "bins": {
+     "t2": "TLR2",
+     "t4": "TLR4",
+     "t5": "TLR5",
+     "t7": "TLR7"
+    },
+    "items": [
+     [
+      "Zymosan from fungi",
+      "t2"
+     ],
+     [
+      "Lipoproteins of bacteria",
+      "t2"
+     ],
+     [
+      "LPS of Gram-negative bacteria",
+      "t4"
+     ],
+     [
+      "Endotoxin",
+      "t4"
+     ],
+     [
+      "Flagellin",
+      "t5"
+     ],
+     [
+      "Bacterial flagella",
+      "t5"
+     ],
+     [
+      "Single-stranded viral RNA",
+      "t7"
+     ],
+     [
+      "RNA of the influenza virus",
+      "t7"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "שלבי הפגוציטוזה",
+    "steps": [
+     "The phagocyte binds the pathogen",
+     "The pathogen is internalized in a phagosome",
+     "The phagosome fuses with lysosomes",
+     "The contents are digested and destroyed"
+    ],
+    "note": "הליזוזומים מכילים אנזימים מפרקים."
+   }
+  ]
+ }
+}

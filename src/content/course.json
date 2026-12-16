@@ -1,0 +1,382 @@
+{
+ "chapters": {
+  "ch": {
+   "1": [
+    "מבנה האטום והטבלה המחזורית",
+    "Atom & Periodic Table"
+   ],
+   "2": [
+    "קשרים כימיים",
+    "Chemical Bonds"
+   ],
+   "3": [
+    "כוחות בין-מולקולריים, מצבי צבירה ותמיסות",
+    "Intermolecular Forces, States of Matter & Solutions"
+   ],
+   "4": [
+    "סטויכיומטריה, ריכוזים וגזים",
+    "Stoichiometry, Concentration & Gases"
+   ],
+   "5": [
+    "תרמודינמיקה, קינטיקה ושיווי משקל",
+    "Thermodynamics, Kinetics & Equilibrium"
+   ],
+   "6": [
+    "חמצון-חיזור ואלקטרוכימיה",
+    "Redox & Electrochemistry"
+   ],
+   "7": [
+    "חומצות ובסיסים",
+    "Acids & Bases"
+   ],
+   "8": [
+    "כימיה אורגנית",
+    "Organic Chemistry"
+   ],
+   "9": [
+    "ביוכימיה: פחמימות ושומנים",
+    "Biochemistry: Carbohydrates & Lipids"
+   ],
+   "10": [
+    "כימיה אי-אורגנית",
+    "Inorganic Chemistry"
+   ]
+  },
+  "bi": {
+   "1": [
+    "יסודות החיים והמולקולות",
+    "Basics of Life & Molecules"
+   ],
+   "2": [
+    "ביולוגיה של התא",
+    "Cell Biology"
+   ],
+   "3": [
+    "מיקרוביולוגיה",
+    "Microbiology"
+   ],
+   "4": [
+    "אקולוגיה",
+    "Ecology"
+   ],
+   "5": [
+    "גנטיקה",
+    "Genetics"
+   ],
+   "6": [
+    "אבולוציה",
+    "Evolution"
+   ]
+  },
+  "ap": {
+   "1": [
+    "מבוא, שלד ושרירים",
+    "Introduction, Skeleton & Muscles"
+   ],
+   "2": [
+    "מערכות הגוף",
+    "Body Systems"
+   ],
+   "3": [
+    "היסטולוגיה",
+    "Histology"
+   ],
+   "4": [
+    "מערכת העצבים, החושים והאנדוקרינית",
+    "Nervous System, Senses & Endocrine"
+   ],
+   "5": [
+    "רבייה והתפתחות",
+    "Reproduction & Development"
+   ]
+  }
+ },
+ "extra": {
+  "popgen": "bi",
+  "cellcomm": "bi",
+  "animphys": "bi",
+  "animrepro": "bi",
+  "humanevo": "bi",
+  "animevo": "bi",
+  "origin": "bi",
+  "plantanat": "bi",
+  "plantrepro": "bi",
+  "skin": "ap",
+  "thermoreg": "ap"
+ },
+ "lessons": {
+  "ch": {
+   "5.1": "thermochem",
+   "5.2": "kinetics",
+   "5.3": "equil",
+   "5.4": "thermo",
+   "6.1": "redox",
+   "6.2": "electrochem",
+   "7.1": "acidbase",
+   "7.2": "ph",
+   "7.3": "buffers",
+   "7.4": "neutral",
+   "8.1": "rxntypes",
+   "8.2": "alkanes",
+   "8.3": "alkenes",
+   "8.4": "haloalkanes",
+   "8.5": "alcohols",
+   "8.6": "carboxylic",
+   "8.7": "ethersesters",
+   "8.8": "carbonyl",
+   "8.9": "amines",
+   "8.10": "isomers",
+   "8.11": "aromatic",
+   "8.12": "orgsummary",
+   "1.1": "gen_atom",
+   "1.2": "gen_ptable",
+   "1.3": "gen_qmodel",
+   "1.4": "gen_econfig",
+   "1.5": "gen_ions",
+   "1.6": "gen_ptrends",
+   "2.1": "gen_bonds",
+   "2.2": "gen_ioniccmp",
+   "2.3": "gen_molcmp",
+   "2.4": "gen_orgintro",
+   "2.5": "gen_vsepr",
+   "2.6": "gen_vbtheory",
+   "3.1": "gen_imf",
+   "3.2": "gen_statesmatter",
+   "3.3": "gen_solutions",
+   "3.4": "gen_precip",
+   "3.5": "gen_physchem",
+   "4.2": "gen_units",
+   "4.3": "gen_balancing",
+   "4.4": "gen_mole",
+   "4.5": "gen_molarmass",
+   "4.6": "gen_stoichcalc",
+   "4.7": "gen_molarity",
+   "4.8": "gen_concunits",
+   "4.9": "gen_limiting",
+   "4.10": "gen_gases",
+   "9.1": "gen_carbs",
+   "9.2": "gen_lipids",
+   "10.1": "gen_inorganic"
+  },
+  "bi": {
+   "1.1": "lifechar",
+   "1.2": "bioorg",
+   "1.3": "taxonomy",
+   "1.4": "cellintro",
+   "1.5": "labequip",
+   "1.6": "elements",
+   "1.7": "molecules",
+   "1.8": "carbs",
+   "1.9": "lipids",
+   "1.10": "proteins",
+   "1.11": "nucleicacids",
+   "2.1": "membrane",
+   "2.2": "transport",
+   "2.3": "cytoskeleton",
+   "2.4": "plantcell",
+   "2.5": "nucleus",
+   "2.6": "dnaprotein",
+   "2.7": "endomembrane",
+   "2.8": "generegulation",
+   "2.9": "replication",
+   "2.10": "cellcycle",
+   "2.11": "meiosis",
+   "2.12": "enzymes",
+   "2.13": "bioenerg",
+   "2.14": "mito",
+   "2.15": "respiration",
+   "2.16": "photosynth",
+   "3.1": "microintro",
+   "3.2": "bacteria",
+   "3.3": "viruses",
+   "3.4": "fungi",
+   "3.5": "protists",
+   "4.1": "ecology",
+   "6.1": "evolution",
+   "5.1": "mendel",
+   "5.2": "extmendel",
+   "5.3": "sexlinkage",
+   "5.4": "pedigree",
+   "5.5": "mutations",
+   "5.6": "gendiseases"
+  },
+  "ap": {
+   "1.1": "anatintro",
+   "1.2": "physintro",
+   "1.3": "homeostasis",
+   "1.4": "skeletal",
+   "1.5": "muscular",
+   "3.1": "histo",
+   "3.2": "bone",
+   "3.3": "neuron",
+   "3.4": "muscle",
+   "2.1A": "blood",
+   "2.1B": "heart",
+   "2.1C": "vascular",
+   "2.2A": "lymph",
+   "2.2B": "innate",
+   "2.2C": "adaptive",
+   "2.3": "resp",
+   "2.4": "digest",
+   "2.5": "urinary",
+   "5.1": "male",
+   "5.2": "female",
+   "5.3": "devbio",
+   "4.1A": "brain",
+   "4.1B": "spinal",
+   "4.2A": "senses",
+   "4.2B": "smelltaste",
+   "4.2C": "auditory",
+   "4.2D": "vision",
+   "4.3": "endocrine"
+  }
+ },
+ "names": {
+  "ch": {
+   "1.1": "The Atom",
+   "1.2": "Introduction to the Periodic Table",
+   "1.3": "Quantum Mechanical Theory",
+   "1.4": "Quantum Periodic Traits",
+   "1.5": "Ions",
+   "1.6": "Periodic Trends",
+   "R": "Radioactivity",
+   "2.1": "The Ionic and Covalent Bond",
+   "2.2": "Ionic Compounds",
+   "2.3": "Molecular Compounds & Lewis",
+   "2.4": "Intro to Organic Chemistry",
+   "2.5": "VSEPR: Shapes & Polarity",
+   "2.6": "Valence Bond Theory",
+   "3.1": "Intermolecular Forces",
+   "3.2": "States of Matter",
+   "3.3": "Solutions",
+   "3.4": "Precipitation Reactions",
+   "3.5": "Physical and Chemical Properties",
+   "4.1": "A Mathematical Introduction",
+   "4.2": "Unit Systems and Unit Conversions",
+   "4.3": "Balancing Chemical Reactions",
+   "4.4": "The Mole",
+   "4.5": "Atomic Mass and Molar Mass",
+   "4.6": "Mass Calculations in Reactions",
+   "4.7": "Concentration and Molarity",
+   "4.8": "More Units of Concentration",
+   "4.9": "Limiting Reactant and Yield",
+   "4.10": "Gases",
+   "C": "Colligative Properties",
+   "5.1": "Thermochemistry",
+   "5.2": "Chemical Kinetics",
+   "5.3": "Chemical Equilibrium",
+   "5.4": "Thermodynamics",
+   "6.1": "Redox Reactions",
+   "6.2": "Electrochemistry",
+   "7.0": "Introduction to Logarithms",
+   "7.1": "Acids and Bases",
+   "7.2": "Acidity and the pH Scale",
+   "7.3": "Buffers",
+   "7.4": "Titration",
+   "8.1": "Reaction Types",
+   "8.2": "Alkanes",
+   "8.3": "Alkenes and Alkynes",
+   "8.4": "Haloalkanes",
+   "8.5": "Alcohols and Thiols",
+   "8.6": "Carboxylic Acids",
+   "8.7": "Ethers and Esters",
+   "8.8": "Aldehydes and Ketones",
+   "8.9": "Amines and Amides",
+   "8.10": "Isomers and Stereochemistry",
+   "8.11": "Aromatic Compounds",
+   "8.12": "Nomenclature Summary",
+   "9.1": "Carbohydrates",
+   "9.2": "Lipids",
+   "10.1": "Inorganic Chemistry"
+  },
+  "bi": {
+   "1.1": "Characteristics of Life",
+   "1.2": "Levels of Biological Organization",
+   "1.3": "Introduction to Taxonomy",
+   "1.4": "Introduction to the Cell",
+   "1.5": "Laboratory Equipment",
+   "1.6": "Elements of Life",
+   "1.7": "Molecules of Life",
+   "1.8": "Carbohydrates",
+   "1.9": "Lipids",
+   "1.10": "Proteins",
+   "1.11": "Nucleic Acids",
+   "2.1": "The Cell Membrane",
+   "2.2": "Membrane Transport",
+   "2.3": "The Cytoskeleton",
+   "2.4": "The Plant Cell",
+   "2.5": "The Cell Nucleus",
+   "2.6": "DNA to Protein",
+   "2.7": "The Endomembrane System",
+   "2.8": "Gene Regulation",
+   "2.9": "DNA Replication",
+   "2.10": "The Cell Cycle",
+   "2.11": "Meiosis",
+   "2.12": "Enzymes",
+   "2.13": "Introduction to Bioenergetics",
+   "2.14": "Mitochondria and Chloroplasts",
+   "2.15": "Respiration & Fermentation",
+   "2.16": "Photosynthesis",
+   "3.1": "Introduction to Microbiology",
+   "3.2": "Bacteria",
+   "3.3": "Viruses",
+   "3.4": "Fungi",
+   "3.5": "Protists",
+   "4.1": "Ecology",
+   "5.1": "Mendelian Genetics",
+   "5.2": "Extending Mendelian Genetics",
+   "5.3": "Sex Linkage",
+   "5.4": "Pedigrees",
+   "5.5": "Genetic Mutations",
+   "5.6": "Genetic Diseases",
+   "6.1": "Evolution"
+  },
+  "ap": {
+   "1.1": "Introduction to Anatomy",
+   "1.2": "Introduction to Physiology",
+   "1.3": "Homeostasis",
+   "1.4": "The Skeletal System",
+   "1.5": "The Muscular System",
+   "2.1A": "Cardiovascular: The Blood",
+   "2.1B": "Cardiovascular: The Heart",
+   "2.1C": "Cardiovascular: Vessels",
+   "2.2A": "The Lymphatic System",
+   "2.2B": "The Innate Immune System",
+   "2.2C": "The Adaptive Immune System",
+   "2.3": "The Respiratory System",
+   "2.4": "The Digestive System",
+   "2.5": "The Urinary System",
+   "3.1": "Introduction to Histology",
+   "3.2": "Bone Tissue",
+   "3.3": "The Neuron",
+   "3.4": "Muscle Tissue",
+   "4.1A": "Nervous System: The Brain",
+   "4.1B": "Nervous System: The Spinal Cord",
+   "4.2A": "Senses: Intro & Somatosensory",
+   "4.2B": "Senses: Gustatory & Olfactory",
+   "4.2C": "Senses: Auditory & Vestibular",
+   "4.2D": "Senses: The Visual System",
+   "4.3": "The Endocrine System",
+   "5.1": "The Male Reproductive System",
+   "5.2": "The Female Reproductive System",
+   "5.3": "Developmental Biology"
+  }
+ },
+ "subjects": {
+  "ch": {
+   "h": "כימיה",
+   "e": "Chemistry",
+   "i": "🧪"
+  },
+  "bi": {
+   "h": "ביולוגיה כללית",
+   "e": "General Biology",
+   "i": "🧬"
+  },
+  "ap": {
+   "h": "אנטומיה ופיזיולוגיה",
+   "e": "Anatomy & Physiology",
+   "i": "🫀"
+  }
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "id": "equil",
+ "subject": "chem",
+ "group": "chem",
+ "title": "שיווי משקל כימי",
+ "en": "5.3 Chemical Equilibrium",
+ "summary": "\n<h3>מה זה שיווי משקל</h3>\n<ul>\n<li>התגובה מתרחשת <b>בשני הכיוונים</b>, ומסמנים אותה בחץ כפול: N₂O₄ ⇌ 2NO₂.</li>\n<li>בשיווי משקל: <b>קצב התגובה הקדמית = קצב התגובה ההפוכה</b>, והריכוזים <b>קבועים</b>.</li>\n<li>זה <b>לא</b> אומר שהריכוזים שווים, ואין קשר למקדמים. שתי התגובות ממשיכות כל הזמן.</li>\n<li>מכל תערובת התחלתית (רק מגיבים, רק תוצרים או כל שילוב) מגיעים בסוף לשיווי משקל.</li>\n</ul>\n\n<h3>קבוע שיווי המשקל K</h3>\n<div class=\"formula\">aA + bB ⇌ cC + dD      K = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ</div>\n<ul>\n<li>תוצרים במונה, מגיבים במכנה, והמקדמים הם החזקות.</li>\n<li><b>Heterogeneous</b>: למוצק טהור <b>(s)</b> ולנוזל טהור <b>(l)</b> הריכוז הוא 1, ולכן לא כותבים אותם. <b>(aq) כן נכנס!</b></li>\n<li>ריכוז = n / V. אם נתונים מולים ונפח, <b>ממירים קודם לריכוז</b>.</li>\n</ul>\n<div class=\"tip\">דוגמאות:<br>PbCl₂(s) ⇌ Pb²⁺ + 2Cl⁻, ‏K = [Pb²⁺][Cl⁻]²<br>4HNO₃(l) ⇌ 4NO₂ + 2H₂O(g) + O₂, ‏K = [NO₂]⁴[H₂O]²[O₂]</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>K</th><th>משמעות</th></tr>\n<tr><td>K ≫ 1</td><td>התוצרים מועדפים (יותר תוצרים)</td></tr>\n<tr><td>K ≪ 1</td><td>המגיבים מועדפים</td></tr>\n<tr><td>K ≈ 1</td><td>אף כיוון לא מועדף</td></tr></table></div>\n\n<h3>מנת התגובה Q</h3>\n<p>אותה נוסחה כמו K, אבל <b>בכל רגע</b>, גם כשהמערכת לא בשיווי משקל. ל-K יש ערך אחד, ו-Q משתנה עם הזמן.</p>\n<ul><li>רק מגיבים: Q = 0. רק תוצרים: Q = ∞. כל הריכוזים 1 M: ‏Q = 1.</li></ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מצב</th><th>מה יקרה</th></tr>\n<tr><td><b>Q &lt; K</b></td><td>התגובה זזה <b>ימינה</b> (לתוצרים)</td></tr>\n<tr><td><b>Q &gt; K</b></td><td>התגובה זזה <b>שמאלה</b> (למגיבים)</td></tr>\n<tr><td><b>Q = K</b></td><td>שיווי משקל</td></tr></table></div>\n\n<h3>עקרון לה-שאטלייה</h3>\n<p>כשמפריעים למערכת בשיווי משקל, היא זזה כך <b>שתנטרל את ההפרעה</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>שינוי</th><th>תגובת המערכת</th><th>K משתנה?</th></tr>\n<tr><td>מוסיפים מגיב / מוציאים תוצר</td><td>ימינה</td><td>לא</td></tr>\n<tr><td>מוסיפים תוצר / מוציאים מגיב</td><td>שמאלה</td><td>לא</td></tr>\n<tr><td>מעלים לחץ (מקטינים נפח)</td><td>לצד עם <b>פחות מולים של גז</b></td><td>לא</td></tr>\n<tr><td>מורידים לחץ (מגדילים נפח)</td><td>לצד עם <b>יותר מולים של גז</b></td><td>לא</td></tr>\n<tr><td>אותו מספר מולי גז בשני הצדדים</td><td>אין תזוזה מלחץ או נפח</td><td>לא</td></tr>\n<tr><td>מחממים תגובה <b>אנדותרמית</b> (heat = מגיב)</td><td>ימינה</td><td><b>K גדל</b></td></tr>\n<tr><td>מחממים תגובה <b>אקסותרמית</b> (heat = תוצר)</td><td>שמאלה</td><td><b>K קטן</b></td></tr>\n<tr><td>מקררים תגובה אקסותרמית</td><td>ימינה</td><td><b>K גדל</b></td></tr>\n<tr><td>מוסיפים זרז</td><td>מגיעים לשיווי משקל מהר יותר, בלי שינוי בהרכב</td><td>לא</td></tr></table></div>\n<div class=\"tip\">כלל הזהב: <b>רק טמפרטורה משנה את K.</b> חימום הוא כמו להוסיף חום, וקירור כמו להוציא חום.</div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>בשיווי משקל הקצבים שווים, לא הריכוזים.</li>\n<li>מוצקים ונוזלים טהורים לא נכנסים ל-K, אבל (aq) ו-(g) כן.</li>\n<li>להמיר מולים לריכוז לפני שמחשבים K.</li>\n<li>הגדלת נפח = הורדת לחץ, ולכן המערכת זזה לצד עם יותר מולי גז.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is equilibrium</h3>\n<ul>\n<li>The reaction runs <b>in both directions</b>, marked with a double arrow: N₂O₄ ⇌ 2NO₂.</li>\n<li>At equilibrium: <b>forward rate = reverse rate</b>, and concentrations are <b>constant</b>.</li>\n<li>This does <b>not</b> mean the concentrations are equal, and it has nothing to do with the coefficients. Both reactions keep going all the time.</li>\n<li>From any starting mixture (only reactants, only products, or any combination) the system eventually reaches equilibrium.</li>\n</ul>\n\n<h3>The equilibrium constant K</h3>\n<div class=\"formula\">aA + bB ⇌ cC + dD      K = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ</div>\n<ul>\n<li>Products in the numerator, reactants in the denominator, and the coefficients are the exponents.</li>\n<li><b>Heterogeneous</b>: pure solids <b>(s)</b> and pure liquids <b>(l)</b> have concentration 1, so they are not written. <b>(aq) is included!</b></li>\n<li>Concentration = n / V. If moles and volume are given, <b>convert to concentration first</b>.</li>\n</ul>\n<div class=\"tip\">Examples:<br>PbCl₂(s) ⇌ Pb²⁺ + 2Cl⁻, K = [Pb²⁺][Cl⁻]²<br>4HNO₃(l) ⇌ 4NO₂ + 2H₂O(g) + O₂, K = [NO₂]⁴[H₂O]²[O₂]</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>K</th><th>Meaning</th></tr>\n<tr><td>K ≫ 1</td><td>Products favored (more products)</td></tr>\n<tr><td>K ≪ 1</td><td>Reactants favored</td></tr>\n<tr><td>K ≈ 1</td><td>Neither direction favored</td></tr></table></div>\n\n<h3>The reaction quotient Q</h3>\n<p>The same formula as K, but <b>at any moment</b>, even when the system is not at equilibrium. K has one value; Q changes over time.</p>\n<ul><li>Only reactants: Q = 0. Only products: Q = ∞. All concentrations 1 M: Q = 1.</li></ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Situation</th><th>What happens</th></tr>\n<tr><td><b>Q &lt; K</b></td><td>The reaction shifts <b>right</b> (to products)</td></tr>\n<tr><td><b>Q &gt; K</b></td><td>The reaction shifts <b>left</b> (to reactants)</td></tr>\n<tr><td><b>Q = K</b></td><td>Equilibrium</td></tr></table></div>\n\n<h3>Le Chatelier’s principle</h3>\n<p>When a system at equilibrium is disturbed, it shifts so as to <b>counteract the disturbance</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Change</th><th>System response</th><th>Does K change?</th></tr>\n<tr><td>Add reactant / remove product</td><td>Right</td><td>No</td></tr>\n<tr><td>Add product / remove reactant</td><td>Left</td><td>No</td></tr>\n<tr><td>Increase pressure (decrease volume)</td><td>Toward the side with <b>fewer moles of gas</b></td><td>No</td></tr>\n<tr><td>Decrease pressure (increase volume)</td><td>Toward the side with <b>more moles of gas</b></td><td>No</td></tr>\n<tr><td>Same moles of gas on both sides</td><td>No shift from pressure or volume</td><td>No</td></tr>\n<tr><td>Heat an <b>endothermic</b> reaction (heat = reactant)</td><td>Right</td><td><b>K increases</b></td></tr>\n<tr><td>Heat an <b>exothermic</b> reaction (heat = product)</td><td>Left</td><td><b>K decreases</b></td></tr>\n<tr><td>Cool an exothermic reaction</td><td>Right</td><td><b>K increases</b></td></tr>\n<tr><td>Add a catalyst</td><td>Equilibrium is reached faster, composition unchanged</td><td>No</td></tr></table></div>\n<div class=\"tip\">Golden rule: <b>only temperature changes K.</b> Heating is like adding heat, cooling like removing heat.</div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>At equilibrium the rates are equal, not the concentrations.</li>\n<li>Pure solids and liquids are not in K, but (aq) and (g) are.</li>\n<li>Convert moles to concentration before calculating K.</li>\n<li>Increasing volume = lowering pressure, so the system shifts to the side with more moles of gas.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Chemical equilibrium",
+   "Forward rate = reverse rate; concentrations constant (NOT equal!)"
+  ],
+  [
+   "K for aA + bB ⇌ cC + dD",
+   "K = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ"
+  ],
+  [
+   "Pure solids & liquids in K",
+   "Concentration taken as 1 (left out)\n(aq) and (g) ARE included"
+  ],
+  [
+   "Large K / Small K",
+   "Large: products favored\nSmall: reactants favored\nK ≈ 1: neither"
+  ],
+  [
+   "Q (reaction quotient)",
+   "Same formula as K, at any moment – not only at equilibrium"
+  ],
+  [
+   "Q < K",
+   "Shifts right → more products"
+  ],
+  [
+   "Q > K",
+   "Shifts left → more reactants"
+  ],
+  [
+   "Q = K",
+   "The system is at equilibrium"
+  ],
+  [
+   "Q with only reactants / only products",
+   "0 / ∞"
+  ],
+  [
+   "Le Chatelier’s principle",
+   "A disturbed system shifts to counteract the change"
+  ],
+  [
+   "Add a reactant / add a product",
+   "Shift right / shift left (K unchanged)"
+  ],
+  [
+   "Increase pressure (decrease volume)",
+   "Shift toward FEWER moles of gas"
+  ],
+  [
+   "Equal moles of gas on both sides",
+   "Pressure/volume change → no shift"
+  ],
+  [
+   "Raise T – endothermic reaction",
+   "Heat acts as a reactant → shift right, K increases"
+  ],
+  [
+   "Raise T – exothermic reaction",
+   "Heat acts as a product → shift left, K decreases"
+  ],
+  [
+   "What changes K?",
+   "ONLY temperature"
+  ],
+  [
+   "Catalyst & equilibrium",
+   "Equilibrium reached faster; K and composition unchanged"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is true of a reversible reaction?",
+   "o": [
+    "Equilibrium can only be reached by mixing the starting materials",
+    "Equilibrium can only be reached by mixing the products",
+    "Equilibrium requires specific amounts of reactants and products",
+    "Given enough time, equilibrium is reached from any combination of reactants and products"
+   ],
+   "a": 3,
+   "e": "לא משנה מאיפה מתחילים, בסוף מגיעים לשיווי משקל.",
+   "eEn": "No matter where you start, you eventually reach equilibrium."
+  },
+  {
+   "q": "Which is true of a reaction that has reached equilibrium?",
+   "o": [
+    "The reactants have been completely converted to products",
+    "The forward rate is faster than the reverse rate",
+    "The forward rate equals the reverse rate",
+    "The concentrations of reactants and products are equal"
+   ],
+   "a": 2,
+   "e": "הריכוזים קבועים, אבל לא בהכרח שווים זה לזה.",
+   "eEn": "Concentrations are constant, but not necessarily equal to each other."
+  },
+  {
+   "q": "The equilibrium constant expression for 2NH₃(g) ⇌ 3H₂(g) + N₂(g) is:",
+   "o": [
+    "K = [H₂][N₂] / [NH₃]",
+    "K = [NH₃]² / [H₂]³[N₂]",
+    "K = [H₂]³[N₂] / [NH₃]²",
+    "K = [NH₃] / [H₂][N₂]"
+   ],
+   "a": 2,
+   "e": "תוצרים במונה, מגיבים במכנה, והמקדמים הם החזקות.",
+   "eEn": "Products in the numerator, reactants in the denominator, and the coefficients are the exponents."
+  },
+  {
+   "q": "The equilibrium expression for 4HNO₃(l) ⇌ 4NO₂(g) + 2H₂O(g) + O₂(g) is:",
+   "o": [
+    "[NO₂]⁴[H₂O]²[O₂] / [HNO₃]⁴",
+    "[NO₂]⁴[H₂O]²[O₂]",
+    "1 / [NO₂]⁴[H₂O]²[O₂]",
+    "[HNO₃]⁴ / [NO₂]⁴[H₂O]²[O₂]"
+   ],
+   "a": 1,
+   "e": "HNO₃ הוא נוזל טהור (l), אז הריכוז שלו 1 והוא לא נכנס לביטוי.",
+   "eEn": "HNO₃ is a pure liquid (l), so its concentration is 1 and it is left out of the expression."
+  },
+  {
+   "q": "The equilibrium expression for CaCO₃(s) ⇌ CaO(s) + CO₂(g) is:",
+   "o": [
+    "K = [CaO][CO₂] / [CaCO₃]",
+    "K = [CO₂]",
+    "K = 1 / [CO₂]",
+    "K = [CaCO₃] / [CaO]"
+   ],
+   "a": 1,
+   "e": "מוצקים טהורים נחשבים 1, ולכן נשאר רק [CO₂].",
+   "eEn": "Pure solids count as 1, so only [CO₂] remains."
+  },
+  {
+   "q": "2H₂S(g) ⇌ 2H₂(g) + S₂(g)\nAt equilibrium, a 4.0 L vessel contains 1.0 mol H₂S, 4.0 mol H₂ and 0.80 mol S₂. K = ?",
+   "o": [
+    "0.8",
+    "1.6",
+    "3.2",
+    "12.8"
+   ],
+   "a": 2,
+   "e": "ריכוזים: H₂S = 0.25, ‏H₂ = 1.0, ‏S₂ = 0.20 M. ‏K = (1.0² × 0.20) / 0.25² = 0.2 / 0.0625 = 3.2. חובה להמיר מולים לריכוז!",
+   "eEn": "Concentrations: H₂S = 0.25, H₂ = 1.0, S₂ = 0.20 M. K = (1.0² × 0.20) / 0.25² = 0.2 / 0.0625 = 3.2. You must convert moles to concentration!"
+  },
+  {
+   "q": "An equilibrium constant of 1.5 × 10⁻⁹ indicates that at equilibrium:",
+   "o": [
+    "The reactants are favored",
+    "The products are favored",
+    "Concentrations of reactants and products are about equal",
+    "The reaction is very fast"
+   ],
+   "a": 0,
+   "e": "כש-K קטן בהרבה מ-1, יש הרבה פחות תוצרים. K לא אומר כלום על המהירות.",
+   "eEn": "When K is much smaller than 1, there are far fewer products. K says nothing about speed."
+  },
+  {
+   "q": "H₂(g) + I₂(g) ⇌ 2HI(g), Kc = 50.2 at 445 °C.\nIf [H₂] = [I₂] = [HI] = 1.75 × 10⁻³ M, then:",
+   "o": [
+    "Qc > Kc, the reaction proceeds from right to left",
+    "Qc < Kc, the reaction proceeds from left to right",
+    "Qc < Kc, the reaction proceeds from right to left",
+    "Qc = Kc, the reaction is at equilibrium"
+   ],
+   "a": 1,
+   "e": "מחשבים: Qc = (1.75×10⁻³)² / (1.75×10⁻³ × 1.75×10⁻³) = 1. זה קטן מ-50.2, אז התגובה זזה ימינה.",
+   "eEn": "Qc = (1.75×10⁻³)² / (1.75×10⁻³ × 1.75×10⁻³) = 1. This is smaller than 50.2, so the reaction shifts right."
+  },
+  {
+   "q": "A reaction mixture contains only reactants. Its reaction quotient Q equals:",
+   "o": [
+    "0",
+    "1",
+    "K",
+    "∞"
+   ],
+   "a": 0,
+   "e": "אין תוצרים, אז המונה 0. אם יש רק תוצרים, Q = ∞.",
+   "eEn": "There are no products, so the numerator is 0. With only products, Q = ∞."
+  },
+  {
+   "q": "If Q > K, the reaction will:",
+   "o": [
+    "Shift right (toward products)",
+    "Shift left (toward reactants)",
+    "Remain unchanged",
+    "Change the value of K"
+   ],
+   "a": 1,
+   "e": "יש \"יותר מדי\" תוצרים, אז התגובה זזה שמאלה.",
+   "eEn": "There are “too many” products, so the reaction shifts left."
+  },
+  {
+   "q": "CH₃COOH(g) + C₂H₅OH(g) ⇌ CH₃COOC₂H₅(g) + H₂O(g) is at equilibrium.\nWhat is the effect of adding H₂O(g)?",
+   "o": [
+    "The reaction shifts left to right",
+    "The reaction shifts right to left",
+    "There is no effect",
+    "It depends on the temperature"
+   ],
+   "a": 1,
+   "e": "הוספנו תוצר, אז המערכת זזה שמאלה כדי לצרוך אותו.",
+   "eEn": "A product was added, so the system shifts left to consume it."
+  },
+  {
+   "q": "N₂O₄(g) ⇌ 2NO₂(g) is at equilibrium. What is the effect of doubling the volume of the vessel?",
+   "o": [
+    "The reaction shifts left to right",
+    "The reaction shifts right to left",
+    "There is no further reaction",
+    "It depends on the temperature"
+   ],
+   "a": 0,
+   "e": "הגדלת נפח מורידה את הלחץ, אז המערכת זזה לצד עם יותר מולי גז (2 מול NO₂), כלומר ימינה.",
+   "eEn": "Increasing volume lowers pressure, so the system shifts toward the side with more moles of gas (2 mol NO₂) – to the right."
+  },
+  {
+   "q": "H₂(g) + Cl₂(g) ⇌ 2HCl(g) is at equilibrium. What is the effect of doubling the volume?",
+   "o": [
+    "The reaction shifts left to right",
+    "The reaction shifts right to left",
+    "There will be little, if any, effect",
+    "It depends on the temperature"
+   ],
+   "a": 2,
+   "e": "יש 2 מול גז בכל צד, אז שינוי לחץ לא מזיז את שיווי המשקל.",
+   "eEn": "There are 2 mol of gas on each side, so a pressure change does not shift the equilibrium."
+  },
+  {
+   "q": "The exothermic reaction 2H₂(g) + O₂(g) ⇌ 2H₂O(g) is at equilibrium. Raising the temperature will:",
+   "o": [
+    "Shift the reaction left to right",
+    "Shift the reaction right to left",
+    "Have no effect",
+    "Depend on the initial temperature"
+   ],
+   "a": 1,
+   "e": "בתגובה אקסותרמית החום הוא תוצר. הוספת חום מזיזה שמאלה, ו-K קטן.",
+   "eEn": "In an exothermic reaction heat is a product. Adding heat shifts left, and K decreases."
+  },
+  {
+   "q": "2SO₃(g) ⇌ 2SO₂(g) + O₂(g) is endothermic. If the temperature is increased:",
+   "o": [
+    "More SO₃ will be produced",
+    "Kc will decrease",
+    "No change will occur in Kc",
+    "Kc will increase"
+   ],
+   "a": 3,
+   "e": "בתגובה אנדותרמית החום הוא מגיב. חימום מזיז ימינה, יש יותר תוצרים, ו-K גדל.",
+   "eEn": "In an endothermic reaction heat is a reactant. Heating shifts right, there are more products, and K increases."
+  },
+  {
+   "q": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH° = −198 kJ/mol. Which change would INCREASE the equilibrium constant?",
+   "o": [
+    "Decreasing the temperature",
+    "Adding SO₂ gas",
+    "Removing O₂ gas",
+    "Adding a catalyst"
+   ],
+   "a": 0,
+   "e": "רק טמפרטורה משנה את K. התגובה אקסותרמית, אז קירור מזיז ימינה ו-K גדל.",
+   "eEn": "Only temperature changes K. The reaction is exothermic, so cooling shifts right and K increases."
+  },
+  {
+   "q": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) is exothermic. Which changes shift the equilibrium to the right?\n1. Increase in pressure\n2. Increase in [NH₃]\n3. Increase in [H₂]\n4. Decrease in temperature",
+   "o": [
+    "1, 3, 4",
+    "1, 3",
+    "2, 4",
+    "1, 2, 3, 4"
+   ],
+   "a": 0,
+   "e": "1 – בצד התוצרים יש פחות מולי גז ✓. 2 – הוספת תוצר מזיזה שמאלה ✗. 3 – הוספת מגיב ✓. 4 – קירור של תגובה אקסותרמית ✓.",
+   "eEn": "1 – the product side has fewer moles of gas ✓. 2 – adding product shifts left ✗. 3 – adding reactant ✓. 4 – cooling an exothermic reaction ✓."
+  },
+  {
+   "q": "Cr₂O₇²⁻(aq) + H₂O(l) ⇌ 2CrO₄²⁻(aq) + 2H⁺(aq)\nWhat happens when more H⁺ is added at constant temperature?",
+   "o": [
+    "Shifts right and K increases",
+    "Shifts left and K decreases",
+    "Shifts right and K is unchanged",
+    "Shifts left and K is unchanged"
+   ],
+   "a": 3,
+   "e": "הוספנו תוצר, אז המערכת זזה שמאלה. הטמפרטורה קבועה, אז K לא משתנה.",
+   "eEn": "A product was added, so the system shifts left. Temperature is constant, so K does not change."
+  },
+  {
+   "q": "Adding a catalyst to a reaction at equilibrium:",
+   "o": [
+    "Shifts it toward products",
+    "Increases K",
+    "Does not change K or the equilibrium composition",
+    "Decreases K"
+   ],
+   "a": 2,
+   "e": "זרז רק מקצר את הזמן עד שמגיעים לשיווי משקל.",
+   "eEn": "A catalyst only shortens the time to reach equilibrium."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "N₂ + 3H₂ ⇌ 2NH₃ (ΔH < 0). לאן זז שיווי המשקל?",
+    "bins": {
+     "r": "ימינה (תוצרים)",
+     "l": "שמאלה (מגיבים)",
+     "n": "לא זז"
+    },
+    "items": [
+     [
+      "Adding N₂",
+      "r"
+     ],
+     [
+      "Removing NH₃",
+      "r"
+     ],
+     [
+      "Adding NH₃",
+      "l"
+     ],
+     [
+      "Raising the pressure (smaller volume)",
+      "r",
+      "לצד עם פחות מולי גז: 2 מול 4."
+     ],
+     [
+      "Lowering the pressure",
+      "l"
+     ],
+     [
+      "Raising the temperature",
+      "l",
+      "התגובה אקסותרמית, אז חום הוא \"תוצר\"."
+     ],
+     [
+      "Lowering the temperature",
+      "r"
+     ],
+     [
+      "Adding a catalyst",
+      "n",
+      "זרז לא משנה את K ולא את מיקום שיווי המשקל."
+     ]
+    ]
+   },
+   {
+    "t": "Q מול K",
+    "bins": {
+     "r": "התגובה תתקדם ימינה",
+     "l": "התגובה תתקדם שמאלה",
+     "n": "בשיווי משקל"
+    },
+    "items": [
+     [
+      "Q < K",
+      "r"
+     ],
+     [
+      "Q > K",
+      "l"
+     ],
+     [
+      "Q = K",
+      "n"
+     ]
+    ]
+   }
+  ]
+ }
+}

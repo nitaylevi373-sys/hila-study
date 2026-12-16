@@ -1,0 +1,417 @@
+{
+ "id": "nucleicacids",
+ "subject": "bio",
+ "group": "basic",
+ "title": "חומצות גרעין",
+ "en": "1.11 Nucleic Acids",
+ "summary": "\n<h3>נוקלאוטידים</h3>\n<ul>\n<li>שלושה רכיבים: <b>קבוצת פוספט</b>, <b>סוכר של 5 פחמנים</b>, <b>בסיס חנקני</b>.</li>\n<li>הסוכר במרכז: הבסיס על <b>פחמן 1′</b>, הפוספט על <b>פחמן 5′</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצה</th><th>מבנה</th><th>בסיסים</th></tr>\n<tr><td><b>Pyrimidines</b></td><td><b>טבעת אחת</b> (6 אטומים)</td><td><b>C</b>, <b>U</b>, <b>T</b></td></tr>\n<tr><td><b>Purines</b></td><td><b>שתי טבעות</b> (9 אטומים)</td><td><b>A</b>, <b>G</b></td></tr></table></div>\n<div class=\"tip\"><b>Pure As Gold</b> – פורינים = A, G. ‏<b>CUT the Py</b> – פירימידינים = C, U, T.</div>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Ribose (RNA)</th><th>Deoxyribose (DNA)</th></tr>\n<tr><td>על פחמן 2′</td><td><b>OH</b></td><td><b>H</b></td></tr>\n<tr><td>על פחמן 3′</td><td>OH</td><td>OH</td></tr>\n<tr><td>פירימידין ייחודי</td><td><b>Uracil (U)</b></td><td><b>Thymine (T)</b></td></tr></table></div>\n\n<h3>חומצות גרעין</h3>\n<ul>\n<li>פולימרים של נוקלאוטידים: <b>RNA</b> מ-ribonucleotides, <b>DNA</b> מ-deoxyribonucleotides.</li>\n<li>החיבור ב-<b>dehydration (condensation)</b> בין ה-OH של הסוכר לפוספט של הנוקלאוטיד הבא ← <b>phosphodiester bond</b>.</li>\n<li>לגדיל יש <b>כיוון</b>: קצה <b>5′</b> (פוספט חופשי) וקצה <b>3′</b> (OH חופשי). כותבים תמיד <b>5′ ← 3′</b>.</li>\n</ul>\n\n<h3>מבנה ה-DNA</h3>\n<ul>\n<li><b>Primary</b> – רצף הבסיסים. שני הגדילים <b>לא זהים – משלימים</b>.</li>\n<li><b>Chargaff’s rules</b> (סוף שנות ה-40): פורינים = פירימידינים; <b>A = T</b> ו-<b>C = G</b>.</li>\n<li><b>Watson & Crick</b> (1953) – <b>סליל כפול</b>:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מאפיין</th><th>פירוט</th></tr>\n<tr><td><b>Antiparallel</b></td><td>שני הגדילים בכיוונים <b>מנוגדים</b></td></tr>\n<tr><td>שלד</td><td>שרשראות <b>סוכר-פוספט</b> בחוץ; הבסיסים <b>פונים פנימה</b></td></tr>\n<tr><td>זיווג משלים</td><td><b>A=T</b> – <b>2</b> קשרי מימן · <b>G≡C</b> – <b>3</b> קשרי מימן (חזק יותר)</td></tr></table></div>\n<div class=\"formula\">A = T, C = G  →  A + G = T + C = 50%   ·   if A = 28% → T = 28%, C = G = 22%</div>\n<p>גדיל משלים: ‎5′ ATCCTGAACTG 3′ ← ‎3′ TAGGACTTGAC 5′ (כתוב 5′←3′: CAGTTCAGGAT).</p>\n<p><b>תפקיד</b>: רצף הנוקלאוטידים מקודד לרצף חומצות האמינו – כמו אותיות במשפט (26 אותיות ≈ 4 בסיסים).</p>\n\n<h3>RNA</h3>\n<ul>\n<li>כמו DNA, אבל: הסוכר <b>ribose</b>, ו-<b>U</b> במקום T. <b>גדיל יחיד</b>.</li>\n<li>מבנה שניוני מזיווג בסיסים <b>באותו גדיל</b> – למשל <b>hairpin</b> (לולאה + גבעול).</li>\n<li>תפקידים: ייצור חלבונים (<b>mRNA</b>, <b>tRNA</b>); זרז – <b>ribozymes</b> (למשל <b>rRNA</b> בריבוזום); חומר גנטי ב<b>וירוסים</b> מסוימים.</li>\n<li><b>RNA world hypothesis</b> – היה שלב שבו RNA גם <b>אגר מידע</b> וגם <b>זירז את השכפול שלו</b>.</li>\n</ul>\n\n<h3>ATP</h3>\n<p><b>Adenosine triphosphate</b> = סוכר <b>ribose</b> + בסיס <b>adenine</b> + <b>3 פוספטים</b>. \"<b>מטבע האנרגיה</b>\" של התא.</p>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>פורינים (2 טבעות) = A, G; פירימידינים (טבעת אחת) = C, T, U.</li>\n<li>DNA – H על 2′ (deoxy); RNA – OH על 2′.</li>\n<li>A–T: ‏2 קשרי מימן; G–C: ‏3.</li>\n<li>הגדילים <b>משלימים</b> ו-<b>antiparallel</b>, לא זהים.</li>\n<li>A + C = 50% (פורין + פירימידין).</li>\n<li>הבסיס על 1′, הפוספט על 5′.</li>\n<li>ב-ATP הסוכר הוא <b>ribose</b>.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Nucleotides</h3>\n<ul>\n<li>Three components: a <b>phosphate group</b>, a <b>five-carbon sugar</b>, a <b>nitrogenous base</b>.</li>\n<li>The sugar is central: the base on <b>carbon 1′</b>, the phosphate on <b>carbon 5′</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Group</th><th>Structure</th><th>Bases</th></tr>\n<tr><td><b>Pyrimidines</b></td><td><b>One ring</b> (6 atoms)</td><td><b>C</b>, <b>U</b>, <b>T</b></td></tr>\n<tr><td><b>Purines</b></td><td><b>Two rings</b> (9 atoms)</td><td><b>A</b>, <b>G</b></td></tr></table></div>\n<div class=\"tip\"><b>Pure As Gold</b> – purines = A, G. <b>CUT the Py</b> – pyrimidines = C, U, T.</div>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Ribose (RNA)</th><th>Deoxyribose (DNA)</th></tr>\n<tr><td>On carbon 2′</td><td><b>OH</b></td><td><b>H</b></td></tr>\n<tr><td>On carbon 3′</td><td>OH</td><td>OH</td></tr>\n<tr><td>Unique pyrimidine</td><td><b>Uracil (U)</b></td><td><b>Thymine (T)</b></td></tr></table></div>\n\n<h3>Nucleic acids</h3>\n<ul>\n<li>Polymers of nucleotides: <b>RNA</b> from ribonucleotides, <b>DNA</b> from deoxyribonucleotides.</li>\n<li>Joined by <b>dehydration (condensation)</b> between the sugar OH and the phosphate of the next nucleotide → a <b>phosphodiester bond</b>.</li>\n<li>A strand has <b>direction</b>: a <b>5′</b> end (free phosphate) and a <b>3′</b> end (free OH). Always written <b>5′ → 3′</b>.</li>\n</ul>\n\n<h3>DNA structure</h3>\n<ul>\n<li><b>Primary</b> – the base sequence. The two strands are <b>not identical – complementary</b>.</li>\n<li><b>Chargaff’s rules</b> (late 1940s): purines = pyrimidines; <b>A = T</b> and <b>C = G</b>.</li>\n<li><b>Watson & Crick</b> (1953) – the <b>double helix</b>:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Feature</th><th>Details</th></tr>\n<tr><td><b>Antiparallel</b></td><td>The two strands run in <b>opposite</b> directions</td></tr>\n<tr><td>Backbone</td><td><b>Sugar-phosphate</b> chains outside; bases <b>face inward</b></td></tr>\n<tr><td>Complementary pairing</td><td><b>A=T</b> – <b>2</b> hydrogen bonds · <b>G≡C</b> – <b>3</b> hydrogen bonds (stronger)</td></tr></table></div>\n<div class=\"formula\">A = T, C = G  →  A + G = T + C = 50%   ·   if A = 28% → T = 28%, C = G = 22%</div>\n<p>Complementary strand: 5′ ATCCTGAACTG 3′ → 3′ TAGGACTTGAC 5′ (written 5′→3′: CAGTTCAGGAT).</p>\n<p><b>Function</b>: the nucleotide sequence encodes the amino acid sequence – like letters in a sentence (26 letters ≈ 4 bases).</p>\n\n<h3>RNA</h3>\n<ul>\n<li>Like DNA, but: the sugar is <b>ribose</b>, and <b>U</b> replaces T. <b>Single-stranded</b>.</li>\n<li>Secondary structure from base pairing <b>within the same strand</b> – e.g. a <b>hairpin</b> (loop + stem).</li>\n<li>Roles: protein synthesis (<b>mRNA</b>, <b>tRNA</b>); catalysis – <b>ribozymes</b> (e.g. <b>rRNA</b> in the ribosome); genetic material of some <b>viruses</b>.</li>\n<li><b>RNA world hypothesis</b> – there was a stage when RNA both <b>stored information</b> and <b>catalyzed its own replication</b>.</li>\n</ul>\n\n<h3>ATP</h3>\n<p><b>Adenosine triphosphate</b> = a <b>ribose</b> sugar + an <b>adenine</b> base + <b>3 phosphates</b>. The cell’s “<b>energy currency</b>”.</p>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Purines (2 rings) = A, G; pyrimidines (one ring) = C, T, U.</li>\n<li>DNA – H on 2′ (deoxy); RNA – OH on 2′.</li>\n<li>A–T: 2 hydrogen bonds; G–C: 3.</li>\n<li>The strands are <b>complementary</b> and <b>antiparallel</b>, not identical.</li>\n<li>A + C = 50% (a purine + a pyrimidine).</li>\n<li>The base is on 1′, the phosphate on 5′.</li>\n<li>In ATP the sugar is <b>ribose</b>.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Three parts of a nucleotide",
+   "Phosphate group, five-carbon sugar, nitrogenous base"
+  ],
+  [
+   "Where are the base and phosphate attached?",
+   "Base on carbon 1′, phosphate on carbon 5′ of the sugar"
+  ],
+  [
+   "Pyrimidines",
+   "One ring: cytosine, uracil, thymine"
+  ],
+  [
+   "Purines",
+   "Two rings: adenine, guanine"
+  ],
+  [
+   "Ribose vs. deoxyribose",
+   "Ribose: OH on 2′\nDeoxyribose: H on 2′"
+  ],
+  [
+   "Base found only in RNA / only in DNA",
+   "Uracil / thymine"
+  ],
+  [
+   "Phosphodiester bond",
+   "Covalent link between nucleotides, formed by dehydration"
+  ],
+  [
+   "5′ and 3′ ends",
+   "5′ end: free phosphate\n3′ end: free hydroxyl"
+  ],
+  [
+   "Direction for writing sequences",
+   "Always 5′ → 3′"
+  ],
+  [
+   "Chargaff’s rules",
+   "Purines = pyrimidines; A = T and C = G"
+  ],
+  [
+   "Watson and Crick (1953)",
+   "Discovered the DNA double helix"
+  ],
+  [
+   "Antiparallel",
+   "The two DNA strands run in opposite directions"
+  ],
+  [
+   "A–T vs. G–C pairing",
+   "A–T: 2 hydrogen bonds\nG–C: 3 hydrogen bonds (stronger)"
+  ],
+  [
+   "Structure of RNA",
+   "Single strand with ribose and uracil; can fold into hairpins"
+  ],
+  [
+   "Ribozyme",
+   "RNA acting as a catalyst, e.g. rRNA in the ribosome"
+  ],
+  [
+   "RNA world hypothesis",
+   "Early life used RNA both to store information and to catalyze its own replication"
+  ],
+  [
+   "ATP structure",
+   "Ribose + adenine + three phosphate groups; energy currency of the cell"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A nucleotide consists of:",
+   "o": [
+    "An amino acid and a sugar",
+    "A sugar, a phosphate and a nitrogenous base",
+    "A sugar and two phosphates only",
+    "Glycerol and fatty acids"
+   ],
+   "a": 1,
+   "e": "פוספט, סוכר של 5 פחמנים ובסיס חנקני.",
+   "eEn": "Phosphate, a five-carbon sugar and a nitrogenous base."
+  },
+  {
+   "q": "In a nucleotide, the nitrogenous base is attached to which carbon of the sugar?",
+   "o": [
+    "3′",
+    "2′",
+    "1′",
+    "5′"
+   ],
+   "a": 2,
+   "e": "הבסיס על 1′, הפוספט על 5′.",
+   "eEn": "The base is on 1′, the phosphate on 5′."
+  },
+  {
+   "q": "Which bases are purines?",
+   "o": [
+    "U and C",
+    "C and T",
+    "T and U",
+    "A and G"
+   ],
+   "a": 3,
+   "e": "פורינים – שתי טבעות: A ו-G.",
+   "eEn": "Purines – two rings: A and G."
+  },
+  {
+   "q": "Pyrimidines have:",
+   "o": [
+    "One ring",
+    "Two rings",
+    "Three rings",
+    "No ring"
+   ],
+   "a": 0,
+   "e": "פירימידינים – טבעת אחת (C, T, U).",
+   "eEn": "Pyrimidines – one ring (C, T, U)."
+  },
+  {
+   "q": "Deoxyribose differs from ribose by having:",
+   "o": [
+    "Six carbons",
+    "An H instead of OH on carbon 2′",
+    "An OH on carbon 2′",
+    "No carbon 3′"
+   ],
+   "a": 1,
+   "e": "Deoxy = חסר חמצן על 2′.",
+   "eEn": "Deoxy = missing an oxygen on 2′."
+  },
+  {
+   "q": "Which base is found in RNA but not in DNA?",
+   "o": [
+    "Adenine",
+    "Thymine",
+    "Guanine",
+    "Uracil"
+   ],
+   "a": 3,
+   "e": "ב-RNA ‏U במקום T.",
+   "eEn": "RNA has U instead of T."
+  },
+  {
+   "q": "Nucleotides are joined by:",
+   "o": [
+    "Phosphodiester bonds",
+    "Hydrogen bonds only",
+    "Peptide bonds",
+    "Glycosidic bonds"
+   ],
+   "a": 0,
+   "e": "קשר phosphodiester, נוצר בדהידרציה.",
+   "eEn": "A phosphodiester bond, formed by dehydration."
+  },
+  {
+   "q": "The 3′ end of a DNA strand has a free:",
+   "o": [
+    "Base",
+    "Hydroxyl group",
+    "Amino group",
+    "Phosphate"
+   ],
+   "a": 1,
+   "e": "3′ = OH חופשי; 5′ = פוספט חופשי.",
+   "eEn": "3′ = free OH; 5′ = free phosphate."
+  },
+  {
+   "q": "According to Chargaff’s rules, in any DNA molecule:",
+   "o": [
+    "A = G and C = T",
+    "A = T and C = G",
+    "A = C and G = T",
+    "All four bases are equal"
+   ],
+   "a": 1,
+   "e": "A = T, ‏C = G.",
+   "eEn": "A = T, C = G."
+  },
+  {
+   "q": "A DNA molecule contains 28% adenine. What percentage is cytosine?",
+   "o": [
+    "44%",
+    "22%",
+    "28%",
+    "56%"
+   ],
+   "a": 1,
+   "e": "A + T = 56% ← C + G = 44% ← C = 22%.",
+   "eEn": "A + T = 56% → C + G = 44% → C = 22%."
+  },
+  {
+   "q": "The two strands of DNA are described as:",
+   "o": [
+    "Complementary and parallel",
+    "Identical and antiparallel",
+    "Complementary and antiparallel",
+    "Identical and parallel"
+   ],
+   "a": 2,
+   "e": "משלימים ובכיוונים מנוגדים.",
+   "eEn": "Complementary and running in opposite directions."
+  },
+  {
+   "q": "Guanine pairs with cytosine by:",
+   "o": [
+    "Three hydrogen bonds",
+    "A covalent bond",
+    "Two hydrogen bonds",
+    "One hydrogen bond"
+   ],
+   "a": 0,
+   "e": "G–C שלושה קשרים, A–T שניים.",
+   "eEn": "G–C three bonds, A–T two."
+  },
+  {
+   "q": "What is the complementary strand of 5′ ATCCTGAACTG 3′, written 5′ → 3′?",
+   "o": [
+    "5′ GTCAAGTCCTA 3′",
+    "5′ ATCCTGAACTG 3′",
+    "5′ TAGGACTTGAC 3′",
+    "5′ CAGTTCAGGAT 3′"
+   ],
+   "a": 3,
+   "e": "המשלים: 3′ TAGGACTTGAC 5′; הפוך ל-5′←3′: CAGTTCAGGAT.",
+   "eEn": "The complement is 3′ TAGGACTTGAC 5′; written 5′→3′: CAGTTCAGGAT."
+  },
+  {
+   "q": "In the DNA double helix, the nitrogenous bases are:",
+   "o": [
+    "Attached to the phosphate",
+    "Facing the center, paired by hydrogen bonds",
+    "On the outside",
+    "Absent"
+   ],
+   "a": 1,
+   "e": "השלד סוכר-פוספט בחוץ; הבסיסים בפנים.",
+   "eEn": "The sugar-phosphate backbone is outside; the bases inside."
+  },
+  {
+   "q": "A common secondary structure of RNA is the:",
+   "o": [
+    "Double helix",
+    "Hairpin (stem and loop)",
+    "Nucleosome",
+    "β-sheet"
+   ],
+   "a": 1,
+   "e": "זיווג בסיסים באותו גדיל ← hairpin.",
+   "eEn": "Base pairing within one strand → a hairpin."
+  },
+  {
+   "q": "RNA molecules that act as catalysts are called:",
+   "o": [
+    "Chaperones",
+    "Ribozymes",
+    "Histones",
+    "Enzymes only"
+   ],
+   "a": 1,
+   "e": "Ribozymes – למשל rRNA בריבוזום.",
+   "eEn": "Ribozymes – e.g. rRNA in the ribosome."
+  },
+  {
+   "q": "The RNA world hypothesis proposes that early life:",
+   "o": [
+    "Used RNA both to store genetic information and to catalyze its own replication",
+    "Had no nucleic acids",
+    "Used proteins to store information",
+    "Used only DNA"
+   ],
+   "a": 0,
+   "e": "RNA גם מידע וגם זרז.",
+   "eEn": "RNA served as both information and catalyst."
+  },
+  {
+   "q": "ATP is built from:",
+   "o": [
+    "Ribose, adenine and three phosphates",
+    "Ribose, thymine and two phosphates",
+    "Glucose and three phosphates",
+    "Deoxyribose, adenine and three phosphates"
+   ],
+   "a": 0,
+   "e": "ATP – ribose + adenine + 3 פוספטים.",
+   "eEn": "ATP – ribose + adenine + 3 phosphates."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "פורין או פירימידין?",
+    "bins": {
+     "pu": "Purine",
+     "py": "Pyrimidine"
+    },
+    "items": [
+     [
+      "Adenine",
+      "pu"
+     ],
+     [
+      "Guanine",
+      "pu"
+     ],
+     [
+      "Two rings",
+      "pu"
+     ],
+     [
+      "Cytosine",
+      "py"
+     ],
+     [
+      "Thymine",
+      "py"
+     ],
+     [
+      "Uracil",
+      "py"
+     ],
+     [
+      "One ring",
+      "py"
+     ]
+    ]
+   },
+   {
+    "t": "DNA, ‏RNA או שניהם?",
+    "bins": {
+     "d": "DNA",
+     "r": "RNA",
+     "b": "Both"
+    },
+    "items": [
+     [
+      "Deoxyribose",
+      "d"
+     ],
+     [
+      "Thymine",
+      "d"
+     ],
+     [
+      "Double helix",
+      "d"
+     ],
+     [
+      "Ribose",
+      "r"
+     ],
+     [
+      "Uracil",
+      "r"
+     ],
+     [
+      "Hairpin structure",
+      "r"
+     ],
+     [
+      "Ribozymes",
+      "r"
+     ],
+     [
+      "Phosphodiester bonds",
+      "b"
+     ],
+     [
+      "Adenine, guanine and cytosine",
+      "b"
+     ],
+     [
+      "Written 5′ → 3′",
+      "b"
+     ]
+    ]
+   },
+   {
+    "t": "כמה קשרי מימן?",
+    "bins": {
+     "two": "2 hydrogen bonds",
+     "three": "3 hydrogen bonds"
+    },
+    "items": [
+     [
+      "A–T",
+      "two"
+     ],
+     [
+      "T–A",
+      "two"
+     ],
+     [
+      "G–C",
+      "three"
+     ],
+     [
+      "C–G",
+      "three"
+     ],
+     [
+      "The stronger pair",
+      "three"
+     ]
+    ]
+   }
+  ]
+ }
+}

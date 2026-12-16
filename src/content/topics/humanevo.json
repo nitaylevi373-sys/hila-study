@@ -1,0 +1,297 @@
+{
+ "id": "humanevo",
+ "subject": "bio",
+ "group": "evo",
+ "title": "אבולוציה של האדם",
+ "en": "6.2 Human Evolution",
+ "summary": "\n<h3>פרימטים</h3>\n<ul>\n<li><b>Prosimians</b> – למורים, טרסיירים, לורים. <b>Anthropoids</b> – קופים, קופי אדם ובני אדם. האדם קרוב יותר לקופים וקופי אדם מאשר ל-prosimians.</li>\n<li>לפני ~30 מיליון שנה (mya) חלק מה-anthropoids היגרו לדרום אמריקה ← <b>New World monkeys</b>. אלה שנשארו באפריקה ← <b>Old World monkeys</b> ו-<b>hominoids (apes)</b>.</li>\n<li>קופי אדם: מוח גדול מהקופים, <b>ללא זנב</b>. כוללים gibbon ואת ה-<b>great apes (Hominids)</b>: אורנגאוטן, גורילה, בונובו, שימפנזה ואדם. דמיון גנומי ~90% בין אדם לקופי אדם.</li>\n<li>שימפנזה <b>אינו אב קדמון</b> של האדם – יש אב משותף מלפני 6–7 mya באפריקה; גנום השימפנזה זהה ב-99% לאדם. הקרובים הבאים: גורילות.</li>\n</ul>\n<h3>Hominins</h3>\n<ul>\n<li>כוללים <b>Homo sapiens</b> ויותר מ-20 קרובים שנכחדו. <b>Bipedal</b> (הליכה זקופה) לפחות 3.6 mya.</li>\n<li>התאמות שלד: עקמומיות מורכבת של עמוד השדרה, אגן קצר ורחב יותר, <b>foramen magnum</b> בבסיס הגולגולת, אגודל הרגל מיושר עם שאר האצבעות. מגמה נוספת: מוח גדל ביחס לגוף.</li>\n</ul>\n<h3>שלבים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מין</th><th>מאפיינים</th></tr>\n<tr><td><b>Australopithecus</b> (\"קוף דרומי\"), 4–1 mya</td><td>דו-רגלי, מוח קטן, ידיים ארוכות ורגליים קצרות; <b>mosaic evolution</b> – דמוי קוף מעל המותניים ואדם מתחתן. מאפריקה בלבד. <b>Lucy</b> – A. afarensis בת 3.2 מיליון שנה, אתיופיה 1974. A. africanus ~3 mya – ידיים ושיניים דמויות אדם, אכל צמחים ובעלי חיים</td></tr>\n<tr><td><b>Homo habilis</b></td><td>~2 mya, מוח עד 775 cc (~45% גדול מ-afarensis), אזורי דיבור מוגדלים, שיני לחי קטנות (omnivore), כלים</td></tr>\n<tr><td><b>Homo erectus</b></td><td>מוח ~1000 cc, פנים שטוחות, גבוה (1.8 מ'), <b>ההגירה הראשונה מאפריקה</b> לאסיה ואירופה, ראשון שהשתמש באש ובכלים מתקדמים (גרזנים בצורת טיפה), \"בסיסי בית\" וציד שיטתי; שרד יותר ממיליון שנה, באסיה עד 250,000 שנה</td></tr>\n<tr><td><b>Homo neanderthalensis</b></td><td>בולטות גבות, ללא סנטר, שרירי מאוד, גפיים קצרות (שימור חום בעידן הקרח), מוח 1400 cc (מעט גדול מ-sapiens, 1360), כלים, קברו מתים (אמונה בחיים אחרי המוות), טיפלו בחולים. נעלמו לפני ~34,000 שנה</td></tr>\n<tr><td><b>Homo sapiens (Cro-Magnon)</b></td><td>מאפריקה לאסיה ואירופה לפני ~100,000 שנה; כלים מורכבים, ציד שיתופי, אולי שפה, אמנות (פסלונים ציורי מערות)</td></tr></table></div>\n<h3>הנאנדרטלים – מה קרה?</h3>\n<ul>\n<li>H. sapiens חיו לצדם אלפי שנים; ייתכן תחרות, השמדה או הדבקה במחלות. בני אדם מחוץ לאפריקה נושאים 1–5% DNA נאנדרטלי (הכלאה), אך זה לא מסביר את ההיעלמות.</li>\n<li>Homo מוגדר: מוח ≥600 cc, לסת ושיניים דמויות אדם, שימוש בכלים. בני אדם מודרניים הופיעו באפריקה לפני ~600,000 שנה.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>האדם התפתח <b>מאב משותף</b> עם השימפנזה, לא משימפנזה.</li>\n<li>Hominids = כל ה-great apes; hominins = קו האדם.</li>\n<li>Mosaic evolution – Australopithecus.</li>\n<li>H. erectus – ראשון באש והגירה; Neanderthal – מוח גדול מעט יותר.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Primates</h3>\n<ul>\n<li><b>Prosimians</b> – lemurs, tarsiers, lorises. <b>Anthropoids</b> – monkeys, apes and humans. Humans are more closely related to monkeys and apes than to prosimians.</li>\n<li>About 30 million years ago (mya) some anthropoids migrated to South America → <b>New World monkeys</b>. Those that stayed in Africa gave rise to <b>Old World monkeys</b> and <b>hominoids (apes)</b>.</li>\n<li>Apes: larger brains than monkeys, <b>no tail</b>. Include gibbons and the <b>great apes (hominids)</b>: orangutans, gorillas, bonobos, chimpanzees and humans. ~90% genomic similarity between humans and apes.</li>\n<li>Chimpanzees are <b>not ancestors</b> of humans – they share a common ancestor from 6–7 mya in Africa; the chimp genome is 99% identical to ours. Next nearest relatives: gorillas.</li>\n</ul>\n<h3>Hominins</h3>\n<ul>\n<li>Include <b>Homo sapiens</b> and over 20 extinct relatives. <b>Bipedal</b> (upright walking) at least 3.6 mya.</li>\n<li>Skeletal adaptations: complex spinal curvature, shorter and broader pelvis, <b>foramen magnum</b> at the base of the skull, big toe aligned with the others. Another trend: brain size increasing relative to body.</li>\n</ul>\n<h3>Stages</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Species</th><th>Features</th></tr>\n<tr><td><b>Australopithecus</b> (“southern ape”), 4–1 mya</td><td>Bipedal, small brain, long arms and short legs; <b>mosaic evolution</b> – apelike above the waist, humanlike below. Found only in Africa. <b>Lucy</b> – 3.2-million-year-old A. afarensis, Ethiopia 1974. A. africanus ~3 mya – humanlike hands and teeth, ate plants and animals</td></tr>\n<tr><td><b>Homo habilis</b></td><td>~2 mya, brain up to 775 cc (~45% larger than A. afarensis), enlarged speech regions, small cheek teeth (omnivore), tools</td></tr>\n<tr><td><b>Homo erectus</b></td><td>Brain ~1000 cc, flatter face, tall (1.8 m), <b>first migration out of Africa</b> into Asia and Europe, first to use fire and advanced tools (teardrop axes), “home bases” and systematic hunting; survived over a million years, in Asia until 250,000 years ago</td></tr>\n<tr><td><b>Homo neanderthalensis</b></td><td>Brow ridges, no chin, very muscular, short limbs (heat conservation in the ice age), brain 1400 cc (slightly larger than sapiens, 1360), tools, buried dead (belief in afterlife), cared for the sick. Disappeared ~34,000 years ago</td></tr>\n<tr><td><b>Homo sapiens (Cro-Magnon)</b></td><td>Africa → Asia and Europe ~100,000 years ago; compound tools, cooperative hunting, maybe language, art (figurines, cave paintings)</td></tr></table></div>\n<h3>What happened to the Neanderthals?</h3>\n<ul>\n<li>H. sapiens coexisted with them for thousands of years; possibly competition, extermination or disease transmission. Humans outside Africa carry 1–5% Neanderthal DNA (interbreeding), but that does not explain the extinction.</li>\n<li>Genus Homo is defined by: brain ≥600 cc, humanlike jaw and teeth, tool use. Modern humans first appeared in Africa ~600,000 years ago.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Humans evolved from a <b>common ancestor</b> with chimps, not from chimps.</li>\n<li>Hominids = all great apes; hominins = the human lineage.</li>\n<li>Mosaic evolution – Australopithecus.</li>\n<li>H. erectus – first with fire and migration; Neanderthal – slightly larger brain.</li>\n</ul></div>",
+ "cards": [
+  [
+   "2 groups of primates",
+   "Prosimians (lemurs, tarsiers, lorises)\nAnthropoids (monkeys, apes, humans)"
+  ],
+  [
+   "Hominoids (apes)",
+   "Larger brains than monkeys, no tail; gibbons and great apes"
+  ],
+  [
+   "Hominids (great apes)",
+   "Orangutans, gorillas, bonobos, chimpanzees and humans"
+  ],
+  [
+   "Are chimpanzees our ancestors?",
+   "No – humans and chimps share a common ancestor that lived in Africa 6–7 mya"
+  ],
+  [
+   "Human–chimp genome similarity",
+   "~99%"
+  ],
+  [
+   "Hominins",
+   "Humans and extinct human relatives (over 20); fully bipedal"
+  ],
+  [
+   "Skeletal adaptations for bipedalism",
+   "Curved spine, shorter broader pelvis, foramen magnum at skull base, big toe aligned with other toes"
+  ],
+  [
+   "Mosaic evolution",
+   "Different body parts evolve at different rates (Australopithecus: apelike above waist, humanlike below)"
+  ],
+  [
+   "Lucy",
+   "3.2-million-year-old Australopithecus afarensis found in Ethiopia (1974)"
+  ],
+  [
+   "Criteria for genus Homo",
+   "Brain ≥600 cc, humanlike jaw and teeth, tool use"
+  ],
+  [
+   "Homo habilis",
+   "First human, ~2 mya, brain up to 775 cc, tools, omnivore"
+  ],
+  [
+   "Homo erectus",
+   "~1000 cc brain, tall; first to leave Africa; first to use fire and advanced tools; survived over 1 million years"
+  ],
+  [
+   "Homo neanderthalensis",
+   "Muscular, brow ridges, 1400 cc brain, buried dead; disappeared ~34,000 years ago"
+  ],
+  [
+   "Cro-Magnons",
+   "Homo sapiens who entered Europe and Asia ~100,000 years ago; art, cooperative hunting, maybe language"
+  ],
+  [
+   "Neanderthal DNA in modern humans",
+   "1–5% in people outside Africa (evidence of interbreeding)"
+  ],
+  [
+   "New World vs. Old World monkeys",
+   "New World: descendants of anthropoids that reached South America ~30 mya\nOld World: stayed in Africa"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Humans are most closely related to:",
+   "o": [
+    "Orangutans",
+    "Gorillas",
+    "Chimpanzees and bonobos",
+    "Lemurs"
+   ],
+   "a": 2,
+   "e": "הקרובים הבאים – גורילות.",
+   "eEn": "The next nearest are gorillas."
+  },
+  {
+   "q": "Which statement is correct?",
+   "o": [
+    "Humans and chimps are unrelated",
+    "Humans evolved from chimpanzees",
+    "Chimps evolved from humans",
+    "Humans and chimps share a common ancestor from 6–7 mya"
+   ],
+   "a": 3,
+   "e": "שימפנזה אינו אב קדמון.",
+   "eEn": "Chimps are not ancestors."
+  },
+  {
+   "q": "Which is NOT a skeletal adaptation to bipedalism?",
+   "o": [
+    "Longer, narrower pelvis",
+    "Curved spine",
+    "Big toe aligned with other toes",
+    "Foramen magnum at skull base"
+   ],
+   "a": 0,
+   "e": "האגן קצר ורחב.",
+   "eEn": "The pelvis is shorter and broader."
+  },
+  {
+   "q": "“Apelike above the waist, humanlike below” describes:",
+   "o": [
+    "Australopithecus (mosaic evolution)",
+    "Homo erectus",
+    "Cro-Magnon",
+    "Homo habilis"
+   ],
+   "a": 0,
+   "e": "שינוי הדרגתי באיברים שונים.",
+   "eEn": "Gradual evolution of different body parts."
+  },
+  {
+   "q": "Lucy belongs to the species:",
+   "o": [
+    "Homo erectus",
+    "Homo habilis",
+    "Australopithecus afarensis",
+    "Australopithecus africanus"
+   ],
+   "a": 2,
+   "e": "נמצאה באתיופיה ב-1974.",
+   "eEn": "Found in Ethiopia in 1974."
+  },
+  {
+   "q": "Which is NOT a criterion for genus Homo?",
+   "o": [
+    "Evidence of tool use",
+    "Humanlike jaw and teeth",
+    "Brain ≥ 600 cc",
+    "Bipedal walking"
+   ],
+   "a": 3,
+   "e": "שלושת הקריטריונים.",
+   "eEn": "The three criteria."
+  },
+  {
+   "q": "The first hominin to leave Africa and use fire was:",
+   "o": [
+    "Homo erectus",
+    "Australopithecus",
+    "Homo neanderthalensis",
+    "Homo habilis"
+   ],
+   "a": 0,
+   "e": "שרד יותר ממיליון שנה.",
+   "eEn": "Survived more than a million years."
+  },
+  {
+   "q": "Neanderthals differed from H. sapiens in that they:",
+   "o": [
+    "Had a slightly larger brain and a muscular build",
+    "Lacked tools",
+    "Did not bury their dead",
+    "Had a smaller brain"
+   ],
+   "a": 0,
+   "e": "1400 מול 1360 cc.",
+   "eEn": "1400 vs. 1360 cc."
+  },
+  {
+   "q": "Evidence of Neanderthal–sapiens interbreeding is:",
+   "o": [
+    "Neanderthal fossils in Africa",
+    "Identical brain size",
+    "Shared tools only",
+    "1–5% Neanderthal DNA in non-African humans"
+   ],
+   "a": 3,
+   "e": "אך זה לא מסביר את ההיעלמות.",
+   "eEn": "But it does not explain the extinction."
+  },
+  {
+   "q": "Cro-Magnons are:",
+   "o": [
+    "Homo erectus",
+    "A Neanderthal group",
+    "Australopithecines",
+    "Early Homo sapiens in Europe and Asia"
+   ],
+   "a": 3,
+   "e": "אמנות וציד שיתופי.",
+   "eEn": "Art and cooperative hunting."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה מין הומינידי?",
+    "bins": {
+     "aus": "Australopithecus",
+     "hab": "Homo habilis",
+     "ere": "Homo erectus",
+     "sap": "Homo sapiens"
+    },
+    "items": [
+     [
+      "Lucy (A. afarensis)",
+      "aus"
+     ],
+     [
+      "Walked upright with a small brain",
+      "aus"
+     ],
+     [
+      "The first to use stone tools",
+      "hab"
+     ],
+     [
+      "“Handy man”",
+      "hab"
+     ],
+     [
+      "Used fire",
+      "ere"
+     ],
+     [
+      "Spread out of Africa first",
+      "ere"
+     ],
+     [
+      "Large brain and a flat face",
+      "sap"
+     ],
+     [
+      "Arose in Africa about 300,000 years ago",
+      "sap"
+     ]
+    ]
+   },
+   {
+    "t": "אילו תכונות התפתחו ראשונות?",
+    "bins": {
+     "ear": "Earlier trait",
+     "lat": "Later trait"
+    },
+    "items": [
+     [
+      "Walking upright (bipedalism)",
+      "ear"
+     ],
+     [
+      "Small brain",
+      "ear"
+     ],
+     [
+      "Large canine teeth reduced",
+      "ear"
+     ],
+     [
+      "Walking on two legs in the savanna",
+      "ear"
+     ],
+     [
+      "Large brain",
+      "lat"
+     ],
+     [
+      "Complex language and symbolic culture",
+      "lat"
+     ],
+     [
+      "Stone tool industries",
+      "lat"
+     ],
+     [
+      "Controlled fire",
+      "lat"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מהמוקדם למאוחר",
+    "steps": [
+     "Australopithecus",
+     "Homo habilis",
+     "Homo erectus",
+     "Homo sapiens"
+    ],
+    "note": "נפח המוח גדל בכל שלב."
+   }
+  ]
+ }
+}

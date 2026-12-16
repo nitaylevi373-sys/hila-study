@@ -1,0 +1,319 @@
+{
+ "id": "animrepro",
+ "subject": "bio",
+ "group": "repro",
+ "title": "רבייה בבעלי חיים (רשות)",
+ "en": "5.x Animal Reproduction (optional)",
+ "summary": "\n<h3>סוגי הפריה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Internal</th><th>External</th></tr>\n<tr><td>איפה</td><td>הזרע מוחדר לגוף הנקבה ושם מתרחשת ההפריה</td><td>שני סוגי התאים משתחררים לסביבה החיצונית</td></tr>\n<tr><td>מי</td><td>רוב בעלי החיים היבשתיים ורבים ימיים</td><td>רק <b>ימיים</b> (גמטות מתייבשות ביבשה)</td></tr>\n<tr><td>מאפיינים</td><td><b>ישירה</b> – הזרע מוחדר בהזדווגות. <b>עקיפה</b> – הזכר משחרר זרע ב-<b>spermatophore</b> והנקבה אוספת</td><td>נדרשת כמות עצומה של גמטות (טורפים ואובדן); נדרש <b>סנכרון</b></td></tr></table></div>\n<ul>\n<li>סנכרון בהפריה חיצונית: יצירת הגמטות לפי סימנים סביבתיים (ימים מתארכים, מים מתחממים); שחרורן לפי אותות ממין זהה (חיזור, אותות כימיים).</li>\n</ul>\n<h3>התפתחות לאחר העובר</h3>\n<ul>\n<li><b>Direct</b> – נולד בגרסה קטנה של הבוגר ללא שינוי צורה גדול. דורש הרבה אנרגיה והזנה ← <b>מעט צאצאים</b>.</li>\n<li><b>Indirect</b> – בוקע כ-<b>larva</b> ועובר <b>metamorphosis</b> דרסטית. מטילים <b>הרבה ביצים קטנות</b> שבוקעות מהר.</li>\n</ul>\n<h3>Parthenogenesis</h3>\n<ul>\n<li>גמטה נקבית מתפתחת לאורגניזם שלם <b>בלי הפריה</b>. אצל צמחים נמוכים וחסרי חוליות כמו <b>נמלים, צרעות ודבורים</b>. נחשבת \"רבייה מינית לא מלאה\".</li>\n<li>מינים שמשלבים: בתנאים נוחים – parthenogenesis; בתנאים קשים – רבייה מינית (גיוון גנטי גדול יותר).</li>\n<li><b>דבורים</b>: גמטות מופרות ← diploid (רובן פועלות, מעטות מלכות); גמטות לא מופרות ← <b>drones</b> זכריים haploid.</li>\n</ul>\n<h3>רבייה א-מינית</h3>\n<p>רוב בעלי החיים מינית; א-מינית בעיקר בשערות נמוכות (cnidarians, flat worms).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מה קורה</th><th>דוגמה</th></tr>\n<tr><td><b>Regeneration</b></td><td>חלק חתוך מתפתח לפרט שלם</td><td>Hydra (cnidarian) חתוכה לשניים ← שתי הידרות</td></tr>\n<tr><td><b>Budding</b></td><td>ניצן על ההורה שמתנתק לאורגניזם חדש</td><td>Hydra</td></tr>\n<tr><td><b>Strobilation</b> (transverse fission)</td><td>הגוף נשבר לסגמנטים, כל אחד נהפך לפרט שלם</td><td>cnidarians וחלק מה-flat worms. Medusa ← polyp בהפריה מינית; polyp ← medusa ב-strobilation</td></tr>\n<tr><td><b>Fragmentation</b></td><td>גוף ההורה מתפרק לחלקים שהופכים לתולעים בוגרות</td><td>תולעים טפיליות (flat worms)</td></tr></table></div>\n<h3>קביעת מין</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מערכת</th><th>איפה</th><th>פרטים</th></tr>\n<tr><td><b>XX–XY</b></td><td>אדם ורוב היונקים</td><td>נקבות XX, זכרים XY; <b>SRY</b> על Y ← מערכת רבייה זכרית. <b>X0 = נקבה</b>, <b>XXY = זכר</b>, <b>Y0 לא בר-קיימא</b></td></tr>\n<tr><td><b>X : A ratio</b></td><td>Drosophila (זבוב פירות)</td><td>Y <b>לא</b> קובע מין; היחס בין מספר X (נקביות) ל-<b>autosomes (A)</b> (זכריות). XX:AA = 1.0 ← נקבה; XY:AA = 0.5 ← זכר. כלל אצבע: X אחד = זכר, 2+ = נקבה. Y נחוץ לגמטות זכריות (X0 = זכר עקר)</td></tr>\n<tr><td><b>ZZ–ZW</b></td><td>ציפורים, נחשים, פרפרים, חלק מהדו-חיים והדגים</td><td><b>נקבות ZW, זכרים ZZ</b> (הפוך מ-XY)</td></tr>\n<tr><td><b>Haplodiploidy</b></td><td>דבורים, צרעות, נמלים</td><td>זכרים haploid (מביצים לא מופרות); נקבות diploid (מופרות)</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>בציפורים הנקבה היא ZW (ההטרוגמטית).</li>\n<li>ב-Drosophila קובע <b>יחס X:A</b>, לא ה-Y; X0 הוא זכר עקר, ואילו ביונקים X0 הוא נקבה.</li>\n<li>Direct development = מעט צאצאים גדולים; indirect = הרבה ביצים קטנות.</li>\n<li>Drone הוא haploid ונוצר ללא הפריה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Types of fertilization</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Internal</th><th>External</th></tr>\n<tr><td>Where</td><td>Sperm deposited into the female body, fertilization happens there</td><td>Both gametes released to the outside environment</td></tr>\n<tr><td>Who</td><td>Most land animals and many aquatic ones</td><td>Only <b>aquatic</b> animals (gametes dry out on land)</td></tr>\n<tr><td>Features</td><td><b>Direct</b> – sperm inserted by mating. <b>Indirect</b> – male releases sperm in a <b>spermatophore</b>, picked up by the female</td><td>Huge numbers of gametes needed (predators, losses); needs <b>synchronization</b></td></tr></table></div>\n<ul>\n<li>Synchronization in external fertilization: gamete production follows environmental cues (lengthening days, warming water); release follows cues from the same species (courtship, chemical signals).</li>\n</ul>\n<h3>Post-embryonic development</h3>\n<ul>\n<li><b>Direct</b> – born as a smaller version of the adult with no major transformation. Needs a lot of energy and nourishment → <b>few offspring</b>.</li>\n<li><b>Indirect</b> – hatches as a <b>larva</b> and goes through drastic <b>metamorphosis</b>. Lay <b>many small eggs</b> that hatch quickly.</li>\n</ul>\n<h3>Parthenogenesis</h3>\n<ul>\n<li>A female gamete develops into a whole organism <b>without fertilization</b>. Used by low plants and invertebrates like <b>ants, wasps and bees</b>. Called “incomplete sexual reproduction”.</li>\n<li>Species that do both: in favorable conditions prefer parthenogenesis; in challenging conditions prefer sexual reproduction (more genetic diversity).</li>\n<li><b>Bees</b>: fertilized gametes → diploid (mostly workers, a few queens); unfertilized gametes → haploid male <b>drones</b>.</li>\n</ul>\n<h3>Asexual reproduction</h3>\n<p>Most animals reproduce sexually; asexual reproduction is found in low phyla (cnidarians, flat worms).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>What happens</th><th>Example</th></tr>\n<tr><td><b>Regeneration</b></td><td>A cut-off part grows into a whole individual</td><td>Hydra (cnidarian) cut in two → two hydras</td></tr>\n<tr><td><b>Budding</b></td><td>An outgrowth on the parent detaches as a new organism</td><td>Hydra</td></tr>\n<tr><td><b>Strobilation</b> (transverse fission)</td><td>Body breaks into segments, each develops into a full organism</td><td>Cnidarians and some flat worms. Medusa → polyp by sexual reproduction; polyp → medusa by strobilation</td></tr>\n<tr><td><b>Fragmentation</b></td><td>Parent body breaks into fragments that develop into adult worms</td><td>Parasitic flat worms</td></tr></table></div>\n<h3>Sex determination</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>System</th><th>Where</th><th>Details</th></tr>\n<tr><td><b>XX–XY</b></td><td>Humans and most mammals</td><td>Females XX, males XY; <b>SRY</b> on the Y → male reproductive system. <b>X0 = female</b>, <b>XXY = male</b>, <b>Y0 not viable</b></td></tr>\n<tr><td><b>X : A ratio</b></td><td>Drosophila (fruit fly)</td><td>The Y does <b>not</b> set sex; it depends on the ratio of X chromosomes (female determinants) to <b>autosomes (A)</b> (male determinants). XX:AA = 1.0 → female; XY:AA = 0.5 → male. Rule of thumb: 1 X = male, 2+ X = female. Y needed for male gametes (X0 = sterile male)</td></tr>\n<tr><td><b>ZZ–ZW</b></td><td>Birds, snakes, butterflies, some amphibians and fishes</td><td><b>Females ZW, males ZZ</b> (opposite of XY)</td></tr>\n<tr><td><b>Haplodiploidy</b></td><td>Bees, wasps, ants</td><td>Males haploid (unfertilized eggs); females diploid (fertilized)</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>In birds the female is ZW (heterogametic).</li>\n<li>In Drosophila the <b>X:A ratio</b> decides, not the Y; X0 is a sterile male, whereas in mammals X0 is female.</li>\n<li>Direct development = few large offspring; indirect = many small eggs.</li>\n<li>A drone is haploid and arises without fertilization.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Internal fertilization",
+   "Sperm deposited in the female body, fertilization occurs there (most land animals)"
+  ],
+  [
+   "Direct vs. indirect sperm transfer",
+   "Direct: sperm inserted by mating\nIndirect: sperm packaged in a spermatophore picked up by the female"
+  ],
+  [
+   "External fertilization",
+   "Both gametes released into the environment; only aquatic animals"
+  ],
+  [
+   "Why do external fertilizers release huge numbers of gametes?",
+   "To increase the chance of fertilization and cope with predation of embryos"
+  ],
+  [
+   "Synchronization of gamete release",
+   "Gametogenesis follows environmental cues (day length, water temperature); release follows cues from same species (courtship, chemicals)"
+  ],
+  [
+   "Direct development",
+   "Born as a smaller adult form; high energy per offspring → few offspring"
+  ],
+  [
+   "Indirect development",
+   "Hatch as larva and undergo metamorphosis; many small eggs"
+  ],
+  [
+   "Parthenogenesis",
+   "Female gamete develops into a whole organism without fertilization (ants, wasps, bees)"
+  ],
+  [
+   "When do mixed species prefer parthenogenesis vs. sexual?",
+   "Favorable conditions: parthenogenesis\nChallenging conditions: sexual (more genetic diversity)"
+  ],
+  [
+   "Bee drones vs. workers/queens",
+   "Drones: haploid males from unfertilized eggs\nWorkers/queens: diploid from fertilized eggs"
+  ],
+  [
+   "Regeneration (hydra)",
+   "A hydra cut in two develops both parts into whole hydras"
+  ],
+  [
+   "Budding",
+   "Outgrowth on the parent that detaches as a new organism (hydra)"
+  ],
+  [
+   "Strobilation (transverse fission)",
+   "Body breaks into segments, each becoming a full organism; polyp → medusa in cnidarians"
+  ],
+  [
+   "Fragmentation",
+   "Parent body breaks into fragments that grow into adults – parasitic flat worms"
+  ],
+  [
+   "XX–XY system",
+   "Humans/most mammals: SRY on Y causes male development; X0 = female, XXY = male, Y0 not viable"
+  ],
+  [
+   "Sex determination in Drosophila",
+   "Ratio of X chromosomes to autosome sets (A): 1.0 → female, 0.5 → male; Y does not set sex"
+  ],
+  [
+   "ZZ–ZW system",
+   "Birds, snakes, butterflies etc.: females ZW, males ZZ"
+  ],
+  [
+   "Haplodiploidy",
+   "Bees, wasps, ants: males haploid (unfertilized eggs), females diploid"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "External fertilization is common only among aquatic animals because:",
+   "o": [
+    "Eggs need warm water only",
+    "Fertilization needs gills",
+    "Gametes dry out on land",
+    "Sperm are too large"
+   ],
+   "a": 2,
+   "e": "לכן גם מופקים מספרים עצומים של גמטות.",
+   "eEn": "Hence huge numbers of gametes are released."
+  },
+  {
+   "q": "A spermatophore is used in:",
+   "o": [
+    "Indirect internal fertilization",
+    "Parthenogenesis",
+    "External fertilization",
+    "Budding"
+   ],
+   "a": 0,
+   "e": "הנקבה אוספת את ה-spermatophore.",
+   "eEn": "The female picks up the spermatophore."
+  },
+  {
+   "q": "Animals with direct development typically have:",
+   "o": [
+    "Metamorphosis",
+    "Few offspring that receive much energy",
+    "Thousands of tiny larvae",
+    "External fertilization only"
+   ],
+   "a": 1,
+   "e": "Indirect – הרבה ביצים קטנות.",
+   "eEn": "Indirect – many small eggs."
+  },
+  {
+   "q": "Metamorphosis occurs in:",
+   "o": [
+    "Regeneration only",
+    "Direct development",
+    "Budding only",
+    "Indirect development"
+   ],
+   "a": 3,
+   "e": "מ-larva לבוגר.",
+   "eEn": "From larva to adult."
+  },
+  {
+   "q": "Parthenogenesis is best described as:",
+   "o": [
+    "Fusion of two eggs",
+    "Budding of the parent",
+    "Development of an unfertilized female gamete into an organism",
+    "Fertilization by two sperm"
+   ],
+   "a": 2,
+   "e": "שכיח בנמלים, צרעות ודבורים.",
+   "eEn": "Common in ants, wasps and bees."
+  },
+  {
+   "q": "Male honeybee drones are:",
+   "o": [
+    "Diploid from fertilized eggs",
+    "Haploid, developing from unfertilized eggs",
+    "XY",
+    "Sterile workers"
+   ],
+   "a": 1,
+   "e": "נקבות diploid.",
+   "eEn": "Females are diploid."
+  },
+  {
+   "q": "A hydra budding and a hydra regrowing after being cut in half are examples of:",
+   "o": [
+    "Metamorphosis",
+    "Parthenogenesis",
+    "Asexual reproduction",
+    "Sexual reproduction"
+   ],
+   "a": 2,
+   "e": "Budding ו-regeneration.",
+   "eEn": "Budding and regeneration."
+  },
+  {
+   "q": "Strobilation is characteristic of:",
+   "o": [
+    "Insects",
+    "Mammals",
+    "Birds",
+    "Cnidarians and some flat worms"
+   ],
+   "a": 3,
+   "e": "Polyp ← medusa.",
+   "eEn": "Polyp → medusa."
+  },
+  {
+   "q": "In the XX–XY system, an individual with a single X and no Y (X0) is:",
+   "o": [
+    "Female",
+    "Intersex always",
+    "Non-viable",
+    "Male"
+   ],
+   "a": 0,
+   "e": "Y0 לא בר-קיימא; XXY זכר.",
+   "eEn": "Y0 is non-viable; XXY is male."
+  },
+  {
+   "q": "Sex in Drosophila is determined by:",
+   "o": [
+    "Temperature",
+    "SRY",
+    "The ratio of X chromosomes to autosome sets",
+    "The presence of Y"
+   ],
+   "a": 2,
+   "e": "XX:AA = 1.0 ← נקבה.",
+   "eEn": "XX:AA = 1.0 → female."
+  },
+  {
+   "q": "In birds, females have the chromosomes:",
+   "o": [
+    "ZZ",
+    "XX",
+    "ZW",
+    "XY"
+   ],
+   "a": 2,
+   "e": "זכרים ZZ.",
+   "eEn": "Males are ZZ."
+  },
+  {
+   "q": "In bees, wasps and ants, males are:",
+   "o": [
+    "ZW",
+    "Triploid",
+    "Haploid",
+    "Diploid"
+   ],
+   "a": 2,
+   "e": "Haplodiploidy.",
+   "eEn": "Haplodiploidy."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "רבייה מינית או לא מינית?",
+    "bins": {
+     "sex": "Sexual",
+     "ase": "Asexual"
+    },
+    "items": [
+     [
+      "Offspring are genetically different",
+      "sex"
+     ],
+     [
+      "Needs gametes",
+      "sex"
+     ],
+     [
+      "Meiosis and fertilization",
+      "sex"
+     ],
+     [
+      "Increases variation",
+      "sex"
+     ],
+     [
+      "Budding in Hydra",
+      "ase"
+     ],
+     [
+      "Fragmentation",
+      "ase"
+     ],
+     [
+      "Offspring are clones",
+      "ase"
+     ],
+     [
+      "Parthenogenesis",
+      "ase"
+     ],
+     [
+      "Needs only one parent",
+      "ase"
+     ]
+    ]
+   },
+   {
+    "t": "הפריה חיצונית או פנימית?",
+    "bins": {
+     "ext": "External",
+     "int": "Internal"
+    },
+    "items": [
+     [
+      "Takes place in water",
+      "ext"
+     ],
+     [
+      "Most fish",
+      "ext"
+     ],
+     [
+      "Many amphibians",
+      "ext"
+     ],
+     [
+      "Produces many eggs",
+      "ext"
+     ],
+     [
+      "Mammals",
+      "int"
+     ],
+     [
+      "Birds",
+      "int"
+     ],
+     [
+      "Reptiles",
+      "int"
+     ],
+     [
+      "Fewer eggs but more parental care",
+      "int"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,410 @@
+{
+ "id": "carboxylic",
+ "subject": "chem",
+ "group": "org",
+ "title": "חומצות קרבוקסיליות",
+ "en": "8.6 Carboxylic Acids",
+ "summary": "\n<h3>מה זה חומצה קרבוקסילית?</h3>\n<ul>\n<li>הקבוצה הפונקציונלית: <span class=\"iso\" dir=\"ltr\"><b>–COOH</b></span> (carboxyl) – קבוצת <b>carbonyl</b> (C=O) וקבוצת <b>hydroxyl</b> (OH) על אותו פחמן.</li>\n<li><b>חומצות חלשות</b>: פחות מ-1% מהמולקולות מתפרקות במים.</li>\n<li>כשהן מתפרקות, ה-H של קבוצת ה-OH משתחרר כ-H⁺ ונוצרים <b>carboxylate ion</b> (COO⁻) ו-<b>hydronium</b> (H₃O⁺).</li>\n</ul>\n<div class=\"formula\">R–COOH + H₂O ⇌ R–COO⁻ + H₃O⁺</div>\n\n<h3>מתן שם לפי IUPAC</h3>\n<ol>\n<li>לוקחים את שם האלקן ומחליפים את ה-<b>e</b> הסופית ב-<b>oic acid</b>: ‏ethane ← ethanoic acid.</li>\n<li>פחמן הקרבוקסיל <b>הוא חלק מהשרשרת</b> והוא תמיד <b>פחמן 1</b>. לכן לא כותבים \"1-\": ‏propanoic acid, לא 1-propanoic acid.</li>\n<li>למתמירים ממספרים <b>מפחמן הקרבוקסיל</b>.</li>\n<li>לקבוצה הקרבוקסילית <b>העדיפות הגבוהה ביותר</b> מכל הקבוצות הפונקציונליות.</li>\n</ol>\n<div class=\"tw\"><table class=\"t\"><tr><th>מבנה</th><th>שם</th><th>למה</th></tr>\n<tr><td>‎CH₃CH₂COOH</td><td>‎<b>propanoic acid</b></td><td>3 פחמנים (כולל ה-COOH). ‏propionic acid = שם מקובל, לא IUPAC</td></tr>\n<tr><td>‎ClCH₂COOH</td><td>‎<b>2-chloroethanoic acid</b></td><td>2 פחמנים; ה-COOH הוא 1, ה-Cl על 2</td></tr>\n<tr><td>‎CH₃CH₂CH₂CH(C₂H₅)COOH</td><td>‎<b>2-ethylpentanoic acid</b></td><td>שרשרת של 5 עם ה-COOH, ‏ethyl על 2</td></tr>\n<tr><td>שרשרת של 7 עם butyl על 2</td><td>‎<b>2-butylheptanoic acid</b></td><td>השרשרת הראשית חייבת לכלול את פחמן ה-COOH</td></tr>\n<tr><td>‎CH₂=CH–CH₂–COOH</td><td>‎<b>3-butenoic acid</b></td><td>קשר כפול ← <span class=\"iso\" dir=\"ltr\"><b>-enoic</b></span>. מספרים מה-COOH, הקשר הכפול על 3</td></tr></table></div>\n\n<h3>שמות מקובלים (common names)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>‎C</th><th>חד-קרבוקסיליות (COOH אחד)</th><th>‎C</th><th>דו-קרבוקסיליות (שני COOH)</th></tr>\n<tr><td>‎1</td><td>‎<b>formic</b> · H–COOH</td><td>‎2</td><td>‎<b>oxalic</b> · HOOC–COOH</td></tr>\n<tr><td>‎2</td><td>‎<b>acetic</b> · CH₃–COOH</td><td>‎3</td><td>‎<b>malonic</b></td></tr>\n<tr><td>‎3</td><td>‎<b>propionic</b></td><td>‎4</td><td>‎<b>succinic</b></td></tr>\n<tr><td>‎4</td><td>‎<b>butyric</b></td><td>‎5</td><td>‎<b>glutaric</b></td></tr>\n<tr><td>‎5</td><td>‎<b>valeric</b></td><td>‎6</td><td>‎<b>adipic</b></td></tr>\n<tr><td>‎6</td><td>‎<b>caproic</b></td><td>‎7</td><td>‎<b>pimelic</b></td></tr></table></div>\n<div class=\"formula\">Frogs Are Polite, Being Very Courteous   ·   Oh My, Such Good Apple Pie</div>\n<ul>\n<li>החומצה הבלתי רוויה הפשוטה (COOH אחד): <b>propenoic acid</b> = ‏<b>acrylic acid</b>.</li>\n<li>הדו-קרבוקסילית הבלתי רוויה הפשוטה: <b>butenedioic acid</b>, עם שני איזומרים: <b>maleic acid</b> (cis) ו-<b>fumaric acid</b> (trans).</li>\n</ul>\n\n<h3>כמה קבוצות פונקציונליות</h3>\n<ul>\n<li>COOH תמיד קובעת את שם הבסיס.</li>\n<li>עם <b>alkene/alkyne</b> – שם הבסיס משקף את שתיהן (butenoic acid).</li>\n<li>עם <b>alcohol</b> – ה-OH הופך למתמיר בשם <b>hydroxy</b>.</li>\n<li>עם <b>thiol</b> – ה-SH הופך למתמיר בשם <b>mercapto</b>.</li>\n</ul>\n\n<h3>חומצות מוכרות</h3>\n<ul>\n<li><b>Acetic acid</b> (ethanoic acid) – המרכיב האורגני העיקרי של <b>חומץ</b>: תמיסה של <b>4–8%</b> חומצה אצטית במים.</li>\n<li><b>Citric acid</b> – נוצרת בחילוף החומרים של רוב הצמחים ובעלי החיים. בדם: כ-<b>2 mg ל-100 mL</b>. מיץ לימון 4–8%, מיץ תפוזים כ-1%.</li>\n</ul>\n\n<h3>תגובות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תגובה</th><th>עם מה</th><th>מה יוצא</th></tr>\n<tr><td>‎<b>Esterification</b></td><td>alcohol + חומצה חזקה כזרז (H₂SO₄)</td><td><b>ester</b> + H₂O. ה-OH של החומצה מוחלף ב-OR′ של הכוהל</td></tr>\n<tr><td>‎<b>Amidation</b></td><td>amine (או NH₃)</td><td><b>amide</b> + H₂O. ה-OH מוחלף ב-NH₂ / NHR′ / NR′₂</td></tr>\n<tr><td>‎<b>Reduction</b></td><td>מחזר חזק: <b>LiAlH₄</b></td><td>‎<b>primary alcohol</b></td></tr></table></div>\n\n<h3>נגזרות של חומצות קרבוקסיליות</h3>\n<p>תרכובות שבהן ה-OH של החומצה הוחלף בקבוצה אחרת. <b>Acyl</b> (R–CO) = מה שנשאר מ-R–COOH אחרי שמורידים את ה-OH.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>נגזרת</th><th>מה חשוב לדעת</th></tr>\n<tr><td>‎<b>Carboxylate ion</b> (R–COO⁻)</td><td>הבסיס המצומד של החומצה</td></tr>\n<tr><td>‎<b>Acid chloride</b> (R–COCl)</td><td>סוג של acyl halide. נוצר מתגובה עם <b>SOCl₂</b> (thionyl chloride), ‏<b>PCl₃</b> או <b>PCl₅</b>. <b>הנגזרת הריאקטיבית ביותר</b></td></tr>\n<tr><td>‎<b>Acid anhydride</b> (R–CO–O–CO–R)</td><td>משתי מולקולות חומצה עם <b>סילוק מים</b>, או מחומצה + acid chloride בנוכחות בסיס</td></tr>\n<tr><td>‎<b>Ester</b> · <b>Amide</b></td><td>ראו למעלה (ובנושאים 8.7, 8.9)</td></tr></table></div>\n\n<h3>נקודת רתיחה ומסיסות</h3>\n<ul>\n<li><b>קוטביות מאוד</b>: שתי קבוצות קוטביות – OH ו-C=O. יוצרות <b>קשרי מימן</b>.</li>\n<li>נקודת רתיחה <b>הרבה יותר גבוהה</b> מאלקנים בגודל דומה (קשרי מימן + dipole–dipole).</li>\n<li>מסיסות במים: עד <b>5 פחמנים</b> – מסיסות. ארוכות יותר – החלק הלא-קוטבי גדל והמסיסות יורדת.</li>\n<li>יש להן <b>תורם</b> קשר מימן (ה-H של ה-OH), לכן יוצרות קשרי מימן עם כל תרכובת שיש בה <b>מקבל</b> – אטום O: כוהלים, אתרים, אלדהידים.</li>\n<li>השוואת מסיסות: סופרים נקודות לקשרי מימן. על אותה טבעת: <b>COOH &gt; OH &gt; O של אתר</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>propanoic acid – בלי \"1-\". ‏propionic acid הוא שם מקובל, לא IUPAC.</li>\n<li>פחמן ה-COOH נספר בשרשרת: CH₃COOH הוא ethanoic (2 פחמנים), לא methanoic.</li>\n<li>ClCH₂COOH = ‏2-chloroethanoic acid, לא 2-chloroethanol (זה כוהל).</li>\n<li>חיזור חומצה ← כוהל <b>ראשוני</b>, עם LiAlH₄.</li>\n<li>‎Maleic = cis, fumaric = trans.</li>\n<li>ה-acid chloride הוא הנגזרת הריאקטיבית ביותר.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is a carboxylic acid?</h3>\n<ul>\n<li>Functional group: <b>–COOH</b> (carboxyl) – a <b>carbonyl</b> (C=O) and a <b>hydroxyl</b> (OH) on the same carbon.</li>\n<li><b>Weak acids</b>: less than 1% of the molecules dissociate in water.</li>\n<li>When they dissociate, the H of the OH group is released as H⁺, giving a <b>carboxylate ion</b> (COO⁻) and a <b>hydronium</b> ion (H₃O⁺).</li>\n</ul>\n<div class=\"formula\">R–COOH + H₂O ⇌ R–COO⁻ + H₃O⁺</div>\n\n<h3>IUPAC naming</h3>\n<ol>\n<li>Take the alkane name and replace the final <b>e</b> with <b>oic acid</b>: ethane → ethanoic acid.</li>\n<li>The carboxyl carbon <b>is part of the chain</b> and is always <b>carbon 1</b>, so no \"1-\" is written: propanoic acid, not 1-propanoic acid.</li>\n<li>Number substituents <b>from the carboxyl carbon</b>.</li>\n<li>The carboxyl group has the <b>highest priority</b> of all functional groups.</li>\n</ol>\n<div class=\"tw\"><table class=\"t\"><tr><th>Structure</th><th>Name</th><th>Why</th></tr>\n<tr><td>CH₃CH₂COOH</td><td><b>propanoic acid</b></td><td>3 carbons (including the COOH). Propionic acid = common name, not IUPAC</td></tr>\n<tr><td>ClCH₂COOH</td><td><b>2-chloroethanoic acid</b></td><td>2 carbons; COOH is 1, Cl is on 2</td></tr>\n<tr><td>CH₃CH₂CH₂CH(C₂H₅)COOH</td><td><b>2-ethylpentanoic acid</b></td><td>Chain of 5 with the COOH, ethyl on 2</td></tr>\n<tr><td>Chain of 7 with a butyl on 2</td><td><b>2-butylheptanoic acid</b></td><td>The main chain must include the COOH carbon</td></tr>\n<tr><td>CH₂=CH–CH₂–COOH</td><td><b>3-butenoic acid</b></td><td>Double bond → <b>-enoic</b>. Number from the COOH; the double bond is on 3</td></tr></table></div>\n\n<h3>Common names</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>C</th><th>Monocarboxylic (one COOH)</th><th>C</th><th>Dicarboxylic (two COOH)</th></tr>\n<tr><td>1</td><td><b>formic</b> · H–COOH</td><td>2</td><td><b>oxalic</b> · HOOC–COOH</td></tr>\n<tr><td>2</td><td><b>acetic</b> · CH₃–COOH</td><td>3</td><td><b>malonic</b></td></tr>\n<tr><td>3</td><td><b>propionic</b></td><td>4</td><td><b>succinic</b></td></tr>\n<tr><td>4</td><td><b>butyric</b></td><td>5</td><td><b>glutaric</b></td></tr>\n<tr><td>5</td><td><b>valeric</b></td><td>6</td><td><b>adipic</b></td></tr>\n<tr><td>6</td><td><b>caproic</b></td><td>7</td><td><b>pimelic</b></td></tr></table></div>\n<div class=\"formula\">Frogs Are Polite, Being Very Courteous   ·   Oh My, Such Good Apple Pie</div>\n<ul>\n<li>Simplest unsaturated monocarboxylic acid: <b>propenoic acid</b> = <b>acrylic acid</b>.</li>\n<li>Simplest unsaturated dicarboxylic acid: <b>butenedioic acid</b>, with two isomers: <b>maleic acid</b> (cis) and <b>fumaric acid</b> (trans).</li>\n</ul>\n\n<h3>Several functional groups</h3>\n<ul>\n<li>COOH always sets the base name.</li>\n<li>With an <b>alkene/alkyne</b> – the base name reflects both (butenoic acid).</li>\n<li>With an <b>alcohol</b> – the OH becomes a substituent called <b>hydroxy</b>.</li>\n<li>With a <b>thiol</b> – the SH becomes a substituent called <b>mercapto</b>.</li>\n</ul>\n\n<h3>Well-known acids</h3>\n<ul>\n<li><b>Acetic acid</b> (ethanoic acid) – the main organic component of <b>vinegar</b>, a <b>4–8%</b> solution of acetic acid in water.</li>\n<li><b>Citric acid</b> – made in the metabolism of most plants and animals. Blood: about <b>2 mg per 100 mL</b>. Lemon juice 4–8%, orange juice about 1%.</li>\n</ul>\n\n<h3>Reactions</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Reaction</th><th>With</th><th>Product</th></tr>\n<tr><td><b>Esterification</b></td><td>alcohol + a strong acid catalyst (H₂SO₄)</td><td><b>ester</b> + H₂O. The OH of the acid is replaced by the OR′ of the alcohol</td></tr>\n<tr><td><b>Amidation</b></td><td>amine (or NH₃)</td><td><b>amide</b> + H₂O. The OH is replaced by NH₂ / NHR′ / NR′₂</td></tr>\n<tr><td><b>Reduction</b></td><td>a strong reducing agent: <b>LiAlH₄</b></td><td><b>primary alcohol</b></td></tr></table></div>\n\n<h3>Carboxylic acid derivatives</h3>\n<p>Compounds in which the OH of the acid is replaced by another group. <b>Acyl</b> (R–CO) = what is left of R–COOH after removing the OH.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Derivative</th><th>Key facts</th></tr>\n<tr><td><b>Carboxylate ion</b> (R–COO⁻)</td><td>The conjugate base of the acid</td></tr>\n<tr><td><b>Acid chloride</b> (R–COCl)</td><td>A type of acyl halide. Formed with <b>SOCl₂</b> (thionyl chloride), <b>PCl₃</b> or <b>PCl₅</b>. <b>The most reactive derivative</b></td></tr>\n<tr><td><b>Acid anhydride</b> (R–CO–O–CO–R)</td><td>From two acid molecules by <b>removing water</b>, or from an acid + an acid chloride with a base</td></tr>\n<tr><td><b>Ester</b> · <b>Amide</b></td><td>See above (and topics 8.7, 8.9)</td></tr></table></div>\n\n<h3>Boiling point and solubility</h3>\n<ul>\n<li><b>Very polar</b>: two polar groups – OH and C=O. They form <b>hydrogen bonds</b>.</li>\n<li>Boiling points are <b>much higher</b> than alkanes of similar size (hydrogen bonds + dipole–dipole).</li>\n<li>Water solubility: up to <b>5 carbons</b> – soluble. Longer acids have a bigger nonpolar part and are poorly soluble.</li>\n<li>They have a hydrogen-bond <b>donor</b> (the H of the OH), so they H-bond with any compound that has an <b>acceptor</b> – an O atom: alcohols, ethers, aldehydes.</li>\n<li>Comparing solubility: count the hydrogen-bond sites. On the same ring: <b>COOH &gt; OH &gt; ether O</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Propanoic acid – no \"1-\". Propionic acid is a common name, not IUPAC.</li>\n<li>The COOH carbon is counted in the chain: CH₃COOH is ethanoic (2 carbons), not methanoic.</li>\n<li>ClCH₂COOH = 2-chloroethanoic acid, not 2-chloroethanol (that is an alcohol).</li>\n<li>Reducing an acid gives a <b>primary</b> alcohol, with LiAlH₄.</li>\n<li>Maleic = cis, fumaric = trans.</li>\n<li>The acid chloride is the most reactive derivative.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Carboxyl functional group",
+   "–COOH: a carbonyl (C=O) and a hydroxyl (OH) on the same carbon"
+  ],
+  [
+   "Strength of carboxylic acids",
+   "Weak acids – less than 1% of the molecules dissociate in water"
+  ],
+  [
+   "Products of dissociation in water",
+   "Carboxylate ion (R–COO⁻) + hydronium ion (H₃O⁺)"
+  ],
+  [
+   "IUPAC suffix of a carboxylic acid",
+   "Replace the final -e of the alkane with -oic acid"
+  ],
+  [
+   "Numbering in a carboxylic acid",
+   "Starts from the carboxyl carbon, which is always C1 (no \"1-\" in the name)"
+  ],
+  [
+   "IUPAC name of CH₃CH₂COOH",
+   "Propanoic acid (common name: propionic acid)"
+  ],
+  [
+   "IUPAC name of ClCH₂COOH",
+   "2-chloroethanoic acid"
+  ],
+  [
+   "Priority of the carboxyl group",
+   "Highest of all functional groups"
+  ],
+  [
+   "Monocarboxylic acids C1–C6 (common names)",
+   "Formic, acetic, propionic, butyric, valeric, caproic – \"Frogs Are Polite, Being Very Courteous\""
+  ],
+  [
+   "Dicarboxylic acids C2–C7 (common names)",
+   "Oxalic, malonic, succinic, glutaric, adipic, pimelic – \"Oh My, Such Good Apple Pie\""
+  ],
+  [
+   "Simplest unsaturated monocarboxylic acid",
+   "Propenoic acid (acrylic acid)"
+  ],
+  [
+   "Maleic acid vs. fumaric acid",
+   "Both butenedioic acid: maleic = cis, fumaric = trans"
+  ],
+  [
+   "OH / SH as substituents in an acid",
+   "Hydroxy (OH) and mercapto (SH)"
+  ],
+  [
+   "Vinegar",
+   "4–8% acetic acid in water"
+  ],
+  [
+   "Citric acid in blood",
+   "About 2 mg per 100 mL; lemon juice 4–8%, orange juice about 1%"
+  ],
+  [
+   "Esterification",
+   "Carboxylic acid + alcohol → ester + H₂O (strong acid catalyst, e.g. H₂SO₄)"
+  ],
+  [
+   "Amidation",
+   "Carboxylic acid + amine (or NH₃) → amide + H₂O"
+  ],
+  [
+   "Reduction of a carboxylic acid",
+   "Gives a primary alcohol; strong reducing agent LiAlH₄"
+  ],
+  [
+   "Acyl group",
+   "R–CO: what is left of R–COOH after removing the OH"
+  ],
+  [
+   "Acid chloride – how it forms",
+   "Carboxylic acid + SOCl₂, PCl₃ or PCl₅; the most reactive acid derivative"
+  ],
+  [
+   "Acid anhydride",
+   "R–CO–O–CO–R; two acids minus water, or acid + acid chloride with a base"
+  ],
+  [
+   "Why carboxylic acids boil high",
+   "Hydrogen bonds and dipole–dipole forces (OH + C=O)"
+  ],
+  [
+   "Water solubility of carboxylic acids",
+   "Up to 5 carbons – soluble; longer chains – poorly soluble"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is the correct IUPAC name of the carboxylic acid with three carbon atoms?",
+   "o": [
+    "Propionic acid",
+    "Propanoic acid",
+    "1-propanoic acid",
+    "1-propionic acid"
+   ],
+   "a": 1,
+   "e": "ה-COOH תמיד על פחמן 1, לכן לא כותבים \"1-\". ‏Propionic acid הוא שם מקובל, לא IUPAC.",
+   "eEn": "COOH is always on carbon 1, so \"1-\" is not written. Propionic acid is a common name, not IUPAC."
+  },
+  {
+   "q": "Give the name of ClCH₂COOH:",
+   "o": [
+    "2-chloroethanol",
+    "1-chloroethanoic acid",
+    "2-chloroethanoic acid",
+    "2-chloromethanoic acid"
+   ],
+   "a": 2,
+   "e": "2 פחמנים ← ethanoic. המספור מתחיל מפחמן ה-COOH, אז ה-Cl על פחמן 2.",
+   "eEn": "2 carbons → ethanoic. Numbering starts at the COOH carbon, so Cl is on carbon 2."
+  },
+  {
+   "q": "What is the IUPAC name of CH₃CH₂CH₂CH(CH₂CH₃)COOH?",
+   "o": [
+    "4-heptanoic acid",
+    "2-ethylpentanoic acid",
+    "2-ethyl pentanoate",
+    "3-hexanoic acid"
+   ],
+   "a": 1,
+   "e": "השרשרת הארוכה שכוללת את ה-COOH: 5 פחמנים ← pentanoic. ‏ethyl על פחמן 2.",
+   "eEn": "The longest chain that includes the COOH has 5 carbons → pentanoic. Ethyl on carbon 2."
+  },
+  {
+   "q": "What is the IUPAC name of CH₂=CH–CH₂–COOH?",
+   "o": [
+    "4-butanoic acid",
+    "1-butenoic acid",
+    "1-butanoic acid",
+    "3-butenoic acid"
+   ],
+   "a": 3,
+   "e": "4 פחמנים עם קשר כפול ← butenoic. מספרים מה-COOH, אז הקשר הכפול על פחמן 3.",
+   "eEn": "4 carbons with a double bond → butenoic. Numbering from the COOH puts the double bond on carbon 3."
+  },
+  {
+   "q": "A seven-carbon chain ending in COOH carries a butyl group on carbon 2. Its name is:",
+   "o": [
+    "5-pentylhexanoic acid",
+    "2-butylheptanoic acid",
+    "2-pentylhexanoic acid",
+    "5-carboxydecane"
+   ],
+   "a": 1,
+   "e": "שרשרת הבסיס חייבת לכלול את פחמן ה-COOH: 7 ← heptanoic, ‏butyl על 2.",
+   "eEn": "The base chain must include the COOH carbon: 7 → heptanoic, butyl on 2."
+  },
+  {
+   "q": "The common name of the four-carbon monocarboxylic acid is:",
+   "o": [
+    "Succinic acid",
+    "Butyric acid",
+    "Propionic acid",
+    "Valeric acid"
+   ],
+   "a": 1,
+   "e": "Formic 1, acetic 2, propionic 3, butyric 4, valeric 5, caproic 6. ‏Succinic היא דו-קרבוקסילית עם 4 פחמנים.",
+   "eEn": "Formic 1, acetic 2, propionic 3, butyric 4, valeric 5, caproic 6. Succinic acid is the 4-carbon dicarboxylic acid."
+  },
+  {
+   "q": "HOOC–COOH is called:",
+   "o": [
+    "Oxalic acid",
+    "Malonic acid",
+    "Formic acid",
+    "Acetic acid"
+   ],
+   "a": 0,
+   "e": "הדו-קרבוקסילית הקטנה ביותר (2 פחמנים): oxalic. ‏\"Oh My, Such Good Apple Pie\".",
+   "eEn": "The smallest dicarboxylic acid (2 carbons): oxalic. \"Oh My, Such Good Apple Pie\"."
+  },
+  {
+   "q": "Maleic acid and fumaric acid are:",
+   "o": [
+    "Saturated dicarboxylic acids",
+    "The cis and trans isomers of butenedioic acid",
+    "Two different chain lengths of the same acid",
+    "A carboxylic acid and its ester"
+   ],
+   "a": 1,
+   "e": "Maleic = cis, ‏fumaric = trans. שתיהן butenedioic acid – בלתי רוויות.",
+   "eEn": "Maleic = cis, fumaric = trans. Both are butenedioic acid – unsaturated."
+  },
+  {
+   "q": "Vinegar is a solution of acetic acid in water at a concentration of about:",
+   "o": [
+    "4–8%",
+    "1%",
+    "0.1%",
+    "20–30%"
+   ],
+   "a": 0,
+   "e": "חומץ = 4–8% חומצה אצטית (עם חומרי טעם).",
+   "eEn": "Vinegar = 4–8% acetic acid (with flavoring agents)."
+  },
+  {
+   "q": "What is formed when a carboxylic acid reacts with an alcohol in the presence of H₂SO₄?",
+   "o": [
+    "An amide and water",
+    "An ether and water",
+    "An aldehyde and hydrogen",
+    "An ester and water"
+   ],
+   "a": 3,
+   "e": "Esterification: ה-OH של החומצה מוחלף ב-OR′ של הכוהל, ונוצרת מולקולת מים.",
+   "eEn": "Esterification: the OH of the acid is replaced by the OR′ of the alcohol, and water is formed."
+  },
+  {
+   "q": "Reduction of a carboxylic acid with LiAlH₄ gives:",
+   "o": [
+    "A primary alcohol",
+    "An ether",
+    "A secondary alcohol",
+    "A ketone"
+   ],
+   "a": 0,
+   "e": "רוב החיזורים של חומצות קרבוקסיליות נותנים כוהל ראשוני.",
+   "eEn": "Most reductions of carboxylic acids give a primary alcohol."
+  },
+  {
+   "q": "Which carboxylic acid derivative is the most reactive?",
+   "o": [
+    "Ester",
+    "Acid chloride",
+    "Amide",
+    "Carboxylate ion"
+   ],
+   "a": 1,
+   "e": "Acid chlorides (נוצרים עם SOCl₂, ‏PCl₃ או PCl₅) הם הנגזרות הריאקטיביות ביותר.",
+   "eEn": "Acid chlorides (made with SOCl₂, PCl₃ or PCl₅) are the most reactive derivatives."
+  },
+  {
+   "q": "An acid anhydride is formed from:",
+   "o": [
+    "Two carboxylic acid molecules, with loss of water",
+    "A carboxylic acid and LiAlH₄",
+    "A carboxylic acid and an alcohol",
+    "A carboxylic acid and ammonia"
+   ],
+   "a": 0,
+   "e": "שתי חומצות מאבדות מים ← R–CO–O–CO–R. אפשר גם חומצה + acid chloride בנוכחות בסיס.",
+   "eEn": "Two acids lose water → R–CO–O–CO–R. It can also form from an acid + an acid chloride with a base."
+  },
+  {
+   "q": "Carboxylic acids can form hydrogen bonds with which of the following classes of compounds?",
+   "o": [
+    "Aldehydes",
+    "All of these",
+    "Alcohols",
+    "Ethers"
+   ],
+   "a": 1,
+   "e": "לחומצה יש תורם (ה-H של ה-OH), ולכל הקבוצות האלה יש מקבל – אטום O.",
+   "eEn": "The acid has a donor (the H of the OH), and all of these have an acceptor – an O atom."
+  },
+  {
+   "q": "Which carboxylic acid is the most soluble in water?",
+   "o": [
+    "Decanoic acid",
+    "Octanoic acid",
+    "Hexanoic acid",
+    "Ethanoic acid"
+   ],
+   "a": 3,
+   "e": "עד 5 פחמנים – מסיסות. ככל שהשרשרת הלא-קוטבית ארוכה יותר, המסיסות יורדת.",
+   "eEn": "Up to 5 carbons – soluble. The longer the nonpolar chain, the lower the solubility."
+  },
+  {
+   "q": "Why does propanoic acid boil much higher than butane, which has a similar molecular mass?",
+   "o": [
+    "It has more electrons",
+    "It is ionic",
+    "It forms hydrogen bonds and dipole–dipole interactions",
+    "It is a gas at room temperature"
+   ],
+   "a": 2,
+   "e": "ה-OH וה-C=O הופכים אותה לקוטבית מאוד, עם קשרי מימן. באלקן יש רק כוחות London.",
+   "eEn": "The OH and C=O make it very polar, with hydrogen bonds. An alkane has only London forces."
+  },
+  {
+   "q": "Benzoic acid, cyclohexanol and a cyclohexyl ether all have a six-carbon ring. The order of water solubility is:",
+   "o": [
+    "Alcohol > acid > ether",
+    "Acid > alcohol > ether",
+    "Ether > alcohol > acid",
+    "Acid > ether > alcohol"
+   ],
+   "a": 1,
+   "e": "הטבעת זהה, לכן מכריע מספר נקודות קשרי המימן: COOH (תורם + 2 מקבלים) > OH > O של אתר (מקבל בלבד).",
+   "eEn": "The ring is the same, so the number of hydrogen-bond sites decides: COOH (donor + 2 acceptors) > OH > ether O (acceptor only)."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה נוצר מהחומצה הקרבוקסילית?",
+    "bins": {
+     "est": "Ester",
+     "amd": "Amide",
+     "alc": "Primary alcohol",
+     "acl": "Acid chloride",
+     "anh": "Acid anhydride",
+     "carb": "Carboxylate ion"
+    },
+    "items": [
+     [
+      "+ ethanol, H₂SO₄ catalyst",
+      "est"
+     ],
+     [
+      "+ methanol, strong acid",
+      "est"
+     ],
+     [
+      "+ NH₃",
+      "amd"
+     ],
+     [
+      "+ CH₃NH₂ (methylamine)",
+      "amd",
+      "ה-OH מוחלף ב-NHCH₃."
+     ],
+     [
+      "+ LiAlH₄",
+      "alc",
+      "מחזר חזק ← כוהל ראשוני."
+     ],
+     [
+      "+ SOCl₂ (thionyl chloride)",
+      "acl"
+     ],
+     [
+      "+ PCl₅",
+      "acl"
+     ],
+     [
+      "Two acid molecules – H₂O",
+      "anh"
+     ],
+     [
+      "+ an acid chloride, with a base",
+      "anh"
+     ],
+     [
+      "Loses H⁺ in water",
+      "carb",
+      "הבסיס המצומד של החומצה."
+     ],
+     [
+      "+ NaOH",
+      "carb"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "חומצות חד-קרבוקסיליות: מ-1 עד 6 פחמנים",
+    "steps": [
+     "Formic acid",
+     "Acetic acid",
+     "Propionic acid",
+     "Butyric acid",
+     "Valeric acid",
+     "Caproic acid"
+    ],
+    "note": "Frogs Are Polite, Being Very Courteous"
+   },
+   {
+    "t": "חומצות דו-קרבוקסיליות: מ-2 עד 7 פחמנים",
+    "steps": [
+     "Oxalic acid",
+     "Malonic acid",
+     "Succinic acid",
+     "Glutaric acid",
+     "Adipic acid",
+     "Pimelic acid"
+    ],
+    "note": "Oh My, Such Good Apple Pie"
+   },
+   {
+    "t": "מתן שם לחומצה קרבוקסילית",
+    "steps": [
+     "Find the longest chain that includes the COOH carbon",
+     "Replace the -e of the alkane name with -oic acid",
+     "Number from the carboxyl carbon (C1)",
+     "Name and number the substituents",
+     "List substituents alphabetically before the base name"
+    ],
+    "note": "לא כותבים \"1-\" למיקום ה-COOH."
+   }
+  ]
+ }
+}

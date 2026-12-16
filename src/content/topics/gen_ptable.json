@@ -1,0 +1,582 @@
+{
+ "id": "gen_ptable",
+ "subject": "chem",
+ "group": "atom",
+ "title": "מבוא לטבלה המחזורית",
+ "en": "C1.2 Introduction to the Periodic Table",
+ "summary": "\n<h3>הטבלה המחזורית</h3>\n<ul>\n<li>ידועים <b>118 יסודות</b>. הם מסודרים בטבלה לפי <b>המספר האטומי</b> (מספר הפרוטונים).</li>\n<li><b>מחזור (period)</b> = שורה אופקית, ממוספרת 1–7. <b>קבוצה (group)</b> = עמודה, ליסודות בה תכונות כימיות דומות.</li>\n<li>רק 8 קבוצות נחשבות <b>יסודות מייצגים</b> (1A–8A). העמודות שבמרכז = <b>יסודות מעבר</b>. שתי השורות בתחתית = <b>lanthanides ו-actinides</b> (14 יסודות כל אחת).</li>\n</ul>\n\n<h3>מתכות, אל-מתכות ומטלואידים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>כמה</th><th>תכונות</th></tr>\n<tr><td><b>מתכות</b></td><td>94, בצד שמאל</td><td>מוצקות בטמפרטורת החדר (חוץ מכספית), מבריקות, מוליכות חום וחשמל, <b>נגתקות</b> (malleable) ולא שבירות</td></tr>\n<tr><td><b>אל-מתכות</b></td><td>18, בצד ימין</td><td>מוליכות גרועה. 11 גזים, 6 מוצקים שבירים ו-<b>1 נוזל: ברום</b></td></tr>\n<tr><td><b>מטלואידים</b></td><td>6, בפס זיגזג</td><td>תכונות בין מתכות לאל-מתכות</td></tr></table></div>\n\n<h3>משפחות חשובות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצה</th><th>שם</th><th>יסודות ותכונות</th></tr>\n<tr><td><b>1A</b></td><td>Alkali metals</td><td>Li, Na, K, Rb, Cs, Fr. רכות, מבריקות, תגובתיות מאוד עם מים</td></tr>\n<tr><td><b>2A</b></td><td>Alkaline earth metals</td><td>Be, Mg, Ca, Sr, Ba, Ra. מתכות מבריקות, פחות תגובתיות מקבוצה 1A</td></tr>\n<tr><td><b>7A</b></td><td>Halogens</td><td>F, Cl, Br, I, At. תגובתיות מאוד, יוצרות תרכובות עם רוב היסודות</td></tr>\n<tr><td><b>8A</b></td><td>Noble gases</td><td>He, Ne, Ar, Kr, Xe, Rn, Og. כמעט לא מגיבים</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li><b>מימן (H)</b> נמצא בעמודה 1A, אבל הוא <b>לא</b> מתכת אלקלית.</li>\n<li>ברום הוא האל-מתכת היחידה שהיא נוזל; כספית היא המתכת היחידה שהיא נוזל.</li>\n<li>רוב היסודות הם מתכות (94 מתוך 118).</li>\n</ul></div>\n<h3>עוד פרטים מהשיעור</h3>\n<ul>\n<li>מתכות אלקליות (1A): רכות, מבריקות, מוליכות חום וחשמל, נקודת היתוך נמוכה יחסית, מגיבות בעוצמה עם מים, ויוצרות עם חמצן תרכובות <b>לבנות</b>.</li>\n<li>הגזים האצילים (8A) כוללים גם את <b>רדון (Rn)</b> ואת <b>אוגנסון (Og)</b>.</li>\n<li>מתכות בדרך כלל מבריקות כשחותכים אותן.</li>\n</ul>",
+ "summaryEn": "\n<h3>The periodic table</h3>\n<ul>\n<li>There are <b>118 known elements</b>, arranged by <b>atomic number</b> (number of protons).</li>\n<li><b>Period</b> = horizontal row, numbered 1–7. <b>Group</b> = vertical column; its elements have similar chemical properties.</li>\n<li>Only 8 groups are <b>representative elements</b> (1A–8A). The central columns = <b>transition elements</b>. The two bottom rows = <b>lanthanides and actinides</b> (14 elements each).</li>\n</ul>\n\n<h3>Metals, nonmetals and metalloids</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>How many</th><th>Properties</th></tr>\n<tr><td><b>Metals</b></td><td>94, left side</td><td>Solid at room temperature (except mercury), shiny, conduct heat and electricity, <b>malleable</b> rather than brittle</td></tr>\n<tr><td><b>Nonmetals</b></td><td>18, right side</td><td>Poor conductors. 11 gases, 6 brittle solids and <b>1 liquid: bromine</b></td></tr>\n<tr><td><b>Metalloids</b></td><td>6, zigzag band</td><td>Properties between metals and nonmetals</td></tr></table></div>\n\n<h3>Important families</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Group</th><th>Name</th><th>Elements and properties</th></tr>\n<tr><td><b>1A</b></td><td>Alkali metals</td><td>Li, Na, K, Rb, Cs, Fr. Soft, shiny, react vigorously with water</td></tr>\n<tr><td><b>2A</b></td><td>Alkaline earth metals</td><td>Be, Mg, Ca, Sr, Ba, Ra. Shiny metals, less reactive than group 1A</td></tr>\n<tr><td><b>7A</b></td><td>Halogens</td><td>F, Cl, Br, I, At. Highly reactive, form compounds with most elements</td></tr>\n<tr><td><b>8A</b></td><td>Noble gases</td><td>He, Ne, Ar, Kr, Xe, Rn, Og. Almost unreactive</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li><b>Hydrogen (H)</b> sits in column 1A but is <b>not</b> an alkali metal.</li>\n<li>Bromine is the only liquid nonmetal; mercury is the only liquid metal.</li>\n<li>Most elements are metals (94 out of 118).</li>\n</ul></div>\n<h3>More details from the lesson</h3>\n<ul>\n<li>Alkali metals (1A): soft, shiny, good conductors of heat and electricity, relatively low melting points, react vigorously with water, and form <b>white</b> compounds with oxygen.</li>\n<li>The noble gases (8A) also include <b>radon (Rn)</b> and <b>oganesson (Og)</b>.</li>\n<li>Metals usually look shiny when cut.</li>\n</ul>",
+ "cards": [
+  [
+   "Number of known elements",
+   "118, arranged by atomic number"
+  ],
+  [
+   "Period vs. group",
+   "Period = horizontal row (1–7)\nGroup = vertical column (similar properties)"
+  ],
+  [
+   "Representative elements",
+   "Groups 1A–8A (8 groups)"
+  ],
+  [
+   "Transition / inner transition elements",
+   "Transition: central columns\nInner transition: lanthanides and actinides (14 each)"
+  ],
+  [
+   "Metals: how many and where",
+   "94 elements, left side. Solid (except Hg), shiny, conduct heat and electricity, malleable"
+  ],
+  [
+   "Nonmetals: how many",
+   "18 elements, right side. Poor conductors; 11 gases, 6 brittle solids, 1 liquid (Br)"
+  ],
+  [
+   "Metalloids",
+   "6 elements in a zigzag band between metals and nonmetals"
+  ],
+  [
+   "Group 1A",
+   "Alkali metals: Li, Na, K, Rb, Cs, Fr (soft, react vigorously with water)"
+  ],
+  [
+   "Group 2A",
+   "Alkaline earth metals: Be, Mg, Ca, Sr, Ba, Ra"
+  ],
+  [
+   "Group 7A",
+   "Halogens: F, Cl, Br, I, At (very reactive)"
+  ],
+  [
+   "Group 8A",
+   "Noble gases: He, Ne, Ar, Kr, Xe, Rn, Og (very unreactive)"
+  ],
+  [
+   "Is hydrogen an alkali metal?",
+   "No. It is in column 1A but is a nonmetal"
+  ],
+  [
+   "Alkali metal properties",
+   "Soft, shiny, good conductors, low melting points, react vigorously with water, form white compounds with oxygen"
+  ],
+  [
+   "Noble gas family members",
+   "He, Ne, Ar, Kr, Xe, Rn, Og (oganesson)"
+  ],
+  [
+   "Why do group members behave alike?",
+   "Similar electron configuration in the outermost shell (same number of valence electrons)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which statement about the periodic table is correct?",
+   "o": [
+    "Each group is a horizontal row",
+    "The elements are arranged by atomic mass only",
+    "There are 108 known elements",
+    "The elements are arranged by atomic number"
+   ],
+   "a": 3,
+   "e": "הטבלה מסודרת לפי המספר האטומי. יש 118 יסודות, וקבוצה היא עמודה (שורה = מחזור).",
+   "eEn": "The table is ordered by atomic number. There are 118 elements, and a group is a column (a row is a period)."
+  },
+  {
+   "q": "Which element is NOT an alkali metal?",
+   "o": [
+    "Hydrogen",
+    "Potassium",
+    "Sodium",
+    "Cesium"
+   ],
+   "a": 0,
+   "e": "מימן נמצא בעמודה 1A אך אינו מתכת אלקלית.",
+   "eEn": "Hydrogen is in column 1A but is not an alkali metal."
+  },
+  {
+   "q": "Which element is a liquid nonmetal at room temperature?",
+   "o": [
+    "Chlorine",
+    "Iodine",
+    "Bromine",
+    "Mercury"
+   ],
+   "a": 2,
+   "e": "ברום הוא האל-מתכת היחידה שהיא נוזל. כספית היא נוזל אבל מתכת, כלור גז ויוד מוצק.",
+   "eEn": "Bromine is the only liquid nonmetal. Mercury is a liquid but a metal, chlorine is a gas and iodine is a solid."
+  },
+  {
+   "q": "Which group of elements is the least reactive?",
+   "o": [
+    "Noble gases",
+    "Alkaline earth metals",
+    "Alkali metals",
+    "Halogens"
+   ],
+   "a": 0,
+   "e": "הגזים האצילים (8A) כמעט ולא מגיבים.",
+   "eEn": "The noble gases (8A) are almost unreactive."
+  },
+  {
+   "q": "Which of the following is a halogen?",
+   "o": [
+    "Neon",
+    "Chlorine",
+    "Calcium",
+    "Sodium"
+   ],
+   "a": 1,
+   "e": "הלוגנים (7A): F, Cl, Br, I, At. כלור שייך אליהם.",
+   "eEn": "Halogens (7A): F, Cl, Br, I, At. Chlorine is one of them."
+  },
+  {
+   "q": "How many elements are metals?",
+   "o": [
+    "94",
+    "11",
+    "6",
+    "18"
+   ],
+   "a": 0,
+   "e": "94 יסודות הם מתכות, 18 אל-מתכות ו-6 מטלואידים.",
+   "eEn": "94 elements are metals, 18 are nonmetals and 6 are metalloids."
+  },
+  {
+   "q": "Which property is typical of metals?",
+   "o": [
+    "Gases at room temperature",
+    "Never shiny",
+    "Brittle and poor conductors",
+    "Malleable and good conductors of electricity"
+   ],
+   "a": 3,
+   "e": "מתכות נגתקות, מבריקות ומוליכות היטב חום וחשמל.",
+   "eEn": "Metals are malleable, shiny and good conductors of heat and electricity."
+  },
+  {
+   "q": "Barium (Ba) belongs to which family?",
+   "o": [
+    "Halogens",
+    "Alkaline earth metals",
+    "Transition metals",
+    "Alkali metals"
+   ],
+   "a": 1,
+   "e": "בריום נמצא בקבוצה 2A: alkaline earth metals.",
+   "eEn": "Barium is in group 2A: the alkaline earth metals."
+  },
+  {
+   "q": "Which description fits the alkali metals?",
+   "o": [
+    "Unreactive gases",
+    "Soft, shiny metals that react vigorously with water",
+    "Hard metals with very high melting points",
+    "Brittle nonmetals"
+   ],
+   "a": 1,
+   "e": "מתכות אלקליות (קבוצה 1A) רכות ומבריקות, מוליכות היטב, בעלות נקודות היתוך נמוכות יחסית, ומגיבות בעוצמה עם מים.",
+   "eEn": "Alkali metals (group 1A) are soft, shiny, good conductors, have relatively low melting points, and react vigorously with water."
+  },
+  {
+   "q": "How many elements are metalloids?",
+   "o": [
+    "6",
+    "11",
+    "4",
+    "18"
+   ],
+   "a": 0,
+   "e": "יש 6 מטלואידים, בפס זיגזג בין המתכות לאל-מתכות. 94 מתכות ו-18 אל-מתכות.",
+   "eEn": "There are 6 metalloids, in a zigzag band between metals and nonmetals. There are 94 metals and 18 nonmetals."
+  },
+  {
+   "q": "Oganesson (Og) belongs to which family?",
+   "o": [
+    "Halogens",
+    "Noble gases",
+    "Alkali metals",
+    "Alkaline earth metals"
+   ],
+   "a": 1,
+   "e": "אוגנסון (Og) הוא היסוד האחרון בקבוצה 8A, הגזים האצילים.",
+   "eEn": "Oganesson (Og) is the last element of group 8A, the noble gases."
+  }
+ ],
+ "exam": [
+  {
+   "q": "Element X is a shiny solid that conducts electricity, can be hammered into sheets without breaking, and sits on the left side of the table. X is most likely a:",
+   "o": [
+    "Noble gas",
+    "Nonmetal",
+    "Metalloid",
+    "Metal"
+   ],
+   "a": 3,
+   "e": "מוצק מבריק, מוליך, נגתק ובצד שמאל של הטבלה: אלה תכונות של מתכת.",
+   "eEn": "A shiny, conducting, malleable solid on the left of the table has the properties of a metal."
+  },
+  {
+   "q": "Which of the following is a metalloid?",
+   "o": [
+    "Silicon",
+    "Chlorine",
+    "Sodium",
+    "Iron"
+   ],
+   "a": 0,
+   "e": "סיליקון הוא מטלואיד, בפס הזיגזג בין מתכות לאל-מתכות. נתרן וברזל מתכות, וכלור אל-מתכת.",
+   "eEn": "Silicon is a metalloid, in the zigzag band between metals and nonmetals. Sodium and iron are metals, and chlorine is a nonmetal."
+  },
+  {
+   "q": "In the periodic table, a period is:",
+   "o": [
+    "One of the 8 representative groups",
+    "A vertical column",
+    "A family with similar properties",
+    "A horizontal row"
+   ],
+   "a": 3,
+   "e": "מחזור (period) הוא שורה אופקית, ממוספרת 1–7. עמודה היא קבוצה.",
+   "eEn": "A period is a horizontal row, numbered 1–7. A column is a group."
+  },
+  {
+   "q": "Which two elements both belong to group 2A?",
+   "o": [
+    "Sr and Sn",
+    "Na and Ca",
+    "Mg and Ba",
+    "Be and Al"
+   ],
+   "a": 2,
+   "e": "מגנזיום ובריום הם מתכות אלקליות-עפרוריות (2A). Na הוא 1A, Al הוא 3A ו-Sn הוא 4A.",
+   "eEn": "Magnesium and barium are alkaline earth metals (2A). Na is 1A, Al is 3A and Sn is 4A."
+  },
+  {
+   "q": "How many elements are NOT metals (nonmetals plus metalloids)?",
+   "o": [
+    "18",
+    "12",
+    "24",
+    "94"
+   ],
+   "a": 2,
+   "e": "118 − 94 = 24. אלה 18 אל-מתכות ועוד 6 מטלואידים.",
+   "eEn": "118 − 94 = 24. That is 18 nonmetals plus 6 metalloids."
+  },
+  {
+   "q": "The two rows placed below the main body of the table are called:",
+   "o": [
+    "Inner transition elements (lanthanides and actinides)",
+    "Alkaline earth metals",
+    "Representative elements",
+    "Halogens"
+   ],
+   "a": 0,
+   "e": "שתי השורות בתחתית הן יסודות המעבר הפנימיים: הלנתנידים והאקטינידים, 14 יסודות בכל שורה.",
+   "eEn": "The two bottom rows are the inner transition elements: the lanthanides and actinides, 14 elements in each."
+  },
+  {
+   "q": "Which description fits sulfur at room temperature?",
+   "o": [
+    "A brittle solid that conducts heat and electricity poorly",
+    "A liquid",
+    "A reactive soft metal",
+    "A shiny, malleable solid"
+   ],
+   "a": 0,
+   "e": "גופרית היא אל-מתכת: מוצק שביר שמוליך חום וחשמל גרוע.",
+   "eEn": "Sulfur is a nonmetal: a brittle solid that conducts heat and electricity poorly."
+  },
+  {
+   "q": "Which statement about group 1A is correct?",
+   "o": [
+    "It contains the halogens",
+    "All its members are unreactive",
+    "Hydrogen is in this column but is not an alkali metal",
+    "All its members are nonmetals"
+   ],
+   "a": 2,
+   "e": "מימן נמצא בעמודה 1A אבל הוא לא מתכת אלקלית. שאר חברי הקבוצה מתכות רכות ותגובתיות.",
+   "eEn": "Hydrogen sits in column 1A but is not an alkali metal. The other members are soft, reactive metals."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מתכת, אל-מתכת או מטלואיד?",
+    "bins": {
+     "m": "Metal",
+     "n": "Nonmetal",
+     "x": "Metalloid"
+    },
+    "items": [
+     [
+      "Sodium",
+      "m"
+     ],
+     [
+      "Iron",
+      "m"
+     ],
+     [
+      "Copper",
+      "m"
+     ],
+     [
+      "Aluminum",
+      "m"
+     ],
+     [
+      "Gold",
+      "m"
+     ],
+     [
+      "Mercury",
+      "m",
+      "המתכת היחידה שהיא נוזל בטמפרטורת החדר."
+     ],
+     [
+      "Oxygen",
+      "n"
+     ],
+     [
+      "Carbon",
+      "n"
+     ],
+     [
+      "Sulfur",
+      "n"
+     ],
+     [
+      "Chlorine",
+      "n"
+     ],
+     [
+      "Neon",
+      "n"
+     ],
+     [
+      "Bromine",
+      "n",
+      "האל-מתכת היחידה שהיא נוזל."
+     ],
+     [
+      "Silicon",
+      "x",
+      "מטלואיד בפס הזיגזג, בין מתכות לאל-מתכות."
+     ],
+     [
+      "Boron",
+      "x"
+     ],
+     [
+      "Arsenic",
+      "x"
+     ],
+     [
+      "Germanium",
+      "x"
+     ],
+     [
+      "Antimony",
+      "x"
+     ],
+     [
+      "Tellurium",
+      "x"
+     ]
+    ]
+   },
+   {
+    "t": "לאיזו משפחה שייך היסוד?",
+    "bins": {
+     "alk": "Alkali metals (1A)",
+     "ae": "Alkaline earth metals (2A)",
+     "hal": "Halogens (7A)",
+     "ng": "Noble gases (8A)"
+    },
+    "items": [
+     [
+      "Lithium",
+      "alk"
+     ],
+     [
+      "Sodium",
+      "alk"
+     ],
+     [
+      "Potassium",
+      "alk"
+     ],
+     [
+      "Cesium",
+      "alk"
+     ],
+     [
+      "Magnesium",
+      "ae"
+     ],
+     [
+      "Calcium",
+      "ae"
+     ],
+     [
+      "Barium",
+      "ae"
+     ],
+     [
+      "Strontium",
+      "ae"
+     ],
+     [
+      "Fluorine",
+      "hal"
+     ],
+     [
+      "Chlorine",
+      "hal"
+     ],
+     [
+      "Bromine",
+      "hal"
+     ],
+     [
+      "Iodine",
+      "hal"
+     ],
+     [
+      "Helium",
+      "ng",
+      "גם הליום, עם שני אלקטרונים בלבד, הוא גז אציל."
+     ],
+     [
+      "Neon",
+      "ng"
+     ],
+     [
+      "Argon",
+      "ng"
+     ],
+     [
+      "Xenon",
+      "ng"
+     ],
+     [
+      "Radon",
+      "ng"
+     ]
+    ]
+   },
+   {
+    "t": "מוצק, נוזל או גז בטמפרטורת החדר?",
+    "bins": {
+     "s": "Solid",
+     "l": "Liquid",
+     "g": "Gas"
+    },
+    "items": [
+     [
+      "Iron",
+      "s"
+     ],
+     [
+      "Sodium",
+      "s"
+     ],
+     [
+      "Carbon",
+      "s"
+     ],
+     [
+      "Sulfur",
+      "s"
+     ],
+     [
+      "Iodine",
+      "s",
+      "יוד הוא מוצק, בניגוד לשאר ההלוגנים הקלים יותר."
+     ],
+     [
+      "Mercury",
+      "l"
+     ],
+     [
+      "Bromine",
+      "l",
+      "ברום הוא הנוזל היחיד מבין האל-מתכות."
+     ],
+     [
+      "Oxygen",
+      "g"
+     ],
+     [
+      "Nitrogen",
+      "g"
+     ],
+     [
+      "Hydrogen",
+      "g"
+     ],
+     [
+      "Chlorine",
+      "g"
+     ],
+     [
+      "Neon",
+      "g"
+     ]
+    ]
+   },
+   {
+    "t": "תכונה של מתכות או של אל-מתכות?",
+    "bins": {
+     "m": "Metals",
+     "n": "Nonmetals"
+    },
+    "items": [
+     [
+      "Malleable",
+      "m",
+      "ניתנות לריקוע בלי להישבר."
+     ],
+     [
+      "Brittle as solids",
+      "n"
+     ],
+     [
+      "Good conductors of electricity",
+      "m"
+     ],
+     [
+      "Poor conductors",
+      "n"
+     ],
+     [
+      "Shiny",
+      "m"
+     ],
+     [
+      "Located on the left side of the table",
+      "m"
+     ],
+     [
+      "Located on the right side of the table",
+      "n"
+     ],
+     [
+      "94 elements",
+      "m"
+     ],
+     [
+      "18 elements",
+      "n"
+     ],
+     [
+      "Includes 11 gases",
+      "n"
+     ]
+    ]
+   }
+  ]
+ }
+}

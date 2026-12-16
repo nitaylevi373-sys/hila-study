@@ -1,0 +1,570 @@
+{
+ "id": "spinal",
+ "subject": "bio",
+ "group": "neuro",
+ "title": "חוט השדרה",
+ "en": "4.1B The Spinal Cord",
+ "summary": "\n<h3>מבנה כללי</h3>\n<ul>\n<li>אורך כ-<b>45 ס\"מ</b>, רוחב מקסימלי כ-<b>14 מ\"מ</b>.</li>\n<li><b>קצר מעמוד השדרה</b>: מסתיים בין החוליות <b>L1 ל-L2</b>.</li>\n<li>שתי הרחבות: <b>cervical</b> ו-<b>lumbar</b> – בגלל העצבוב של הגפיים העליונות והתחתונות.</li>\n<li>מסתיים ב-<b>conus medullaris</b> (conus terminalis).</li>\n<li><b>Cauda equina</b> (\"זנב סוס\") – צרור עצבים מההרחבה המותנית ומה-conus: L2–L5, S1–S5 ו-coccygeal.</li>\n</ul>\n\n<h3>חתך רוחב</h3>\n<ul>\n<li><b>חומר לבן בחוץ</b> (אקסונים ממוילנים), <b>חומר אפור בפנים</b> – הפוך מהמוח!</li>\n<li><b>Anterior median fissure</b> – חריץ <b>רחב</b> בצד הקדמי. <b>Posterior median sulcus</b> – חריץ <b>צר</b> בצד האחורי.</li>\n<li>החומר האפור בצורת <b>H או פרפר</b>: דנדריטים, גופי תאים, אקסונים לא ממוילנים ו-glia.</li>\n<li><b>Gray commissure</b> – \"הקו\" של ה-H; כאן אקסונים חוצים מצד לצד.</li>\n<li><b>Central canal</b> – במרכז, לכל האורך, מלא CSF; בקצה העליון ממשיך ל-<b>fourth ventricle</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>קרן (horn)</th><th>מה יש בה</th></tr>\n<tr><td><b>Posterior (dorsal)</b></td><td>אקסונים של נוירונים <b>תחושתיים</b> נכנסים + interneurons</td></tr>\n<tr><td><b>Anterior (ventral)</b></td><td>גרעינים <b>מוטוריים סומטיים</b> – לשרירי שלד</td></tr>\n<tr><td><b>Lateral</b></td><td>רק ב-<b>thoracic ו-upper lumbar</b>; גרעינים <b>אוטונומיים</b> (לב, שריר חלק, בלוטות)</td></tr></table></div>\n<p>בחומר הלבן: <b>columns</b> – anterior, posterior, lateral. בתוכם <b>tracts</b>: <b>ascending</b> (תחושה ← למוח) ו-<b>descending</b> (פקודות מהמוח ← לשרירים).</p>\n<div class=\"tip\">טריק: <b>D</b>orsal = <b>D</b>etect (תחושה), <b>V</b>entral = <b>V</b>olunteer to move (תנועה).</div>\n\n<h3>עצבי השדרה</h3>\n<ul>\n<li><b>Nerve</b> – צרור אקסונים ב-PNS. עצב שדרה הוא <b>mixed</b> – גם תחושה וגם תנועה.</li>\n<li><b>31 זוגות</b>:</li>\n</ul>\n<div class=\"formula\">8 cervical (C1–C8) · 12 thoracic (T1–T12) · 5 lumbar · 5 sacral · 1 coccygeal = 31</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>שורש</th><th>מה עובר בו</th></tr>\n<tr><td><b>Posterior (dorsal) root</b></td><td><b>רק</b> אקסונים תחושתיים; <b>dorsal root ganglion</b> = גופי התאים של הנוירונים התחושתיים</td></tr>\n<tr><td><b>Anterior (ventral) root</b></td><td>אקסונים מוטוריים, מה-CNS לשרירים ולבלוטות</td></tr></table></div>\n\n<h3>המערכת האוטונומית</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Sympathetic</th><th>Parasympathetic</th></tr>\n<tr><td>מקור preganglionic</td><td>lateral horns של <b>T1–T12 ו-L1–L2/3</b></td><td><b>גזע המוח</b> או lateral horns של <b>S2–S4</b></td></tr>\n<tr><td>מיקום ה-ganglion</td><td><b>Sympathetic chain/trunk</b> משני צידי החוליות (21–22 זוגות)</td><td><b>ליד איבר המטרה</b></td></tr>\n<tr><td>אקסון postganglionic</td><td>ארוך</td><td><b>קצר מאוד</b></td></tr>\n<tr><td>NT preganglionic</td><td>Acetylcholine</td><td>Acetylcholine</td></tr>\n<tr><td>NT postganglionic</td><td><b>Norepinephrine</b></td><td><b>Acetylcholine</b></td></tr></table></div>\n<div class=\"tip\">טריק ל\"thoraco-lumbar\" מול \"cranio-sacral\": הסימפתטי יוצא מהאמצע (חזה ומותן), הפאראסימפתטי מהקצוות (גזע המוח ועצם העצה).</div>\n\n<h3>רפלקסים</h3>\n<p><b>Reflex</b> – תגובה מהירה, לא רצונית ולא מתוכננת לגירוי. יש מולדים ויש נלמדים. המסלול = <b>reflex arc</b>:</p>\n<ol>\n<li><b>Sensory neuron</b> – חש את הגירוי; האות מגיע לחומר האפור בחוט השדרה או בגזע המוח.</li>\n<li><b>Integrating center</b> – <b>monosynaptic</b> (סינפסה אחת בין תחושתי למוטורי) או <b>polysynaptic</b> (עם interneurons).</li>\n<li><b>Motor neuron</b> – לשריר שלד = <b>somatic reflex</b>; לשריר חלק, לב או בלוטה = <b>autonomic (visceral) reflex</b>.</li>\n<li><b>Relay neuron</b> – מודיע למוח שהרפלקס קרה (מודעות).</li>\n</ol>\n<div class=\"tw\"><table class=\"t\"><tr><th>רפלקס</th><th>פרטים</th></tr>\n<tr><td><b>Patellar (knee-jerk)</b></td><td>בודק <b>L2–L4</b>; קשת <b>monosynaptic</b> מכווצת את ה-quadriceps, וקשת <b>polysynaptic</b> מרפה את ה-hamstring</td></tr>\n<tr><td><b>Pupillary light reflex</b></td><td>אור חזק ← אישון מתכווץ; אור חלש ← מתרחב</td></tr>\n<tr><td><b>Primitive reflexes</b></td><td>בתינוקות בלבד; נעלמים עם התפתחות <b>האונה הקדמית</b>. <b>Sucking</b>, <b>palmar grasp</b> (עד גיל 5–6 חודשים)</td></tr></table></div>\n\n<h3>קרומי חוט השדרה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מרחב / שכבה</th><th>מה יש שם</th></tr>\n<tr><td><b>Epidural space</b></td><td>בין ה-dura לדופן תעלת החוליות: כלי דם ו<b>רקמת שומן</b></td></tr>\n<tr><td><b>Dura mater</b></td><td>החיצונית, העבה והקשה</td></tr>\n<tr><td><b>Subdural space</b></td><td>מרחב <b>פוטנציאלי</b> בין dura ל-arachnoid; נפתח בטראומה</td></tr>\n<tr><td><b>Arachnoid mater</b></td><td>האמצעית</td></tr>\n<tr><td><b>Subarachnoid space</b></td><td>בין arachnoid ל-pia: <b>CSF</b></td></tr>\n<tr><td><b>Pia mater</b></td><td>הפנימית והעדינה</td></tr></table></div>\n\n<h3>פגיעות ומחלות</h3>\n<ul>\n<li>היכולת לשלוט בגפיים תלויה ב<b>מיקום</b> הפגיעה וב<b>חומרה</b> שלה.</li>\n<li><b>Neurological level</b> = החלק התקין <b>הנמוך ביותר</b> של חוט השדרה.</li>\n<li><b>Complete</b> – אובדן מלא של תחושה ותנועה מתחת לפגיעה. <b>Incomplete</b> – חלק מהתפקוד נשמר.</li>\n<li><b>Tetraplegia</b> (quadriplegia) – פגיעה <b>צווארית</b>: ידיים ורגליים.</li>\n<li><b>Paraplegia</b> – פגיעה thoracic, lumbar או sacral: גו ורגליים; הידיים תקינות.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה זה</th><th>סיבה</th><th>מהלך</th></tr>\n<tr><td><b>Guillain-Barré</b></td><td>מערכת החיסון תוקפת את העצבים</td><td>לא ידוע, אולי זיהום נגיפי</td><td>חולשה ועקצוץ בגפיים, אפשר שיתוק; <b>רוב החולים מחלימים לבד</b></td></tr>\n<tr><td><b>ALS</b></td><td>ניוון ומוות הדרגתי של <b>נוירונים מוטוריים</b></td><td>בעיקר לא ידוע; גיל</td><td>עוויתות, חולשה, דיבור לא ברור ← תנועה, אכילה, נשימה; <b>תמיד קטלנית</b></td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>בחוט השדרה החומר האפור <b>בפנים</b>; במוח הוא בחוץ (בקורטקס).</li>\n<li>חוט השדרה נגמר ב-L1–L2, לא בסוף עמוד השדרה.</li>\n<li>Dorsal root = רק תחושה; גופי התאים ב-dorsal root ganglion.</li>\n<li>Lateral horns רק ב-thoracic ו-upper lumbar.</li>\n<li>Sympathetic postganglionic = <b>NE</b>; כל השאר ACh.</li>\n<li>Epidural = שומן וכלי דם; subarachnoid = CSF.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>General structure</h3>\n<ul>\n<li>About <b>45 cm</b> long, maximum width about <b>14 mm</b>.</li>\n<li><b>Shorter than the vertebral column</b>: ends between vertebrae <b>L1 and L2</b>.</li>\n<li>Two enlargements: <b>cervical</b> and <b>lumbar</b> – due to innervation of the upper and lower limbs.</li>\n<li>Ends in the <b>conus medullaris</b> (conus terminalis).</li>\n<li><b>Cauda equina</b> (“horse’s tail”) – a bundle of nerves from the lumbar enlargement and conus: L2–L5, S1–S5 and coccygeal.</li>\n</ul>\n\n<h3>Cross-section</h3>\n<ul>\n<li><b>White matter outside</b> (myelinated axons), <b>gray matter inside</b> – the opposite of the brain!</li>\n<li><b>Anterior median fissure</b> – a <b>wide</b> groove on the anterior side. <b>Posterior median sulcus</b> – a <b>narrow</b> groove on the posterior side.</li>\n<li>Gray matter is <b>H- or butterfly-shaped</b>: dendrites, cell bodies, unmyelinated axons and glia.</li>\n<li><b>Gray commissure</b> – the crossbar of the H; axons cross from side to side here.</li>\n<li><b>Central canal</b> – in the center, along the whole length, filled with CSF; at the top it continues into the <b>fourth ventricle</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Horn</th><th>What it contains</th></tr>\n<tr><td><b>Posterior (dorsal)</b></td><td>Incoming axons of <b>sensory</b> neurons + interneurons</td></tr>\n<tr><td><b>Anterior (ventral)</b></td><td><b>Somatic motor</b> nuclei – for skeletal muscles</td></tr>\n<tr><td><b>Lateral</b></td><td>Only in <b>thoracic and upper lumbar</b> segments; <b>autonomic</b> nuclei (heart, smooth muscle, glands)</td></tr></table></div>\n<p>In the white matter: <b>columns</b> – anterior, posterior, lateral. Inside them are <b>tracts</b>: <b>ascending</b> (sensory → to the brain) and <b>descending</b> (commands from the brain → to muscles).</p>\n<div class=\"tip\">Mnemonic: <b>D</b>orsal = <b>D</b>etect (sensory), <b>V</b>entral = <b>V</b>olunteer to move (motor).</div>\n\n<h3>Spinal nerves</h3>\n<ul>\n<li><b>Nerve</b> – a bundle of axons in the PNS. A spinal nerve is <b>mixed</b> – both sensory and motor.</li>\n<li><b>31 pairs</b>:</li>\n</ul>\n<div class=\"formula\">8 cervical (C1–C8) · 12 thoracic (T1–T12) · 5 lumbar · 5 sacral · 1 coccygeal = 31</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Root</th><th>What passes through</th></tr>\n<tr><td><b>Posterior (dorsal) root</b></td><td><b>Only</b> sensory axons; <b>dorsal root ganglion</b> = cell bodies of the sensory neurons</td></tr>\n<tr><td><b>Anterior (ventral) root</b></td><td>Motor axons, from the CNS to muscles and glands</td></tr></table></div>\n\n<h3>The autonomic system</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Sympathetic</th><th>Parasympathetic</th></tr>\n<tr><td>Preganglionic origin</td><td>Lateral horns of <b>T1–T12 and L1–L2/3</b></td><td><b>Brainstem</b> or lateral horns of <b>S2–S4</b></td></tr>\n<tr><td>Ganglion location</td><td><b>Sympathetic chain/trunk</b> on both sides of the vertebrae (21–22 pairs)</td><td><b>Near the target organ</b></td></tr>\n<tr><td>Postganglionic axon</td><td>Long</td><td><b>Very short</b></td></tr>\n<tr><td>Preganglionic NT</td><td>Acetylcholine</td><td>Acetylcholine</td></tr>\n<tr><td>Postganglionic NT</td><td><b>Norepinephrine</b></td><td><b>Acetylcholine</b></td></tr></table></div>\n<div class=\"tip\">“Thoraco-lumbar” vs “cranio-sacral”: the sympathetic leaves from the middle (chest and lower back), the parasympathetic from the ends (brainstem and sacrum).</div>\n\n<h3>Reflexes</h3>\n<p><b>Reflex</b> – a fast, involuntary, unplanned response to a stimulus. Some are innate and some learned. The pathway = <b>reflex arc</b>:</p>\n<ol>\n<li><b>Sensory neuron</b> – detects the stimulus; the signal reaches gray matter in the spinal cord or brainstem.</li>\n<li><b>Integrating center</b> – <b>monosynaptic</b> (one synapse between sensory and motor) or <b>polysynaptic</b> (with interneurons).</li>\n<li><b>Motor neuron</b> – to skeletal muscle = <b>somatic reflex</b>; to smooth muscle, heart or a gland = <b>autonomic (visceral) reflex</b>.</li>\n<li><b>Relay neuron</b> – informs the brain that the reflex happened (awareness).</li>\n</ol>\n<div class=\"tw\"><table class=\"t\"><tr><th>Reflex</th><th>Details</th></tr>\n<tr><td><b>Patellar (knee-jerk)</b></td><td>Tests <b>L2–L4</b>; a <b>monosynaptic</b> arc contracts the quadriceps, and a <b>polysynaptic</b> arc relaxes the hamstring</td></tr>\n<tr><td><b>Pupillary light reflex</b></td><td>Bright light → pupil constricts; dim light → dilates</td></tr>\n<tr><td><b>Primitive reflexes</b></td><td>Only in infants; disappear as the <b>frontal lobe</b> develops. <b>Sucking</b>, <b>palmar grasp</b> (until 5–6 months)</td></tr></table></div>\n\n<h3>Spinal meninges</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Space / layer</th><th>What is there</th></tr>\n<tr><td><b>Epidural space</b></td><td>Between the dura and the vertebral canal wall: blood vessels and <b>fat</b></td></tr>\n<tr><td><b>Dura mater</b></td><td>The outermost, thickest and toughest</td></tr>\n<tr><td><b>Subdural space</b></td><td>A <b>potential</b> space between dura and arachnoid; opens with trauma</td></tr>\n<tr><td><b>Arachnoid mater</b></td><td>The middle layer</td></tr>\n<tr><td><b>Subarachnoid space</b></td><td>Between arachnoid and pia: <b>CSF</b></td></tr>\n<tr><td><b>Pia mater</b></td><td>The innermost and most delicate</td></tr></table></div>\n\n<h3>Injuries and diseases</h3>\n<ul>\n<li>The ability to control the limbs depends on the <b>location</b> and <b>severity</b> of the injury.</li>\n<li><b>Neurological level</b> = the <b>lowest</b> normal segment of the spinal cord.</li>\n<li><b>Complete</b> – total loss of sensation and movement below the injury. <b>Incomplete</b> – some function remains.</li>\n<li><b>Tetraplegia</b> (quadriplegia) – <b>cervical</b> injury: arms and legs.</li>\n<li><b>Paraplegia</b> – thoracic, lumbar or sacral injury: trunk and legs; arms intact.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>What it is</th><th>Cause</th><th>Course</th></tr>\n<tr><td><b>Guillain–Barré</b></td><td>The immune system attacks the nerves</td><td>Unknown, possibly a viral infection</td><td>Weakness and tingling in the limbs, possible paralysis; <b>most patients recover on their own</b></td></tr>\n<tr><td><b>ALS</b></td><td>Gradual degeneration and death of <b>motor neurons</b></td><td>Mostly unknown; age</td><td>Twitching, weakness, slurred speech → movement, eating, breathing; <b>always fatal</b></td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>In the spinal cord gray matter is <b>inside</b>; in the brain it is outside (in the cortex).</li>\n<li>The spinal cord ends at L1–L2, not at the end of the vertebral column.</li>\n<li>Dorsal root = sensory only; the cell bodies are in the dorsal root ganglion.</li>\n<li>Lateral horns exist only in thoracic and upper lumbar segments.</li>\n<li>Sympathetic postganglionic = <b>NE</b>; all others ACh.</li>\n<li>Epidural = fat and blood vessels; subarachnoid = CSF.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Spinal cord – size",
+   "~45 cm long, ~14 mm wide"
+  ],
+  [
+   "Where does the spinal cord end?",
+   "Between vertebrae L1 and L2 (conus medullaris)"
+  ],
+  [
+   "Cervical & lumbar enlargements",
+   "Due to innervation of the upper and lower limbs"
+  ],
+  [
+   "Cauda equina",
+   "Bundle of spinal nerves (L2–L5, S1–S5, coccygeal) below the cord"
+  ],
+  [
+   "Gray vs. white matter in the cord",
+   "White outside (myelinated axons), gray inside (H-shaped)"
+  ],
+  [
+   "Anterior median fissure vs. posterior median sulcus",
+   "Wide groove on the ventral side / narrow furrow on the dorsal side"
+  ],
+  [
+   "Gray commissure",
+   "Crossbar of the H; axons cross between sides"
+  ],
+  [
+   "Central canal",
+   "Runs the whole cord, filled with CSF, continuous with the 4th ventricle"
+  ],
+  [
+   "Posterior (dorsal) gray horns",
+   "Incoming sensory axons + interneurons"
+  ],
+  [
+   "Anterior (ventral) gray horns",
+   "Somatic motor nuclei → skeletal muscles"
+  ],
+  [
+   "Lateral gray horns",
+   "Only thoracic & upper lumbar; autonomic motor nuclei"
+  ],
+  [
+   "Ascending vs. Descending tracts",
+   "Ascending: sensory → brain\nDescending: motor, brain → muscles"
+  ],
+  [
+   "Number of spinal nerve pairs",
+   "31: 8 C, 12 T, 5 L, 5 S, 1 Co"
+  ],
+  [
+   "Why is a spinal nerve \"mixed\"?",
+   "It carries both sensory and motor axons"
+  ],
+  [
+   "Dorsal root & dorsal root ganglion",
+   "Sensory axons only; ganglion holds sensory cell bodies"
+  ],
+  [
+   "Ventral root",
+   "Motor axons (CNS → muscles & glands)"
+  ],
+  [
+   "Sympathetic preganglionic origin",
+   "Lateral horns of T1–T12 and L1–L2/3"
+  ],
+  [
+   "Sympathetic chain (trunk)",
+   "21–22 pairs of ganglia on both sides of the vertebrae"
+  ],
+  [
+   "Parasympathetic preganglionic origin",
+   "Brainstem or lateral horns of S2–S4; ganglia near target organs → short postganglionic axons"
+  ],
+  [
+   "Autonomic neurotransmitters",
+   "Preganglionic: ACh (both)\nPostganglionic: NE (sympathetic), ACh (parasympathetic)"
+  ],
+  [
+   "Reflex arc – 4 components",
+   "Sensory neuron → integrating center → motor neuron + relay neuron (to the brain)"
+  ],
+  [
+   "Monosynaptic vs. Polysynaptic",
+   "Mono: one synapse, sensory → motor\nPoly: one or more interneurons"
+  ],
+  [
+   "Somatic vs. Autonomic reflex",
+   "Somatic: effector = skeletal muscle\nAutonomic: smooth/cardiac muscle or gland"
+  ],
+  [
+   "Patellar reflex",
+   "Tests L2–L4; mono arc contracts quadriceps, poly arc relaxes hamstring"
+  ],
+  [
+   "Pupillary light reflex",
+   "Bright light → pupil constricts; dim light → pupil dilates"
+  ],
+  [
+   "Primitive reflexes",
+   "Infants only; suppressed by frontal lobe development (sucking, palmar grasp until 5–6 months)"
+  ],
+  [
+   "Epidural / Subdural / Subarachnoid",
+   "Epidural: vessels + fat\nSubdural: potential space\nSubarachnoid: CSF"
+  ],
+  [
+   "Neurological level of injury",
+   "The lowest normal part of the spinal cord"
+  ],
+  [
+   "Tetraplegia vs. Paraplegia",
+   "Tetra: cervical injury → arms & legs\nPara: thoracic/lumbar/sacral → trunk & legs"
+  ],
+  [
+   "Guillain-Barré syndrome",
+   "Immune system attacks nerves; weakness → paralysis; most recover on their own"
+  ],
+  [
+   "ALS",
+   "Motor neurons gradually die; always fatal"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "In adults, the spinal cord ends at about the level of:",
+   "o": [
+    "C7",
+    "Between L1 and L2",
+    "S5",
+    "T12"
+   ],
+   "a": 1,
+   "e": "חוט השדרה קצר מעמוד השדרה, ומתחתיו נמצא ה-cauda equina.",
+   "eEn": "The spinal cord is shorter than the vertebral column; below it is the cauda equina."
+  },
+  {
+   "q": "The cervical and lumbar enlargements of the spinal cord exist because of:",
+   "o": [
+    "The sympathetic chain",
+    "Innervation of the upper and lower limbs",
+    "Extra CSF",
+    "The cauda equina"
+   ],
+   "a": 1,
+   "e": "יש שם הרבה נוירונים תחושתיים ומוטוריים לגפיים.",
+   "eEn": "There are many sensory and motor neurons for the limbs there."
+  },
+  {
+   "q": "In a transverse section of the spinal cord:",
+   "o": [
+    "Gray and white matter are mixed randomly",
+    "There is no gray matter",
+    "Gray matter surrounds white matter",
+    "White matter surrounds an H-shaped core of gray matter"
+   ],
+   "a": 3,
+   "e": "זה ההפך מהמוח, שבו החומר האפור נמצא בקורטקס.",
+   "eEn": "This is the opposite of the brain, where gray matter is in the cortex."
+  },
+  {
+   "q": "The central canal of the spinal cord is continuous with the:",
+   "o": [
+    "Lateral ventricles",
+    "Subarachnoid space",
+    "Third ventricle",
+    "Fourth ventricle"
+   ],
+   "a": 3,
+   "e": "התעלה מלאה CSF.",
+   "eEn": "The canal is filled with CSF."
+  },
+  {
+   "q": "Somatic motor nuclei that control skeletal muscles are located in the:",
+   "o": [
+    "Posterior gray horns",
+    "Anterior gray horns",
+    "Lateral gray horns",
+    "White columns"
+   ],
+   "a": 1,
+   "e": "הקרן האחורית מקבלת מידע תחושתי.",
+   "eEn": "The posterior horn receives sensory information."
+  },
+  {
+   "q": "Lateral gray horns, containing autonomic motor nuclei, are found:",
+   "o": [
+    "Along the entire spinal cord",
+    "Only in the cervical segments",
+    "Only in the sacral segments",
+    "Only in the thoracic and upper lumbar segments"
+   ],
+   "a": 3,
+   "e": "הם שולטים בשריר הלב, בשריר חלק ובבלוטות.",
+   "eEn": "They control cardiac muscle, smooth muscle and glands."
+  },
+  {
+   "q": "How many pairs of spinal nerves are there in humans?",
+   "o": [
+    "12",
+    "33",
+    "24",
+    "31"
+   ],
+   "a": 3,
+   "e": "8 צוואריים, 12 חזיים, 5 מותניים, 5 עצה ו-1 זנב.",
+   "eEn": "8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal."
+  },
+  {
+   "q": "How many pairs of thoracic spinal nerves are there?",
+   "o": [
+    "5",
+    "12",
+    "7",
+    "8"
+   ],
+   "a": 1,
+   "e": "יש 8 זוגות צוואריים (C1–C8) למרות שיש רק 7 חוליות צוואר.",
+   "eEn": "There are 8 cervical pairs (C1–C8) even though there are only 7 cervical vertebrae."
+  },
+  {
+   "q": "The dorsal root ganglion contains:",
+   "o": [
+    "Interneurons only",
+    "Cell bodies of motor neurons",
+    "Sympathetic postganglionic neurons",
+    "Cell bodies of sensory neurons"
+   ],
+   "a": 3,
+   "e": "השורש הדורסלי מכיל רק אקסונים תחושתיים.",
+   "eEn": "The dorsal root contains only sensory axons."
+  },
+  {
+   "q": "Ascending tracts of the spinal cord carry:",
+   "o": [
+    "Motor commands to muscles",
+    "CSF",
+    "Autonomic signals to the heart only",
+    "Sensory impulses toward the brain"
+   ],
+   "a": 3,
+   "e": "מסלולים יורדים (descending) הם מוטוריים.",
+   "eEn": "Descending tracts are motor."
+  },
+  {
+   "q": "Sympathetic preganglionic neurons originate in the:",
+   "o": [
+    "Dorsal root ganglia",
+    "Lateral horns of T1–T12 and L1–L2/3",
+    "Brainstem and S2–S4",
+    "Cerebellum"
+   ],
+   "a": 1,
+   "e": "הפאראסימפתטי יוצא מגזע המוח ומ-S2–S4.",
+   "eEn": "The parasympathetic outflow comes from the brainstem and S2–S4."
+  },
+  {
+   "q": "Parasympathetic postganglionic axons are very short because:",
+   "o": [
+    "They are unmyelinated",
+    "They use norepinephrine",
+    "Their ganglia are located near the target organs",
+    "They originate in the cerebellum"
+   ],
+   "a": 2,
+   "e": "בסימפתטי ה-ganglia נמצאים בשרשרת ליד עמוד השדרה.",
+   "eEn": "In the sympathetic system the ganglia are in a chain next to the spine."
+  },
+  {
+   "q": "Which neurotransmitter is released by sympathetic POSTganglionic neurons?",
+   "o": [
+    "Norepinephrine",
+    "GABA",
+    "Acetylcholine",
+    "Dopamine"
+   ],
+   "a": 0,
+   "e": "כל הנוירונים ה-preganglionic, וגם ה-postganglionic הפאראסימפתטיים, משחררים ACh.",
+   "eEn": "All preganglionic neurons, and parasympathetic postganglionic neurons, release ACh."
+  },
+  {
+   "q": "A reflex arc with a single synapse between a sensory and a motor neuron is:",
+   "o": [
+    "Autonomic",
+    "Monosynaptic",
+    "Primitive",
+    "Polysynaptic"
+   ],
+   "a": 1,
+   "e": "בקשת polysynaptic יש interneurons.",
+   "eEn": "A polysynaptic arc has interneurons."
+  },
+  {
+   "q": "A reflex whose effector is a gland is called:",
+   "o": [
+    "A primitive reflex",
+    "A monosynaptic reflex",
+    "An autonomic (visceral) reflex",
+    "A somatic reflex"
+   ],
+   "a": 2,
+   "e": "אם האפקטור הוא שריר שלד, זה somatic reflex.",
+   "eEn": "If the effector is a skeletal muscle, it is a somatic reflex."
+  },
+  {
+   "q": "In the patellar (knee-jerk) reflex:",
+   "o": [
+    "The reflex tests C5–C7",
+    "A polysynaptic arc contracts the quadriceps",
+    "Only the hamstring contracts",
+    "A monosynaptic arc contracts the quadriceps and a polysynaptic arc relaxes the hamstring"
+   ],
+   "a": 3,
+   "e": "הוא בודק את המקטעים L2–L4.",
+   "eEn": "It tests segments L2–L4."
+  },
+  {
+   "q": "Primitive reflexes such as the palmar grasp disappear in normal development because of:",
+   "o": [
+    "Development of the frontal lobes",
+    "Myelination of the spinal cord",
+    "Growth of the cerebellum",
+    "Loss of sensory neurons"
+   ],
+   "a": 0,
+   "e": "ה-Palmar grasp נמשך עד גיל 5–6 חודשים.",
+   "eEn": "The palmar grasp lasts until about 5–6 months."
+  },
+  {
+   "q": "The space between the dura mater and the vertebral canal, containing blood vessels and adipose tissue, is the:",
+   "o": [
+    "Epidural space",
+    "Central canal",
+    "Subdural space",
+    "Subarachnoid space"
+   ],
+   "a": 0,
+   "e": "ה-CSF נמצא ב-subarachnoid space.",
+   "eEn": "CSF is in the subarachnoid space."
+  },
+  {
+   "q": "Damage to the cervical spinal cord that paralyzes both arms and legs is called:",
+   "o": [
+    "Tetraplegia",
+    "Paraplegia",
+    "Hemiplegia",
+    "Guillain-Barré syndrome"
+   ],
+   "a": 0,
+   "e": "Paraplegia נגרמת מפגיעה נמוכה יותר, והידיים נשארות תקינות.",
+   "eEn": "Paraplegia results from lower damage, and the arms remain intact."
+  },
+  {
+   "q": "Which disease causes motor neurons to gradually deteriorate and is always fatal?",
+   "o": [
+    "Epilepsy",
+    "Guillain-Barré syndrome",
+    "Multiple sclerosis",
+    "Amyotrophic lateral sclerosis (ALS)"
+   ],
+   "a": 3,
+   "e": "בתסמונת Guillain-Barré רוב החולים מחלימים לבד.",
+   "eEn": "In Guillain–Barré syndrome most patients recover on their own."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "spinal",
+    "t": "חתך רוחב של חוט השדרה"
+   }
+  ],
+  "sort": [
+   {
+    "t": "חומר אפור או לבן?",
+    "bins": {
+     "g": "Gray matter",
+     "w": "White matter"
+    },
+    "items": [
+     [
+      "Posterior horn",
+      "g"
+     ],
+     [
+      "Anterior horn",
+      "g"
+     ],
+     [
+      "Lateral horn",
+      "g"
+     ],
+     [
+      "Gray commissure",
+      "g"
+     ],
+     [
+      "Cell bodies and unmyelinated axons",
+      "g"
+     ],
+     [
+      "Interneurons",
+      "g"
+     ],
+     [
+      "Myelinated axons",
+      "w"
+     ],
+     [
+      "Ascending tracts",
+      "w"
+     ],
+     [
+      "Descending tracts",
+      "w"
+     ],
+     [
+      "Anterior, posterior and lateral columns",
+      "w"
+     ],
+     [
+      "The outer part of the spinal cord",
+      "w",
+      "בחוט השדרה הלבן בחוץ; במוח הוא בפנים."
+     ]
+    ]
+   },
+   {
+    "t": "דורסלי (תחושה) או ונטרלי (תנועה)?",
+    "bins": {
+     "d": "Dorsal / posterior",
+     "v": "Ventral / anterior"
+    },
+    "items": [
+     [
+      "Dorsal root ganglion",
+      "d"
+     ],
+     [
+      "Cell bodies of sensory neurons",
+      "d"
+     ],
+     [
+      "Incoming sensory axons",
+      "d"
+     ],
+     [
+      "Posterior median sulcus",
+      "d"
+     ],
+     [
+      "Somatic motor nuclei",
+      "v"
+     ],
+     [
+      "Axons to skeletal muscles",
+      "v"
+     ],
+     [
+      "Anterior median fissure",
+      "v"
+     ]
+    ]
+   },
+   {
+    "t": "סימפתטי או פאראסימפתטי?",
+    "bins": {
+     "sy": "Sympathetic",
+     "pa": "Parasympathetic"
+    },
+    "items": [
+     [
+      "Thoraco-lumbar (T1–L2/3)",
+      "sy"
+     ],
+     [
+      "Cranio-sacral (brain stem, S2–S4)",
+      "pa"
+     ],
+     [
+      "Ganglia in the sympathetic chain",
+      "sy"
+     ],
+     [
+      "Ganglia near the target organ",
+      "pa"
+     ],
+     [
+      "Long postganglionic axon",
+      "sy"
+     ],
+     [
+      "Very short postganglionic axon",
+      "pa"
+     ],
+     [
+      "Postganglionic NT: norepinephrine",
+      "sy"
+     ],
+     [
+      "Postganglionic NT: acetylcholine",
+      "pa"
+     ]
+    ]
+   },
+   {
+    "t": "Monosynaptic או Polysynaptic?",
+    "bins": {
+     "mo": "Monosynaptic",
+     "po": "Polysynaptic"
+    },
+    "items": [
+     [
+      "One synapse between sensory and motor neuron",
+      "mo"
+     ],
+     [
+      "Includes interneurons",
+      "po"
+     ],
+     [
+      "Patellar reflex – contracting the quadriceps",
+      "mo"
+     ],
+     [
+      "Patellar reflex – relaxing the hamstring",
+      "po"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "קשת הרפלקס",
+    "steps": [
+     "A receptor detects the stimulus",
+     "The sensory neuron carries the signal into the gray matter",
+     "Integrating center (synapse or interneurons)",
+     "The motor neuron carries the command",
+     "The effector responds"
+    ],
+    "note": "Relay neuron מודיע למוח שהרפלקס קרה – אבל הרפלקס עצמו לא מחכה למוח."
+   },
+   {
+    "t": "מסביב לחוט השדרה, מבחוץ פנימה",
+    "steps": [
+     "Epidural space (fat and vessels)",
+     "Dura mater",
+     "Subdural space",
+     "Arachnoid",
+     "Subarachnoid space (CSF)",
+     "Pia mater",
+     "Spinal cord"
+    ],
+    "note": "Epidural = שומן וכלי דם; subarachnoid = CSF."
+   }
+  ]
+ }
+}

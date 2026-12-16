@@ -1,0 +1,510 @@
+{
+ "id": "alkanes",
+ "subject": "chem",
+ "group": "org",
+ "title": "אלקנים",
+ "en": "8.2 Alkanes",
+ "summary": "\n<h3>מה זה אלקן?</h3>\n<ul>\n<li>תרכובת של <b>פחמן ומימן בלבד</b>, עם <b>קשרים יחידים בלבד</b> (C–C ו-C–H).</li>\n<li><b>Saturated hydrocarbon</b> (פחמימן רווי): יש בה המספר <b>המקסימלי</b> של אטומי H לאורך השרשרת.</li>\n</ul>\n<div class=\"formula\">Alkane: CₙH₂ₙ₊₂   ·   CH₄ (n=1) · C₂H₆ (n=2) · C₃H₈ (n=3) · C₇H₁₆ (n=7)</div>\n\n<h3>סיווג אטומי פחמן</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>קשור ישירות ל-</th></tr>\n<tr><td><b>Primary</b> (1°)</td><td>פחמן <b>אחד</b> אחר</td></tr>\n<tr><td><b>Secondary</b> (2°)</td><td><b>שני</b> פחמנים</td></tr>\n<tr><td><b>Tertiary</b> (3°)</td><td><b>שלושה</b> פחמנים</td></tr>\n<tr><td><b>Quaternary</b> (4°)</td><td><b>ארבעה</b> פחמנים</td></tr></table></div>\n<div class=\"tip\">סופרים רק <b>פחמנים</b> שקשורים ישירות – לא מימנים. ב-CH₃ בקצה השרשרת: primary.</div>\n\n<h3>שם הבסיס – מספר הפחמנים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>C</th><th>Prefix</th><th>Alkane</th><th>C</th><th>Prefix</th><th>Alkane</th></tr>\n<tr><td>1</td><td>meth-</td><td>methane</td><td>6</td><td>hex-</td><td>hexane</td></tr>\n<tr><td>2</td><td>eth-</td><td>ethane</td><td>7</td><td>hept-</td><td>heptane</td></tr>\n<tr><td>3</td><td>prop-</td><td>propane</td><td>8</td><td>oct-</td><td>octane</td></tr>\n<tr><td>4</td><td>but-</td><td>butane</td><td>9</td><td>non-</td><td>nonane</td></tr>\n<tr><td>5</td><td>pent-</td><td>pentane</td><td>10</td><td>dec-</td><td>decane</td></tr></table></div>\n<p>קבוצה מסועפת = <b>alkyl group</b>: ‏‎-ane ← ‎-yl. ‏methyl (–CH₃), ‏ethyl (–C₂H₅), ‏propyl (–CH₂CH₂CH₃), ‏isopropyl (–CH(CH₃)₂).</p>\n\n<h3>מתן שם לפי IUPAC – הסדר</h3>\n<ol>\n<li><b>שרשרת הבסיס</b> = השרשרת הרציפה <b>הארוכה ביותר</b>. כיפופים בשרטוט לא קוטעים אותה! ‏prefix + ‎-ane.</li>\n<li>כל הסתעפות מהשרשרת = <b>substituent</b> (alkyl group).</li>\n<li><b>מספור</b>: מתחילים מהקצה <b>הקרוב ביותר להסתעפות</b>. אם יש תיקו – מכריעה ההסתעפות הבאה.</li>\n<li>כותבים: <b>מיקום-שם המתמיר + שם הבסיס</b> (2-methylpentane).</li>\n<li>כמה מתמירים: לפי <b>סדר האלף-בית</b>, עם מקפים.</li>\n<li>מתמירים זהים: מספרים מופרדים ב<b>פסיקים</b> (2,7) + ‏<b>di</b> (2), ‏<b>tri</b> (3), ‏<b>tetra</b> (4).</li>\n<li><b>di/tri/tetra לא נחשבים</b> בסדר האלף-בית: ethyl לפני dimethyl. (iso כן נחשב: isopropyl נכתב תחת i.)</li>\n</ol>\n<div class=\"formula\">4-ethyl-2,7-dimethyloctane   ·   2,2-dimethylpentane   ·   2,2,4-trimethylhexane</div>\n<div class=\"tip\">סימני פיסוק: <b>מספר-מספר</b> ← פסיק (2,2). ‏<b>מספר-מילה</b> ← מקף (2-methyl). ‏המתמיר האחרון נצמד לבסיס בלי רווח (dimethyloctane).</div>\n<ul>\n<li>CH₃–(CH₂)₈–CH₃ = 1 + 8 + 1 = 10 פחמנים ← <b>decane</b>.</li>\n<li>שרשרת ארוכה יותר \"מסתתרת\" דרך הסתעפות: מה שנראה כמו 3-ethylhexane הוא בעצם 3-methylheptane. תמיד לחפש את הדרך הארוכה ביותר.</li>\n<li>שני מתמירים שונים על אותו פחמן: 4-ethyl-4-methyloctane (גם כאן אלף-בית).</li>\n</ul>\n\n<h3>תגובות של אלקנים</h3>\n<ul>\n<li>קשרי C–C קשים לשבירה ← אלקנים הם המשפחה <b>הכי פחות ריאקטיבית</b>.</li>\n<li><b>Substitution – halogenation</b>: אטום H מוחלף בהלוגן, ב<b>חום או אור</b>. המנגנון: <b>free radicals</b>.</li>\n</ul>\n<div class=\"formula\">CH₄ + Cl₂ → CH₃Cl + HCl   (heat or light)</div>\n<ul>\n<li><b>Combustion</b> (בעירה) = תגובה עם O₂ ← CO₂ + H₂O + אנרגיה.</li>\n</ul>\n<div class=\"formula\">CH₄ + 2O₂ → CO₂ + 2H₂O   ·   2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O   ·   C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O</div>\n<div class=\"tip\">איזון מהיר: ‏CₙH₂ₙ₊₂ ← ‏<b>n CO₂ + (n+1) H₂O</b>. מאזנים קודם C, אחר כך H, ובסוף O.</div>\n<ul><li><b>Incomplete combustion</b> – חסר חמצן ← H₂O + <b>CO</b> (במקום CO₂).</li><li>מתאן = גז טבעי (חשמל וחימום). בוטאן = גז בישול ומציתים.</li></ul>\n\n<h3>תכונות פיזיקליות ושימושים</h3>\n<ul>\n<li><b>לא קוטביים</b> ← רק כוחות <b>London dispersion</b> חלשים.</li>\n<li>נקודות רתיחה והיתוך <b>עולות עם גודל המולקולה</b>.</li>\n<li><b>לא מתמוססים במים</b>; מתמוססים בממסים לא קוטביים.</li>\n<li><b>פחות צפופים ממים</b> ← צפים.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>C</th><th>מצב בטמפ' החדר</th><th>שימוש</th></tr>\n<tr><td>1–4</td><td>גז</td><td>דלק לחימום</td></tr>\n<tr><td>5–8</td><td>נוזל נדיף</td><td>בנזין (gasoline)</td></tr>\n<tr><td>9–17</td><td>נוזל, רתיחה גבוהה יותר</td><td>kerosene, diesel, jet fuel</td></tr>\n<tr><td>18+</td><td>מוצק שעווני</td><td><b>Paraffins</b> – ציפוי פירות וירקות</td></tr></table></div>\n\n<h3>Cycloalkanes</h3>\n<ul>\n<li>שרשרת סגורה לטבעת. נוסחה: <b>CₙH₂ₙ</b> (2 מימנים פחות מהאלקן).</li>\n<li><b>Cyclopropane</b> (60°) ו-<b>cyclobutane</b> (90°) – רחוקות מ-109.5° ← <b>לא יציבות ומאוד ריאקטיביות</b>.</li>\n<li><b>Cyclopentane</b> ו-<b>cyclohexane</b> – זוויות כמעט אידיאליות; נפוצות במולקולות ביולוגיות.</li>\n</ul>\n<ol>\n<li>שם: <b>cyclo</b> + שם האלקן עם אותו מספר פחמנים.</li>\n<li>מתמיר <b>אחד</b> ← בלי מספר: <b>methylcyclohexane</b>.</li>\n<li>כמה מתמירים: פחמן 1 = המתמיר <b>הראשון באלף-בית</b>; ממשיכים בכיוון של המתמיר <b>הקרוב הבא</b>: <b>1-ethyl-3-methylcyclohexane</b>.</li>\n</ol>\n<div class=\"formula\">1-isopropyl-1-propylcyclohexane   (i before p)</div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>CₙH₂ₙ זה <b>לא</b> אלקן פתוח – זה cycloalkane (או alkene). C₁₉H₄₀ אלקן; C₂₀H₄₀ לא.</li>\n<li>לבדוק אם השרשרת הכי ארוכה \"מתכופפת\" דרך הסתעפות – שמות כמו 2-ethyl... או 1-methyl... הם כמעט תמיד שגויים.</li>\n<li>di/tri לא משנים את סדר האלף-בית. ‏2-dimethyl ‏לא תקין – צריך 2,2-dimethyl.</li>\n<li>Quaternary = 4 פחמנים שכנים, לא 4 מימנים.</li>\n<li>בעירה לא שלמה ← CO.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is an alkane?</h3>\n<ul>\n<li>A compound of <b>carbon and hydrogen only</b>, with <b>single bonds only</b> (C–C and C–H).</li>\n<li><b>Saturated hydrocarbon</b>: it holds the <b>maximum</b> number of H atoms for its chain.</li>\n</ul>\n<div class=\"formula\">Alkane: CₙH₂ₙ₊₂   ·   CH₄ (n=1) · C₂H₆ (n=2) · C₃H₈ (n=3) · C₇H₁₆ (n=7)</div>\n\n<h3>Classifying carbon atoms</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Directly bonded to</th></tr>\n<tr><td><b>Primary</b> (1°)</td><td><b>one</b> other carbon</td></tr>\n<tr><td><b>Secondary</b> (2°)</td><td><b>two</b> carbons</td></tr>\n<tr><td><b>Tertiary</b> (3°)</td><td><b>three</b> carbons</td></tr>\n<tr><td><b>Quaternary</b> (4°)</td><td><b>four</b> carbons</td></tr></table></div>\n<div class=\"tip\">Count only directly bonded <b>carbons</b> – not hydrogens. A CH₃ at the end of a chain is primary.</div>\n\n<h3>Base name – number of carbons</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>C</th><th>Prefix</th><th>Alkane</th><th>C</th><th>Prefix</th><th>Alkane</th></tr>\n<tr><td>1</td><td>meth-</td><td>methane</td><td>6</td><td>hex-</td><td>hexane</td></tr>\n<tr><td>2</td><td>eth-</td><td>ethane</td><td>7</td><td>hept-</td><td>heptane</td></tr>\n<tr><td>3</td><td>prop-</td><td>propane</td><td>8</td><td>oct-</td><td>octane</td></tr>\n<tr><td>4</td><td>but-</td><td>butane</td><td>9</td><td>non-</td><td>nonane</td></tr>\n<tr><td>5</td><td>pent-</td><td>pentane</td><td>10</td><td>dec-</td><td>decane</td></tr></table></div>\n<p>A branch = <b>alkyl group</b>: -ane → -yl. methyl (–CH₃), ethyl (–C₂H₅), propyl (–CH₂CH₂CH₃), isopropyl (–CH(CH₃)₂).</p>\n\n<h3>IUPAC naming – the order</h3>\n<ol>\n<li><b>Base chain</b> = the <b>longest continuous</b> chain. Bends in the drawing do not break it! prefix + -ane.</li>\n<li>Every branch from the chain = a <b>substituent</b> (alkyl group).</li>\n<li><b>Numbering</b>: start at the end <b>closest to a branch</b>. In a tie, the next branch decides.</li>\n<li>Write: <b>position-substituent name + base name</b> (2-methylpentane).</li>\n<li>Several substituents: in <b>alphabetical order</b>, with hyphens.</li>\n<li>Identical substituents: numbers separated by <b>commas</b> (2,7) + <b>di</b> (2), <b>tri</b> (3), <b>tetra</b> (4).</li>\n<li><b>di/tri/tetra are ignored</b> for alphabetical order: ethyl before dimethyl. (iso does count: isopropyl is filed under i.)</li>\n</ol>\n<div class=\"formula\">4-ethyl-2,7-dimethyloctane   ·   2,2-dimethylpentane   ·   2,2,4-trimethylhexane</div>\n<div class=\"tip\">Punctuation: <b>number-number</b> → comma (2,2). <b>number-word</b> → hyphen (2-methyl). The last substituent is joined to the base with no space (dimethyloctane).</div>\n<ul>\n<li>CH₃–(CH₂)₈–CH₃ = 1 + 8 + 1 = 10 carbons → <b>decane</b>.</li>\n<li>A longer chain can “hide” through a branch: what looks like 3-ethylhexane drawn one way may really be 3-methylheptane. Always look for the longest path.</li>\n<li>Two different substituents on the same carbon: 4-ethyl-4-methyloctane (alphabetical here too).</li>\n</ul>\n\n<h3>Reactions of alkanes</h3>\n<ul>\n<li>C–C bonds are hard to break → alkanes are the <b>least reactive</b> family.</li>\n<li><b>Substitution – halogenation</b>: an H atom is replaced by a halogen, with <b>heat or light</b>. Mechanism: <b>free radicals</b>.</li>\n</ul>\n<div class=\"formula\">CH₄ + Cl₂ → CH₃Cl + HCl   (heat or light)</div>\n<ul><li><b>Combustion</b> = reaction with O₂ → CO₂ + H₂O + energy.</li></ul>\n<div class=\"formula\">CH₄ + 2O₂ → CO₂ + 2H₂O   ·   2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O   ·   C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O</div>\n<div class=\"tip\">Quick balancing: CₙH₂ₙ₊₂ → <b>n CO₂ + (n+1) H₂O</b>. Balance C first, then H, and O last.</div>\n<ul><li><b>Incomplete combustion</b> – not enough oxygen → H₂O + <b>CO</b> (instead of CO₂).</li><li>Methane = natural gas (electricity and heating). Butane = cooking gas and lighters.</li></ul>\n\n<h3>Physical properties and uses</h3>\n<ul>\n<li><b>Nonpolar</b> → only weak <b>London dispersion</b> forces.</li>\n<li>Melting and boiling points <b>increase with molecular size</b>.</li>\n<li><b>Insoluble in water</b>; soluble in nonpolar solvents.</li>\n<li><b>Less dense than water</b> → they float.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>C</th><th>State at room temperature</th><th>Use</th></tr>\n<tr><td>1–4</td><td>Gas</td><td>Heating fuel</td></tr>\n<tr><td>5–8</td><td>Volatile liquid</td><td>Gasoline</td></tr>\n<tr><td>9–17</td><td>Liquid, higher boiling point</td><td>Kerosene, diesel, jet fuel</td></tr>\n<tr><td>18+</td><td>Waxy solid</td><td><b>Paraffins</b> – coating fruits and vegetables</td></tr></table></div>\n\n<h3>Cycloalkanes</h3>\n<ul>\n<li>The chain closes into a ring. Formula: <b>CₙH₂ₙ</b> (two H fewer than the alkane).</li>\n<li><b>Cyclopropane</b> (60°) and <b>cyclobutane</b> (90°) – far from 109.5° → <b>unstable and very reactive</b>.</li>\n<li><b>Cyclopentane</b> and <b>cyclohexane</b> – nearly ideal angles; common in biological molecules.</li>\n</ul>\n<ol>\n<li>Name: <b>cyclo</b> + the alkane name with the same number of carbons.</li>\n<li><b>One</b> substituent → no number: <b>methylcyclohexane</b>.</li>\n<li>Several substituents: carbon 1 = the substituent <b>first in the alphabet</b>; continue toward the <b>next closest</b> substituent: <b>1-ethyl-3-methylcyclohexane</b>.</li>\n</ol>\n<div class=\"formula\">1-isopropyl-1-propylcyclohexane   (i before p)</div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>CₙH₂ₙ is <b>not</b> an open-chain alkane – it is a cycloalkane (or an alkene). C₁₉H₄₀ is an alkane; C₂₀H₄₀ is not.</li>\n<li>Check whether the longest chain “bends” through a branch – names like 2-ethyl… or 1-methyl… are almost always wrong.</li>\n<li>di/tri do not change alphabetical order. 2-dimethyl is invalid – it must be 2,2-dimethyl.</li>\n<li>Quaternary = 4 neighboring carbons, not 4 hydrogens.</li>\n<li>Incomplete combustion → CO.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Alkane",
+   "Hydrocarbon with only C–C and C–H single bonds"
+  ],
+  [
+   "Saturated hydrocarbon",
+   "Contains the maximum number of H atoms for its carbon chain"
+  ],
+  [
+   "Alkane general formula",
+   "CₙH₂ₙ₊₂"
+  ],
+  [
+   "Cycloalkane general formula",
+   "CₙH₂ₙ"
+  ],
+  [
+   "Primary carbon",
+   "Bonded directly to ONE other carbon"
+  ],
+  [
+   "Secondary carbon",
+   "Bonded directly to TWO other carbons"
+  ],
+  [
+   "Tertiary carbon",
+   "Bonded directly to THREE other carbons"
+  ],
+  [
+   "Quaternary carbon",
+   "Bonded directly to FOUR other carbons"
+  ],
+  [
+   "IUPAC",
+   "International Union of Pure and Applied Chemistry – defines the naming rules"
+  ],
+  [
+   "Prefixes 1–5",
+   "meth-, eth-, prop-, but-, pent-"
+  ],
+  [
+   "Prefixes 6–10",
+   "hex-, hept-, oct-, non-, dec-"
+  ],
+  [
+   "Base (parent) chain",
+   "The longest continuous carbon chain – bends do not break it"
+  ],
+  [
+   "Where does numbering start?",
+   "At the end closest to the first branch; in a tie, the next branch decides"
+  ],
+  [
+   "Order of several different substituents",
+   "Alphabetical, separated by hyphens"
+  ],
+  [
+   "di / tri / tetra",
+   "2 / 3 / 4 identical substituents – ignored for alphabetical order"
+  ],
+  [
+   "Heptane formula",
+   "C₇H₁₆"
+  ],
+  [
+   "CH₃–(CH₂)₈–CH₃",
+   "Decane (10 carbons)"
+  ],
+  [
+   "Halogenation of alkanes",
+   "Substitution of H by a halogen, with heat or light; free-radical mechanism"
+  ],
+  [
+   "Complete combustion products",
+   "CO₂ + H₂O + energy"
+  ],
+  [
+   "Incomplete combustion products",
+   "CO + H₂O (not enough O₂)"
+  ],
+  [
+   "Complete combustion of C₅H₁₂",
+   "C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O"
+  ],
+  [
+   "Intermolecular forces in alkanes",
+   "Only weak London dispersion forces (nonpolar)"
+  ],
+  [
+   "Alkane boiling point trend",
+   "Increases with molecular size"
+  ],
+  [
+   "Alkanes and water",
+   "Insoluble and less dense – they float"
+  ],
+  [
+   "Alkanes with 1–4 carbons",
+   "Gases at room temperature – heating fuels"
+  ],
+  [
+   "Alkanes with 18+ carbons",
+   "Waxy solids – paraffins"
+  ],
+  [
+   "Cyclopropane / cyclobutane",
+   "Bond angles 60° / 90° – unstable and very reactive"
+  ],
+  [
+   "Naming a cycloalkane with one substituent",
+   "No number needed (e.g., methylcyclohexane)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A carbon atom bonded directly to four other carbon atoms is:",
+   "o": [
+    "Secondary",
+    "Tertiary",
+    "Primary",
+    "Quaternary"
+   ],
+   "a": 3,
+   "e": "סופרים פחמנים שקשורים ישירות: 4 ← quaternary.",
+   "eEn": "Count directly bonded carbons: 4 → quaternary."
+  },
+  {
+   "q": "A carbon atom bonded directly to two other carbon atoms is:",
+   "o": [
+    "Quaternary",
+    "Primary",
+    "Secondary",
+    "Tertiary"
+   ],
+   "a": 2,
+   "e": "2 שכנים פחמניים ← secondary (2°).",
+   "eEn": "2 carbon neighbors → secondary (2°)."
+  },
+  {
+   "q": "In 2-methylpropane, (CH₃)₂CH–CH₃, the central carbon is:",
+   "o": [
+    "Quaternary",
+    "Primary",
+    "Secondary",
+    "Tertiary"
+   ],
+   "a": 3,
+   "e": "הפחמן המרכזי קשור לשלושה CH₃ ← tertiary.",
+   "eEn": "The central carbon is bonded to three CH₃ groups → tertiary."
+  },
+  {
+   "q": "Which of the following is the correct molecular formula for heptane?",
+   "o": [
+    "C₅H₁₂",
+    "C₇H₁₆",
+    "C₆H₁₄",
+    "C₈H₁₈"
+   ],
+   "a": 1,
+   "e": "hept = 7; ‏2n + 2 = 16 ← C₇H₁₆.",
+   "eEn": "hept = 7; 2n + 2 = 16 → C₇H₁₆."
+  },
+  {
+   "q": "What is the name of the molecule CH₃–(CH₂)₈–CH₃?",
+   "o": [
+    "Nonane",
+    "Hexane",
+    "Octane",
+    "Decane"
+   ],
+   "a": 3,
+   "e": "1 + 8 + 1 = 10 פחמנים ← dec ← decane.",
+   "eEn": "1 + 8 + 1 = 10 carbons → dec → decane."
+  },
+  {
+   "q": "Alkanes are called saturated hydrocarbons because they:",
+   "o": [
+    "Contain at least one double bond",
+    "Contain the maximum number of hydrogen atoms for their carbon chain",
+    "Dissolve easily in water",
+    "Are always cyclic"
+   ],
+   "a": 1,
+   "e": "רק קשרים יחידים ← אין מקום ל-H נוספים.",
+   "eEn": "Only single bonds → no room for more H."
+  },
+  {
+   "q": "Which of the following represents the molecular formula of a non-cyclic alkane?",
+   "o": [
+    "C₁₉H₄₀",
+    "All of them",
+    "C₂₀H₄₀",
+    "C₁₅H₃₀"
+   ],
+   "a": 0,
+   "e": "אלקן פתוח: CₙH₂ₙ₊₂. עבור n = 19: ‏2·19 + 2 = 40. השאר CₙH₂ₙ ← טבעות.",
+   "eEn": "Open-chain alkane: CₙH₂ₙ₊₂. For n = 19: 2·19 + 2 = 40. The others are CₙH₂ₙ → rings."
+  },
+  {
+   "q": "What is the IUPAC name of CH₃–C(CH₃)₂–CH₂–CH₂–CH₃?",
+   "o": [
+    "2,2-dimethylpentane",
+    "Heptane",
+    "1,1,1-trimethylbutane",
+    "2-dimethylpentane"
+   ],
+   "a": 0,
+   "e": "שרשרת של 5 ← pentane; שני methyl על פחמן 2 ← 2,2-dimethylpentane. \"2-dimethyl\" חסר מספר.",
+   "eEn": "5-carbon chain → pentane; two methyls on carbon 2 → 2,2-dimethylpentane. “2-dimethyl” is missing a number."
+  },
+  {
+   "q": "What is the IUPAC name of CH₃–C(CH₃)₂–CH₂–CH(CH₃)–CH₂–CH₃?",
+   "o": [
+    "3,5,5-trimethylhexane",
+    "2,2,4-trimethylhexane",
+    "4-ethyl-2,2-dimethylpentane",
+    "2-ethyl-4,4-dimethylpentane"
+   ],
+   "a": 1,
+   "e": "השרשרת הארוכה היא 6 פחמנים (דרך ה-ethyl). מספור משמאל ← methyl על 2, 2, 4.",
+   "eEn": "The longest chain has 6 carbons (through the ethyl). Numbering from the left → methyls on 2, 2, 4."
+  },
+  {
+   "q": "A carbon atom is bonded to an ethyl, a methyl, a propyl and a butyl group. The correct name of the molecule is:",
+   "o": [
+    "4-ethyl-4-methyloctane",
+    "3-methyl-3-propylheptane",
+    "2-ethyl-2-propylhexane",
+    "4-methyl-4-ethyloctane"
+   ],
+   "a": 0,
+   "e": "שרשרת הבסיס: butyl + C + propyl = 8 ← octane. על פחמן 4: ethyl ו-methyl, לפי אלף-בית: 4-ethyl-4-methyloctane.",
+   "eEn": "Base chain: butyl + C + propyl = 8 → octane. On carbon 4: ethyl and methyl, alphabetically: 4-ethyl-4-methyloctane."
+  },
+  {
+   "q": "A 6-carbon chain carries an ethyl group on carbon 3. Its correct IUPAC name is:",
+   "o": [
+    "3-ethylhexane",
+    "2-ethylhexane",
+    "4-ethylhexane",
+    "3-methylheptane"
+   ],
+   "a": 0,
+   "e": "ethyl על פחמן 3 לא מאריך את השרשרת מעבר ל-6, ומספרים מהקצה הקרוב ← 3-ethylhexane. (ethyl על פחמן 2 כן היה מאריך ל-7!)",
+   "eEn": "An ethyl on carbon 3 does not extend the chain beyond 6, and we number from the near end → 3-ethylhexane. (An ethyl on carbon 2 would extend it to 7!)"
+  },
+  {
+   "q": "What is the correct IUPAC name for a 5-carbon chain with an ethyl group on carbon 2?",
+   "o": [
+    "2-methylhexane",
+    "3-methylhexane",
+    "1-propylbutane",
+    "2-ethylpentane"
+   ],
+   "a": 1,
+   "e": "ה-ethyl מאריך את השרשרת ל-6 פחמנים. מספור מהקצה הקרוב ← methyl על פחמן 3.",
+   "eEn": "The ethyl extends the chain to 6 carbons. Numbering from the near end → methyl on carbon 3."
+  },
+  {
+   "q": "In the name 4-ethyl-2,7-dimethyloctane, ethyl is written before dimethyl because:",
+   "o": [
+    "Prefixes such as di are ignored, and e comes before m",
+    "Ethyl always comes first",
+    "The ethyl group has the lowest number",
+    "Ethyl is the larger group"
+   ],
+   "a": 0,
+   "e": "מסדרים לפי שם המתמיר עצמו (ethyl, methyl), בלי di/tri.",
+   "eEn": "Order by the substituent name itself (ethyl, methyl), ignoring di/tri."
+  },
+  {
+   "q": "When numbering the base chain of an alkane, you start from the end that:",
+   "o": [
+    "Gives the largest numbers",
+    "Is on the left of the drawing",
+    "Has the longest substituent",
+    "Is closest to the first branch"
+   ],
+   "a": 3,
+   "e": "אם יש תיקו – ההסתעפות הבאה מכריעה.",
+   "eEn": "In a tie, the next branch decides."
+  },
+  {
+   "q": "The balanced equation for the complete combustion of C₅H₁₂ gives:",
+   "o": [
+    "10CO₂ and 12H₂O",
+    "CO₂ only",
+    "5CO₂ and 5H₂O",
+    "5CO₂ and 6H₂O"
+   ],
+   "a": 3,
+   "e": "5 פחמנים ← 5CO₂; ‏12 מימנים ← 6H₂O; ‏O₂ = (10 + 6)/2 = 8.",
+   "eEn": "5 carbons → 5CO₂; 12 hydrogens → 6H₂O; O₂ = (10 + 6)/2 = 8."
+  },
+  {
+   "q": "Incomplete combustion of an alkane produces:",
+   "o": [
+    "CO₂ and H₂",
+    "Only CO₂",
+    "C and O₂",
+    "CO and H₂O"
+   ],
+   "a": 3,
+   "e": "חסר חמצן ← CO במקום CO₂.",
+   "eEn": "Not enough oxygen → CO instead of CO₂."
+  },
+  {
+   "q": "Methane reacts with chlorine gas in the presence of light to form chloromethane. This reaction is:",
+   "o": [
+    "Substitution (halogenation) via free radicals",
+    "Addition",
+    "Combustion",
+    "Elimination"
+   ],
+   "a": 0,
+   "e": "H הוחלף ב-Cl; המנגנון הוא רדיקלים חופשיים.",
+   "eEn": "An H was replaced by Cl; the mechanism involves free radicals."
+  },
+  {
+   "q": "Which statement about alkanes is FALSE?",
+   "o": [
+    "They are nonpolar",
+    "They float on water",
+    "They dissolve well in water",
+    "Their boiling points increase with chain length"
+   ],
+   "a": 2,
+   "e": "לא קוטביים ← לא מתמוססים במים, רק בממסים לא קוטביים.",
+   "eEn": "Nonpolar → insoluble in water, soluble only in nonpolar solvents."
+  },
+  {
+   "q": "Alkanes with 18 or more carbon atoms at room temperature are:",
+   "o": [
+    "Volatile liquids used in gasoline",
+    "Waxy solids called paraffins",
+    "Liquids used in jet fuel",
+    "Gases used for heating"
+   ],
+   "a": 1,
+   "e": "1–4 גז · 5–8 בנזין · 9–17 kerosene/diesel/jet · ‏18+ paraffins.",
+   "eEn": "1–4 gas · 5–8 gasoline · 9–17 kerosene/diesel/jet · 18+ paraffins."
+  },
+  {
+   "q": "Cyclopropane is very reactive because:",
+   "o": [
+    "It has a triple bond",
+    "It is polar",
+    "It contains oxygen",
+    "Its 60° bond angles are far from the ideal 109.5°"
+   ],
+   "a": 3,
+   "e": "זוויות קטנות ← מתח בטבעת ← לא יציב.",
+   "eEn": "Small angles → ring strain → unstable."
+  },
+  {
+   "q": "What is the IUPAC name of a cyclohexane ring with a propyl and an isopropyl group on the same carbon?",
+   "o": [
+    "1-isopropyl-1-propylcyclohexane",
+    "Isopropylpropylcyclohexane",
+    "1-propyl-1-isopropylcyclohexane",
+    "1,1-dipropylcyclohexane"
+   ],
+   "a": 0,
+   "e": "שני המתמירים על פחמן 1; ‏i לפני p באלף-בית.",
+   "eEn": "Both substituents are on carbon 1; i comes before p in the alphabet."
+  },
+  {
+   "q": "A cyclohexane with a methyl on one carbon and an ethyl two carbons away is named:",
+   "o": [
+    "1-methyl-3-ethylcyclohexane",
+    "3-ethyl-1-methylcyclohexane",
+    "1-ethyl-5-methylcyclohexane",
+    "1-ethyl-3-methylcyclohexane"
+   ],
+   "a": 3,
+   "e": "פחמן 1 = המתמיר הראשון באלף-בית (ethyl), וממשיכים לכיוון ה-methyl הקרוב ← 3.",
+   "eEn": "Carbon 1 = the substituent first in the alphabet (ethyl), then continue toward the nearby methyl → 3."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "carbons",
+    "t": "סוגי הפחמנים ב-2,2,4-trimethylhexane"
+   }
+  ],
+  "sort": [
+   {
+    "t": "איזה סוג פחמן?",
+    "bins": {
+     "p": "Primary",
+     "s": "Secondary",
+     "t": "Tertiary",
+     "q": "Quaternary"
+    },
+    "items": [
+     [
+      "A CH₃ at the end of a chain",
+      "p"
+     ],
+     [
+      "A CH₂ in the middle of a chain",
+      "s"
+     ],
+     [
+      "A CH bonded to three carbons",
+      "t"
+     ],
+     [
+      "A C with no H, bonded to four carbons",
+      "q"
+     ],
+     [
+      "Each carbon of ethane",
+      "p"
+     ],
+     [
+      "The middle carbon of propane",
+      "s"
+     ],
+     [
+      "The central carbon of 2-methylpropane",
+      "t"
+     ],
+     [
+      "Carbon 2 of 2,2-dimethylpropane",
+      "q"
+     ],
+     [
+      "Each carbon of cyclohexane",
+      "s",
+      "בטבעת כל פחמן קשור לשני פחמנים."
+     ]
+    ]
+   },
+   {
+    "t": "מה המצב בטמפרטורת החדר?",
+    "bins": {
+     "g": "Gas",
+     "l": "Liquid",
+     "s": "Waxy solid"
+    },
+    "items": [
+     [
+      "Methane (C₁)",
+      "g"
+     ],
+     [
+      "Propane (C₃)",
+      "g"
+     ],
+     [
+      "Butane (C₄)",
+      "g",
+      "1–4 פחמנים – גזים, דלק לחימום."
+     ],
+     [
+      "Pentane (C₅)",
+      "l"
+     ],
+     [
+      "Octane (C₈) – gasoline",
+      "l"
+     ],
+     [
+      "Decane (C₁₀)",
+      "l"
+     ],
+     [
+      "C₁₄ – diesel / kerosene",
+      "l"
+     ],
+     [
+      "C₂₀ – paraffin",
+      "s",
+      "18 פחמנים ומעלה – מוצק שעווני."
+     ],
+     [
+      "C₂₅H₅₂",
+      "s"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מתן שם לאלקן לפי IUPAC",
+    "steps": [
+     "Find the longest continuous carbon chain",
+     "Name the base: prefix + -ane",
+     "Identify the substituents (alkyl groups)",
+     "Number from the end closest to the first branch",
+     "Give each substituent a position number",
+     "Use di / tri / tetra for identical groups",
+     "List substituents alphabetically before the base name"
+    ],
+    "note": "di / tri / tetra לא נחשבים בסדר האלף-בית."
+   }
+  ]
+ }
+}

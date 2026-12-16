@@ -1,0 +1,57 @@
+/* Colors and shapes of the interactive diagrams ("where is it?" games). Ported from the old app. */
+:root{
+  --a1:#fbd0df; --a2:#d6e6fb; --a3:#e4d8f7; --a4:#d5efe1; --a5:#fde4c4; --a6:#fff7ec;
+  --line:#8a6476; --gm:#d9c3cf; --wm:#fffaf3; --act:#6fa8dc; --myo:#e0628f; --ttn:#9b7fd0;
+  --mac:#f3cf61; --vesl:#d6455d; --hair:#5a3a2a; --nrv:#c47a12; --fat:#fbe6a2; --thy:#57a66b;
+}
+:root[data-theme="dark"]{
+    --a1:#5b2a41; --a2:#263a57; --a3:#3c2f5a; --a4:#1f4536; --a5:#4f3a22; --a6:#3a2b25;
+    --line:#d6a9bf; --gm:#4b2e3d; --wm:#8a7480; --act:#7fb6e6; --myo:#ff7aa8; --ttn:#b9a0ec;
+    --mac:#a8862a; --vesl:#ff7d91; --hair:#e8c9a8; --nrv:#f0a640; --fat:#6b5a24; --thy:#5fbf7c;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+    --a1:#5b2a41; --a2:#263a57; --a3:#3c2f5a; --a4:#1f4536; --a5:#4f3a22; --a6:#3a2b25;
+    --line:#d6a9bf; --gm:#4b2e3d; --wm:#8a7480; --act:#7fb6e6; --myo:#ff7aa8; --ttn:#b9a0ec;
+    --mac:#a8862a; --vesl:#ff7d91; --hair:#e8c9a8; --nrv:#f0a640; --fat:#6b5a24; --thy:#5fbf7c;
+}}
+.lab-svg{width:100%;height:auto;display:block;direction:ltr;touch-action:manipulation;-webkit-tap-highlight-color:transparent;background:var(--surface);border-radius:16px;border:1px solid var(--rule)}
+.lab-svg [data-p]{cursor:pointer}
+.lab-svg .s{stroke:var(--line);stroke-width:1.4}
+.lab-svg .hz{fill:transparent;stroke:transparent}
+.lab-svg .f1{fill:var(--a1)} .lab-svg .f2{fill:var(--a2)} .lab-svg .f3{fill:var(--a3)}
+.lab-svg .f4{fill:var(--a4)} .lab-svg .f5{fill:var(--a5)} .lab-svg .f6{fill:var(--a6)}
+.lab-svg .ax{stroke:var(--line)} .lab-svg .gm{fill:var(--gm)} .lab-svg .wm{fill:var(--wm)}
+.lab-svg .wml{stroke:var(--line);opacity:.8}
+.lab-svg .act{fill:var(--act)} .lab-svg .act-l{stroke:var(--act);stroke-width:2.5}
+.lab-svg .myo{fill:var(--myo)} .lab-svg .myo-l{stroke:var(--myo);stroke-width:2.5}
+.lab-svg .ttn-l{stroke:var(--ttn);stroke-width:2.5} .lab-svg .zl{fill:var(--line)}
+.lab-svg .brk{stroke-width:2.5}
+.lab-svg .rt{stroke:var(--nrv)} .lab-svg .rt2{stroke:var(--rose)}
+.lab-svg .bgf{fill:var(--surface)}
+.lab-svg .sul{stroke:var(--line);stroke-width:2.5;stroke-linecap:round}
+.lab-svg .zone1{fill:var(--a3);opacity:.85} .lab-svg .zone2{fill:var(--rose-2);opacity:.6}
+.lab-svg .zone3{fill:var(--act);opacity:.55} .lab-svg .zone4{fill:var(--mac);opacity:.85}
+.lab-svg .chor{fill:var(--myo);opacity:.75} .lab-svg .mac{fill:var(--mac)} .lab-svg .disc{fill:var(--wm)}
+.lab-svg .lens{fill:var(--a2);opacity:.9} .lab-svg .iris{fill:var(--thy)} .lab-svg .ves{fill:var(--vesl)}
+.lab-svg .vein{fill:var(--act)} .lab-svg .vesf{fill:var(--a1)}
+.lab-svg .tube{stroke:var(--a3);stroke:var(--ttn);opacity:.75} .lab-svg .skin{fill:var(--a6)}
+.lab-svg .tmc{stroke:var(--rose)} .lab-svg .bone{stroke:var(--line)} .lab-svg .bonef{fill:var(--wm)}
+.lab-svg .bonel{stroke:var(--line);opacity:.45}
+.lab-svg .hyp{fill:var(--a6)} .lab-svg .fat{fill:var(--fat)} .lab-svg .corn{fill:var(--a6);opacity:.9}
+.lab-svg .bas{stroke:var(--plum)} .lab-svg .vesl{stroke:var(--vesl)} .lab-svg .gland{stroke:var(--act)}
+.lab-svg .fol{fill:var(--a5)} .lab-svg .pap2{fill:var(--vesl);opacity:.6} .lab-svg .nrv{stroke:var(--nrv)}
+.lab-svg .hair{fill:var(--hair)} .lab-svg .sebc{fill:var(--mac)} .lab-svg .musc{stroke:var(--myo);opacity:.85}
+.lab-svg .rec{fill:var(--a3)} .lab-svg .rec2{stroke:var(--nrv)}
+.lab-svg .memb{stroke:var(--line)} .lab-svg .dnal{stroke:var(--plum)} .lab-svg .ribo{fill:var(--plum)}
+.lab-svg .thy{fill:var(--thy)} .lab-svg .thyl{stroke:var(--thy)}
+.lab-svg .cbone{fill:var(--wm)} .lab-svg .mar{fill:var(--a1)} .lab-svg .cart{stroke:var(--act)}
+.lab-svg .perl{stroke:var(--plum)} .lab-svg .lac{fill:var(--line)}
+.lab-svg .orient text{font:600 11px "IBM Plex Sans Hebrew",sans-serif;fill:var(--ink-2);pointer-events:none}
+.lab-svg .lbls text{font:700 12px "IBM Plex Sans Hebrew",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--surface);stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
+.lab-svg .lbls line{stroke:var(--ink);stroke-width:1;opacity:.55;pointer-events:none}
+.lab-svg .sel{filter:drop-shadow(0 0 4px var(--rose)) drop-shadow(0 0 2px var(--rose))}
+.lab-svg .sel .s{stroke:var(--rose);stroke-width:2.5}
+.lab-svg .hit-ok{animation:hitok .9s}
+.lab-svg .hit-no{animation:hitno .7s}
+@keyframes hitok{0%,100%{filter:none}30%,70%{filter:drop-shadow(0 0 5px var(--sage)) drop-shadow(0 0 3px var(--sage))}}
+@keyframes hitno{0%,100%{filter:none}30%,70%{filter:drop-shadow(0 0 5px var(--berry)) drop-shadow(0 0 3px var(--berry))}}

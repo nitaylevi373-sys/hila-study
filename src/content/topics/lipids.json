@@ -1,0 +1,352 @@
+{
+ "id": "lipids",
+ "subject": "bio",
+ "group": "basic",
+ "title": "ליפידים",
+ "en": "1.9 Lipids",
+ "summary": "\n<h3>מבוא</h3>\n<ul>\n<li>ליפידים <b>אינם פולימרים אמיתיים</b> ואינם גדולים מספיק כדי להיות macromolecules.</li>\n<li>כולם <b>הידרופוביים</b> – לא מתערבבים עם מים. (<b>Hydrophilic</b> – מתערבב; <b>amphipathic</b> – צד אחד כן וצד אחד לא.)</li>\n<li>החשובים: <b>fats (triglycerides)</b>, <b>phospholipids</b>, <b>steroids</b>.</li>\n</ul>\n\n<h3>חומצות שומן</h3>\n<ul>\n<li>שלד פחמני ארוך – בדרך כלל <b>16 או 18</b> פחמנים – עם <b>קבוצה קרבוקסילית</b> בקצה.</li>\n<li>אורך: קצרה <b>עד 5</b> · בינונית <b>6–12</b> · ארוכה <b>13–21</b>.</li>\n<li>בסך הכל <b>הידרופובית</b>: השלד הארוך גובר על הקבוצה הקרבוקסילית ההידרופילית.</li>\n<li><b>Saturated</b> – רק קשרים יחידים, \"רוויה\" במימנים. <b>Unsaturated</b> – יש קשר כפול ← <b>כיפוף</b> בשרשרת.</li>\n</ul>\n\n<h3>שומנים – Triglycerides</h3>\n<ul>\n<li><b>Glycerol</b> (3 פחמנים, OH על כל אחד) + <b>3 חומצות שומן</b>.</li>\n<li>כל חומצה מחוברת ב-<b>ester linkage</b> (בין OH לקבוצה קרבוקסילית, בדהידרציה) ← <b>triacylglycerol</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Saturated fat</th><th>Unsaturated fat (oil)</th></tr>\n<tr><td>חומצות שומן</td><td>3 רוויות</td><td>לפחות אחת בלתי רוויה</td></tr>\n<tr><td>מקור</td><td>רוב <b>שומני בעלי החיים</b></td><td><b>צמחים ודגים</b></td></tr>\n<tr><td>זנבות</td><td>ישרים ← נארזים צפוף</td><td>מכופפים ← לא נארזים צפוף</td></tr>\n<tr><td>בטמפרטורת החדר</td><td><b>מוצק</b></td><td><b>נוזל</b></td></tr></table></div>\n\n<h3>תפקידי הטריגליצרידים</h3>\n<ul>\n<li><b>אגירת אנרגיה</b> – פי <b>יותר מ-2</b> מפוליסכרידים (לכן בעלי חיים אוגרים שומן; צמחים – עמילן, ושמן בזרעים).</li>\n<li><b>בידוד תרמי</b> – שכבה תת-עורית (לווייתנים).</li>\n<li><b>הגנה מכנית</b> של איברים (כליות).</li>\n<li><b>ציפה</b> ליונקים ימיים (שומן פחות צפוף משריר ועצם).</li>\n<li><b>עמידות למים</b> של שיער ונוצות.</li>\n<li><b>מים מטבוליים</b> (יונקי מדבר וים).</li>\n</ul>\n\n<h3>Phospholipids</h3>\n<ul>\n<li>Glycerol + <b>2 חומצות שומן</b> + <b>קבוצת פוספט</b> (מטען <b>שלילי</b>), לרוב עם מולקולה קטנה נוספת (choline, serine).</li>\n<li><b>Amphipathic</b>: זנבות הידרופוביים, <b>ראש</b> הידרופילי.</li>\n<li>בקרום התא – <b>שכבה כפולה</b>: הראשים פונים למים משני הצדדים, הזנבות למרכז.</li>\n</ul>\n\n<h3>Steroids</h3>\n<ul>\n<li>שלד של <b>4 טבעות מאוחות</b>; הסטרואידים נבדלים בקבוצות שקשורות לשלד.</li>\n<li><b>Cholesterol</b>: זנב פחמימני + 4 טבעות + קבוצת <b>OH</b> ← <b>amphipathic</b>.</li>\n<li>רכיב נפוץ בקרומי תאי <b>בעלי חיים</b>, ו<b>מקור</b> לסטרואידים אחרים – הורמוני מין: <b>estrogen</b>, <b>testosterone</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>ליפידים – לא פולימרים ולא macromolecules.</li>\n<li>Triglyceride = גליצרול + <b>3</b> חומצות שומן; phospholipid = גליצרול + <b>2</b> + פוספט.</li>\n<li>הקשר בטריגליצריד = <b>ester</b>, נוצר בדהידרציה.</li>\n<li>שומן רווי – מוצק, מבעלי חיים; בלתי רווי – נוזל (שמן), מצמחים ודגים.</li>\n<li>שומן אוגר יותר מפי 2 אנרגיה מפחמימות.</li>\n<li>פוספוליפידים וכולסטרול – amphipathic.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Introduction</h3>\n<ul>\n<li>Lipids are <b>not true polymers</b> and are not big enough to be macromolecules.</li>\n<li>All are <b>hydrophobic</b> – they do not mix with water. (<b>Hydrophilic</b> – mixes; <b>amphipathic</b> – one side does, one does not.)</li>\n<li>The important ones: <b>fats (triglycerides)</b>, <b>phospholipids</b>, <b>steroids</b>.</li>\n</ul>\n\n<h3>Fatty acids</h3>\n<ul>\n<li>A long carbon skeleton – usually <b>16 or 18</b> carbons – with a <b>carboxylic group</b> at one end.</li>\n<li>Length: short <b>up to 5</b> · medium <b>6–12</b> · long <b>13–21</b>.</li>\n<li>Overall <b>hydrophobic</b>: the long skeleton overrides the hydrophilic carboxylic group.</li>\n<li><b>Saturated</b> – only single bonds, “saturated” with hydrogen. <b>Unsaturated</b> – a double bond → a <b>kink</b> in the chain.</li>\n</ul>\n\n<h3>Fats – triglycerides</h3>\n<ul>\n<li><b>Glycerol</b> (3 carbons, an OH on each) + <b>3 fatty acids</b>.</li>\n<li>Each fatty acid is joined by an <b>ester linkage</b> (between OH and a carboxylic group, by dehydration) → a <b>triacylglycerol</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Saturated fat</th><th>Unsaturated fat (oil)</th></tr>\n<tr><td>Fatty acids</td><td>3 saturated</td><td>At least one unsaturated</td></tr>\n<tr><td>Source</td><td>Most <b>animal fats</b></td><td><b>Plants and fish</b></td></tr>\n<tr><td>Tails</td><td>Straight → pack tightly</td><td>Kinked → cannot pack closely</td></tr>\n<tr><td>At room temperature</td><td><b>Solid</b></td><td><b>Liquid</b></td></tr></table></div>\n\n<h3>Functions of triglycerides</h3>\n<ul>\n<li><b>Energy storage</b> – <b>more than twice</b> that of polysaccharides (so animals store fat; plants – starch, and oil in seeds).</li>\n<li><b>Thermal insulation</b> – a subcutaneous layer (whales).</li>\n<li><b>Mechanical protection</b> of organs (kidneys).</li>\n<li><b>Buoyancy</b> for marine mammals (fat is less dense than muscle and bone).</li>\n<li><b>Waterproofing</b> of hair and feathers.</li>\n<li><b>Metabolic water</b> (desert and marine mammals).</li>\n</ul>\n\n<h3>Phospholipids</h3>\n<ul>\n<li>Glycerol + <b>2 fatty acids</b> + a <b>phosphate group</b> (<b>negative</b> charge), usually with another small molecule (choline, serine).</li>\n<li><b>Amphipathic</b>: hydrophobic tails, hydrophilic <b>head</b>.</li>\n<li>In the cell membrane – a <b>bilayer</b>: heads face water on both sides, tails point to the center.</li>\n</ul>\n\n<h3>Steroids</h3>\n<ul>\n<li>A skeleton of <b>4 fused rings</b>; steroids differ in the groups attached to it.</li>\n<li><b>Cholesterol</b>: hydrocarbon tail + 4 rings + an <b>OH</b> group → <b>amphipathic</b>.</li>\n<li>A common component of <b>animal</b> cell membranes, and the <b>precursor</b> of other steroids – sex hormones: <b>estrogen</b>, <b>testosterone</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Lipids – not polymers and not macromolecules.</li>\n<li>Triglyceride = glycerol + <b>3</b> fatty acids; phospholipid = glycerol + <b>2</b> + phosphate.</li>\n<li>The bond in a triglyceride = an <b>ester</b>, formed by dehydration.</li>\n<li>Saturated fat – solid, from animals; unsaturated – liquid (oil), from plants and fish.</li>\n<li>Fat stores more than twice the energy of carbohydrates.</li>\n<li>Phospholipids and cholesterol are amphipathic.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Why are lipids not macromolecules?",
+   "They are not true polymers and are not large enough"
+  ],
+  [
+   "Hydrophobic / hydrophilic / amphipathic",
+   "Does not mix with water / mixes with water / one side each"
+  ],
+  [
+   "Three biologically important lipids",
+   "Fats (triglycerides), phospholipids, steroids"
+  ],
+  [
+   "Fatty acid",
+   "Long carbon chain (usually 16 or 18 C) with a carboxylic group at one end"
+  ],
+  [
+   "Fatty acid chain lengths",
+   "Short ≤5 C, medium 6–12 C, long 13–21 C"
+  ],
+  [
+   "Saturated vs. unsaturated fatty acid",
+   "Saturated: only single C–C bonds\nUnsaturated: a double bond causing a kink"
+  ],
+  [
+   "Triglyceride",
+   "Glycerol + 3 fatty acids joined by ester linkages"
+  ],
+  [
+   "Ester linkage",
+   "Bond between a hydroxyl and a carboxylic group, formed by dehydration"
+  ],
+  [
+   "Saturated fat",
+   "3 saturated fatty acids; mostly animal fats; solid at room temperature"
+  ],
+  [
+   "Unsaturated fat (oil)",
+   "At least one unsaturated fatty acid; plants and fish; liquid at room temperature"
+  ],
+  [
+   "Functions of triglycerides",
+   "Energy storage (>2× polysaccharides), insulation, cushioning, buoyancy, waterproofing, metabolic water"
+  ],
+  [
+   "Phospholipid",
+   "Glycerol + 2 fatty acids + negatively charged phosphate group (+ e.g. choline)"
+  ],
+  [
+   "Why are phospholipids amphipathic?",
+   "Hydrophilic phosphate head and hydrophobic fatty acid tails"
+  ],
+  [
+   "Steroid",
+   "Lipid with a skeleton of four fused carbon rings"
+  ],
+  [
+   "Cholesterol",
+   "Amphipathic steroid (tail, 4 rings, OH); in animal membranes; precursor of sex hormones"
+  ],
+  [
+   "Examples of steroid sex hormones",
+   "Estrogen and testosterone"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which statement about lipids is correct?",
+   "o": [
+    "They are not true polymers and are all hydrophobic",
+    "They are the largest macromolecules",
+    "They are polymers of fatty acids",
+    "They dissolve easily in water"
+   ],
+   "a": 0,
+   "e": "ליפידים לא פולימרים אמיתיים, וכולם הידרופוביים.",
+   "eEn": "Lipids are not true polymers, and all are hydrophobic."
+  },
+  {
+   "q": "A molecule with one side that mixes well with water and one that does not is:",
+   "o": [
+    "Saturated",
+    "Hydrophilic",
+    "Amphipathic",
+    "Hydrophobic"
+   ],
+   "a": 2,
+   "e": "Amphipathic – כמו פוספוליפיד וכולסטרול.",
+   "eEn": "Amphipathic – like phospholipids and cholesterol."
+  },
+  {
+   "q": "Fatty acids are usually how many carbons long?",
+   "o": [
+    "2",
+    "4 or 6",
+    "30 or 40",
+    "16 or 18"
+   ],
+   "a": 3,
+   "e": "בדרך כלל 16 או 18 פחמנים.",
+   "eEn": "Usually 16 or 18 carbons."
+  },
+  {
+   "q": "Why are fatty acids considered overall hydrophobic?",
+   "o": [
+    "They contain phosphate",
+    "They are charged",
+    "The long hydrophobic carbon skeleton overrides the hydrophilic carboxylic group",
+    "They have no carboxylic group"
+   ],
+   "a": 2,
+   "e": "השלד הארוך גובר על הראש הקטן.",
+   "eEn": "The long skeleton outweighs the small head."
+  },
+  {
+   "q": "Unsaturated fatty acids have:",
+   "o": [
+    "More hydrogen atoms than saturated ones",
+    "Only single bonds",
+    "A phosphate group",
+    "At least one double bond, which causes a kink"
+   ],
+   "a": 3,
+   "e": "קשר כפול ← כיפוף ← חסרים מימנים.",
+   "eEn": "A double bond → a kink → fewer hydrogens."
+  },
+  {
+   "q": "A triglyceride is built from:",
+   "o": [
+    "Glucose and fatty acids",
+    "Glycerol and 2 fatty acids",
+    "Glycerol and 3 fatty acids",
+    "Four fused rings"
+   ],
+   "a": 2,
+   "e": "גליצרול + 3 חומצות שומן.",
+   "eEn": "Glycerol + 3 fatty acids."
+  },
+  {
+   "q": "The bond joining a fatty acid to glycerol is a(n):",
+   "o": [
+    "Peptide bond",
+    "Glycosidic bond",
+    "Phosphodiester bond",
+    "Ester linkage"
+   ],
+   "a": 3,
+   "e": "Ester – בין OH לקבוצה קרבוקסילית, בדהידרציה.",
+   "eEn": "Ester – between OH and a carboxylic group, by dehydration."
+  },
+  {
+   "q": "Saturated animal fats are solid at room temperature because:",
+   "o": [
+    "They contain phosphate",
+    "Their tails have kinks",
+    "Their straight tails pack together tightly",
+    "They are amphipathic"
+   ],
+   "a": 2,
+   "e": "זנבות ישרים נארזים צפוף.",
+   "eEn": "Straight tails pack tightly."
+  },
+  {
+   "q": "Oils are usually:",
+   "o": [
+    "Steroids",
+    "Phospholipids",
+    "Unsaturated fats from plants and fish, liquid at room temperature",
+    "Saturated fats from animals"
+   ],
+   "a": 2,
+   "e": "שמנים – בלתי רוויים, נוזליים.",
+   "eEn": "Oils – unsaturated, liquid."
+  },
+  {
+   "q": "Animals store energy as fat rather than starch mainly because fat:",
+   "o": [
+    "Cannot be broken down",
+    "Is lighter and stores more than twice as much energy per gram",
+    "Is made of glucose",
+    "Dissolves in water"
+   ],
+   "a": 1,
+   "e": "שומן אוגר יותר מפי 2 אנרגיה.",
+   "eEn": "Fat stores more than twice the energy."
+  },
+  {
+   "q": "Which is NOT a function of triglycerides?",
+   "o": [
+    "Thermal insulation",
+    "Buoyancy in marine mammals",
+    "Catalyzing reactions",
+    "Cushioning of organs"
+   ],
+   "a": 2,
+   "e": "זרז הוא תפקיד של אנזימים (חלבונים).",
+   "eEn": "Catalysis is a job for enzymes (proteins)."
+  },
+  {
+   "q": "A phospholipid contains:",
+   "o": [
+    "Four fused rings",
+    "Three fatty acids and glycerol",
+    "Only a phosphate and choline",
+    "Two fatty acids, glycerol and a phosphate group"
+   ],
+   "a": 3,
+   "e": "2 חומצות שומן + גליצרול + פוספט (+ מולקולה קטנה).",
+   "eEn": "2 fatty acids + glycerol + phosphate (+ a small molecule)."
+  },
+  {
+   "q": "The phosphate group of a phospholipid carries a:",
+   "o": [
+    "Positive charge",
+    "No charge",
+    "Negative charge",
+    "Double bond"
+   ],
+   "a": 2,
+   "e": "הפוספט טעון שלילית.",
+   "eEn": "The phosphate is negatively charged."
+  },
+  {
+   "q": "Steroids are characterized by:",
+   "o": [
+    "A skeleton of four fused carbon rings",
+    "A glycerol backbone",
+    "Long chains of glucose",
+    "Peptide bonds"
+   ],
+   "a": 0,
+   "e": "ארבע טבעות מאוחות.",
+   "eEn": "Four fused rings."
+  },
+  {
+   "q": "Cholesterol is the precursor of:",
+   "o": [
+    "Sex hormones such as estrogen and testosterone",
+    "Insulin",
+    "Hemoglobin",
+    "Glycogen"
+   ],
+   "a": 0,
+   "e": "הורמונים סטרואידיים מיוצרים מכולסטרול.",
+   "eEn": "Steroid hormones are made from cholesterol."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה ליפיד?",
+    "bins": {
+     "tg": "Triglyceride",
+     "pl": "Phospholipid",
+     "st": "Steroid"
+    },
+    "items": [
+     [
+      "Glycerol + 3 fatty acids",
+      "tg"
+     ],
+     [
+      "Main energy store in animals",
+      "tg"
+     ],
+     [
+      "Subcutaneous insulation in whales",
+      "tg"
+     ],
+     [
+      "Glycerol + 2 fatty acids + phosphate",
+      "pl"
+     ],
+     [
+      "Forms the membrane bilayer",
+      "pl"
+     ],
+     [
+      "Head with choline",
+      "pl"
+     ],
+     [
+      "Four fused rings",
+      "st"
+     ],
+     [
+      "Cholesterol",
+      "st"
+     ],
+     [
+      "Testosterone",
+      "st"
+     ],
+     [
+      "Estrogen",
+      "st"
+     ]
+    ]
+   },
+   {
+    "t": "שומן רווי או בלתי רווי?",
+    "bins": {
+     "sa": "Saturated",
+     "un": "Unsaturated"
+    },
+    "items": [
+     [
+      "Butter",
+      "sa"
+     ],
+     [
+      "Most animal fats",
+      "sa"
+     ],
+     [
+      "Solid at room temperature",
+      "sa"
+     ],
+     [
+      "Straight tails pack tightly",
+      "sa"
+     ],
+     [
+      "Olive oil",
+      "un"
+     ],
+     [
+      "Fish oil",
+      "un"
+     ],
+     [
+      "Liquid at room temperature",
+      "un"
+     ],
+     [
+      "Double bonds cause kinks",
+      "un"
+     ]
+    ]
+   }
+  ]
+ }
+}

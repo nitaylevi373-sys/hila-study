@@ -1,0 +1,251 @@
+{
+ "id": "smelltaste",
+ "subject": "bio",
+ "group": "neuro",
+ "title": "ריח וטעם",
+ "en": "4.2B Smell and Taste",
+ "summary": "\n<h3>טעם – Gustatory system</h3>\n<ul>\n<li><b>5 טעמים</b>: sweet, sour, salty, bitter, <b>umami</b>.</li>\n<li><b>Umami</b> – מחומצת האמינו <b>glutamate</b>; MSG (monosodium glutamate) – משפר טעם. נמצא בבשר ובגבינה מיושנת; טעם \"savory\".</li>\n<li>תאי הטעם הם <b>תאי אפיתל מותאמים</b> (לא נוירונים!), עם תעלות יונים שנפתחות כשכימיקל נקשר.</li>\n<li><b>Taste buds</b> – מבנים דמויי בצל של <b>50–100</b> תאי טעם. במבוגר כ-<b>4,000</b>, בעיקר על הלשון.</li>\n<li>הרבה taste buds בדפנות ה-<b>papillae</b> – הבליטות על הלשון שנראות בעין.</li>\n<li>המוח לוקח \"<b>ממוצע משוקלל</b>\" של כל האותות כטעם הנתפס.</li>\n<li>הטעם נשען גם על <b>ריח</b>.</li>\n</ul>\n\n<h3>ריח – Olfactory system</h3>\n<ul>\n<li><b>10–20 מיליון</b> תאי ריח ב-olfactory epithelium ב<b>תקרת חלל האף</b>.</li>\n<li>תאי הריח הם <b>נוירונים מותאמים</b>. כל אחד מסתיים בכ-<b>5 cilia</b> עם חלבוני קולטן.</li>\n<li>לאדם כ-<b>400</b> סוגי קולטנים, ובכל תא <b>סוג אחד בלבד</b>.</li>\n</ul>\n<div class=\"formula\">olfactory cells → glomeruli (olfactory bulb) → mitral cells → olfactory tract → temporal lobe + limbic system</div>\n<ul>\n<li>אקסונים מתאים עם אותו קולטן מגיעים לאותו <b>glomerulus</b> ב-<b>olfactory bulb</b>.</li>\n<li>שם הם מגרים <b>mitral cells</b>. כל glomerulus מקבל קלט מסוג קולטן אחד, ולכן מגיב לקבוצה מסוימת של ריחות.</li>\n<li>האקסונים של ה-mitral cells יוצרים את ה-<b>olfactory tract</b>:\n<ul><li>ל-<b>primary olfactory area</b> באונה ה-<b>temporal</b> ← <b>מודעות</b> לריח.</li>\n<li>ל-<b>limbic system</b> ← התגובה <b>הרגשית</b> לריחות.</li></ul></li>\n</ul>\n\n<h3>השוואה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>טעם</th><th>ריח</th></tr>\n<tr><td>סוג התא</td><td>תא <b>אפיתל</b> מותאם</td><td><b>נוירון</b> מותאם</td></tr>\n<tr><td>מספרים</td><td>~4,000 taste buds × 50–100 תאים</td><td>10–20 מיליון תאים, ~400 סוגי קולטנים</td></tr>\n<tr><td>קורטקס ראשוני</td><td><b>Insula</b></td><td><b>Temporal lobe</b></td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>תאי טעם = אפיתל; תאי ריח = נוירונים.</li>\n<li>בכל תא ריח רק סוג אחד של קולטן (מתוך ~400).</li>\n<li>Umami = glutamate.</li>\n<li>Glomeruli ב-olfactory bulb (לא בכליה!) מתחברים ל-mitral cells.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Taste – the gustatory system</h3>\n<ul>\n<li><b>5 tastes</b>: sweet, sour, salty, bitter, <b>umami</b>.</li>\n<li><b>Umami</b> – from the amino acid <b>glutamate</b>; MSG (monosodium glutamate) – a flavor enhancer. Found in meat and aged cheese; a “savory” taste.</li>\n<li>Taste cells are <b>modified epithelial cells</b> (not neurons!), with ion channels that open when a chemical binds.</li>\n<li><b>Taste buds</b> – onion-shaped structures of <b>50–100</b> taste cells. About <b>4,000</b> in an adult, mainly on the tongue.</li>\n<li>Many taste buds line the walls of the <b>papillae</b> – the visible bumps on the tongue.</li>\n<li>The brain takes a “<b>weighted average</b>” of all the signals as the perceived taste.</li>\n<li>Taste also relies on <b>smell</b>.</li>\n</ul>\n\n<h3>Smell – the olfactory system</h3>\n<ul>\n<li><b>10–20 million</b> olfactory cells in the olfactory epithelium on the <b>roof of the nasal cavity</b>.</li>\n<li>Olfactory cells are <b>modified neurons</b>. Each ends in about <b>5 cilia</b> carrying receptor proteins.</li>\n<li>Humans have about <b>400</b> receptor types, and each cell has <b>only one type</b>.</li>\n</ul>\n<div class=\"formula\">olfactory cells → glomeruli (olfactory bulb) → mitral cells → olfactory tract → temporal lobe + limbic system</div>\n<ul>\n<li>Axons from cells with the same receptor converge on the same <b>glomerulus</b> in the <b>olfactory bulb</b>.</li>\n<li>There they stimulate <b>mitral cells</b>. Each glomerulus receives input from one receptor type, so it responds to a certain group of odors.</li>\n<li>The axons of the mitral cells form the <b>olfactory tract</b>:\n<ul><li>to the <b>primary olfactory area</b> in the <b>temporal</b> lobe → <b>awareness</b> of smell.</li>\n<li>to the <b>limbic system</b> → the <b>emotional</b> response to odors.</li></ul></li>\n</ul>\n\n<h3>Comparison</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Taste</th><th>Smell</th></tr>\n<tr><td>Cell type</td><td>Modified <b>epithelial</b> cell</td><td>Modified <b>neuron</b></td></tr>\n<tr><td>Numbers</td><td>~4,000 taste buds × 50–100 cells</td><td>10–20 million cells, ~400 receptor types</td></tr>\n<tr><td>Primary cortex</td><td><b>Insula</b></td><td><b>Temporal lobe</b></td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Taste cells = epithelial; olfactory cells = neurons.</li>\n<li>Each olfactory cell has only one receptor type (out of ~400).</li>\n<li>Umami = glutamate.</li>\n<li>Glomeruli in the olfactory bulb (not in the kidney!) connect to mitral cells.</li>\n</ul></div>",
+ "cards": [
+  [
+   "5 tastes",
+   "Sweet, sour, salty, bitter, umami"
+  ],
+  [
+   "Umami",
+   "Elicited by glutamate (MSG); savory – meat, aged cheese"
+  ],
+  [
+   "Taste receptor cells",
+   "Modified EPITHELIAL cells with ion channels"
+  ],
+  [
+   "Taste bud",
+   "Onion-shaped, 50–100 taste cells; ~4,000 in adults, mainly on the tongue"
+  ],
+  [
+   "Papillae",
+   "Small visible elevations on the tongue; taste buds line their walls"
+  ],
+  [
+   "How is taste perceived?",
+   "The brain takes a \"weighted average\" of all taste signals (+ smell)"
+  ],
+  [
+   "Olfactory cells – number & location",
+   "10–20 million in the olfactory epithelium, roof of the nasal cavity"
+  ],
+  [
+   "Olfactory cells – cell type",
+   "Modified NEURONS, each with ~5 olfactory cilia"
+  ],
+  [
+   "Olfactory receptor types",
+   "~400 types; each cell expresses only one"
+  ],
+  [
+   "Glomeruli",
+   "Ball-like structures in the olfactory bulb; each receives one receptor type"
+  ],
+  [
+   "Mitral cells",
+   "Stimulated in the glomeruli; their axons form the olfactory tract"
+  ],
+  [
+   "Olfactory tract destinations",
+   "Temporal lobe (conscious smell) + limbic system (emotional response)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is NOT one of the five basic tastes?",
+   "o": [
+    "Bitter",
+    "Umami",
+    "Spicy",
+    "Sour"
+   ],
+   "a": 2,
+   "e": "חמימות חריפה היא לא טעם בסיסי. חמשת הטעמים: מתוק, חמוץ, מלוח, מר ואומאמי.",
+   "eEn": "Spicy heat is not a basic taste. The five tastes: sweet, sour, salty, bitter and umami."
+  },
+  {
+   "q": "The umami taste is elicited by:",
+   "o": [
+    "Glucose",
+    "Hydrogen ions",
+    "Sodium chloride",
+    "Glutamate"
+   ],
+   "a": 3,
+   "e": "MSG = monosodium glutamate.",
+   "eEn": "MSG = monosodium glutamate."
+  },
+  {
+   "q": "Taste receptor cells are:",
+   "o": [
+    "Modified epithelial cells",
+    "Glial cells",
+    "Modified neurons",
+    "Muscle cells"
+   ],
+   "a": 0,
+   "e": "תאי טעם הם תאי אפיתל מותאמים; תאי ריח הם נוירונים מותאמים.",
+   "eEn": "Taste cells are modified epithelial cells; olfactory cells are modified neurons."
+  },
+  {
+   "q": "A taste bud contains approximately:",
+   "o": [
+    "5–10 taste cells",
+    "400 taste cells",
+    "4,000 taste cells",
+    "50–100 taste cells"
+   ],
+   "a": 3,
+   "e": "במבוגר יש כ-4,000 בלוטות טעם.",
+   "eEn": "An adult has about 4,000 taste buds."
+  },
+  {
+   "q": "Olfactory cells are located in the:",
+   "o": [
+    "Tongue papillae",
+    "Temporal lobe",
+    "Roof of the nasal cavity",
+    "Olfactory tract"
+   ],
+   "a": 2,
+   "e": "יש 10–20 מיליון תאים ב-olfactory epithelium.",
+   "eEn": "There are 10–20 million cells in the olfactory epithelium."
+  },
+  {
+   "q": "How many types of olfactory receptor proteins does a single olfactory cell contain?",
+   "o": [
+    "Five",
+    "One",
+    "About 400",
+    "All types"
+   ],
+   "a": 1,
+   "e": "לאדם יש כ-400 סוגים, אבל בכל תא יש סוג אחד בלבד.",
+   "eEn": "Humans have about 400 types, but each cell has only one type."
+  },
+  {
+   "q": "In the olfactory bulb, axons of olfactory receptor cells synapse with mitral cells inside structures called:",
+   "o": [
+    "Glomeruli",
+    "Papillae",
+    "Cilia",
+    "Taste buds"
+   ],
+   "a": 0,
+   "e": "כל glomerulus מקבל קלט מסוג קולטן אחד.",
+   "eEn": "Each glomerulus receives input from one receptor type."
+  },
+  {
+   "q": "Conscious awareness of smell occurs in the:",
+   "o": [
+    "Primary olfactory area of the temporal lobe",
+    "Occipital lobe",
+    "Cerebellum",
+    "Insula"
+   ],
+   "a": 0,
+   "e": "חלק מהמסלול מגיע גם למערכת הלימבית.",
+   "eEn": "Part of the pathway also reaches the limbic system."
+  },
+  {
+   "q": "Our emotional responses to odors are due to olfactory tract projections to the:",
+   "o": [
+    "Limbic system",
+    "Primary motor cortex",
+    "Medulla",
+    "Cerebellum"
+   ],
+   "a": 0,
+   "e": "לכן ריח יכול להעלות זיכרונות ורגשות.",
+   "eEn": "That is why a smell can bring back memories and emotions."
+  },
+  {
+   "q": "Why does food taste bland when you have a blocked nose?",
+   "o": [
+    "Glutamate cannot bind",
+    "Papillae are blocked",
+    "The sense of taste also relies on olfactory signals",
+    "Taste buds stop working"
+   ],
+   "a": 2,
+   "e": "המוח משלב טעם וריח.",
+   "eEn": "The brain combines taste and smell."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "טעם או ריח?",
+    "bins": {
+     "t": "Taste (gustatory)",
+     "s": "Smell (olfactory)"
+    },
+    "items": [
+     [
+      "Receptor cells are modified epithelial cells",
+      "t"
+     ],
+     [
+      "Receptor cells are modified neurons",
+      "s"
+     ],
+     [
+      "About 4,000 buds of 50–100 cells",
+      "t"
+     ],
+     [
+      "10–20 million receptor cells",
+      "s"
+     ],
+     [
+      "About 400 receptor types",
+      "s"
+     ],
+     [
+      "Primary cortex in the insula",
+      "t"
+     ],
+     [
+      "Primary cortex in the temporal lobe",
+      "s"
+     ],
+     [
+      "Glomeruli and mitral cells",
+      "s"
+     ],
+     [
+      "Papillae",
+      "t"
+     ],
+     [
+      "Umami (glutamate)",
+      "t"
+     ],
+     [
+      "Direct connection to the limbic system",
+      "s"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול הריח",
+    "steps": [
+     "Odor binds receptors on the cilia of olfactory cells",
+     "Axons reach a glomerulus in the olfactory bulb",
+     "Mitral cells",
+     "Olfactory tract",
+     "Temporal lobe + limbic system"
+    ],
+    "note": "כל glomerulus מקבל קלט מסוג קולטן אחד בלבד."
+   }
+  ]
+ }
+}

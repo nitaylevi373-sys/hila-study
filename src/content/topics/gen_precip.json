@@ -1,0 +1,266 @@
+{
+ "id": "gen_precip",
+ "subject": "chem",
+ "group": "matter",
+ "title": "תגובות שיקוע",
+ "en": "C3.4 Precipitation Reactions",
+ "summary": "\n<h3>כללי מסיסות</h3>\n<p>תרכובת יונית <b>מסיסה</b> במים אם היא מכילה אחד מאלה:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>יון</th><th>חריגים</th></tr>\n<tr><td><b>Li⁺, Na⁺, K⁺, Rb⁺, Cs⁺, NH₄⁺</b></td><td>אין. תמיד מסיסים</td></tr>\n<tr><td><b>NO₃⁻, CH₃COO⁻</b></td><td>אין. תמיד מסיסים</td></tr>\n<tr><td><b>Cl⁻, Br⁻, I⁻</b></td><td>לא מסיסים עם <b>Ag⁺, Pb²⁺, Hg₂²⁺</b></td></tr>\n<tr><td><b>SO₄²⁻</b></td><td>לא מסיס עם <b>Ba²⁺, Pb²⁺, Ca²⁺, Sr²⁺, Hg₂²⁺</b></td></tr></table></div>\n<p>תרכובת שאין בה אף אחד מהיונים האלה היא בדרך כלל <b>לא מסיסה</b> (למשל Fe(OH)₃, PbBr₂ ו-Ag₂CrO₄).</p>\n\n<h3>תגובת שיקוע</h3>\n<ul>\n<li>תגובה בין שתי תמיסות יוניות שיוצרת תוצר יוני <b>לא מסיס</b>, הנקרא <b>precipitate</b> (משקע, (s)).</li>\n<li><b>משוואה יונית נטו (net ionic)</b>: רק היונים שיוצרים את המוצק.</li>\n<li><b>Spectator ions</b>: היונים שנשארים מומסים (aq) לפני ואחרי.</li>\n</ul>\n<div class=\"tip\">CuCl₂(aq) + 2NaOH(aq) → Cu(OH)₂(s) + 2NaCl(aq)<br>משוואה נטו: Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s). המשקיפים: <b>Na⁺ ו-Cl⁻</b>.</div>\n<div class=\"tip\">Ba(NO₃)₂ + Na₂SO₄ → <b>BaSO₄(s)</b> + 2NaNO₃. נטו: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).</div>\n\n<h3>שיטה לבדיקת תגובה</h3>\n<ol>\n<li>מחליפים בני זוג בין שני המלחים.</li>\n<li>בודקים עבור כל תוצר אם הוא מסיס לפי הכללים.</li>\n<li>אם אחד לא מסיס: נוצר משקע. אם שניהם מסיסים: אין תגובה.</li>\n</ol>\n<p>דוגמה: Pb(NO₃)₂ + 2NaCl → 2NaNO₃ + <b>PbCl₂(s)</b> (עופרת(II) כלוריד).</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>CuBr₂ + K₂SO₄: התוצרים CuSO₄ ו-KBr מסיסים, ולכן אין משקע.</li>\n<li>HNO₃ + NH₄I ו-Na₂CO₃ + K₂SO₄: הכול מסיס.</li>\n<li>במשוואה הנטו לא כותבים את המשקיפים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Solubility rules</h3>\n<p>An ionic compound is <b>soluble</b> in water if it contains one of these:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Ion</th><th>Exceptions</th></tr>\n<tr><td><b>Li⁺, Na⁺, K⁺, Rb⁺, Cs⁺, NH₄⁺</b></td><td>None. Always soluble</td></tr>\n<tr><td><b>NO₃⁻, CH₃COO⁻</b></td><td>None. Always soluble</td></tr>\n<tr><td><b>Cl⁻, Br⁻, I⁻</b></td><td>Insoluble with <b>Ag⁺, Pb²⁺, Hg₂²⁺</b></td></tr>\n<tr><td><b>SO₄²⁻</b></td><td>Insoluble with <b>Ba²⁺, Pb²⁺, Ca²⁺, Sr²⁺, Hg₂²⁺</b></td></tr></table></div>\n<p>A compound containing none of these ions is usually <b>insoluble</b> (for example Fe(OH)₃, PbBr₂ and Ag₂CrO₄).</p>\n\n<h3>Precipitation reaction</h3>\n<ul>\n<li>A reaction between two ionic solutions that forms an <b>insoluble</b> ionic product, the <b>precipitate</b> (a solid, (s)).</li>\n<li><b>Net ionic equation</b>: only the ions that form the solid.</li>\n<li><b>Spectator ions</b>: the ions that stay dissolved (aq) before and after.</li>\n</ul>\n<div class=\"tip\">CuCl₂(aq) + 2NaOH(aq) → Cu(OH)₂(s) + 2NaCl(aq)<br>Net: Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s). Spectators: <b>Na⁺ and Cl⁻</b>.</div>\n<div class=\"tip\">Ba(NO₃)₂ + Na₂SO₄ → <b>BaSO₄(s)</b> + 2NaNO₃. Net: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).</div>\n\n<h3>Method for checking a reaction</h3>\n<ol>\n<li>Swap partners between the two salts.</li>\n<li>Check each product for solubility using the rules.</li>\n<li>If one is insoluble: a precipitate forms. If both are soluble: no reaction.</li>\n</ol>\n<p>Example: Pb(NO₃)₂ + 2NaCl → 2NaNO₃ + <b>PbCl₂(s)</b> (lead(II) chloride).</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>CuBr₂ + K₂SO₄: the products CuSO₄ and KBr are soluble, so no precipitate.</li>\n<li>HNO₃ + NH₄I and Na₂CO₃ + K₂SO₄: everything is soluble.</li>\n<li>Do not write the spectator ions in the net ionic equation.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Always soluble ions",
+   "Li⁺, Na⁺, K⁺, Rb⁺, Cs⁺, NH₄⁺, NO₃⁻, CH₃COO⁻"
+  ],
+  [
+   "Cl⁻, Br⁻, I⁻ salts",
+   "Soluble except with Ag⁺, Pb²⁺, Hg₂²⁺"
+  ],
+  [
+   "SO₄²⁻ salts",
+   "Soluble except with Ba²⁺, Pb²⁺, Ca²⁺, Sr²⁺, Hg₂²⁺"
+  ],
+  [
+   "Compounds with none of the soluble ions",
+   "Usually insoluble (Fe(OH)₃, PbBr₂)"
+  ],
+  [
+   "Precipitation reaction",
+   "Two ionic solutions react and form an insoluble solid (precipitate)"
+  ],
+  [
+   "Net ionic equation",
+   "Only the ions that make the solid; spectators are left out"
+  ],
+  [
+   "Spectator ions",
+   "Ions that stay dissolved (aq) before and after the reaction"
+  ],
+  [
+   "Precipitate in Pb(NO₃)₂ + NaCl",
+   "PbCl₂(s), lead(II) chloride"
+  ],
+  [
+   "Precipitate in BaI₂ + Na₂SO₄",
+   "BaSO₄(s); net: Ba²⁺ + SO₄²⁻ → BaSO₄(s)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which ionic compound is NOT soluble in water?",
+   "o": [
+    "(NH₄)₂SO₄",
+    "Ca(CH₃COO)₂",
+    "NaCl",
+    "AgCl"
+   ],
+   "a": 3,
+   "e": "‏Ag⁺ הוא חריג בכללי הכלורידים, ולכן AgCl אינו מסיס.",
+   "eEn": "Ag⁺ is an exception to the chloride rule, so AgCl is insoluble."
+  },
+  {
+   "q": "Which ionic compound is soluble in water?",
+   "o": [
+    "Fe(OH)₃",
+    "Ca(NO₃)₂",
+    "BaSO₄",
+    "PbBr₂"
+   ],
+   "a": 1,
+   "e": "כל הניטרטים מסיסים.",
+   "eEn": "All nitrates are soluble."
+  },
+  {
+   "q": "Which pair gives a precipitate when aqueous solutions are mixed?",
+   "o": [
+    "HNO₃ and NH₄I",
+    "Ba(NO₃)₂ and Na₂SO₄",
+    "Na₂CO₃ and K₂SO₄",
+    "CuBr₂ and K₂SO₄"
+   ],
+   "a": 1,
+   "e": "נוצר BaSO₄ שאינו מסיס. בשאר כל התוצרים מסיסים.",
+   "eEn": "BaSO₄ forms, which is insoluble. In the others all products are soluble."
+  },
+  {
+   "q": "What precipitate forms when lead(II) nitrate is mixed with sodium chloride?",
+   "o": [
+    "Sodium nitrate",
+    "Sodium lead",
+    "Lead(II) chloride",
+    "Chloride nitrate"
+   ],
+   "a": 2,
+   "e": "PbCl₂ אינו מסיס (Pb²⁺ חריג לכלורידים). NaNO₃ מסיס.",
+   "eEn": "PbCl₂ is insoluble (Pb²⁺ is an exception for chlorides). NaNO₃ is soluble."
+  },
+  {
+   "q": "What are the spectator ions in: CuCl₂(aq) + 2NaOH(aq) → Cu(OH)₂(s) + 2NaCl(aq)?",
+   "o": [
+    "Na²⁺ and Cl⁻",
+    "Na⁺ and OH⁻",
+    "Cu²⁺ and OH⁻",
+    "Na⁺ and Cl⁻"
+   ],
+   "a": 3,
+   "e": "‏Na⁺ ו-Cl⁻ נשארים מומסים ולא משתתפים בשיקוע.",
+   "eEn": "Na⁺ and Cl⁻ stay dissolved and do not take part in the precipitation."
+  },
+  {
+   "q": "BaI₂(aq) mixed with Na₂SO₄(aq) gives BaSO₄ precipitate. The net ionic equation is:",
+   "o": [
+    "Na⁺ + I⁻ → NaI(s)",
+    "Ba²⁺ + Na⁺ → BaNa(s)",
+    "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+    "I⁻ + SO₄²⁻ → ISO₄(s)"
+   ],
+   "a": 2,
+   "e": "המשוואה הנטו כוללת רק את היונים שיוצרים את המשקע.",
+   "eEn": "The net ionic equation includes only the ions that form the precipitate."
+  },
+  {
+   "q": "Which ion makes a compound always soluble?",
+   "o": [
+    "OH⁻",
+    "NO₃⁻",
+    "SO₄²⁻",
+    "Cl⁻"
+   ],
+   "a": 1,
+   "e": "ניטרט אינו כולל חריגים. לכלוריד ולסולפט יש.",
+   "eEn": "Nitrate has no exceptions. Chloride and sulfate do."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מסיס או משקע?",
+    "bins": {
+     "sol": "Soluble",
+     "ins": "Insoluble (precipitate)"
+    },
+    "items": [
+     [
+      "NaNO₃",
+      "sol",
+      "כל המלחים של Na⁺ ושל NO₃⁻ מסיסים."
+     ],
+     [
+      "KCl",
+      "sol"
+     ],
+     [
+      "(NH₄)₂SO₄",
+      "sol"
+     ],
+     [
+      "Ca(CH₃COO)₂",
+      "sol"
+     ],
+     [
+      "K₃PO₄",
+      "sol"
+     ],
+     [
+      "Na₂CO₃",
+      "sol"
+     ],
+     [
+      "CuCl₂",
+      "sol"
+     ],
+     [
+      "AgCl",
+      "ins",
+      "כלורידים מסיסים חוץ מאלה של Ag⁺, ‏Pb²⁺ ו-Hg₂²⁺."
+     ],
+     [
+      "PbI₂",
+      "ins"
+     ],
+     [
+      "Hg₂Cl₂",
+      "ins"
+     ],
+     [
+      "BaSO₄",
+      "ins",
+      "סולפטים מסיסים חוץ מאלה של Ba²⁺, ‏Pb²⁺, ‏Ca²⁺, ‏Sr²⁺ ו-Hg₂²⁺."
+     ],
+     [
+      "PbSO₄",
+      "ins"
+     ],
+     [
+      "Fe(OH)₃",
+      "ins"
+     ],
+     [
+      "CaCO₃",
+      "ins"
+     ],
+     [
+      "Mg(OH)₂",
+      "ins"
+     ]
+    ]
+   },
+   {
+    "t": "משקע או יון צופה?",
+    "bins": {
+     "pre": "Forms the precipitate",
+     "spe": "Spectator ion"
+    },
+    "items": [
+     [
+      "Pb²⁺ in Pb(NO₃)₂ + NaCl",
+      "pre"
+     ],
+     [
+      "Cl⁻ in Pb(NO₃)₂ + NaCl",
+      "pre"
+     ],
+     [
+      "Na⁺ in Pb(NO₃)₂ + NaCl",
+      "spe"
+     ],
+     [
+      "NO₃⁻ in Pb(NO₃)₂ + NaCl",
+      "spe"
+     ],
+     [
+      "Ba²⁺ in BaI₂ + Na₂SO₄",
+      "pre"
+     ],
+     [
+      "SO₄²⁻ in BaI₂ + Na₂SO₄",
+      "pre"
+     ],
+     [
+      "Na⁺ in BaI₂ + Na₂SO₄",
+      "spe"
+     ],
+     [
+      "I⁻ in BaI₂ + Na₂SO₄",
+      "spe"
+     ],
+     [
+      "Ag⁺ in AgNO₃ + KCl",
+      "pre"
+     ],
+     [
+      "Cl⁻ in AgNO₃ + KCl",
+      "pre"
+     ],
+     [
+      "K⁺ in AgNO₃ + KCl",
+      "spe"
+     ],
+     [
+      "NO₃⁻ in AgNO₃ + KCl",
+      "spe"
+     ]
+    ]
+   }
+  ]
+ }
+}

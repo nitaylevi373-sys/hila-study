@@ -1,0 +1,348 @@
+{
+ "id": "pedigree",
+ "subject": "bio",
+ "group": "gen",
+ "title": "אילנות יוחסין",
+ "en": "5.4 Pedigree Trees",
+ "summary": "\n<h3>מה זה pedigree?</h3>\n<ul>\n<li>אי אפשר לתכנן הכלאות בבני אדם, אז מנתחים הכלאות שכבר קרו.</li>\n<li>אוספים את היסטוריית המשפחה לתכונה מסוימת ובונים <b>אילן יוחסין</b> – ומסיקים את <b>דרך התורשה</b>: דומיננטית/רצסיבית, אוטוזומלית/תאחיזה למין.</li>\n<li>סימונים: <b>ריבוע = זכר</b>, <b>עיגול = נקבה</b>, <b>צורה מלאה = חולה</b>.</li>\n</ul>\n\n<h3>שלב 1 – דומיננטי או רצסיבי?</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מה רואים</th><th>מסקנה</th><th>למה</th></tr>\n<tr><td><b>שני הורים חולים</b> וילד <b>בריא</b></td><td><b>דומיננטי</b></td><td>אם היה רצסיבי, שני ההורים aa וכל הילדים aa – חולים</td></tr>\n<tr><td><b>שני הורים בריאים</b> וילד <b>חולה</b>, או שהתכונה <b>מדלגת על דור</b></td><td><b>רצסיבי</b></td><td>בדומיננטי לפחות הורה אחד חייב להיות חולה; דומיננטי לא מדלג</td></tr></table></div>\n\n<h3>שלב 2 – אוטוזומלי או על X?</h3>\n<p>קודם כל: אם יש <b>נקבות חולות</b> – זה <b>לא Y-linked</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>אחרי שזיהינו...</th><th>מה רואים</th><th>מסקנה</th></tr>\n<tr><td>דומיננטי</td><td><b>אב חולה</b> עם <b>בת בריאה</b></td><td><b>אוטוזומלי</b> (ב-X דומיננטי האב נותן לבת את ה-X החולה שלו)</td></tr>\n<tr><td>דומיננטי</td><td><b>אם בריאה</b> עם <b>בן חולה</b></td><td><b>אוטוזומלי</b> (הבן מקבל X רק מאמא)</td></tr>\n<tr><td>רצסיבי</td><td><b>אב בריא</b> עם <b>בת חולה</b></td><td><b>אוטוזומלי</b> (ב-X רצסיבי האב היה חייב להיות חולה)</td></tr>\n<tr><td>רצסיבי</td><td><b>אם חולה</b> עם <b>בן בריא</b></td><td><b>אוטוזומלי</b> (ב-X רצסיבי כל בניה חולים)</td></tr></table></div>\n\n<h3>מאפייני כל דפוס</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>דפוס</th><th>סימנים</th></tr>\n<tr><td><b>X-linked dominant</b></td><td>שני המינים באותה מידה · <b>כל הבנות</b> של אב חולה חולות, <b>אף בן</b> לא · בן חולה – תמיד אם חולה · לא מדלג על דור</td></tr>\n<tr><td><b>X-linked recessive</b></td><td><b>הרבה יותר זכרים</b> חולים · <b>אף פעם לא מאב לבן</b> · בן חולה נולד לאם חולה או נשאית · כל בני אם חולה – חולים · יכול לדלג על דור</td></tr>\n<tr><td><b>Y-linked</b></td><td>אין דומיננטיות (לזכר Y אחד) · <b>רק זכרים</b> חולים · כל בני אב חולה חולים, ובני אב בריא בריאים</td></tr></table></div>\n\n<h3>דוגמאות מהמצגת</h3>\n<ul>\n<li><b>MSUD</b> (Maple Syrup Urine Disease, מחלה מטבולית): הורים בריאים עם ילד חולה ← רצסיבי; אם חולה עם בן בריא ← <b>אוטוזומלי רצסיבי</b>.</li>\n<li><b>Marfan syndrome</b> (רקמת חיבור, גפיים ואצבעות ארוכות ודקות): הורים חולים עם ילד בריא ← דומיננטי; אב חולה עם בת בריאה ← <b>אוטוזומלי דומיננטי</b>. ילדים בריאים (aa) עם בן זוג בריא ← ילדים בריאים (לא מדלג).</li>\n<li><b>Charcot–Marie–Tooth (CMT)</b> (נוירופתיה היקפית): הורים בריאים עם ילד חולה ← רצסיבי; הרבה יותר זכרים ← כנראה <b>X-linked רצסיבי</b>. אישה נשאית (XᴬXᵃ) × גבר חולה (XᵃY) ← 50% מהבנים חולים; בנות – 50% חולות, 50% נשאיות.</li>\n<li>ילד חולה יחיד במשפחה בריאה: אפשר רצסיבי (אוטוזומלי או X) או מוטציה – אבל <b>לא דומיננטי</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>שני בריאים ← חולה = רצסיבי. שני חולים ← בריא = דומיננטי.</li>\n<li>תכונה דומיננטית <b>לא מדלגת</b> על דור.</li>\n<li>נקבה חולה ← לא Y-linked.</li>\n<li>X-linked רצסיבי לא עובר מאב לבן.</li>\n<li>X-linked דומיננטי: כל הבנות של אב חולה חולות.</li>\n<li>\"Significantly more males\" מרמז על X-linked רצסיבי, אבל לא מוכיח.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is a pedigree?</h3>\n<ul>\n<li>We cannot plan human matings, so we analyze matings that already happened.</li>\n<li>We collect a family’s history for a trait, build a <b>pedigree</b>, and deduce the <b>mode of inheritance</b>: dominant/recessive, autosomal/sex-linked.</li>\n<li>Symbols: <b>square = male</b>, <b>circle = female</b>, <b>filled shape = affected</b>.</li>\n</ul>\n\n<h3>Step 1 – dominant or recessive?</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>What you see</th><th>Conclusion</th><th>Why</th></tr>\n<tr><td><b>Two affected parents</b> with an <b>unaffected</b> child</td><td><b>Dominant</b></td><td>If recessive, both parents are aa and all children aa – affected</td></tr>\n<tr><td><b>Two unaffected parents</b> with an <b>affected</b> child, or the trait <b>skips a generation</b></td><td><b>Recessive</b></td><td>For a dominant trait at least one parent must be affected; dominant traits do not skip</td></tr></table></div>\n\n<h3>Step 2 – autosomal or X-linked?</h3>\n<p>First: if there are <b>affected females</b>, it is <b>not Y-linked</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Once we know it is...</th><th>What you see</th><th>Conclusion</th></tr>\n<tr><td>Dominant</td><td><b>Affected father</b> with an <b>unaffected daughter</b></td><td><b>Autosomal</b> (X-linked dominant: the father gives his affected X to his daughter)</td></tr>\n<tr><td>Dominant</td><td><b>Unaffected mother</b> with an <b>affected son</b></td><td><b>Autosomal</b> (a son gets his X only from his mother)</td></tr>\n<tr><td>Recessive</td><td><b>Unaffected father</b> with an <b>affected daughter</b></td><td><b>Autosomal</b> (X-linked recessive: the father would have to be affected)</td></tr>\n<tr><td>Recessive</td><td><b>Affected mother</b> with an <b>unaffected son</b></td><td><b>Autosomal</b> (X-linked recessive: all her sons are affected)</td></tr></table></div>\n\n<h3>Features of each pattern</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Pattern</th><th>Signs</th></tr>\n<tr><td><b>X-linked dominant</b></td><td>Both sexes equally · <b>all daughters</b> of an affected father affected, <b>no sons</b> · an affected son always has an affected mother · does not skip generations</td></tr>\n<tr><td><b>X-linked recessive</b></td><td><b>Many more males</b> affected · <b>never father to son</b> · affected sons born to affected or carrier mothers · all sons of an affected mother affected · can skip generations</td></tr>\n<tr><td><b>Y-linked</b></td><td>No dominance (males have one Y) · <b>only males</b> affected · all sons of an affected father affected; sons of an unaffected father unaffected</td></tr></table></div>\n\n<h3>Examples from the slides</h3>\n<ul>\n<li><b>MSUD</b> (Maple Syrup Urine Disease, a metabolic disorder): unaffected parents with an affected child → recessive; affected mother with an unaffected son → <b>autosomal recessive</b>.</li>\n<li><b>Marfan syndrome</b> (connective tissue; long, thin limbs and fingers): affected parents with an unaffected child → dominant; affected father with an unaffected daughter → <b>autosomal dominant</b>. Unaffected children (aa) with an unaffected partner → unaffected children (no skipping).</li>\n<li><b>Charcot–Marie–Tooth (CMT)</b> (peripheral neuropathy): unaffected parents with an affected child → recessive; many more males → probably <b>X-linked recessive</b>. Carrier woman (XᴬXᵃ) × affected man (XᵃY) → 50% of sons affected; daughters – 50% affected, 50% carriers.</li>\n<li>A single affected child in a healthy family: could be recessive (autosomal or X) or a mutation – but <b>not dominant</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Two unaffected → affected child = recessive. Two affected → unaffected child = dominant.</li>\n<li>A dominant trait <b>does not skip</b> generations.</li>\n<li>An affected female → not Y-linked.</li>\n<li>X-linked recessive is never passed from father to son.</li>\n<li>X-linked dominant: all daughters of an affected father are affected.</li>\n<li>“Significantly more males” suggests X-linked recessive, but does not prove it.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Why use pedigrees in human genetics?",
+   "Human matings cannot be planned, so existing family data are analyzed"
+  ],
+  [
+   "Pedigree symbols",
+   "Square = male, circle = female, filled = affected"
+  ],
+  [
+   "Two affected parents, unaffected child",
+   "Dominant trait"
+  ],
+  [
+   "Two unaffected parents, affected child",
+   "Recessive trait"
+  ],
+  [
+   "Trait skips a generation",
+   "Recessive trait – dominant traits never skip"
+  ],
+  [
+   "Affected females in a pedigree",
+   "The trait cannot be Y-linked"
+  ],
+  [
+   "Dominant: affected father, unaffected daughter",
+   "Autosomal dominant"
+  ],
+  [
+   "Dominant: unaffected mother, affected son",
+   "Autosomal dominant"
+  ],
+  [
+   "Recessive: unaffected father, affected daughter",
+   "Autosomal recessive"
+  ],
+  [
+   "Recessive: affected mother, unaffected son",
+   "Autosomal recessive"
+  ],
+  [
+   "X-linked dominant – key signs",
+   "All daughters of an affected father are affected, no sons; does not skip"
+  ],
+  [
+   "X-linked recessive – key signs",
+   "Mostly males; never father to son; all sons of an affected mother affected; can skip"
+  ],
+  [
+   "Y-linked – key signs",
+   "Only males; all sons of an affected father affected"
+  ],
+  [
+   "MSUD inheritance",
+   "Autosomal recessive"
+  ],
+  [
+   "Marfan syndrome inheritance",
+   "Autosomal dominant"
+  ],
+  [
+   "CMT in the slides",
+   "Recessive, probably X-linked (many more affected males)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Two affected parents have an unaffected daughter. The trait is:",
+   "o": [
+    "Impossible to tell",
+    "Y-linked",
+    "Recessive",
+    "Dominant"
+   ],
+   "a": 3,
+   "e": "אם היה רצסיבי, שני ההורים aa וכל הילדים חולים.",
+   "eEn": "If recessive, both parents are aa and all children would be affected."
+  },
+  {
+   "q": "Two unaffected parents have an affected child. The trait is:",
+   "o": [
+    "Dominant",
+    "Recessive",
+    "X-linked dominant",
+    "Y-linked"
+   ],
+   "a": 1,
+   "e": "הילד קיבל אלל חולה מכל הורה – ההורים נשאים ← רצסיבי.",
+   "eEn": "The child got an affected allele from each parent – the parents are carriers → recessive."
+  },
+  {
+   "q": "A trait that skips a generation and reappears is most likely:",
+   "o": [
+    "Codominant",
+    "Dominant",
+    "Recessive",
+    "Y-linked"
+   ],
+   "a": 2,
+   "e": "דומיננטי לא מדלג על דורות.",
+   "eEn": "Dominant traits do not skip generations."
+  },
+  {
+   "q": "If affected females appear in a pedigree, the trait cannot be:",
+   "o": [
+    "Autosomal recessive",
+    "X-linked recessive",
+    "Y-linked",
+    "Autosomal dominant"
+   ],
+   "a": 2,
+   "e": "נקבות אין להן Y.",
+   "eEn": "Females do not have a Y."
+  },
+  {
+   "q": "For a dominant trait, an affected father has an unaffected daughter. The trait must be:",
+   "o": [
+    "X-linked dominant",
+    "Autosomal dominant",
+    "X-linked recessive",
+    "Y-linked"
+   ],
+   "a": 1,
+   "e": "ב-X דומיננטי האב היה נותן לבת את ה-X החולה – והיא הייתה חולה.",
+   "eEn": "In X-linked dominant the father would give his daughter the affected X – and she would be affected."
+  },
+  {
+   "q": "For a recessive trait, an affected mother has an unaffected son. The trait must be:",
+   "o": [
+    "Autosomal recessive",
+    "X-linked dominant",
+    "X-linked recessive",
+    "Y-linked"
+   ],
+   "a": 0,
+   "e": "ב-X רצסיבי כל בני אם חולה חולים.",
+   "eEn": "In X-linked recessive all sons of an affected mother are affected."
+  },
+  {
+   "q": "For a recessive trait, an unaffected father has an affected daughter. This shows the trait is:",
+   "o": [
+    "X-linked",
+    "Y-linked",
+    "Dominant",
+    "Autosomal"
+   ],
+   "a": 3,
+   "e": "בת חולה ב-X רצסיבי צריכה Xᵃ מהאב – והוא היה חולה.",
+   "eEn": "An affected daughter in X-linked recessive needs Xᵃ from her father – who would be affected."
+  },
+  {
+   "q": "Which feature is typical of X-linked recessive inheritance?",
+   "o": [
+    "Passed from father to son",
+    "More females than males affected",
+    "Never passed from father to son",
+    "All daughters of affected fathers are affected"
+   ],
+   "a": 2,
+   "e": "האב נותן לבן Y, לא X.",
+   "eEn": "A father gives his son a Y, not an X."
+  },
+  {
+   "q": "In X-linked dominant inheritance, an affected father will have:",
+   "o": [
+    "Half of all children affected",
+    "All sons affected",
+    "No affected children",
+    "All daughters affected and no affected sons"
+   ],
+   "a": 3,
+   "e": "הוא נותן את ה-X החולה לכל בנותיו ואת ה-Y לבניו.",
+   "eEn": "He gives the affected X to all daughters and the Y to his sons."
+  },
+  {
+   "q": "In Y-linked inheritance:",
+   "o": [
+    "Daughters of affected fathers are affected",
+    "It skips generations",
+    "Only males are affected, and all sons of an affected father are affected",
+    "Females are carriers"
+   ],
+   "a": 2,
+   "e": "רק זכרים; Y עובר מאב לכל בניו.",
+   "eEn": "Only males; the Y passes from a father to all his sons."
+  },
+  {
+   "q": "Maple Syrup Urine Disease shows unaffected parents with affected children, and an affected mother with an unaffected son. Its inheritance is:",
+   "o": [
+    "Autosomal dominant",
+    "Y-linked",
+    "X-linked recessive",
+    "Autosomal recessive"
+   ],
+   "a": 3,
+   "e": "הורים בריאים ← ילד חולה = רצסיבי; אם חולה ← בן בריא = אוטוזומלי.",
+   "eEn": "Unaffected parents → affected child = recessive; affected mother → unaffected son = autosomal."
+  },
+  {
+   "q": "Marfan syndrome shows affected parents with an unaffected child, and an affected father with an unaffected daughter. Its inheritance is:",
+   "o": [
+    "Autosomal dominant",
+    "X-linked recessive",
+    "Autosomal recessive",
+    "X-linked dominant"
+   ],
+   "a": 0,
+   "e": "שני חולים ← ילד בריא = דומיננטי; אב חולה ← בת בריאה = אוטוזומלי.",
+   "eEn": "Two affected → unaffected child = dominant; affected father → unaffected daughter = autosomal."
+  },
+  {
+   "q": "Unaffected children of a parent with autosomal dominant Marfan syndrome marry unaffected partners. Their children will be:",
+   "o": [
+    "Unaffected",
+    "25% affected",
+    "50% affected",
+    "All affected"
+   ],
+   "a": 0,
+   "e": "הילדים הבריאים aa; עם בן זוג aa ← כל הילדים aa. דומיננטי לא מדלג.",
+   "eEn": "The unaffected children are aa; with an aa partner → all children aa. Dominant traits do not skip."
+  },
+  {
+   "q": "A carrier woman (XᴬXᵃ) and an affected man (XᵃY) have children (X-linked recessive). What fraction of their sons will be affected?",
+   "o": [
+    "25%",
+    "0%",
+    "50%",
+    "100%"
+   ],
+   "a": 2,
+   "e": "הבנים מקבלים X מאמא – חצי Xᵃ.",
+   "eEn": "Sons get their X from the mother – half get Xᵃ."
+  },
+  {
+   "q": "A boy has a genetic condition that no other family member shows. Which could NOT explain it?",
+   "o": [
+    "Both parents are carriers",
+    "Sex-linked dominant condition",
+    "Sex-linked recessive condition",
+    "A new mutation"
+   ],
+   "a": 1,
+   "e": "תכונה דומיננטית לא מדלגת – לפחות הורה אחד היה חולה.",
+   "eEn": "A dominant trait does not skip – at least one parent would be affected."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה אפשר להסיק מהתצפית?",
+    "bins": {
+     "dom": "Dominant",
+     "rec": "Recessive",
+     "noty": "Not Y-linked"
+    },
+    "items": [
+     [
+      "Two affected parents, one unaffected child",
+      "dom"
+     ],
+     [
+      "Every affected child has an affected parent and the trait never skips",
+      "dom"
+     ],
+     [
+      "Two unaffected parents, one affected child",
+      "rec"
+     ],
+     [
+      "The trait skips a generation",
+      "rec"
+     ],
+     [
+      "An affected female appears",
+      "noty",
+      "לנקבות אין Y."
+     ]
+    ]
+   },
+   {
+    "t": "איזה דפוס תורשה?",
+    "bins": {
+     "ad": "Autosomal dominant",
+     "ar": "Autosomal recessive",
+     "xd": "X-linked dominant",
+     "xr": "X-linked recessive",
+     "y": "Y-linked"
+    },
+    "items": [
+     [
+      "Dominant, and an affected father has an unaffected daughter",
+      "ad"
+     ],
+     [
+      "Marfan syndrome in the slides",
+      "ad"
+     ],
+     [
+      "Recessive, and an affected mother has an unaffected son",
+      "ar"
+     ],
+     [
+      "MSUD in the slides",
+      "ar"
+     ],
+     [
+      "All daughters of an affected father are affected, no sons",
+      "xd"
+     ],
+     [
+      "Mostly males, never father to son, can skip generations",
+      "xr"
+     ],
+     [
+      "All sons of an affected mother are affected",
+      "xr"
+     ],
+     [
+      "Only males, all sons of an affected father affected",
+      "y"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "איך מפענחים אילן יוחסין",
+    "steps": [
+     "Check for affected females (if any → not Y-linked)",
+     "Look for two unaffected parents with an affected child (→ recessive)",
+     "Look for two affected parents with an unaffected child (→ dominant)",
+     "Apply the father–daughter / mother–son rules",
+     "Decide autosomal or X-linked"
+    ]
+   }
+  ]
+ }
+}

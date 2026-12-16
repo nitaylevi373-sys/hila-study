@@ -1,0 +1,429 @@
+{
+ "id": "sexlinkage",
+ "subject": "bio",
+ "group": "gen",
+ "title": "תאחיזה למין",
+ "en": "5.3 Sex Linkage",
+ "summary": "\n<h3>הבסיס הכרומוזומלי של המין</h3>\n<ul>\n<li>אצל יונקים, ציפורים וחרקים רבים, הגנים העיקריים שקובעים מין נמצאים על <b>כרומוזומי המין</b> (לא על autosomes).</li>\n<li>ביונקים: <b>X</b> ו-<b>Y</b>. כרומוזום Y <b>קטן הרבה יותר</b> מ-X, והוא <b>קובע זכריות</b>: מי שיש לו Y – זכר.</li>\n<li>נקבה <b>XX</b> (גם X0 = נקבה); זכר <b>XY</b> (גם XXY = זכר).</li>\n<li>במיוזה כל ביצית מקבלת X; כל זרע מקבל X <b>או</b> Y ← <b>הזרע קובע את המין</b>. הסיכוי 50:50.</li>\n</ul>\n\n<h3>גנים על כרומוזום Y</h3>\n<ul>\n<li>על Y זוהו <b>78 גנים</b> שמקודדים לכ-<b>25 חלבונים</b> (חלק כפולים). כחצי מתבטאים רק ב<b>אשכים</b>.</li>\n<li>Y עובר <b>מאב לכל בניו</b>. מעט מאוד מחלות עוברות על Y.</li>\n</ul>\n\n<h3>גנים על כרומוזום X</h3>\n<ul>\n<li>על X יש גנים רבים שנדרשים <b>לשני המינים</b>, ורובם לא קשורים למין.</li>\n<li>נקבה מקבלת X מאמא ו-X מאבא. זכר מקבל X <b>רק מאמא</b> (ו-Y מאבא).</li>\n<li>זכר הוא <b>hemizygous</b> – עותק אחד של כל גן על X; לא הומוזיגוט ולא הטרוזיגוט.</li>\n<li>לכן מחלות <b>רצסיביות</b> על X נפוצות הרבה יותר בזכרים: אלל פגום ב-1 מ-1000 ← לזכר סיכוי 1/1000, לנקבה 1/1,000,000.</li>\n<li>דוגמאות: <b>עיוורון צבעים</b>, <b>המופיליה</b>, <b>Duchenne muscular dystrophy</b>.</li>\n<li>נקבה יכולה להיות <b>נשאית</b> (carrier): הטרוזיגוטית, בריאה בעצמה, ויכולה להעביר לילדיה. <b>זכר אף פעם לא נשא</b> – או חולה או בריא.</li>\n</ul>\n\n<h3>פתרון שאלות – סימון</h3>\n<div class=\"formula\">Healthy woman XᴴXᴴ · carrier XᴴXʰ · sick woman XʰXʰ · healthy man XᴴY · sick man XʰY</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>הכלאה</th><th>בנות</th><th>בנים</th><th>כל הילדים</th></tr>\n<tr><td>נשאית × גבר בריא (XᴴXʰ × XᴴY)</td><td>50% בריאות, 50% נשאיות, <b>0% חולות</b></td><td><b>50% חולים</b></td><td>25% חולים</td></tr>\n<tr><td>נשאית × גבר חולה (XᴴXʰ × XʰY)</td><td>50% נשאיות, <b>50% חולות</b></td><td>50% חולים</td><td>50% חולים</td></tr>\n<tr><td>אישה חולה × גבר בריא (XʰXʰ × XᴴY)</td><td>כולן נשאיות</td><td><b>כל הבנים חולים</b></td><td>50%</td></tr>\n<tr><td>אישה בריאה (לא נשאית) × גבר חולה</td><td>כולן נשאיות</td><td>כולם בריאים</td><td>0%</td></tr></table></div>\n<ul>\n<li>בן חולה ← קיבל את ה-X הפגום <b>מאמא</b>. אם אמא בריאה – היא נשאית.</li>\n<li>אישה עיוורת צבעים (XᵇXᵇ) ← <b>כל בניה</b> עיוורי צבעים.</li>\n<li>אב חולה ← <b>כל בנותיו</b> לפחות נשאיות (הוא נותן להן את ה-X היחיד שלו).</li>\n</ul>\n\n<h3>X inactivation בנקבות</h3>\n<ul>\n<li>לנקבה שני X אבל היא לא צריכה כמות כפולה של חלבונים ← <b>dosage compensation</b>.</li>\n<li>בתחילת ההתפתחות העוברית, בכל תא, אחד מה-X <b>מושבת</b> ומתעבה ל-<b>Barr body</b>; רוב הגנים בו לא מתבטאים.</li>\n<li>הבחירה איזה X <b>אקראית ובלתי תלויה</b> בכל תא. כל צאצאי התא (במיטוזה) שומרים על אותו X מושבת.</li>\n<li>לכן הנקבה היא <b>פסיפס (mosaic)</b>: בחלק מהתאים פעיל ה-X מאמא, ובחלק ה-X מאבא. בהטרוזיגוטית – כחצי מהתאים מבטאים כל אלל.</li>\n<li><b>חתולות</b>: הגן לצבע הפרווה על X (שחור / כתום). זכרים – שחורים או כתומים לגמרי. נקבה הטרוזיגוטית – <b>כתמים כתומים ושחורים</b>.</li>\n<li>באדם: מוטציה רצסיבית על X שמונעת בלוטות זיעה ← אישה הטרוזיגוטית עם <b>אזורי עור בלי בלוטות זיעה</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>זכר הוא <b>hemizygous</b> – לא יכול להיות נשא.</li>\n<li>הבן מקבל את ה-X שלו רק מאמא; האב נותן לו Y.</li>\n<li>נשאית × גבר בריא: 0% מהבנות חולות, 50% מהבנים חולים.</li>\n<li>Barr body = X <b>מושבת</b>; יש גם אצל גבר XXY (קליינפלטר).</li>\n<li>Y עובר מאב לכל בניו.</li>\n<li>הזרע (לא הביצית) קובע את מין הצאצא.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The chromosomal basis of sex</h3>\n<ul>\n<li>In mammals, birds and many insects, the main sex-determining genes are on the <b>sex chromosomes</b> (not autosomes).</li>\n<li>In mammals: <b>X</b> and <b>Y</b>. The Y chromosome is <b>much smaller</b> than X and is <b>male-determining</b>: anyone with a Y is male.</li>\n<li>Female <b>XX</b> (also X0 = female); male <b>XY</b> (also XXY = male).</li>\n<li>In meiosis each egg gets an X; each sperm gets an X <b>or</b> a Y → <b>the sperm determines the sex</b>. The chance is 50:50.</li>\n</ul>\n\n<h3>Y-linked genes</h3>\n<ul>\n<li>On the Y, <b>78 genes</b> coding for about <b>25 proteins</b> (some duplicated) have been identified. About half are expressed only in the <b>testes</b>.</li>\n<li>The Y passes <b>from a father to all his sons</b>. Very few disorders are carried on the Y.</li>\n</ul>\n\n<h3>X-linked genes</h3>\n<ul>\n<li>The X carries many genes needed by <b>both sexes</b>, most unrelated to sex.</li>\n<li>A female gets one X from her mother and one from her father. A male gets his X <b>only from his mother</b> (and a Y from his father).</li>\n<li>A male is <b>hemizygous</b> – one copy of each X-linked gene; neither homozygous nor heterozygous.</li>\n<li>So <b>recessive</b> X-linked disorders are much more common in males: a defective allele in 1 of 1000 X’s → a male has a 1/1000 chance, a female 1/1,000,000.</li>\n<li>Examples: <b>color blindness</b>, <b>hemophilia</b>, <b>Duchenne muscular dystrophy</b>.</li>\n<li>A female can be a <b>carrier</b>: heterozygous, healthy herself, and able to pass it on. <b>A male is never a carrier</b> – he is either sick or healthy.</li>\n</ul>\n\n<h3>Solving problems – notation</h3>\n<div class=\"formula\">Healthy woman XᴴXᴴ · carrier XᴴXʰ · sick woman XʰXʰ · healthy man XᴴY · sick man XʰY</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cross</th><th>Daughters</th><th>Sons</th><th>All children</th></tr>\n<tr><td>Carrier × healthy man (XᴴXʰ × XᴴY)</td><td>50% healthy, 50% carriers, <b>0% sick</b></td><td><b>50% sick</b></td><td>25% sick</td></tr>\n<tr><td>Carrier × sick man (XᴴXʰ × XʰY)</td><td>50% carriers, <b>50% sick</b></td><td>50% sick</td><td>50% sick</td></tr>\n<tr><td>Sick woman × healthy man (XʰXʰ × XᴴY)</td><td>All carriers</td><td><b>All sons sick</b></td><td>50%</td></tr>\n<tr><td>Healthy (non-carrier) woman × sick man</td><td>All carriers</td><td>All healthy</td><td>0%</td></tr></table></div>\n<ul>\n<li>A sick son → he got the defective X <b>from his mother</b>. If the mother is healthy – she is a carrier.</li>\n<li>A color-blind woman (XᵇXᵇ) → <b>all her sons</b> are color-blind.</li>\n<li>An affected father → <b>all his daughters</b> are at least carriers (he gives them his only X).</li>\n</ul>\n\n<h3>X inactivation in females</h3>\n<ul>\n<li>A female has two X’s but does not need double the protein → <b>dosage compensation</b>.</li>\n<li>Early in embryonic development, in each cell, one X is <b>inactivated</b> and condenses into a <b>Barr body</b>; most of its genes are not expressed.</li>\n<li>Which X is chosen is <b>random and independent</b> in each cell. All mitotic descendants of that cell keep the same inactive X.</li>\n<li>So a female is a <b>mosaic</b>: in some cells the maternal X is active, in others the paternal X. In a heterozygote, about half the cells express each allele.</li>\n<li><b>Female cats</b>: the fur-color gene is on the X (black / orange). Males are fully black or fully orange. A heterozygous female has <b>orange and black patches</b>.</li>\n<li>In humans: a recessive X-linked mutation that prevents sweat glands → a heterozygous woman has <b>skin patches without sweat glands</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>A male is <b>hemizygous</b> – he cannot be a carrier.</li>\n<li>A son gets his X only from his mother; the father gives him a Y.</li>\n<li>Carrier × healthy man: 0% of daughters sick, 50% of sons sick.</li>\n<li>Barr body = an <b>inactive</b> X; also present in XXY males (Klinefelter).</li>\n<li>The Y passes from a father to all his sons.</li>\n<li>The sperm (not the egg) determines the sex of the offspring.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Sex chromosomes in mammals",
+   "X and Y; Y is much smaller and male-determining"
+  ],
+  [
+   "Female and male karyotypes",
+   "Female XX (X0 also female); male XY (XXY also male)"
+  ],
+  [
+   "Which gamete determines the sex of the baby?",
+   "The sperm (X or Y); every egg carries an X"
+  ],
+  [
+   "Sex-linked gene",
+   "A gene located on a sex chromosome (X-linked or Y-linked)"
+  ],
+  [
+   "Y-linked genes",
+   "78 genes coding for ~25 proteins; about half expressed only in the testes"
+  ],
+  [
+   "Inheritance of the Y chromosome",
+   "From a father to all his sons"
+  ],
+  [
+   "Hemizygous",
+   "Having only one copy of a gene – males for X-linked genes"
+  ],
+  [
+   "Why are males more often affected by X-linked recessive diseases?",
+   "They need only one defective X"
+  ],
+  [
+   "Examples of X-linked recessive diseases",
+   "Color blindness, hemophilia, Duchenne muscular dystrophy"
+  ],
+  [
+   "Carrier",
+   "A heterozygous female, healthy herself, who can pass the allele on; males are never carriers"
+  ],
+  [
+   "Carrier mother × healthy father",
+   "Daughters: 0% sick, 50% carriers\nSons: 50% sick"
+  ],
+  [
+   "Carrier mother × affected father",
+   "Daughters: 50% sick, 50% carriers\nSons: 50% sick"
+  ],
+  [
+   "Sons of a color-blind woman",
+   "All are color-blind"
+  ],
+  [
+   "Daughters of an affected father (X-linked recessive)",
+   "All are at least carriers"
+  ],
+  [
+   "Dosage compensation",
+   "Mechanism equalizing X-linked protein amounts between sexes"
+  ],
+  [
+   "Barr body",
+   "A condensed, inactivated X chromosome in female cells"
+  ],
+  [
+   "X inactivation",
+   "Random and independent in each early embryonic cell; kept by all descendant cells"
+  ],
+  [
+   "Female mosaicism",
+   "Patches of cells with the maternal or the paternal X active"
+  ],
+  [
+   "Tortoiseshell (calico) cats",
+   "Heterozygous females for the X-linked black/orange fur gene"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which chromosome determines maleness in humans?",
+   "o": [
+    "X",
+    "The autosomes",
+    "Chromosome 21",
+    "Y"
+   ],
+   "a": 3,
+   "e": "מי שיש לו Y – זכר (גם XXY).",
+   "eEn": "Anyone with a Y is male (even XXY)."
+  },
+  {
+   "q": "The sex of a baby is determined by:",
+   "o": [
+    "The mother’s age",
+    "The sperm",
+    "Both gametes equally",
+    "The egg"
+   ],
+   "a": 1,
+   "e": "כל ביצית נושאת X; הזרע נושא X או Y.",
+   "eEn": "Every egg carries an X; the sperm carries an X or a Y."
+  },
+  {
+   "q": "A person with the karyotype X0 is:",
+   "o": [
+    "Always miscarried",
+    "Female",
+    "Male",
+    "Neither"
+   ],
+   "a": 1,
+   "e": "בלי Y ← נקבה.",
+   "eEn": "No Y → female."
+  },
+  {
+   "q": "The Y chromosome is passed:",
+   "o": [
+    "From a mother to all her sons",
+    "From a father to all his daughters",
+    "Randomly to any child",
+    "From a father to all his sons"
+   ],
+   "a": 3,
+   "e": "Y עובר מאב לכל בניו.",
+   "eEn": "The Y passes from a father to all his sons."
+  },
+  {
+   "q": "Which statement about Y-linked genes is correct?",
+   "o": [
+    "They are expressed in both sexes",
+    "About half are expressed only in the testes",
+    "There are thousands of them",
+    "They cause most genetic diseases"
+   ],
+   "a": 1,
+   "e": "78 גנים, ~25 חלבונים, כחצי מתבטאים רק באשכים.",
+   "eEn": "78 genes, ~25 proteins, about half expressed only in the testes."
+  },
+  {
+   "q": "For X-linked genes, a human male is:",
+   "o": [
+    "Homozygous",
+    "Hemizygous",
+    "Always a carrier",
+    "Heterozygous"
+   ],
+   "a": 1,
+   "e": "לזכר עותק אחד בלבד של כל גן על X.",
+   "eEn": "A male has only one copy of each X-linked gene."
+  },
+  {
+   "q": "Why are X-linked recessive disorders more common in males?",
+   "o": [
+    "The Y chromosome carries the disease",
+    "Males have two X chromosomes",
+    "Females are immune",
+    "Males need only one defective allele to be affected"
+   ],
+   "a": 3,
+   "e": "לזכר X אחד בלבד ← אלל פגום אחד מספיק.",
+   "eEn": "A male has one X → one defective allele is enough."
+  },
+  {
+   "q": "If a defective recessive X allele has a frequency of 1/1000, the chance that a female is affected is about:",
+   "o": [
+    "1/2000",
+    "1/1,000,000",
+    "Zero",
+    "1/1000"
+   ],
+   "a": 1,
+   "e": "נקבה צריכה שני אללים פגומים: 1/1000 × 1/1000.",
+   "eEn": "A female needs two defective alleles: 1/1000 × 1/1000."
+  },
+  {
+   "q": "A woman who carries hemophilia marries a healthy man. What percentage of their sons will have hemophilia?",
+   "o": [
+    "50%",
+    "100%",
+    "0%",
+    "25%"
+   ],
+   "a": 0,
+   "e": "XᴴXʰ × XᴴY: כל בן מקבל X מאמא – חצי Xʰ.",
+   "eEn": "XᴴXʰ × XᴴY: each son gets an X from his mother – half get Xʰ."
+  },
+  {
+   "q": "In the same cross (carrier woman × healthy man), what percentage of the daughters will be sick?",
+   "o": [
+    "50%",
+    "0%",
+    "100%",
+    "25%"
+   ],
+   "a": 1,
+   "e": "כל בת מקבלת Xᴴ מאבא ← אף אחת לא חולה; חצי נשאיות.",
+   "eEn": "Every daughter gets Xᴴ from her father → none are sick; half are carriers."
+  },
+  {
+   "q": "A hemophiliac man and a carrier woman have children. What percentage of all their children will be sick?",
+   "o": [
+    "50%",
+    "100%",
+    "25%",
+    "75%"
+   ],
+   "a": 0,
+   "e": "XʰY × XᴴXʰ ← 50% מהבנות ו-50% מהבנים חולים.",
+   "eEn": "XʰY × XᴴXʰ → 50% of daughters and 50% of sons are sick."
+  },
+  {
+   "q": "A man with normal vision and a woman with normal vision have a color-blind son. The mother must be:",
+   "o": [
+    "XᴮXᴮ",
+    "XᵇXᵇ",
+    "It is impossible",
+    "XᴮXᵇ – a carrier"
+   ],
+   "a": 3,
+   "e": "הבן קיבל Xᵇ מאמא, והיא רואה רגיל ← נשאית.",
+   "eEn": "The son got Xᵇ from his mother, who sees normally → a carrier."
+  },
+  {
+   "q": "Can a color-blind woman have a son with normal vision?",
+   "o": [
+    "Only if she is a carrier",
+    "Yes, if the father has normal vision",
+    "Yes, always",
+    "No – all her sons will be color-blind"
+   ],
+   "a": 3,
+   "e": "XᵇXᵇ – כל בן מקבל ממנה Xᵇ.",
+   "eEn": "XᵇXᵇ – every son receives an Xᵇ from her."
+  },
+  {
+   "q": "A color-blind man and a phenotypically normal woman have a son with hemophilia and a color-blind daughter. Which is correct?",
+   "o": [
+    "The son must be a carrier for color blindness",
+    "The daughter must be a carrier for hemophilia",
+    "The father is a carrier for hemophilia",
+    "The mother is a carrier for hemophilia"
+   ],
+   "a": 3,
+   "e": "הבן קיבל את Xʰ מאמא הבריאה ← היא נשאית. גברים לא יכולים להיות נשאים.",
+   "eEn": "The son got Xʰ from his healthy mother → she is a carrier. Males cannot be carriers."
+  },
+  {
+   "q": "The function of X inactivation is:",
+   "o": [
+    "Dosage compensation – equal amounts of X-linked proteins in both sexes",
+    "To double X-linked proteins in males",
+    "To repair the Y chromosome",
+    "To make females sterile"
+   ],
+   "a": 0,
+   "e": "לנקבה שני X – אחד מושבת כדי לא לייצר כמות כפולה.",
+   "eEn": "A female has two X’s – one is inactivated to avoid double the amount."
+  },
+  {
+   "q": "A Barr body is:",
+   "o": [
+    "A nucleolus",
+    "A condensed, inactive X chromosome",
+    "A mitochondrial DNA",
+    "An extra Y chromosome"
+   ],
+   "a": 1,
+   "e": "X מושבת ומעובה, רוב הגנים בו לא מתבטאים.",
+   "eEn": "A condensed inactive X; most of its genes are not expressed."
+  },
+  {
+   "q": "Which X chromosome becomes the Barr body in a given cell?",
+   "o": [
+    "Always the paternal X",
+    "Always the maternal X",
+    "It is chosen randomly and independently in each early embryonic cell",
+    "The longer one"
+   ],
+   "a": 2,
+   "e": "הבחירה אקראית בכל תא, וכל צאצאיו שומרים עליה ← פסיפס.",
+   "eEn": "The choice is random in each cell, and its descendants keep it → a mosaic."
+  },
+  {
+   "q": "A cat with orange and black patches is almost certainly:",
+   "o": [
+    "A heterozygous female",
+    "A male",
+    "A Y-linked mutant",
+    "A homozygous female"
+   ],
+   "a": 0,
+   "e": "הגן על X; רק נקבה הטרוזיגוטית מבטאת את שני הצבעים בכתמים.",
+   "eEn": "The gene is on the X; only a heterozygous female shows both colors in patches."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "נשאית × גבר בריא (Xᴴ Xʰ × Xᴴ Y): מה יהיה הילד?",
+    "bins": {
+     "hd": "Healthy daughter",
+     "cd": "Carrier daughter",
+     "hs": "Healthy son",
+     "ss": "Sick son"
+    },
+    "items": [
+     [
+      "XᴴXᴴ",
+      "hd"
+     ],
+     [
+      "XᴴXʰ",
+      "cd"
+     ],
+     [
+      "XᴴY",
+      "hs"
+     ],
+     [
+      "XʰY",
+      "ss",
+      "ה-X היחיד של הבן הגיע מהאם הנשאית."
+     ]
+    ]
+   },
+   {
+    "t": "נכון לגנים על X או על Y?",
+    "bins": {
+     "x": "X-linked",
+     "y": "Y-linked"
+    },
+    "items": [
+     [
+      "Color blindness",
+      "x"
+     ],
+     [
+      "Hemophilia",
+      "x"
+     ],
+     [
+      "Duchenne muscular dystrophy",
+      "x"
+     ],
+     [
+      "Females can be carriers",
+      "x"
+     ],
+     [
+      "Many genes needed by both sexes",
+      "x"
+     ],
+     [
+      "78 genes for about 25 proteins",
+      "y"
+     ],
+     [
+      "About half expressed only in the testes",
+      "y"
+     ],
+     [
+      "Passed from a father to all his sons",
+      "y"
+     ],
+     [
+      "Never found in females",
+      "y"
+     ]
+    ]
+   },
+   {
+    "t": "זכר או נקבה?",
+    "bins": {
+     "m": "Male",
+     "f": "Female"
+    },
+    "items": [
+     [
+      "XY",
+      "m"
+     ],
+     [
+      "XXY",
+      "m",
+      "יש Y ← זכר."
+     ],
+     [
+      "XYY",
+      "m"
+     ],
+     [
+      "XX",
+      "f"
+     ],
+     [
+      "X0",
+      "f",
+      "אין Y ← נקבה."
+     ],
+     [
+      "XXX",
+      "f"
+     ],
+     [
+      "Has a Barr body in a normal karyotype",
+      "f"
+     ],
+     [
+      "Cat with orange and black patches",
+      "f"
+     ],
+     [
+      "Hemizygous for X-linked genes",
+      "m"
+     ]
+    ]
+   }
+  ]
+ }
+}

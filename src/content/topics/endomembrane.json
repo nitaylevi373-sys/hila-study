@@ -1,0 +1,385 @@
+{
+ "id": "endomembrane",
+ "subject": "bio",
+ "group": "cell",
+ "title": "מערכת הקרומים הפנימית",
+ "en": "2.7 The Endomembrane System",
+ "summary": "\n<h3>מה זה?</h3>\n<p>קבוצת קרומים ואברונים בתאים איקריוטיים שעובדים יחד כדי <b>לשנות, לארוז ולהוביל ליפידים וחלבונים</b>:</p>\n<ul>\n<li>מעטפת הגרעין · <b>ER</b> · <b>Golgi</b> · <b>lysosomes</b> · <b>transport vesicles</b></li>\n<li><b>Peroxisomes – לא</b> חלק ממערכת הקרומים הפנימית.</li>\n</ul>\n\n<h3>Endoplasmic reticulum (ER)</h3>\n<ul>\n<li>מבוך של קרומים סביב הגרעין, <b>רציף לקרום החיצוני של מעטפת הגרעין</b>.</li>\n<li>החלל הפנימי = <b>ER lumen</b>. לכל אזור אוסף אנזימים משלו.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Smooth ER</th><th>Rough ER</th></tr>\n<tr><td>מראה</td><td>צינורי, משטח חלק</td><td>מכוסה <b>ריבוזומים</b> (bound ribosomes)</td></tr>\n<tr><td>תפקיד</td><td>סינתזת <b>פוספוליפידים וכולסטרול</b>; <b>הורמונים סטרואידיים</b> מכולסטרול; פירוק רעלים; ריכוז <b>Ca²⁺</b> גבוה בחלל</td><td>סינתזה והרכבה של חלבונים: <b>להפרשה</b>, לאברונים אחרים, או <b>לקרום התא</b></td></tr>\n<tr><td>בולט ב...</td><td><b>אשכים ושחלות</b> (הורמוני מין), <b>כבד</b> (כולסטרול, פירוק אלכוהול ותרופות), בלוטות שומן בעור (sebum)</td><td>תאים <b>שמפרישים חלבון</b>: לבלב וקיבה (אנזימי עיכול), תאי <b>אינסולין</b>, <b>plasma cells</b> (נוגדנים)</td></tr></table></div>\n\n<h3>סינתזת חלבון דרך ה-RER</h3>\n<ol>\n<li>mRNA נקשר קודם ל<b>ריבוזום חופשי</b>.</li>\n<li>הריבוזום נצמד לקרום ה-ER ונעשה <b>bound ribosome</b>.</li>\n<li>הפוליפפטיד עובר דרך נקבובית ל-ER: חלבונים <b>להפרשה או לאברונים</b> ← לתוך ה-<b>lumen</b>; חלבוני <b>קרום</b> ← משתלבים בשכבת השומן של ה-ER.</li>\n<li><b>Chaperones</b> בחלל ה-ER עוזרים לחלבון להתקפל נכון.</li>\n<li>חלק מהחלבונים עוברים <b>glycosylation</b> (הוספת פחמימה) ← <b>glycoproteins</b>.</li>\n</ol>\n\n<h3>Golgi apparatus</h3>\n<ul>\n<li>\"<b>מחסן</b>\": קבלה, מיון, משלוח, עיבוד ואפילו ייצור של חלבונים, ליפידים ופחמימות.</li>\n<li>רוב תאי בעלי החיים – Golgi <b>אחד</b> בצד הגרעין. חלק מתאי בעלי החיים ו<b>כל תאי הצמח</b> – הרבה, מפוזרים בתא.</li>\n<li>בנוי משקים שטוחים = <b>cisternae</b>.</li>\n<li><b>Cis face</b> – צד <b>הקבלה</b>, קרוב ל-ER. <b>Trans face</b> – צד <b>המשלוח</b>, ממנו ניתקות שלפוחיות.</li>\n<li>משנה את התוצרים (למשל ממשיך לשנות את הפחמימות של glycoproteins), ממיין ושולח: להפרשה, לאברונים אחרים או לקרום.</li>\n<li>מייצר גם מאקרומולקולות, למשל <b>רכיבי דופן התא בצמחים</b>.</li>\n</ul>\n<div class=\"formula\">RER → vesicle → cis Golgi → trans Golgi → vesicle → secretion / organelle / membrane</div>\n\n<h3>Lysosomes</h3>\n<ul>\n<li>שק עם קרום מלא <b>אנזימים הידרוליטיים</b> שמפרקים מאקרומולקולות.</li>\n<li>האנזימים מיוצרים ב-<b>RER</b>, מעובדים ב-<b>Golgi</b>, והליזוזום ניתק מה-Golgi.</li>\n<li>האנזימים פועלים הכי טוב ב<b>סביבה חומצית</b>. אם ליזוזום דולף – האנזימים כמעט לא פעילים, כי ה-pH בציטוזול <b>כמעט נייטרלי</b>.</li>\n<li><b>Phagocytosis</b>: שלפוחית המזון (phagosome) מתמזגת עם ליזוזום שמפרק את המזון. גם <b>macrophages</b> (תאי דם לבנים) עושים זאת לחיידקים.</li>\n<li><b>Autophagy</b> – מחזור חומרי התא עצמו: אברון פגוע נעטף בקרום ← <b>autophagosome</b> ← מתמזג עם ליזוזום ← התוצרים הקטנים חוזרים לציטוזול לשימוש חוזר.</li>\n</ul>\n\n<h3>Peroxisomes</h3>\n<ul>\n<li>שקיקים זעירים של אנזימים שמפרקים <b>חומצות שומן וחומצות אמינו</b>.</li>\n<li>נוצרים בהנצה מאזור מיוחד של ה-<b>smooth ER</b>.</li>\n<li>התגובות יוצרות <b>H₂O₂</b> (מי חמצן) מזיק – ואנזימים בפרוקסיזום הופכים אותו ל<b>מים וחמצן</b>.</li>\n<li>הרבה פרוקסיזומים בתאים שמייצרים, מאחסנים או מפרקים <b>ליפידים</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Peroxisomes <b>לא</b> שייכים למערכת הקרומים הפנימית.</li>\n<li>SER = ליפידים, סטרואידים, פירוק רעלים, Ca²⁺. ‏RER = חלבונים להפרשה/לקרום.</li>\n<li>Cis = קבלה (ליד ה-ER); trans = משלוח.</li>\n<li>כל תאי הצמח – הרבה Golgi; רוב תאי בעלי החיים – אחד.</li>\n<li>אנזימי הליזוזום מיוצרים ב-RER, לא בליזוזום עצמו.</li>\n<li>Autophagy = פירוק חלקי התא עצמו; phagocytosis = פירוק של משהו מבחוץ.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is it?</h3>\n<p>A group of membranes and organelles in eukaryotic cells that work together to <b>modify, package and transport lipids and proteins</b>:</p>\n<ul>\n<li>Nuclear envelope · <b>ER</b> · <b>Golgi</b> · <b>lysosomes</b> · <b>transport vesicles</b></li>\n<li><b>Peroxisomes are not</b> part of the endomembrane system.</li>\n</ul>\n\n<h3>Endoplasmic reticulum (ER)</h3>\n<ul>\n<li>A maze of membranes around the nucleus, <b>continuous with the outer layer of the nuclear envelope</b>.</li>\n<li>The inner space = the <b>ER lumen</b>. Each region has its own set of enzymes.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Smooth ER</th><th>Rough ER</th></tr>\n<tr><td>Appearance</td><td>Tubular, smooth surface</td><td>Covered with <b>ribosomes</b> (bound ribosomes)</td></tr>\n<tr><td>Role</td><td>Synthesis of <b>phospholipids and cholesterol</b>; <b>steroid hormones</b> from cholesterol; detoxification; high <b>Ca²⁺</b> in the lumen</td><td>Synthesis and assembly of proteins: <b>for export</b>, for other organelles, or <b>for the cell membrane</b></td></tr>\n<tr><td>Abundant in...</td><td><b>Testes and ovaries</b> (sex hormones), <b>liver</b> (cholesterol, detoxifying alcohol and drugs), skin oil glands (sebum)</td><td><b>Protein-secreting</b> cells: pancreas and stomach (digestive enzymes), <b>insulin</b> cells, <b>plasma cells</b> (antibodies)</td></tr></table></div>\n\n<h3>Protein synthesis through the RER</h3>\n<ol>\n<li>mRNA first associates with a <b>free ribosome</b>.</li>\n<li>The ribosome attaches to the ER membrane and becomes a <b>bound ribosome</b>.</li>\n<li>The polypeptide passes through a pore into the ER: proteins <b>for export or organelles</b> → into the <b>lumen</b>; <b>membrane</b> proteins → integrated into the ER bilayer.</li>\n<li><b>Chaperones</b> in the ER lumen help the protein fold correctly.</li>\n<li>Some proteins are <b>glycosylated</b> (carbohydrates added) → <b>glycoproteins</b>.</li>\n</ol>\n\n<h3>Golgi apparatus</h3>\n<ul>\n<li>A “<b>warehouse</b>”: receiving, sorting, shipping, processing and even manufacturing proteins, lipids and carbohydrates.</li>\n<li>Most animal cells – <b>one</b> Golgi beside the nucleus. Some animal cells and <b>all plant cells</b> – many, dispersed in the cell.</li>\n<li>Made of flattened sacs = <b>cisternae</b>.</li>\n<li><b>Cis face</b> – the <b>receiving</b> side, close to the ER. <b>Trans face</b> – the <b>shipping</b> side, where vesicles pinch off.</li>\n<li>Modifies products (e.g. further modifies the carbohydrates of glycoproteins), sorts and ships them: for secretion, other organelles or the membrane.</li>\n<li>Also manufactures macromolecules, e.g. <b>plant cell wall components</b>.</li>\n</ul>\n<div class=\"formula\">RER → vesicle → cis Golgi → trans Golgi → vesicle → secretion / organelle / membrane</div>\n\n<h3>Lysosomes</h3>\n<ul>\n<li>A membranous sac of <b>hydrolytic enzymes</b> that digest macromolecules.</li>\n<li>The enzymes are made by the <b>RER</b>, processed in the <b>Golgi</b>, and the lysosome buds off the Golgi.</li>\n<li>The enzymes work best in an <b>acidic environment</b>. If a lysosome leaks, the enzymes are barely active, because the cytosol is <b>near-neutral</b>.</li>\n<li><b>Phagocytosis</b>: the food vesicle (phagosome) fuses with a lysosome that digests the food. <b>Macrophages</b> (white blood cells) do this to bacteria.</li>\n<li><b>Autophagy</b> – recycling the cell’s own material: a damaged organelle is wrapped in a membrane → <b>autophagosome</b> → fuses with a lysosome → small products return to the cytosol for reuse.</li>\n</ul>\n\n<h3>Peroxisomes</h3>\n<ul>\n<li>Tiny sacs of enzymes that break down <b>fatty acids and amino acids</b>.</li>\n<li>Formed by budding from a special domain of the <b>smooth ER</b>.</li>\n<li>The reactions produce harmful <b>H₂O₂</b> (hydrogen peroxide) – and peroxisome enzymes convert it to <b>water and oxygen</b>.</li>\n<li>Abundant in cells that synthesize, store or break down <b>lipids</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Peroxisomes are <b>not</b> part of the endomembrane system.</li>\n<li>SER = lipids, steroids, detoxification, Ca²⁺. RER = proteins for export/membrane.</li>\n<li>Cis = receiving (near the ER); trans = shipping.</li>\n<li>All plant cells – many Golgi; most animal cells – one.</li>\n<li>Lysosomal enzymes are made in the RER, not in the lysosome itself.</li>\n<li>Autophagy = digesting the cell’s own parts; phagocytosis = digesting something from outside.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Endomembrane system – components",
+   "Nuclear envelope, ER, Golgi apparatus, lysosomes, transport vesicles"
+  ],
+  [
+   "Are peroxisomes part of the endomembrane system?",
+   "No"
+  ],
+  [
+   "ER and the nuclear envelope",
+   "The ER is continuous with the outer layer of the nuclear envelope"
+  ],
+  [
+   "ER lumen",
+   "The space inside the ER"
+  ],
+  [
+   "Smooth ER – functions",
+   "Phospholipids and cholesterol, steroid hormones, detoxification, Ca²⁺ storage"
+  ],
+  [
+   "Where is smooth ER abundant?",
+   "Testes and ovaries, liver, skin oil glands"
+  ],
+  [
+   "Rough ER",
+   "Covered with bound ribosomes; makes proteins for export, other organelles or the membrane"
+  ],
+  [
+   "Where is rough ER abundant?",
+   "Protein-secreting cells: pancreas, stomach, insulin-producing cells, plasma cells"
+  ],
+  [
+   "Bound vs. free ribosomes",
+   "Bound: attached to the ER membrane\nFree: suspended in the cytosol"
+  ],
+  [
+   "Chaperones",
+   "Help new proteins fold correctly in the ER lumen"
+  ],
+  [
+   "Glycosylation",
+   "Adding carbohydrates to proteins in the ER → glycoproteins"
+  ],
+  [
+   "Golgi apparatus",
+   "“Warehouse”: receives, modifies, sorts and ships proteins and lipids"
+  ],
+  [
+   "Cisternae",
+   "Flattened membranous sacs that make up the Golgi"
+  ],
+  [
+   "Cis vs. trans face",
+   "Cis: receiving side, near the ER\nTrans: shipping side, vesicles pinch off"
+  ],
+  [
+   "Number of Golgi complexes",
+   "Most animal cells: one; all plant cells: many"
+  ],
+  [
+   "Lysosome",
+   "Membranous sac of hydrolytic enzymes; works best at acidic pH"
+  ],
+  [
+   "Origin of lysosomal enzymes",
+   "Made in the RER, processed in the Golgi; lysosomes bud from the Golgi"
+  ],
+  [
+   "Why a leaking lysosome is not very harmful",
+   "The cytosol is near-neutral, so the enzymes are barely active"
+  ],
+  [
+   "Autophagy",
+   "Damaged organelle wrapped into an autophagosome, digested by a lysosome, products reused"
+  ],
+  [
+   "Peroxisomes",
+   "Enzyme sacs that break down fatty acids and amino acids; bud from the smooth ER"
+  ],
+  [
+   "H₂O₂ in peroxisomes",
+   "Produced by their reactions and converted to water and oxygen"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is NOT part of the endomembrane system?",
+   "o": [
+    "Golgi apparatus",
+    "Lysosomes",
+    "Endoplasmic reticulum",
+    "Peroxisomes"
+   ],
+   "a": 3,
+   "e": "פרוקסיזומים לא שייכים למערכת הקרומים הפנימית.",
+   "eEn": "Peroxisomes are not part of the endomembrane system."
+  },
+  {
+   "q": "The ER is continuous with:",
+   "o": [
+    "The outer layer of the nuclear envelope",
+    "The plasma membrane",
+    "The Golgi trans face",
+    "The mitochondrial inner membrane"
+   ],
+   "a": 0,
+   "e": "ה-ER הוא מבוך קרומים שרציף לקרום החיצוני של מעטפת הגרעין.",
+   "eEn": "The ER is a maze of membranes continuous with the outer layer of the nuclear envelope."
+  },
+  {
+   "q": "Which is a function of the smooth ER?",
+   "o": [
+    "Synthesis of steroid hormones",
+    "Ribosome assembly",
+    "Synthesis of proteins for export",
+    "Digestion of bacteria"
+   ],
+   "a": 0,
+   "e": "SER מייצר פוספוליפידים, כולסטרול והורמונים סטרואידיים.",
+   "eEn": "SER makes phospholipids, cholesterol and steroid hormones."
+  },
+  {
+   "q": "Smooth ER is especially abundant in liver cells because the liver:",
+   "o": [
+    "Produces cholesterol and detoxifies drugs such as alcohol",
+    "Produces insulin",
+    "Secretes antibodies",
+    "Digests bacteria"
+   ],
+   "a": 0,
+   "e": "בכבד ה-SER מייצר כולסטרול ומפרק רעלים ותרופות.",
+   "eEn": "In the liver, the SER makes cholesterol and detoxifies drugs."
+  },
+  {
+   "q": "The lumen of the smooth ER has a high concentration of:",
+   "o": [
+    "Glucose",
+    "Sodium",
+    "Potassium",
+    "Calcium"
+   ],
+   "a": 3,
+   "e": "חלל ה-SER עשיר ב-Ca²⁺.",
+   "eEn": "The SER lumen is rich in Ca²⁺."
+  },
+  {
+   "q": "Plasma cells that secrete large amounts of antibodies are rich in:",
+   "o": [
+    "Rough ER",
+    "Chloroplasts",
+    "Peroxisomes",
+    "Smooth ER"
+   ],
+   "a": 0,
+   "e": "נוגדנים הם חלבונים להפרשה ← הרבה RER.",
+   "eEn": "Antibodies are secreted proteins → lots of RER."
+  },
+  {
+   "q": "A protein destined for secretion is first synthesized on:",
+   "o": [
+    "The Golgi",
+    "A lysosome",
+    "A free ribosome that then attaches to the ER",
+    "The smooth ER"
+   ],
+   "a": 2,
+   "e": "ה-mRNA נקשר לריבוזום חופשי, שנצמד ל-ER ונעשה bound ribosome.",
+   "eEn": "The mRNA associates with a free ribosome, which attaches to the ER and becomes a bound ribosome."
+  },
+  {
+   "q": "Correct folding of new proteins in the ER lumen is assisted by:",
+   "o": [
+    "Chaperones",
+    "Histones",
+    "Lysosomes",
+    "Kinesins"
+   ],
+   "a": 0,
+   "e": "Chaperones בחלל ה-ER עוזרים לקיפול נכון.",
+   "eEn": "Chaperones in the ER lumen help correct folding."
+  },
+  {
+   "q": "The addition of carbohydrates to proteins in the ER is called:",
+   "o": [
+    "Hydrolysis",
+    "Phosphorylation",
+    "Methylation",
+    "Glycosylation"
+   ],
+   "a": 3,
+   "e": "Glycosylation ← glycoproteins.",
+   "eEn": "Glycosylation → glycoproteins."
+  },
+  {
+   "q": "The cis face of the Golgi apparatus is:",
+   "o": [
+    "The receiving side, close to the ER",
+    "The side facing the plasma membrane only",
+    "The site of lysosome digestion",
+    "The shipping side, far from the ER"
+   ],
+   "a": 0,
+   "e": "Cis = קבלה, קרוב ל-ER; trans = משלוח.",
+   "eEn": "Cis = receiving, close to the ER; trans = shipping."
+  },
+  {
+   "q": "Which cells have multiple Golgi complexes dispersed throughout the cell?",
+   "o": [
+    "All bacteria",
+    "All plant cells",
+    "Most animal cells",
+    "Red blood cells only"
+   ],
+   "a": 1,
+   "e": "כל תאי הצמח וחלק מתאי בעלי החיים; רוב תאי בעלי החיים – Golgi אחד.",
+   "eEn": "All plant cells and some animal cells; most animal cells have one Golgi."
+  },
+  {
+   "q": "In plant cells, the Golgi apparatus also manufactures:",
+   "o": [
+    "Cell wall components",
+    "Chlorophyll",
+    "Cellulose microfibrils of DNA",
+    "Starch grains in the nucleus"
+   ],
+   "a": 0,
+   "e": "ה-Golgi מייצר גם מאקרומולקולות כמו רכיבי דופן התא בצמחים.",
+   "eEn": "The Golgi also makes macromolecules such as plant cell wall components."
+  },
+  {
+   "q": "Lysosomal hydrolytic enzymes are made in the:",
+   "o": [
+    "Smooth ER",
+    "Nucleolus",
+    "Lysosome",
+    "Rough ER"
+   ],
+   "a": 3,
+   "e": "מיוצרים ב-RER, מעובדים ב-Golgi, והליזוזום ניתק מה-Golgi.",
+   "eEn": "Made in the RER, processed in the Golgi, and the lysosome buds from the Golgi."
+  },
+  {
+   "q": "If a lysosome leaks, its enzymes are not very active in the cytosol because:",
+   "o": [
+    "The cytosol is too acidic",
+    "The enzymes are destroyed by ribosomes",
+    "The cytosol has a near-neutral pH",
+    "The cytosol has no water"
+   ],
+   "a": 2,
+   "e": "האנזימים עובדים הכי טוב ב-pH חומצי; בציטוזול ה-pH כמעט נייטרלי.",
+   "eEn": "The enzymes work best at acidic pH; the cytosol is near-neutral."
+  },
+  {
+   "q": "Autophagy is:",
+   "o": [
+    "Engulfing bacteria from outside",
+    "Recycling the cell’s own damaged organelles by lysosomes",
+    "Formation of peroxisomes",
+    "Secretion of hormones"
+   ],
+   "a": 1,
+   "e": "אברון פגוע ← autophagosome ← מתמזג עם ליזוזום ← התוצרים חוזרים לשימוש.",
+   "eEn": "Damaged organelle → autophagosome → fuses with a lysosome → products are reused."
+  },
+  {
+   "q": "Peroxisomes break down fatty acids and produce H₂O₂, which they:",
+   "o": [
+    "Release into the blood",
+    "Convert into water and oxygen",
+    "Send to the Golgi",
+    "Store in vesicles"
+   ],
+   "a": 1,
+   "e": "אנזימים בפרוקסיזום הופכים את ה-H₂O₂ המזיק למים וחמצן.",
+   "eEn": "Peroxisome enzymes turn harmful H₂O₂ into water and oxygen."
+  },
+  {
+   "q": "Peroxisomes are formed by budding from:",
+   "o": [
+    "The nuclear envelope",
+    "A specialized domain of the smooth ER",
+    "The Golgi trans face",
+    "The rough ER ribosomes"
+   ],
+   "a": 1,
+   "e": "פרוקסיזומים ניתקים מאזור מיוחד של ה-smooth ER.",
+   "eEn": "Peroxisomes bud from a special domain of the smooth ER."
+  }
+ ],
+ "lab": {
+  "order": [
+   {
+    "t": "הדרך של חלבון להפרשה",
+    "steps": [
+     "mRNA binds a free ribosome",
+     "Ribosome attaches to the ER membrane",
+     "Polypeptide enters the ER lumen",
+     "Folding by chaperones and glycosylation",
+     "Transport vesicle to the cis face of the Golgi",
+     "Modification and sorting in the Golgi",
+     "Vesicle leaves from the trans face",
+     "Exocytosis at the plasma membrane"
+    ]
+   }
+  ],
+  "sort": [
+   {
+    "t": "איזה אברון?",
+    "bins": {
+     "ser": "Smooth ER",
+     "rer": "Rough ER",
+     "gol": "Golgi",
+     "lys": "Lysosome",
+     "per": "Peroxisome"
+    },
+    "items": [
+     [
+      "Steroid hormone synthesis",
+      "ser"
+     ],
+     [
+      "Detoxifies alcohol in the liver",
+      "ser"
+     ],
+     [
+      "High Ca²⁺ in the lumen",
+      "ser"
+     ],
+     [
+      "Covered with bound ribosomes",
+      "rer"
+     ],
+     [
+      "Abundant in plasma cells",
+      "rer"
+     ],
+     [
+      "Makes insulin",
+      "rer"
+     ],
+     [
+      "Cis and trans faces",
+      "gol"
+     ],
+     [
+      "Made of cisternae",
+      "gol"
+     ],
+     [
+      "Makes plant cell wall components",
+      "gol"
+     ],
+     [
+      "Hydrolytic enzymes at acidic pH",
+      "lys"
+     ],
+     [
+      "Fuses with an autophagosome",
+      "lys"
+     ],
+     [
+      "Converts H₂O₂ to water and oxygen",
+      "per"
+     ],
+     [
+      "Not part of the endomembrane system",
+      "per",
+      "פרוקסיזום נוצר מה-SER אבל לא נחשב חלק מהמערכת."
+     ]
+    ]
+   }
+  ]
+ }
+}

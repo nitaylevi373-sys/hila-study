@@ -1,0 +1,429 @@
+{
+ "id": "replication",
+ "subject": "bio",
+ "group": "cell",
+ "title": "שכפול DNA",
+ "en": "2.9 DNA Replication",
+ "summary": "\n<h3>שכפול DNA</h3>\n<ul>\n<li>לפני חלוקה, כל תא חדש צריך <b>עותק מדויק</b> של ה-DNA.</li>\n<li>שני הגדילים, שמוחזקים ב<b>קשרי מימן</b>, נפרדים, וכל גדיל ישן משמש <b>תבנית</b> לגדיל חדש.</li>\n<li><b>Semiconservative</b> – בכל מולקולת בת נשמר <b>גדיל ישן אחד</b> וגדיל חדש אחד.</li>\n</ul>\n\n<h3>Origins, forks, bubbles</h3>\n<ul>\n<li><b>Origins of replication</b> – אתרים מסוימים שבהם הסליל נפתח והשכפול מתחיל.</li>\n<li><b>Replication fork</b> – נקודת המפגש בין הגדילים המופרדים; שני הגדילים משוכפלים שם בו-זמנית.</li>\n<li><b>Replication bubble</b> – אזור פתוח שבו מתרחש השכפול.</li>\n<li>כרומוזום <b>איקריוטי</b>: DNA <b>ליניארי</b> אחד ארוך עם <b>הרבה</b> origins.</li>\n<li><b>חיידק</b>: DNA <b>מעגלי</b>, בדרך כלל <b>origin אחד</b>; שני המזלגות מתקדמים סביב המעגל ונפגשים בצד השני.</li>\n</ul>\n\n<h3>האנזימים והחלבונים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מי</th><th>מה עושה</th></tr>\n<tr><td><b>Helicase</b></td><td>שובר <b>קשרי מימן</b> ופותח את הסליל \"כמו רוכסן\"</td></tr>\n<tr><td><b>SSB proteins</b></td><td>נקשרים לגדילים הבודדים, מייצבים אותם, מונעים חזרה לסליל ומגנים מ-<b>nucleases</b></td></tr>\n<tr><td><b>Topoisomerase</b></td><td>שוברת זמנית את ה-DNA ומחברת מחדש ← משחררת את <b>המתח</b> (supercoiling, קשרים)</td></tr>\n<tr><td><b>Primase</b></td><td>מייצרת <b>RNA primer</b> קצר (5–14 נוקלאוטידים)</td></tr>\n<tr><td><b>DNA polymerase</b></td><td>מוסיפה נוקלאוטידים <b>רק לקצה 3′</b>; מחליפה את ה-primer ב-DNA; <b>מגיהה</b> (proofreading)</td></tr>\n<tr><td><b>Ligase</b></td><td>מחברת את קטעי Okazaki לגדיל רציף</td></tr></table></div>\n\n<h3>סינתזת DNA</h3>\n<ul>\n<li>תמיד בכיוון <b>5′ ← 3′</b>.</li>\n<li>DNA polymerase לא יכולה להתחיל מאפס – צריך קודם <b>RNA primer</b>. בסוף ה-primer מפורק ומוחלף ב-DNA.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Leading strand</th><th>Lagging strand</th></tr>\n<tr><td>כיוון</td><td>לכיוון המזלג</td><td>בכיוון ההפוך</td></tr>\n<tr><td>אופן הסינתזה</td><td><b>רציף</b>, primer אחד</td><td><b>בקטעים</b> – <b>Okazaki fragments</b> (100–2000 נוקלאוטידים), primer חדש לכל קטע</td></tr></table></div>\n<p>בגדיל המפגר: primer חדש ← DNA polymerase מאריכה עד הקטע הקודם ← מחליפה את ה-primer שלו ב-DNA ← <b>ligase</b> מחברת.</p>\n<div class=\"formula\">helicase → SSB → topoisomerase → primase → DNA polymerase → ligase</div>\n\n<h3>תיקון DNA</h3>\n<ul>\n<li>DNA polymerase <b>מגיהה</b> כל נוקלאוטיד חדש ומחליפה מיד נוקלאוטיד שגוי.</li>\n<li>מוטציות שלא תוקנו: בערך <b>שגיאה אחת לכל 10⁹–10¹⁰</b> זוגות בסיסים.</li>\n<li><b>Mismatch repair</b> – אנזימים מזהים אזורים שהותאמו לא נכון ומסירים אותם; DNA polymerase ממלאת.</li>\n<li><b>Nucleotide excision repair</b> – לנזקים מ<b>קרינת UV</b> של השמש או מכימיקלים.</li>\n<li><b>Base excision repair</b> – מחליפים <b>נוקלאוטיד פגוע אחד</b> בלבד.</li>\n</ul>\n\n<h3>טלומרים וטלומרז</h3>\n<ul>\n<li>DNA איקריוטי ליניארי: בכל חלוקה קטע קטן בקצה <b>לא משוכפל</b> ואובד.</li>\n<li><b>Telomere</b> – \"כובע\" מגן בקצה הכרומוזום: רצפים חוזרים <b>עשירים ב-guanine</b>, <b>לא מקודדים</b> – לכן התא יכול להתחלק הרבה פעמים לפני שמאבד מידע חשוב.</li>\n<li><b>Telomerase</b> – אנזים שמאריך את הטלומרים.</li>\n<li>פעיל ב<b>תאי נבט</b> (germ line) ובתאים שמתחלקים מהר (דם, מעי, עור) – <b>לא</b> ברוב התאים הסומטיים הבוגרים.</li>\n<li>ב<b>רוב תאי הסרטן</b> הטלומרז פעיל ← שומרים על אורך הטלומרים ואולי עמידים לאפופטוזיס.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Semiconservative = גדיל ישן + גדיל חדש בכל מולקולה (לא מולקולה ישנה ומולקולה חדשה).</li>\n<li>DNA polymerase מוסיפה <b>רק לקצה 3′</b>, ולכן הסינתזה תמיד 5′ ← 3′.</li>\n<li>ה-primer עשוי <b>RNA</b>, ומיוצר על ידי primase.</li>\n<li>Helicase שובר קשרי מימן; topoisomerase משחרר מתח.</li>\n<li>Okazaki fragments רק בגדיל המפגר; ligase מחברת אותם.</li>\n<li>חיידק – origin אחד ו-DNA מעגלי; איקריוט – הרבה origins ו-DNA ליניארי.</li>\n<li>Telomerase לא פעיל ברוב התאים הסומטיים, אבל פעיל ברוב תאי הסרטן.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>DNA replication</h3>\n<ul>\n<li>Before division, each new cell needs an <b>exact copy</b> of the DNA.</li>\n<li>The two strands, held by <b>hydrogen bonds</b>, separate, and each old strand serves as a <b>template</b> for a new strand.</li>\n<li><b>Semiconservative</b> – each daughter molecule keeps <b>one old strand</b> and one new strand.</li>\n</ul>\n\n<h3>Origins, forks, bubbles</h3>\n<ul>\n<li><b>Origins of replication</b> – specific sites where the helix unwinds and replication begins.</li>\n<li><b>Replication fork</b> – the junction between the separated strands; both strands are copied there at the same time.</li>\n<li><b>Replication bubble</b> – an open region where replication occurs.</li>\n<li>A <b>eukaryotic</b> chromosome: one long <b>linear</b> DNA with <b>many</b> origins.</li>\n<li><b>Bacteria</b>: <b>circular</b> DNA, usually <b>one origin</b>; the two forks proceed around the circle and meet on the other side.</li>\n</ul>\n\n<h3>Enzymes and proteins</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Who</th><th>What it does</th></tr>\n<tr><td><b>Helicase</b></td><td>Breaks <b>hydrogen bonds</b> and opens the helix “like a zipper”</td></tr>\n<tr><td><b>SSB proteins</b></td><td>Bind single strands, stabilize them, prevent re-forming of the helix and protect from <b>nucleases</b></td></tr>\n<tr><td><b>Topoisomerase</b></td><td>Temporarily breaks and rejoins DNA → relieves <b>strain</b> (supercoiling, knots)</td></tr>\n<tr><td><b>Primase</b></td><td>Makes a short <b>RNA primer</b> (5–14 nucleotides)</td></tr>\n<tr><td><b>DNA polymerase</b></td><td>Adds nucleotides <b>only to the 3′ end</b>; replaces the primer with DNA; <b>proofreads</b></td></tr>\n<tr><td><b>Ligase</b></td><td>Joins Okazaki fragments into a continuous strand</td></tr></table></div>\n\n<h3>DNA synthesis</h3>\n<ul>\n<li>Always <b>5′ → 3′</b>.</li>\n<li>DNA polymerase cannot start from scratch – an <b>RNA primer</b> is needed first. Later the primer is degraded and replaced with DNA.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Leading strand</th><th>Lagging strand</th></tr>\n<tr><td>Direction</td><td>Toward the fork</td><td>Opposite direction</td></tr>\n<tr><td>Synthesis</td><td><b>Continuous</b>, one primer</td><td><b>In pieces</b> – <b>Okazaki fragments</b> (100–2000 nucleotides), a new primer for each</td></tr></table></div>\n<p>On the lagging strand: new primer → DNA polymerase extends to the previous fragment → replaces its primer with DNA → <b>ligase</b> joins them.</p>\n<div class=\"formula\">helicase → SSB → topoisomerase → primase → DNA polymerase → ligase</div>\n\n<h3>DNA repair</h3>\n<ul>\n<li>DNA polymerase <b>proofreads</b> each new nucleotide and immediately replaces a wrong one.</li>\n<li>Uncorrected mutations: about <b>one error per 10⁹–10¹⁰</b> base pairs.</li>\n<li><b>Mismatch repair</b> – enzymes recognize mispaired regions and remove them; DNA polymerase fills in.</li>\n<li><b>Nucleotide excision repair</b> – for damage from the sun’s <b>UV radiation</b> or chemicals.</li>\n<li><b>Base excision repair</b> – only <b>one damaged nucleotide</b> is replaced.</li>\n</ul>\n\n<h3>Telomeres and telomerase</h3>\n<ul>\n<li>Eukaryotic DNA is linear: in each division a small piece at the end is <b>not replicated</b> and is lost.</li>\n<li><b>Telomere</b> – a protective cap at the chromosome end: <b>guanine-rich</b> repeats, <b>non-coding</b> – so the cell can divide many times before losing important information.</li>\n<li><b>Telomerase</b> – an enzyme that lengthens telomeres.</li>\n<li>Active in <b>germ-line cells</b> and rapidly dividing cells (blood, intestine, skin) – <b>not</b> in most adult somatic cells.</li>\n<li>In <b>most cancer cells</b> telomerase is active → they keep telomere length and may resist apoptosis.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Semiconservative = old strand + new strand in each molecule (not one old and one new molecule).</li>\n<li>DNA polymerase adds <b>only to the 3′ end</b>, so synthesis is always 5′ → 3′.</li>\n<li>The primer is made of <b>RNA</b>, by primase.</li>\n<li>Helicase breaks hydrogen bonds; topoisomerase relieves strain.</li>\n<li>Okazaki fragments are only on the lagging strand; ligase joins them.</li>\n<li>Bacteria – one origin and circular DNA; eukaryotes – many origins and linear DNA.</li>\n<li>Telomerase is inactive in most somatic cells, but active in most cancer cells.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Semiconservative replication",
+   "Each daughter DNA has one old (template) strand and one new strand"
+  ],
+  [
+   "What holds the two DNA strands together?",
+   "Hydrogen bonds between the bases"
+  ],
+  [
+   "Origin of replication",
+   "Specific site where the helix unwinds and replication begins"
+  ],
+  [
+   "Replication fork",
+   "Junction between the separated strands where both are copied"
+  ],
+  [
+   "Replication bubble",
+   "An unwound, open region where replication occurs"
+  ],
+  [
+   "Eukaryotic vs. bacterial replication",
+   "Eukaryotes: linear DNA, many origins\nBacteria: circular DNA, usually one origin"
+  ],
+  [
+   "Helicase",
+   "Breaks hydrogen bonds and unzips the double helix"
+  ],
+  [
+   "SSB proteins",
+   "Stabilize single strands; prevent re-annealing and protect from nucleases"
+  ],
+  [
+   "Topoisomerase",
+   "Breaks and rejoins DNA to relieve strain and supercoiling"
+  ],
+  [
+   "Primase",
+   "Makes a short RNA primer (5–14 nucleotides)"
+  ],
+  [
+   "Why is a primer needed?",
+   "DNA polymerase can only add nucleotides to an existing 3′ end"
+  ],
+  [
+   "Direction of DNA synthesis",
+   "Always 5′ → 3′"
+  ],
+  [
+   "Leading strand",
+   "Synthesized continuously toward the fork"
+  ],
+  [
+   "Lagging strand",
+   "Synthesized discontinuously, away from the fork, as Okazaki fragments"
+  ],
+  [
+   "Okazaki fragments",
+   "100–2000 nucleotide pieces of the lagging strand, each with its own primer"
+  ],
+  [
+   "DNA ligase",
+   "Joins Okazaki fragments into one continuous strand"
+  ],
+  [
+   "Proofreading",
+   "DNA polymerase checks each new nucleotide and replaces wrong ones"
+  ],
+  [
+   "Uncorrected error rate",
+   "About 1 per 10⁹–10¹⁰ base pairs"
+  ],
+  [
+   "Mismatch repair",
+   "Enzymes remove mispaired regions; DNA polymerase fills in"
+  ],
+  [
+   "Nucleotide excision repair",
+   "Repairs UV and chemical damage"
+  ],
+  [
+   "Base excision repair",
+   "Replaces a single damaged nucleotide"
+  ],
+  [
+   "Telomere",
+   "Guanine-rich, non-coding repeats protecting chromosome ends"
+  ],
+  [
+   "Telomerase",
+   "Enzyme that lengthens telomeres; active in germ-line, rapidly dividing and most cancer cells"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "DNA replication is called semiconservative because:",
+   "o": [
+    "Each new DNA molecule contains one old strand and one new strand",
+    "One molecule is entirely old and one entirely new",
+    "Only half of the DNA is replicated",
+    "Replication happens only in half of the cells"
+   ],
+   "a": 0,
+   "e": "בכל מולקולת בת נשמר גדיל ישן אחד.",
+   "eEn": "Each daughter molecule keeps one old strand."
+  },
+  {
+   "q": "The two strands of DNA are held together by:",
+   "o": [
+    "Disulfide bridges",
+    "Covalent phosphodiester bonds",
+    "Ionic bonds with histones",
+    "Hydrogen bonds"
+   ],
+   "a": 3,
+   "e": "קשרי מימן בין הבסיסים – ואותם שובר ה-helicase.",
+   "eEn": "Hydrogen bonds between bases – which helicase breaks."
+  },
+  {
+   "q": "Which statement about bacterial DNA replication is correct?",
+   "o": [
+    "Bacterial DNA is linear with many origins",
+    "Bacteria have no replication forks",
+    "Bacteria use telomerase",
+    "Bacterial DNA is circular, usually with one origin of replication"
+   ],
+   "a": 3,
+   "e": "DNA מעגלי עם origin אחד; שני המזלגות נפגשים בצד השני.",
+   "eEn": "Circular DNA with one origin; the two forks meet on the other side."
+  },
+  {
+   "q": "The enzyme that unwinds the DNA double helix by breaking hydrogen bonds is:",
+   "o": [
+    "Topoisomerase",
+    "Primase",
+    "Helicase",
+    "DNA ligase"
+   ],
+   "a": 2,
+   "e": "Helicase פותח את הסליל כמו רוכסן.",
+   "eEn": "Helicase opens the helix like a zipper."
+  },
+  {
+   "q": "Single-strand binding (SSB) proteins:",
+   "o": [
+    "Join Okazaki fragments",
+    "Stabilize separated strands and protect them from nucleases",
+    "Relieve supercoiling",
+    "Synthesize RNA primers"
+   ],
+   "a": 1,
+   "e": "SSB מונעים חזרה לסליל ומגנים מפירוק.",
+   "eEn": "SSB prevent the helix from re-forming and protect from degradation."
+  },
+  {
+   "q": "Strain and supercoiling ahead of the replication fork are relieved by:",
+   "o": [
+    "Primases",
+    "Helicases",
+    "Topoisomerases",
+    "Ligases"
+   ],
+   "a": 2,
+   "e": "Topoisomerase שוברת זמנית את ה-DNA ומחברת אותו מחדש.",
+   "eEn": "Topoisomerase temporarily breaks the DNA and rejoins it."
+  },
+  {
+   "q": "The primer needed to start DNA synthesis is made of:",
+   "o": [
+    "DNA, by DNA polymerase",
+    "RNA, by ligase",
+    "Protein, by helicase",
+    "RNA, by primase"
+   ],
+   "a": 3,
+   "e": "RNA primer קצר (5–14 נוקלאוטידים) שמייצרת primase.",
+   "eEn": "A short RNA primer (5–14 nucleotides) made by primase."
+  },
+  {
+   "q": "A primer is required because DNA polymerase:",
+   "o": [
+    "Cannot read the template",
+    "Works only on RNA",
+    "Synthesizes 3′ → 5′",
+    "Can only add nucleotides to the 3′ end of an existing strand"
+   ],
+   "a": 3,
+   "e": "DNA polymerase לא מתחילה מאפס – רק מאריכה קצה 3′ קיים.",
+   "eEn": "DNA polymerase cannot start from scratch – it only extends an existing 3′ end."
+  },
+  {
+   "q": "DNA synthesis always proceeds in the direction:",
+   "o": [
+    "3′ → 5′",
+    "Toward the origin only",
+    "5′ → 3′",
+    "Both directions on each strand"
+   ],
+   "a": 2,
+   "e": "תמיד 5′ ← 3′.",
+   "eEn": "Always 5′ → 3′."
+  },
+  {
+   "q": "The lagging strand is synthesized:",
+   "o": [
+    "Only in bacteria",
+    "In fragments, away from the replication fork",
+    "Continuously toward the fork",
+    "Without primers"
+   ],
+   "a": 1,
+   "e": "הגדיל המפגר נבנה בקטעי Okazaki, בכיוון ההפוך למזלג.",
+   "eEn": "The lagging strand is built in Okazaki fragments, away from the fork."
+  },
+  {
+   "q": "Okazaki fragments are joined together by:",
+   "o": [
+    "SSB proteins",
+    "Primase",
+    "DNA ligase",
+    "Helicase"
+   ],
+   "a": 2,
+   "e": "Ligase מחברת את הקטעים לגדיל רציף.",
+   "eEn": "Ligase joins the fragments into a continuous strand."
+  },
+  {
+   "q": "The typical length of an Okazaki fragment is:",
+   "o": [
+    "5–14 nucleotides",
+    "About 1 million nucleotides",
+    "3 nucleotides",
+    "100–2000 nucleotides"
+   ],
+   "a": 3,
+   "e": "100–2000 נוקלאוטידים. 5–14 זה אורך ה-primer.",
+   "eEn": "100–2000 nucleotides. 5–14 is the primer length."
+  },
+  {
+   "q": "Uncorrected replication errors occur at a rate of about:",
+   "o": [
+    "1 in 100 base pairs",
+    "1 in 10,000 base pairs",
+    "Never",
+    "1 in 10⁹–10¹⁰ base pairs"
+   ],
+   "a": 3,
+   "e": "בזכות ההגהה של DNA polymerase והתיקון – שגיאה בערך ל-10⁹–10¹⁰.",
+   "eEn": "Thanks to proofreading and repair – about one error per 10⁹–10¹⁰."
+  },
+  {
+   "q": "DNA damage caused by UV radiation is commonly repaired by:",
+   "o": [
+    "Telomerase",
+    "Nucleotide excision repair",
+    "Alternative splicing",
+    "Mismatch repair"
+   ],
+   "a": 1,
+   "e": "Nucleotide excision repair – לנזקי UV וכימיקלים.",
+   "eEn": "Nucleotide excision repair – for UV and chemical damage."
+  },
+  {
+   "q": "In base excision repair:",
+   "o": [
+    "A whole chromosome is replaced",
+    "Only one damaged nucleotide is replaced",
+    "The telomere is lengthened",
+    "Okazaki fragments are joined"
+   ],
+   "a": 1,
+   "e": "מחליפים נוקלאוטיד פגוע אחד.",
+   "eEn": "A single damaged nucleotide is replaced."
+  },
+  {
+   "q": "Telomeres are:",
+   "o": [
+    "Non-coding, guanine-rich repeats at chromosome ends",
+    "Coding genes at the centromere",
+    "Origins of replication",
+    "RNA primers"
+   ],
+   "a": 0,
+   "e": "כובע מגן בקצה הכרומוזום, רצפים חוזרים עשירים ב-G.",
+   "eEn": "A protective cap at the chromosome end, G-rich repeats."
+  },
+  {
+   "q": "Active telomerase is usually NOT found in:",
+   "o": [
+    "Blood cells",
+    "Most adult somatic cells",
+    "Most cancer cells",
+    "Germ-line cells"
+   ],
+   "a": 1,
+   "e": "פעיל בתאי נבט ובתאים שמתחלקים מהר, ובסרטן – אבל לא ברוב התאים הסומטיים הבוגרים.",
+   "eEn": "Active in germ-line and rapidly dividing cells, and in cancer – but not in most adult somatic cells."
+  },
+  {
+   "q": "Most cancer cells have active telomerase, which:",
+   "o": [
+    "Causes apoptosis",
+    "Allows them to maintain telomere length and divide without limit",
+    "Shortens their telomeres",
+    "Prevents DNA replication"
+   ],
+   "a": 1,
+   "e": "שמירה על אורך הטלומרים ← חלוקה בלתי מוגבלת, ואולי עמידות לאפופטוזיס.",
+   "eEn": "Maintaining telomere length → unlimited division, and possibly resistance to apoptosis."
+  }
+ ],
+ "lab": {
+  "order": [
+   {
+    "t": "סדר הפעולות במזלג השכפול",
+    "steps": [
+     "Helicase breaks hydrogen bonds at the origin",
+     "SSB proteins stabilize the single strands",
+     "Topoisomerase relieves the strain ahead",
+     "Primase lays down an RNA primer",
+     "DNA polymerase extends from the 3′ end",
+     "RNA primers replaced with DNA",
+     "Ligase joins the Okazaki fragments"
+    ]
+   },
+   {
+    "t": "בניית קטע Okazaki בגדיל המפגר",
+    "steps": [
+     "The fork opens a new stretch of template",
+     "Primase makes a new RNA primer",
+     "DNA polymerase extends toward the previous fragment",
+     "The previous fragment’s primer is replaced with DNA",
+     "Ligase seals the gap"
+    ]
+   }
+  ],
+  "sort": [
+   {
+    "t": "מי עושה את זה?",
+    "bins": {
+     "hel": "Helicase",
+     "ssb": "SSB proteins",
+     "top": "Topoisomerase",
+     "pri": "Primase",
+     "pol": "DNA polymerase",
+     "lig": "Ligase"
+    },
+    "items": [
+     [
+      "Unzips the double helix",
+      "hel"
+     ],
+     [
+      "Breaks hydrogen bonds",
+      "hel"
+     ],
+     [
+      "Protects single strands from nucleases",
+      "ssb"
+     ],
+     [
+      "Prevents re-forming of the helix",
+      "ssb"
+     ],
+     [
+      "Relieves supercoiling",
+      "top"
+     ],
+     [
+      "Makes the RNA primer",
+      "pri"
+     ],
+     [
+      "Adds nucleotides to the 3′ end",
+      "pol"
+     ],
+     [
+      "Proofreads each new nucleotide",
+      "pol"
+     ],
+     [
+      "Joins Okazaki fragments",
+      "lig"
+     ]
+    ]
+   },
+   {
+    "t": "איזה מנגנון תיקון?",
+    "bins": {
+     "pr": "Proofreading",
+     "mm": "Mismatch repair",
+     "ner": "Nucleotide excision repair",
+     "ber": "Base excision repair"
+    },
+    "items": [
+     [
+      "DNA polymerase replaces a wrong nucleotide immediately",
+      "pr"
+     ],
+     [
+      "Enzymes remove an incorrectly paired region after replication",
+      "mm"
+     ],
+     [
+      "Repair of UV damage from the sun",
+      "ner"
+     ],
+     [
+      "Repair of damage from harmful chemicals",
+      "ner"
+     ],
+     [
+      "Only one damaged nucleotide replaced",
+      "ber"
+     ]
+    ]
+   }
+  ]
+ }
+}

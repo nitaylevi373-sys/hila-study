@@ -1,0 +1,139 @@
+[
+ {
+  "id": "lsmu",
+  "badge": "LT",
+  "color": "#c77d12",
+  "name": "Kaunas – LSMU",
+  "place": {
+   "he": "האוניברסיטה למדעי הבריאות, קאונס, ליטא",
+   "en": "Lithuanian University of Health Sciences, Kaunas"
+  },
+  "parts": [
+   {
+    "min": 90,
+    "subj": [
+     [
+      "bio",
+      30,
+      [
+       [
+        "L-bio",
+        20
+       ]
+      ]
+     ],
+     [
+      "chem",
+      30,
+      [
+       [
+        "L-chem",
+        20
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "back": true,
+  "neg": 0,
+  "target": 70,
+  "rules": {
+   "he": [
+    "30 שאלות ביולוגיה ו-30 כימיה ב-90 דקות – כמו במבחן האמיתי.",
+    "בכל ניסיון 20 שאלות בכל מקצוע לקוחות מהמבחן של LSMU מ-2026, ו-10 הן שאלות באותו סגנון.",
+    "4 או 5 תשובות, אחת נכונה. תשובה ריקה נחשבת שגויה. מותר מחשבון."
+   ],
+   "en": [
+    "30 biology and 30 chemistry questions in 90 minutes, as in the real test.",
+    "In every attempt, 20 questions per subject come from the LSMU 2026 test and 10 are questions in the same style.",
+    "4 or 5 options, one correct. A blank answer counts as wrong. A calculator is allowed."
+   ]
+  }
+ },
+ {
+  "id": "semmel",
+  "badge": "HU",
+  "color": "#3a7d44",
+  "name": "Semmelweis University",
+  "place": {
+   "he": "בודפשט, הונגריה",
+   "en": "Budapest, Hungary"
+  },
+  "parts": [
+   {
+    "min": 20,
+    "subj": [
+     [
+      "bio",
+      20
+     ]
+    ]
+   },
+   {
+    "min": 20,
+    "subj": [
+     [
+      "chem",
+      20
+     ]
+    ]
+   }
+  ],
+  "back": false,
+  "neg": 0.25,
+  "target": 70,
+  "rules": {
+   "he": [
+    "שני חלקים: 20 שאלות ביולוגיה ב-20 דקות, ואז 20 שאלות כימיה ב-20 דקות.",
+    "עונים לפי הסדר, <b>בלי אפשרות לחזור</b> לשאלה קודמת. זמן שנשאר לא עובר לחלק הבא.",
+    "נקודה לכל תשובה נכונה, ועל טעות יורד רבע נקודה. שאלה ריקה = 0, אז לא כדאי לנחש בעיוורון."
+   ],
+   "en": [
+    "Two parts: 20 biology questions in 20 minutes, then 20 chemistry questions in 20 minutes.",
+    "Answer in order, with <b>no going back</b>. Time left over does not carry to the next part.",
+    "1 point per correct answer, minus a quarter point per wrong answer. A blank = 0, so avoid blind guessing."
+   ]
+  }
+ },
+ {
+  "id": "europe",
+  "badge": "EU",
+  "color": "#9b3d6b",
+  "name": "מבחן כללי – רמת אירופה",
+  "place": {
+   "he": "מבחן מאוזן שמייצג את הרמה הממוצעת",
+   "en": "A balanced exam at the average level"
+  },
+  "parts": [
+   {
+    "min": 50,
+    "subj": [
+     [
+      "bio",
+      20
+     ],
+     [
+      "chem",
+      20
+     ]
+    ]
+   }
+  ],
+  "back": true,
+  "neg": 0,
+  "target": 70,
+  "rules": {
+   "he": [
+    "20 שאלות ביולוגיה ו-20 כימיה, 50 דקות.",
+    "תשובה אחת נכונה. נקודה לכל תשובה נכונה, בלי הורדה על טעות.",
+    "אפשר לדלג ולחזור לכל שאלה עד ההגשה."
+   ],
+   "en": [
+    "20 biology and 20 chemistry questions, 50 minutes.",
+    "One correct answer. 1 point per correct answer, nothing taken off for mistakes.",
+    "You can skip and come back to any question until you submit."
+   ]
+  }
+ }
+]

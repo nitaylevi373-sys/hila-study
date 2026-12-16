@@ -1,0 +1,615 @@
+{
+ "id": "neuron",
+ "subject": "bio",
+ "group": "bio",
+ "title": "הנוירון",
+ "en": "3.3 The Neuron",
+ "summary": "\n<h3>מבנה הנוירון</h3>\n<ul>\n<li><b>Cell body (soma)</b> – גרעין ורוב האברונים.</li>\n<li><b>Dendrites</b> – קצרים ומסועפים, <b>קולטים</b> גירויים ושולחים לגוף התא.</li>\n<li><b>Axon</b> – אחד וארוך (עד מטר ויותר), מוליך <b>מגוף התא והלאה</b>. עטוף <b>myelin</b> (בידוד שומני) עם רווחים: <b>nodes of Ranvier</b>.</li>\n<li>בקצה: <b>synaptic (axon) terminals</b> שמשחררים <b>neurotransmitters</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>כיוון</th><th>צורה</th></tr>\n<tr><td><b>Motor (efferent)</b></td><td>מהמוח ← שרירים ובלוטות</td><td>multipolar</td></tr>\n<tr><td><b>Sensory (afferent)</b></td><td>מקולטנים ← למוח</td><td>unipolar (neurite אחד)</td></tr>\n<tr><td><b>Interneurons</b></td><td>רק במוח ובחוט השדרה</td><td>multipolar</td></tr></table></div>\n\n<h3>פוטנציאל מנוחה</h3>\n<ul>\n<li>מודדים <b>בפנים ביחס לחוץ</b> (החוץ = 0 mV), ביחידות mV.</li>\n<li><b>Resting potential ≈ −65 mV</b>.</li>\n<li><b>Na⁺</b> ו-<b>Cl⁻</b> גבוהים <b>בחוץ</b>; <b>K⁺</b> גבוה <b>בפנים</b>. הממברנה לא חדירה ליונים בלי תעלות.</li>\n<li>יונים זזים לפי <b>electrochemical gradient</b>: כימי (מריכוז גבוה לנמוך) + חשמלי (קטיונים לכיוון השלילי).</li>\n</ul>\n\n<h3>תעלות יונים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תעלה</th><th>נפתחת בגלל</th><th>איפה / דוגמה</th></tr>\n<tr><td><b>Ligand-gated</b></td><td>קישור כימיקל (NT, הורמון, יון)</td><td>בדנדריטים; ACh פותח תעלות קטיונים</td></tr>\n<tr><td><b>Mechanically-gated</b></td><td>רטט, מגע, לחץ, מתיחה</td><td>אוזן, עור, איברים פנימיים</td></tr>\n<tr><td><b>Voltage-gated</b></td><td>שינוי במתח</td><td>באקסון, ליצירת והולכת AP</td></tr></table></div>\n<ul>\n<li><b>Voltage-gated K⁺</b>: מתחילות להיפתח ב-0 mV, כולן פתוחות ב-+10 mV.</li>\n<li><b>Voltage-gated Na⁺</b> – שני שערים, שלושה מצבים:\n<ul><li><b>Closed</b> (במנוחה): activation סגור, inactivation פתוח.</li>\n<li><b>Open</b>: שניהם פתוחים; activation נפתח ב-<b>−55 mV</b>.</li>\n<li><b>Inactivated</b>: activation פתוח, inactivation סגור (כ-1 ms אחרי הפתיחה).</li></ul></li>\n</ul>\n\n<h3>פוטנציאל פעולה (Action Potential)</h3>\n<ol>\n<li>דה-פולריזציה עד <b>הסף: −55 mV</b> ← שערי activation של Na⁺ נפתחים ← Na⁺ נכנס ← עוד דה-פולריזציה ← עוד תעלות נפתחות (משוב חיובי). המתח עובר את 0 ונהיה חיובי לרגע.</li>\n<li><b>Repolarization</b>: שערי inactivation של Na⁺ נסגרים, ו-K⁺ יוצא דרך תעלות K⁺.</li>\n<li><b>Hyperpolarization</b>: קצת יותר שלילי ממנוחה; תעלות K⁺ נסגרות בהדרגה.</li>\n<li>בסוף כל התעלות סגורות (Na⁺: activation סגור, inactivation פתוח), והנוירון מוכן שוב.</li>\n</ol>\n<ul>\n<li><b>All-or-none</b>: אין AP חלקי; כל ה-APs של נוירון זהים בגודל ובמשך.</li>\n<li><b>Refractory period</b> (1–2 ms): תעלות Na⁺ במצב inactivated ← אין AP חדש ← ההתפשטות היא <b>בכיוון אחד</b>.</li>\n</ul>\n\n<h3>הולכה לאורך האקסון</h3>\n<ul>\n<li><b>ללא מיאלין</b>: Na⁺ שנכנס מדה-פולר את האזור הסמוך ← AP חדש שם. המהירות פרופורציונלית <b>לקוטר</b>.</li>\n<li><b>עם מיאלין</b>: תנועת יונים רק ב-nodes of Ranvier ← הפוטנציאל \"קופץ\" = <b>saltatory conduction</b>, עד <b>פי 50</b> מהר יותר.</li>\n</ul>\n\n<h3>סינפסה</h3>\n<ol>\n<li>AP מגיע לקצה ← <b>voltage-gated Ca²⁺ channels</b> נפתחות ← Ca²⁺ נכנס.</li>\n<li>שלפוחיות מתמזגות ← NT משתחרר ב-<b>exocytosis</b> ל-synaptic cleft.</li>\n<li>NT נקשר לקולטנים בתא הפוסט-סינפטי (הוא ligand) ← שינוי מתח.</li>\n<li>סיום: NT מתנתק ומתפזר, מפורק, או נקלט חזרה (reuptake).</li>\n</ol>\n<ul>\n<li><b>EPSP</b>: דה-פולריזציה (Na⁺ נכנס), סיכוי גבוה יותר ל-AP.</li>\n<li><b>IPSP</b>: היפרפולריזציה (K⁺ יוצא או Cl⁻ נכנס), סיכוי נמוך יותר.</li>\n<li>EPSP ו-IPSP בו-זמנית יכולים לבטל זה את זה. הסיכום נעשה ב-<b>axon hillock</b>, ושם מתחיל ה-AP.</li>\n</ul>\n\n<h3>נוירוטרנסמיטורים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>NT</th><th>סוג</th><th>מה לזכור</th></tr>\n<tr><td><b>Glutamate</b></td><td>מעורר</td><td>המעורר העיקרי והחזק ב-CNS; למידה וזיכרון; אפילפסיה</td></tr>\n<tr><td><b>GABA</b></td><td>מעכב</td><td>המעכב העיקרי והחזק ב-CNS; מצב רוח ורגשות</td></tr>\n<tr><td><b>Acetylcholine</b></td><td>מעורר</td><td>מנוירונים מוטוריים לשריר; <b>botulin/Botox</b> מונע את שחרורו ← שיתוק</td></tr>\n<tr><td><b>Norepinephrine</b></td><td>מעורר</td><td>ערנות; נמוך בדיכאון וחרדה; גבוה ← הפרעות שינה</td></tr>\n<tr><td><b>Epinephrine</b></td><td>מעורר</td><td>מבלוטת ה-adrenal; fight-or-flight: דופק, לחץ דם, גלוקוז</td></tr>\n<tr><td><b>Dopamine</b></td><td>מעורר <b>וגם</b> מעכב</td><td>substantia nigra; מעכב תנועות מיותרות; חוסר ← <b>Parkinson</b>; עודף ← סכיזופרניה; מוטיבציה</td></tr>\n<tr><td><b>Serotonin</b></td><td>מעכב</td><td>מצב רוח, טמפרטורה, כאב, שינה; חוסר ← דיכאון, OCD</td></tr></table></div>\n\n<h3>תאי גליה (יותר מ-75% מתאי ה-CNS)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תא</th><th>איפה</th><th>תפקיד</th></tr>\n<tr><td><b>Astrocytes</b></td><td>CNS</td><td>הנפוצים ביותר, בצורת כוכב; תמיכה והזנה; פינוי K⁺; ניקוי עם CSF; <b>blood–brain barrier</b></td></tr>\n<tr><td><b>Oligodendrocytes</b></td><td>CNS</td><td><b>מיאלין ב-CNS</b></td></tr>\n<tr><td><b>Ependymal</b></td><td>CNS</td><td>עם ריסים; מצפים חללים; מייצרים ומזרימים <b>CSF</b></td></tr>\n<tr><td><b>Microglia</b></td><td>CNS</td><td>הקטנים והמעטים; <b>מקרופאגים</b>; פגוציטוזה ודלקת</td></tr>\n<tr><td><b>Satellite</b></td><td>PNS</td><td>מווסתים סביבה (כמו astrocytes)</td></tr>\n<tr><td><b>Schwann</b></td><td>PNS</td><td><b>מיאלין ב-PNS</b></td></tr></table></div>\n\n<h3>מחלות</h3>\n<ul>\n<li><b>Multiple Sclerosis</b> – מערכת החיסון תוקפת מיאלין; אין ריפוי.</li>\n<li><b>Schizophrenia</b> – חוסר איזון בדופמין; הזיות ומחשבות שווא; טיפול בתרופות לוויסות דופמין.</li>\n<li><b>Parkinson</b> – אובדן נוירונים מייצרי דופמין ב-substantia nigra; רעד, נוקשות, איטיות; פי 1.5 יותר בגברים.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>−65 mV זה מנוחה, −55 mV זה הסף.</li>\n<li>Inactivated = activation <b>פתוח</b> + inactivation <b>סגור</b>.</li>\n<li>Oligodendrocytes מייצרים מיאלין ב-CNS, ו-Schwann ב-PNS.</li>\n<li>Botulin מונע <b>שחרור</b> ACh; Myasthenia gravis הורסת את <b>הקולטנים</b>; Tetanus חוסם GABA/glycine.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Structure of the neuron</h3>\n<ul>\n<li><b>Cell body (soma)</b> – the nucleus and most organelles.</li>\n<li><b>Dendrites</b> – short and branched, <b>receive</b> stimuli and send them to the cell body.</li>\n<li><b>Axon</b> – single and long (up to a meter or more), conducts <b>away from the cell body</b>. Wrapped in <b>myelin</b> (fatty insulation) with gaps: <b>nodes of Ranvier</b>.</li>\n<li>At the end: <b>synaptic (axon) terminals</b> that release <b>neurotransmitters</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Direction</th><th>Shape</th></tr>\n<tr><td><b>Motor (efferent)</b></td><td>From the brain → muscles and glands</td><td>Multipolar</td></tr>\n<tr><td><b>Sensory (afferent)</b></td><td>From receptors → to the brain</td><td>Unipolar (one neurite)</td></tr>\n<tr><td><b>Interneurons</b></td><td>Only in the brain and spinal cord</td><td>Multipolar</td></tr></table></div>\n\n<h3>Resting potential</h3>\n<ul>\n<li>Measured <b>inside relative to outside</b> (outside = 0 mV), in mV.</li>\n<li><b>Resting potential ≈ −65 mV</b>.</li>\n<li><b>Na⁺</b> and <b>Cl⁻</b> are high <b>outside</b>; <b>K⁺</b> is high <b>inside</b>. The membrane is impermeable to ions without channels.</li>\n<li>Ions move along the <b>electrochemical gradient</b>: chemical (high to low concentration) + electrical (cations toward the negative side).</li>\n</ul>\n\n<h3>Ion channels</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Channel</th><th>Opens due to</th><th>Where / example</th></tr>\n<tr><td><b>Ligand-gated</b></td><td>Binding of a chemical (NT, hormone, ion)</td><td>In dendrites; ACh opens cation channels</td></tr>\n<tr><td><b>Mechanically-gated</b></td><td>Vibration, touch, pressure, stretch</td><td>Ear, skin, internal organs</td></tr>\n<tr><td><b>Voltage-gated</b></td><td>A change in voltage</td><td>In the axon, to generate and conduct APs</td></tr></table></div>\n<ul>\n<li><b>Voltage-gated K⁺</b>: start opening at 0 mV, all open at +10 mV.</li>\n<li><b>Voltage-gated Na⁺</b> – two gates, three states:\n<ul><li><b>Closed</b> (at rest): activation closed, inactivation open.</li>\n<li><b>Open</b>: both open; activation opens at <b>−55 mV</b>.</li>\n<li><b>Inactivated</b>: activation open, inactivation closed (about 1 ms after opening).</li></ul></li>\n</ul>\n\n<h3>Action potential</h3>\n<ol>\n<li>Depolarization to <b>threshold: −55 mV</b> → Na⁺ activation gates open → Na⁺ enters → more depolarization → more channels open (positive feedback). The voltage passes 0 and briefly becomes positive.</li>\n<li><b>Repolarization</b>: Na⁺ inactivation gates close, and K⁺ leaves through K⁺ channels.</li>\n<li><b>Hyperpolarization</b>: slightly more negative than rest; K⁺ channels close gradually.</li>\n<li>Finally all channels are closed (Na⁺: activation closed, inactivation open), and the neuron is ready again.</li>\n</ol>\n<ul>\n<li><b>All-or-none</b>: there is no partial AP; all APs of a neuron are identical in size and duration.</li>\n<li><b>Refractory period</b> (1–2 ms): Na⁺ channels are inactivated → no new AP → propagation is <b>one-directional</b>.</li>\n</ul>\n\n<h3>Conduction along the axon</h3>\n<ul>\n<li><b>Unmyelinated</b>: Na⁺ entering depolarizes the adjacent region → a new AP there. Speed is proportional to <b>diameter</b>.</li>\n<li><b>Myelinated</b>: ions move only at the nodes of Ranvier → the potential “jumps” = <b>saltatory conduction</b>, up to <b>50×</b> faster.</li>\n</ul>\n\n<h3>The synapse</h3>\n<ol>\n<li>An AP reaches the terminal → <b>voltage-gated Ca²⁺ channels</b> open → Ca²⁺ enters.</li>\n<li>Vesicles fuse → NT is released by <b>exocytosis</b> into the synaptic cleft.</li>\n<li>NT binds receptors on the postsynaptic cell (it is a ligand) → voltage change.</li>\n<li>Termination: NT detaches and diffuses away, is broken down, or is taken back up (reuptake).</li>\n</ol>\n<ul>\n<li><b>EPSP</b>: depolarization (Na⁺ enters), higher chance of an AP.</li>\n<li><b>IPSP</b>: hyperpolarization (K⁺ leaves or Cl⁻ enters), lower chance.</li>\n<li>Simultaneous EPSPs and IPSPs can cancel out. Summation happens at the <b>axon hillock</b>, where the AP starts.</li>\n</ul>\n\n<h3>Neurotransmitters</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>NT</th><th>Type</th><th>What to remember</th></tr>\n<tr><td><b>Glutamate</b></td><td>Excitatory</td><td>The main and strongest excitatory NT in the CNS; learning and memory; epilepsy</td></tr>\n<tr><td><b>GABA</b></td><td>Inhibitory</td><td>The main and strongest inhibitory NT in the CNS; mood and emotions</td></tr>\n<tr><td><b>Acetylcholine</b></td><td>Excitatory</td><td>From motor neurons to muscle; <b>botulin/Botox</b> prevents its release → paralysis</td></tr>\n<tr><td><b>Norepinephrine</b></td><td>Excitatory</td><td>Alertness; low in depression and anxiety; high → sleep disorders</td></tr>\n<tr><td><b>Epinephrine</b></td><td>Excitatory</td><td>From the adrenal gland; fight-or-flight: heart rate, blood pressure, glucose</td></tr>\n<tr><td><b>Dopamine</b></td><td>Excitatory <b>and</b> inhibitory</td><td>Substantia nigra; inhibits unwanted movements; deficiency → <b>Parkinson’s</b>; excess → schizophrenia; motivation</td></tr>\n<tr><td><b>Serotonin</b></td><td>Inhibitory</td><td>Mood, temperature, pain, sleep; deficiency → depression, OCD</td></tr></table></div>\n\n<h3>Glial cells (over 75% of CNS cells)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cell</th><th>Where</th><th>Role</th></tr>\n<tr><td><b>Astrocytes</b></td><td>CNS</td><td>The most common, star-shaped; support and nourishment; clear K⁺; cleaning with CSF; <b>blood–brain barrier</b></td></tr>\n<tr><td><b>Oligodendrocytes</b></td><td>CNS</td><td><b>Myelin in the CNS</b></td></tr>\n<tr><td><b>Ependymal</b></td><td>CNS</td><td>Ciliated; line cavities; produce and circulate <b>CSF</b></td></tr>\n<tr><td><b>Microglia</b></td><td>CNS</td><td>The smallest and fewest; <b>macrophages</b>; phagocytosis and inflammation</td></tr>\n<tr><td><b>Satellite</b></td><td>PNS</td><td>Regulate the environment (like astrocytes)</td></tr>\n<tr><td><b>Schwann</b></td><td>PNS</td><td><b>Myelin in the PNS</b></td></tr></table></div>\n\n<h3>Diseases</h3>\n<ul>\n<li><b>Multiple sclerosis</b> – the immune system attacks myelin; no cure.</li>\n<li><b>Schizophrenia</b> – dopamine imbalance; hallucinations and delusions; treated with drugs that regulate dopamine.</li>\n<li><b>Parkinson’s</b> – loss of dopamine-producing neurons in the substantia nigra; tremor, rigidity, slowness; 1.5× more common in men.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>−65 mV is rest, −55 mV is the threshold.</li>\n<li>Inactivated = activation <b>open</b> + inactivation <b>closed</b>.</li>\n<li>Oligodendrocytes make myelin in the CNS, Schwann cells in the PNS.</li>\n<li>Botulin prevents ACh <b>release</b>; myasthenia gravis destroys the <b>receptors</b>; tetanus blocks GABA/glycine.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Neuron parts",
+   "Soma (cell body), dendrites (receive), axon (conducts away from soma), axon terminals (release NT)"
+  ],
+  [
+   "Myelin sheath & nodes of Ranvier",
+   "Fatty insulating layer on the axon; the gaps = nodes of Ranvier"
+  ],
+  [
+   "Motor (efferent) neurons",
+   "Brain → muscles / glands; multipolar"
+  ],
+  [
+   "Sensory (afferent) neurons",
+   "Receptors → brain; unipolar (one neurite)"
+  ],
+  [
+   "Interneurons",
+   "Entirely within brain & spinal cord; multipolar"
+  ],
+  [
+   "Resting potential",
+   "≈ −65 mV (inside relative to outside)"
+  ],
+  [
+   "Ion distribution at rest",
+   "Na⁺ & Cl⁻ higher OUTSIDE\nK⁺ higher INSIDE"
+  ],
+  [
+   "Electrochemical gradient",
+   "Chemical (high → low concentration) + Electrical (cations → negative area)"
+  ],
+  [
+   "Ligand-gated channels",
+   "Opened by a chemical (NT, hormone, ion); located on dendrites"
+  ],
+  [
+   "Mechanically-gated channels",
+   "Opened by vibration, touch, pressure, stretch"
+  ],
+  [
+   "Voltage-gated K⁺ channels",
+   "Start opening at ~0 mV; all open at +10 mV"
+  ],
+  [
+   "Voltage-gated Na⁺ – 3 states",
+   "Closed: activation closed, inactivation open (rest)\nOpen: both open (from −55 mV)\nInactivated: activation open, inactivation closed"
+  ],
+  [
+   "Threshold potential",
+   "≈ −55 mV"
+  ],
+  [
+   "3 phases of the action potential",
+   "Depolarization (Na⁺ in) → Repolarization (Na⁺ inactivated + K⁺ out) → Hyperpolarization"
+  ],
+  [
+   "All-or-none",
+   "No partial AP; all APs of a neuron are identical in size & duration"
+  ],
+  [
+   "Refractory period",
+   "1–2 ms when Na⁺ channels are inactivated → no new AP, no backward travel"
+  ],
+  [
+   "Speed in unmyelinated axons",
+   "Proportional to axon diameter"
+  ],
+  [
+   "Saltatory conduction",
+   "AP jumps node to node in myelinated axons; up to 50× faster"
+  ],
+  [
+   "Role of Ca²⁺ at the synapse",
+   "AP opens voltage-gated Ca²⁺ channels → Ca²⁺ enters → vesicles fuse → NT exocytosis"
+  ],
+  [
+   "How does a synaptic signal end?",
+   "NT unbinds & diffuses away, is broken down, or is taken back up (reuptake)"
+  ],
+  [
+   "EPSP",
+   "Depolarization (e.g., Na⁺ in) → cell MORE likely to fire"
+  ],
+  [
+   "IPSP",
+   "Hyperpolarization (K⁺ out or Cl⁻ in) → cell LESS likely to fire"
+  ],
+  [
+   "Axon hillock",
+   "EPSPs & IPSPs are integrated here; AP starts if threshold is reached"
+  ],
+  [
+   "Glutamate",
+   "Main excitatory NT of the CNS; learning & memory; epilepsy"
+  ],
+  [
+   "GABA",
+   "Main inhibitory NT of the CNS; mood & emotions"
+  ],
+  [
+   "Acetylcholine",
+   "Excitatory; motor neurons → muscle contraction; botulin blocks its release"
+  ],
+  [
+   "Norepinephrine",
+   "Excitatory; alertness; low in depression/anxiety"
+  ],
+  [
+   "Epinephrine",
+   "From adrenal gland; fight-or-flight (↑ heart rate, BP, glucose)"
+  ],
+  [
+   "Dopamine",
+   "Substantia nigra; excitatory AND inhibitory; low → Parkinson’s; excess → schizophrenia"
+  ],
+  [
+   "Serotonin",
+   "Inhibitory; mood, body temp, pain, sleep; low → depression, OCD"
+  ],
+  [
+   "Glia in the CNS (4)",
+   "Astrocytes, Oligodendrocytes, Ependymal cells, Microglia"
+  ],
+  [
+   "Glia in the PNS (2)",
+   "Satellite cells, Schwann cells"
+  ],
+  [
+   "Astrocytes",
+   "Most numerous; star-shaped; support & nutrients; remove excess K⁺; blood–brain barrier"
+  ],
+  [
+   "Oligodendrocytes vs. Schwann cells",
+   "Myelin in the CNS vs. myelin in the PNS"
+  ],
+  [
+   "Ependymal cells",
+   "Ciliated; line brain & spinal cord cavities; produce & circulate CSF"
+  ],
+  [
+   "Microglia",
+   "Smallest, least numerous; specialized macrophages"
+  ],
+  [
+   "Multiple sclerosis",
+   "Immune system attacks myelin"
+  ],
+  [
+   "Parkinson’s disease",
+   "Loss of dopamine neurons in the substantia nigra; tremor, rigidity, slowness"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The typical resting membrane potential of a neuron is about:",
+   "o": [
+    "+30 mV",
+    "0 mV",
+    "−55 mV",
+    "−65 mV"
+   ],
+   "a": 3,
+   "e": "פוטנציאל המנוחה הוא בערך −65 mV. מלכודת: −55 mV הוא הסף.",
+   "eEn": "The resting potential is about −65 mV. Trap: −55 mV is the threshold."
+  },
+  {
+   "q": "Which ion is at a higher concentration INSIDE the neuron at rest?",
+   "o": [
+    "Na⁺",
+    "K⁺",
+    "Cl⁻",
+    "Ca²⁺"
+   ],
+   "a": 1,
+   "e": "K⁺ גבוה בפנים, ו-Na⁺ ו-Cl⁻ גבוהים בחוץ.",
+   "eEn": "K⁺ is high inside; Na⁺ and Cl⁻ are high outside."
+  },
+  {
+   "q": "At the resting potential, the voltage-gated Na⁺ channel has:",
+   "o": [
+    "Activation gate open, inactivation gate closed",
+    "Activation gate closed, inactivation gate open",
+    "Both gates open",
+    "Both gates closed"
+   ],
+   "a": 1,
+   "e": "במצב Closed (מנוחה) שער ה-activation סגור ושער ה-inactivation פתוח.",
+   "eEn": "In the Closed (resting) state the activation gate is closed and the inactivation gate is open."
+  },
+  {
+   "q": "In the INACTIVATED state of the Na⁺ channel:",
+   "o": [
+    "Activation gate closed, inactivation gate open",
+    "Activation gate open, inactivation gate closed",
+    "Both gates open",
+    "The channel is permanently destroyed"
+   ],
+   "a": 1,
+   "e": "מצב זה מתחיל כ-1 ms אחרי הפתיחה, וזו הסיבה לתקופה הרפרקטורית.",
+   "eEn": "This state begins about 1 ms after opening, and it is the reason for the refractory period."
+  },
+  {
+   "q": "Repolarization of the action potential is caused mainly by:",
+   "o": [
+    "Opening of Na⁺ activation gates",
+    "Inactivation of Na⁺ channels and efflux of K⁺",
+    "Influx of Cl⁻",
+    "Influx of Ca²⁺"
+   ],
+   "a": 1,
+   "e": "שערי ה-inactivation של Na⁺ נסגרים, K⁺ יוצא, והממברנה חוזרת להיות שלילית.",
+   "eEn": "Na⁺ inactivation gates close, K⁺ leaves, and the membrane becomes negative again."
+  },
+  {
+   "q": "Why does an action potential NOT travel backward along the axon?",
+   "o": [
+    "Myelin blocks it",
+    "The previous segment is in its refractory period",
+    "K⁺ channels are closed",
+    "Dendrites absorb it"
+   ],
+   "a": 1,
+   "e": "ה-Na⁺ channels בקטע הקודם במצב inactivated במשך 1–2 ms.",
+   "eEn": "The Na⁺ channels in the previous segment are inactivated for 1–2 ms."
+  },
+  {
+   "q": "Which statement about action potentials is correct?",
+   "o": [
+    "A stronger stimulus produces a larger action potential",
+    "Action potentials can be partial",
+    "An action potential is an all-or-none event",
+    "Action potentials begin in the dendrites"
+   ],
+   "a": 2,
+   "e": "All-or-none: כל ה-APs של נוירון זהים. הם מתחילים ב-axon hillock.",
+   "eEn": "All-or-none: all APs of a neuron are identical. They start at the axon hillock."
+  },
+  {
+   "q": "Saltatory conduction occurs:",
+   "o": [
+    "In unmyelinated axons",
+    "In myelinated axons, from node of Ranvier to node",
+    "Only in dendrites",
+    "At the synaptic cleft"
+   ],
+   "a": 1,
+   "e": "הפוטנציאל \"קופץ\" בין ה-nodes, עד פי 50 מהר יותר.",
+   "eEn": "The potential “jumps” between nodes, up to 50× faster."
+  },
+  {
+   "q": "In unmyelinated axons, conduction speed is proportional to:",
+   "o": [
+    "Axon length",
+    "Axon diameter",
+    "Number of dendrites",
+    "Amount of neurotransmitter"
+   ],
+   "a": 1,
+   "e": "ככל שהקוטר גדול יותר, ההולכה מהירה יותר.",
+   "eEn": "The larger the diameter, the faster the conduction."
+  },
+  {
+   "q": "Almost all sensory (afferent) neurons are:",
+   "o": [
+    "Multipolar",
+    "Bipolar",
+    "Unipolar",
+    "Anaxonic"
+   ],
+   "a": 2,
+   "e": "נוירונים תחושתיים הם unipolar. נוירונים מוטוריים ו-interneurons הם multipolar.",
+   "eEn": "Sensory neurons are unipolar. Motor neurons and interneurons are multipolar."
+  },
+  {
+   "q": "At the synapse, the arrival of an action potential directly causes:",
+   "o": [
+    "Opening of voltage-gated Ca²⁺ channels and Ca²⁺ influx",
+    "Opening of K⁺ channels in the postsynaptic cell",
+    "Reuptake of neurotransmitter",
+    "Hyperpolarization of the axon terminal"
+   ],
+   "a": 0,
+   "e": "כניסת Ca²⁺ גורמת לשלפוחיות להתמזג ולשחרר NT ב-exocytosis.",
+   "eEn": "Ca²⁺ entry makes the vesicles fuse and release NT by exocytosis."
+  },
+  {
+   "q": "An IPSP can be caused by:",
+   "o": [
+    "Na⁺ influx",
+    "K⁺ efflux or Cl⁻ influx",
+    "Ca²⁺ influx",
+    "Opening of Na⁺ activation gates"
+   ],
+   "a": 1,
+   "e": "IPSP הוא היפרפולריזציה. EPSP נגרם מכניסת Na⁺.",
+   "eEn": "An IPSP is a hyperpolarization. An EPSP is caused by Na⁺ entry."
+  },
+  {
+   "q": "EPSPs and IPSPs are integrated at the:",
+   "o": [
+    "Axon terminal",
+    "Node of Ranvier",
+    "Axon hillock",
+    "Synaptic cleft"
+   ],
+   "a": 2,
+   "e": "אם ה-axon hillock מגיע לסף, נוצר פוטנציאל פעולה.",
+   "eEn": "If the axon hillock reaches threshold, an action potential fires."
+  },
+  {
+   "q": "The most common and powerful excitatory neurotransmitter in the brain is:",
+   "o": [
+    "GABA",
+    "Serotonin",
+    "Glutamate",
+    "Dopamine"
+   ],
+   "a": 2,
+   "e": "Glutamate הוא המעורר העיקרי, ו-GABA הוא המעכב העיקרי.",
+   "eEn": "Glutamate is the main excitatory NT and GABA the main inhibitory one."
+  },
+  {
+   "q": "Botulin (Botox) causes paralysis by:",
+   "o": [
+    "Blocking ACh receptors",
+    "Destroying myelin",
+    "Preventing release of ACh from presynaptic vesicles",
+    "Blocking GABA release"
+   ],
+   "a": 2,
+   "e": "בלי ACh אין התכווצות. הרס הקולטנים הוא Myasthenia gravis, וחסימת GABA היא Tetanus.",
+   "eEn": "Without ACh there is no contraction. Destroying the receptors is myasthenia gravis; blocking GABA is tetanus."
+  },
+  {
+   "q": "Parkinson’s disease is associated with:",
+   "o": [
+    "Excess dopamine activity",
+    "Loss of dopamine-producing neurons in the substantia nigra",
+    "Autoimmune attack on myelin",
+    "Low serotonin"
+   ],
+   "a": 1,
+   "e": "עודף פעילות דופמינרגית קשור לסכיזופרניה.",
+   "eEn": "Excess dopaminergic activity is linked to schizophrenia."
+  },
+  {
+   "q": "Which neurotransmitter can be both excitatory and inhibitory, depending on its receptor?",
+   "o": [
+    "Dopamine",
+    "Glutamate",
+    "GABA",
+    "Acetylcholine"
+   ],
+   "a": 0,
+   "e": "דופמין נחשב מיוחד בגלל זה.",
+   "eEn": "Dopamine is considered special because of this."
+  },
+  {
+   "q": "Myelin sheaths in the CNS are formed by:",
+   "o": [
+    "Schwann cells",
+    "Astrocytes",
+    "Oligodendrocytes",
+    "Satellite cells"
+   ],
+   "a": 2,
+   "e": "ב-CNS: oligodendrocytes. ב-PNS: Schwann cells.",
+   "eEn": "In the CNS: oligodendrocytes. In the PNS: Schwann cells."
+  },
+  {
+   "q": "Which glial cells are specialized macrophages?",
+   "o": [
+    "Microglia",
+    "Ependymal cells",
+    "Astrocytes",
+    "Schwann cells"
+   ],
+   "a": 0,
+   "e": "ה-Microglia הם תאי הגליה הקטנים והמעטים ביותר ב-CNS.",
+   "eEn": "Microglia are the smallest and least numerous glial cells in the CNS."
+  },
+  {
+   "q": "Which glial cells produce and circulate cerebrospinal fluid?",
+   "o": [
+    "Astrocytes",
+    "Ependymal cells",
+    "Microglia",
+    "Oligodendrocytes"
+   ],
+   "a": 1,
+   "e": "תאי Ependymal הם תאים עם ריסים שמצפים את חללי המוח וחוט השדרה.",
+   "eEn": "Ependymal cells are ciliated cells that line the cavities of the brain and spinal cord."
+  },
+  {
+   "q": "The most numerous glial cells, which help form the blood–brain barrier, are:",
+   "o": [
+    "Microglia",
+    "Satellite cells",
+    "Astrocytes",
+    "Schwann cells"
+   ],
+   "a": 2,
+   "e": "ה-Astrocytes גם מספקים תמיכה והזנה ומפנים K⁺ עודף.",
+   "eEn": "Astrocytes also provide support and nutrition and clear excess K⁺."
+  },
+  {
+   "q": "Multiple sclerosis is a disease in which:",
+   "o": [
+    "Dopamine neurons die",
+    "The immune system attacks myelin",
+    "Antibodies destroy ACh receptors",
+    "A toxin blocks inhibitory neurons"
+   ],
+   "a": 1,
+   "e": "הפגיעה במיאלין גורמת לבעיות בהולכה.",
+   "eEn": "Damage to the myelin causes conduction problems."
+  },
+  {
+   "q": "Ligand-gated channels are located mainly in the:",
+   "o": [
+    "Axon",
+    "Nodes of Ranvier",
+    "Dendrites",
+    "Myelin sheath"
+   ],
+   "a": 2,
+   "e": "תעלות Voltage-gated נמצאות באקסון.",
+   "eEn": "Voltage-gated channels are found in the axon."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "neuron",
+    "t": "מבנה הנוירון"
+   }
+  ],
+  "sort": [
+   {
+    "t": "איזו תעלת יונים?",
+    "bins": {
+     "li": "Ligand-gated",
+     "me": "Mechanically-gated",
+     "vo": "Voltage-gated"
+    },
+    "items": [
+     [
+      "Opens when ACh binds",
+      "li"
+     ],
+     [
+      "Found mainly on dendrites",
+      "li"
+     ],
+     [
+      "Opens when a hormone or NT binds",
+      "li"
+     ],
+     [
+      "Opens in response to vibration or pressure",
+      "me"
+     ],
+     [
+      "Receptors in the ear and skin",
+      "me"
+     ],
+     [
+      "Opens when the tissue is stretched",
+      "me"
+     ],
+     [
+      "Opens when the membrane potential changes",
+      "vo"
+     ],
+     [
+      "Creates and conducts the action potential",
+      "vo"
+     ],
+     [
+      "Na⁺ channel with activation and inactivation gates",
+      "vo"
+     ],
+     [
+      "Ca²⁺ channels at the axon terminal",
+      "vo",
+      "AP שמגיע לקצה פותח אותן, ו-Ca²⁺ נכנס."
+     ]
+    ]
+   },
+   {
+    "t": "EPSP או IPSP?",
+    "bins": {
+     "e": "EPSP",
+     "i": "IPSP"
+    },
+    "items": [
+     [
+      "Depolarization",
+      "e"
+     ],
+     [
+      "Hyperpolarization",
+      "i"
+     ],
+     [
+      "Na⁺ enters the cell",
+      "e"
+     ],
+     [
+      "K⁺ leaves the cell",
+      "i"
+     ],
+     [
+      "Cl⁻ enters the cell",
+      "i"
+     ],
+     [
+      "Increases the chance of an action potential",
+      "e"
+     ],
+     [
+      "Decreases the chance of an action potential",
+      "i"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג נוירון?",
+    "bins": {
+     "mo": "Motor (efferent)",
+     "se": "Sensory (afferent)",
+     "in": "Interneuron"
+    },
+    "items": [
+     [
+      "From the CNS to muscles and glands",
+      "mo"
+     ],
+     [
+      "Multipolar, sends commands out",
+      "mo"
+     ],
+     [
+      "From receptors to the CNS",
+      "se"
+     ],
+     [
+      "Unipolar – one neurite",
+      "se"
+     ],
+     [
+      "Cell body in the dorsal root ganglion",
+      "se"
+     ],
+     [
+      "Found only in the brain and spinal cord",
+      "in"
+     ],
+     [
+      "Connects neurons inside the CNS",
+      "in"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול האות בנוירון",
+    "steps": [
+     "Dendrites",
+     "Cell body",
+     "Axon hillock",
+     "Axon",
+     "Axon terminals"
+    ],
+    "note": "הסיכום של ה-EPSP וה-IPSP קורה ב-axon hillock, ושם מתחיל ה-AP."
+   },
+   {
+    "t": "פוטנציאל פעולה",
+    "steps": [
+     "Resting potential (about −65 mV)",
+     "Depolarization to threshold (−55 mV)",
+     "Na⁺ activation gates open and Na⁺ rushes in",
+     "The membrane potential becomes positive",
+     "Na⁺ inactivation gates close and K⁺ leaves (repolarization)",
+     "Hyperpolarization",
+     "Back to resting potential"
+    ],
+    "note": "בזמן שתעלות ה-Na⁺ במצב inactivated אין AP חדש (refractory period), ולכן האות מתקדם בכיוון אחד."
+   },
+   {
+    "t": "העברה בסינפסה",
+    "steps": [
+     "The AP reaches the axon terminal",
+     "Voltage-gated Ca²⁺ channels open",
+     "Ca²⁺ enters the terminal",
+     "Vesicles fuse and release NT (exocytosis)",
+     "NT binds receptors on the postsynaptic cell",
+     "The postsynaptic membrane potential changes",
+     "NT is removed (diffusion, breakdown or reuptake)"
+    ]
+   }
+  ]
+ }
+}

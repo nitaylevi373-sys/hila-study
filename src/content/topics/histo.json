@@ -1,0 +1,575 @@
+{
+ "id": "histo",
+ "subject": "bio",
+ "group": "bio",
+ "title": "מבוא להיסטולוגיה",
+ "en": "3.1 Introduction to Histology",
+ "summary": "\n<h3>4 סוגי הרקמות</h3>\n<p><b>Tissue</b> = קבוצת תאים עם מוצא עוברי משותף שעובדים יחד. <b>Histology</b> = חקר הרקמות.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>רקמה</th><th>תפקיד</th></tr>\n<tr><td><b>Epithelial</b></td><td>מכסה משטחים, מצפה איברים חלולים, חללים וצינורות; יוצרת בלוטות</td></tr>\n<tr><td><b>Connective</b></td><td>מגינה ותומכת, מחברת איברים, אוגרת שומן, חסינות</td></tr>\n<tr><td><b>Muscular</b></td><td>התכווצות ויצירת כוח (וגם חום)</td></tr>\n<tr><td><b>Nervous</b></td><td>קולטת שינויים ומגיבה באותות חשמליים</td></tr></table></div>\n\n<h3>רקמת אפיתל (Epithelium)</h3>\n<ul>\n<li>תאים בשכבות רציפות, צמודים מאוד (הרבה cell junctions) ← כמעט אין רווח בין-תאי.</li>\n<li><b>Avascular</b> – אין כלי דם! מקבלת חומרי מזון מרקמת החיבור שמתחת.</li>\n<li>שני סוגים: <b>covering/lining epithelia</b> (מכסה ומצפה) ו-<b>glandular epithelia</b> (בלוטות).</li>\n<li>משטחי התא: <b>apical</b> (פונה לחלל/לפני השטח), <b>lateral</b> (חיבורים לשכנים), <b>basal</b> (צמוד ל-basement membrane).</li>\n</ul>\n<p><b>Basement membrane</b> = שתי שכבות:</p>\n<ul>\n<li><b>Basal lamina</b> – קרובה לאפיתל ו<b>מופרשת על ידו</b>; collagen + <b>laminin</b>. ה-laminin נקשר ל-<b>integrins</b> ומעגן את התאים.</li>\n<li><b>Reticular lamina</b> – קרובה לרקמת החיבור; collagen שמייצרים <b>fibroblasts</b>.</li>\n</ul>\n\n<h3>סיווג אפיתל: מספר שכבות × צורת תא</h3>\n<ul>\n<li><b>Simple</b> – שכבה אחת (דיפוזיה, סינון, הפרשה, ספיגה).</li>\n<li><b>Pseudostratified</b> – בעצם simple! נראה רב-שכבתי כי הגרעינים בגבהים שונים ולא כל התאים מגיעים לפני השטח.</li>\n<li><b>Stratified</b> – 2+ שכבות, הגנה מפני שחיקה.</li>\n</ul>\n<p>צורות: <b>squamous</b> (שטוח, מעבר מהיר), <b>cuboidal</b> (קובייה, הפרשה/ספיגה), <b>columnar</b> (עמוד, לפעמים cilia/microvilli), <b>transitional</b> (משנה צורה – שלפוחית השתן).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>איפה</th><th>תפקיד</th></tr>\n<tr><td>Simple squamous</td><td>כלי דם, alveoli בריאות</td><td>דיפוזיה</td></tr>\n<tr><td>Simple cuboidal</td><td>צינוריות הכליה, thyroid, בלוטות רוק</td><td>הפרשה</td></tr>\n<tr><td>Simple columnar</td><td>קיבה, מעיים</td><td>הפרשה וספיגה</td></tr>\n<tr><td>Stratified squamous</td><td>עור, פה, ושט, פי הטבעת, נרתיק</td><td>הגנה משחיקה</td></tr>\n<tr><td>Pseudostratified ciliated columnar</td><td>דרכי הנשימה המוליכות</td><td>mucous membrane</td></tr>\n<tr><td>Transitional</td><td>שלפוחית השתן</td><td>מתיחה</td></tr></table></div>\n\n<h3>בלוטות (Glandular epithelium)</h3>\n<p>תאים cuboidal עד columnar (squamous נדיר).</p>\n<ul>\n<li><b>Endocrine</b> – <b>בלי צינור</b>; הורמונים ← נוזל בין-תאי ← דם. דוגמאות: pituitary, pineal, thyroid, parathyroid, adrenal, pancreas, ovaries, testes, thymus.</li>\n<li><b>Exocrine</b> – <b>דרך צינור (duct)</b> אל פני השטח או חלל איבר. דוגמאות: sweat, sebaceous, ceruminous, בלוטות רוק, בלוטות העיכול בלבלב.</li>\n</ul>\n\n<h3>רקמת חיבור (Connective tissue)</h3>\n<p>= <b>Extracellular matrix</b> (ground substance + fibers) + <b>תאים</b>.</p>\n<ul>\n<li><b>Ground substance</b> – נוזלי עד מסויד; תומך, קושר, אוגר מים. מכיל <b>proteoglycans</b> וחלבוני הדבקה – העיקרי: <b>fibronectin</b> (קושר collagen, ground substance ותאים).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סיב</th><th>מאפיינים</th><th>איפה</th></tr>\n<tr><td><b>Collagen</b></td><td>חזק מאוד, עמיד למתיחה, לא קשיח; החלבון הנפוץ בגוף (~25%)</td><td>עצם, סחוס, גידים, רצועות</td></tr>\n<tr><td><b>Elastic</b></td><td>elastin + fibrillin; נמתח עד 150% וחוזר</td><td>עור, דפנות כלי דם, ריאות</td></tr>\n<tr><td><b>Reticular</b></td><td>collagen דק + ציפוי glycoprotein; מיוצר ע\"י fibroblasts</td><td>דפנות כלי דם, סביב תאים</td></tr></table></div>\n<div class=\"tw\"><table class=\"t\"><tr><th>תא</th><th>מה חשוב לזכור</th></tr>\n<tr><td><b>Fibroblasts</b></td><td>היחידים שתמיד נוכחים ב-CT proper, והנפוצים ביותר</td></tr>\n<tr><td><b>Fibrocytes</b></td><td>השניים בשכיחותם; מתמיינים מ-fibroblasts; מתחזקים סיבים</td></tr>\n<tr><td><b>Adipocytes</b></td><td>טיפת שומן ענקית אחת</td></tr>\n<tr><td><b>Mesenchymal cells</b></td><td>תאי גזע ← fibroblasts, macrophages ועוד</td></tr>\n<tr><td><b>Macrophages</b></td><td>פגוציטוזה, מגייסים את מערכת החיסון</td></tr>\n<tr><td><b>Mast cells</b></td><td>ליד כלי דם; גרנולות <b>histamine</b> (דלקת) ו-<b>heparin</b></td></tr>\n<tr><td><b>Lymphocytes</b></td><td>נודדים, מתרבים באזור פגיעה</td></tr>\n<tr><td><b>Melanocytes</b></td><td>melanin; עור ועין</td></tr></table></div>\n\n<h3>סיווג רקמת חיבור</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>איפה</th><th>תפקיד</th></tr>\n<tr><td><b>Areolar</b> (loose)</td><td>\"חומר האריזה\": מתחת לעור, סביב כלי דם, עצבים ואיברים</td><td>חוזק, גמישות, תמיכה</td></tr>\n<tr><td><b>Adipose</b> (loose)</td><td>מתחת לעור, סביב לב וכליות, מח צהוב, מאחורי העין</td><td>בידוד חום, אנרגיה, ריפוד</td></tr>\n<tr><td><b>Reticular</b> (loose)</td><td>stroma של כבד, טחול, בלוטות לימפה; מח אדום</td><td>שלד לאיברים, סינון</td></tr>\n<tr><td><b>Dense regular</b></td><td>גידים (tendons), רוב הרצועות, aponeuroses</td><td>חיבור חזק בכיוון אחד</td></tr>\n<tr><td><b>Dense irregular</b></td><td>fasciae, dermis (reticular), periosteum, perichondrium, קפסולות</td><td>חוזק בכמה כיוונים</td></tr>\n<tr><td><b>Elastic</b></td><td>ריאות, עורקים אלסטיים, קנה, ברונכים, מיתרי קול</td><td>מתיחה וחזרה</td></tr></table></div>\n<p>עוד: <b>Supporting CT</b> = סחוס ועצם. <b>Liquid CT</b> = דם ולימפה.</p>\n\n<h3>רקמת שריר ועצב (בקצרה)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Skeletal</th><th>Cardiac</th><th>Smooth</th></tr>\n<tr><td>פסים</td><td>כן</td><td>כן</td><td>לא</td></tr>\n<tr><td>גרעינים</td><td>הרבה, בפריפריה</td><td>1 מרכזי (לפעמים 2)</td><td>1 מרכזי</td></tr>\n<tr><td>צורה</td><td>גלילי ארוך</td><td>מסועף</td><td>ציר (spindle)</td></tr>\n<tr><td>שליטה</td><td>רצוני</td><td>לא רצוני</td><td>לא רצוני</td></tr>\n<tr><td>מיוחד</td><td>עד 30–40 ס\"מ</td><td>intercalated discs: desmosomes + gap junctions</td><td>קשתית, כלי דם, מעיים, שלפוחית, רחם</td></tr></table></div>\n<p><b>Nervous tissue</b>: <b>neurons</b> + <b>glia (neuroglia)</b>.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Pseudostratified הוא <b>simple</b>, לא stratified.</li>\n<li>Laminin ב-basal lamina; fibronectin הוא חלבון ההדבקה של רקמת החיבור.</li>\n<li>Basal lamina מופרשת ע\"י תאי האפיתל, ו-reticular lamina ע\"י fibroblasts.</li>\n<li>גידים ורצועות = dense <b>regular</b>; periosteum/perichondrium = dense <b>irregular</b>.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The 4 tissue types</h3>\n<p><b>Tissue</b> = a group of cells with a common embryonic origin that work together. <b>Histology</b> = the study of tissues.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Tissue</th><th>Function</th></tr>\n<tr><td><b>Epithelial</b></td><td>Covers surfaces, lines hollow organs, cavities and ducts; forms glands</td></tr>\n<tr><td><b>Connective</b></td><td>Protects and supports, binds organs, stores fat, immunity</td></tr>\n<tr><td><b>Muscular</b></td><td>Contraction and force generation (also heat)</td></tr>\n<tr><td><b>Nervous</b></td><td>Detects changes and responds with electrical signals</td></tr></table></div>\n\n<h3>Epithelial tissue (epithelium)</h3>\n<ul>\n<li>Cells in continuous sheets, very tightly packed (many cell junctions) → almost no intercellular space.</li>\n<li><b>Avascular</b> – no blood vessels! Gets nutrients from the connective tissue below.</li>\n<li>Two kinds: <b>covering/lining epithelia</b> and <b>glandular epithelia</b>.</li>\n<li>Cell surfaces: <b>apical</b> (faces the lumen/surface), <b>lateral</b> (junctions with neighbors), <b>basal</b> (attached to the basement membrane).</li>\n</ul>\n<p><b>Basement membrane</b> = two layers:</p>\n<ul>\n<li><b>Basal lamina</b> – next to the epithelium and <b>secreted by it</b>; collagen + <b>laminin</b>. Laminin binds <b>integrins</b> and anchors the cells.</li>\n<li><b>Reticular lamina</b> – next to the connective tissue; collagen made by <b>fibroblasts</b>.</li>\n</ul>\n\n<h3>Classifying epithelium: number of layers × cell shape</h3>\n<ul>\n<li><b>Simple</b> – one layer (diffusion, filtration, secretion, absorption).</li>\n<li><b>Pseudostratified</b> – actually simple! It looks multilayered because the nuclei are at different heights and not all cells reach the surface.</li>\n<li><b>Stratified</b> – 2+ layers, protection from abrasion.</li>\n</ul>\n<p>Shapes: <b>squamous</b> (flat, fast passage), <b>cuboidal</b> (cube, secretion/absorption), <b>columnar</b> (column, sometimes cilia/microvilli), <b>transitional</b> (changes shape – urinary bladder).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Where</th><th>Function</th></tr>\n<tr><td>Simple squamous</td><td>Blood vessels, lung alveoli</td><td>Diffusion</td></tr>\n<tr><td>Simple cuboidal</td><td>Kidney tubules, thyroid, salivary glands</td><td>Secretion</td></tr>\n<tr><td>Simple columnar</td><td>Stomach, intestines</td><td>Secretion and absorption</td></tr>\n<tr><td>Stratified squamous</td><td>Skin, mouth, esophagus, anus, vagina</td><td>Protection from abrasion</td></tr>\n<tr><td>Pseudostratified ciliated columnar</td><td>Conducting airways</td><td>Mucous membrane</td></tr>\n<tr><td>Transitional</td><td>Urinary bladder</td><td>Stretching</td></tr></table></div>\n\n<h3>Glands (glandular epithelium)</h3>\n<p>Cuboidal to columnar cells (rarely squamous).</p>\n<ul>\n<li><b>Endocrine</b> – <b>no duct</b>; hormones → interstitial fluid → blood. Examples: pituitary, pineal, thyroid, parathyroid, adrenal, pancreas, ovaries, testes, thymus.</li>\n<li><b>Exocrine</b> – <b>through a duct</b> onto a surface or into an organ cavity. Examples: sweat, sebaceous, ceruminous, salivary glands, digestive glands of the pancreas.</li>\n</ul>\n\n<h3>Connective tissue</h3>\n<p>= <b>Extracellular matrix</b> (ground substance + fibers) + <b>cells</b>.</p>\n<ul>\n<li><b>Ground substance</b> – fluid to calcified; supports, binds, stores water. Contains <b>proteoglycans</b> and adhesion proteins – the main one: <b>fibronectin</b> (binds collagen, ground substance and cells).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Fiber</th><th>Features</th><th>Where</th></tr>\n<tr><td><b>Collagen</b></td><td>Very strong, resists stretching, not rigid; the most abundant protein in the body (~25%)</td><td>Bone, cartilage, tendons, ligaments</td></tr>\n<tr><td><b>Elastic</b></td><td>Elastin + fibrillin; stretches up to 150% and springs back</td><td>Skin, blood vessel walls, lungs</td></tr>\n<tr><td><b>Reticular</b></td><td>Thin collagen + glycoprotein coating; made by fibroblasts</td><td>Blood vessel walls, around cells</td></tr></table></div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cell</th><th>Key points</th></tr>\n<tr><td><b>Fibroblasts</b></td><td>The only cells always present in CT proper, and the most common</td></tr>\n<tr><td><b>Fibrocytes</b></td><td>Second most common; differentiate from fibroblasts; maintain fibers</td></tr>\n<tr><td><b>Adipocytes</b></td><td>One huge fat droplet</td></tr>\n<tr><td><b>Mesenchymal cells</b></td><td>Stem cells → fibroblasts, macrophages and more</td></tr>\n<tr><td><b>Macrophages</b></td><td>Phagocytosis, recruit the immune system</td></tr>\n<tr><td><b>Mast cells</b></td><td>Near blood vessels; granules of <b>histamine</b> (inflammation) and <b>heparin</b></td></tr>\n<tr><td><b>Lymphocytes</b></td><td>Migrate and multiply at a site of injury</td></tr>\n<tr><td><b>Melanocytes</b></td><td>Melanin; skin and eye</td></tr></table></div>\n\n<h3>Classifying connective tissue</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Where</th><th>Function</th></tr>\n<tr><td><b>Areolar</b> (loose)</td><td>The “packing material”: under the skin, around blood vessels, nerves and organs</td><td>Strength, elasticity, support</td></tr>\n<tr><td><b>Adipose</b> (loose)</td><td>Under the skin, around heart and kidneys, yellow marrow, behind the eye</td><td>Heat insulation, energy, padding</td></tr>\n<tr><td><b>Reticular</b> (loose)</td><td>Stroma of liver, spleen, lymph nodes; red marrow</td><td>Framework for organs, filtering</td></tr>\n<tr><td><b>Dense regular</b></td><td>Tendons, most ligaments, aponeuroses</td><td>Strong attachment in one direction</td></tr>\n<tr><td><b>Dense irregular</b></td><td>Fasciae, dermis (reticular), periosteum, perichondrium, capsules</td><td>Strength in several directions</td></tr>\n<tr><td><b>Elastic</b></td><td>Lungs, elastic arteries, trachea, bronchi, vocal cords</td><td>Stretch and recoil</td></tr></table></div>\n<p>Also: <b>Supporting CT</b> = cartilage and bone. <b>Liquid CT</b> = blood and lymph.</p>\n\n<h3>Muscle and nervous tissue (briefly)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Skeletal</th><th>Cardiac</th><th>Smooth</th></tr>\n<tr><td>Striations</td><td>Yes</td><td>Yes</td><td>No</td></tr>\n<tr><td>Nuclei</td><td>Many, peripheral</td><td>1 central (sometimes 2)</td><td>1 central</td></tr>\n<tr><td>Shape</td><td>Long cylinder</td><td>Branched</td><td>Spindle</td></tr>\n<tr><td>Control</td><td>Voluntary</td><td>Involuntary</td><td>Involuntary</td></tr>\n<tr><td>Special</td><td>Up to 30–40 cm</td><td>Intercalated discs: desmosomes + gap junctions</td><td>Iris, blood vessels, intestines, bladder, uterus</td></tr></table></div>\n<p><b>Nervous tissue</b>: <b>neurons</b> + <b>glia (neuroglia)</b>.</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Pseudostratified is <b>simple</b>, not stratified.</li>\n<li>Laminin is in the basal lamina; fibronectin is the adhesion protein of connective tissue.</li>\n<li>The basal lamina is secreted by epithelial cells, the reticular lamina by fibroblasts.</li>\n<li>Tendons and ligaments = dense <b>regular</b>; periosteum/perichondrium = dense <b>irregular</b>.</li>\n</ul></div>",
+ "cards": [
+  [
+   "4 basic tissue types",
+   "Epithelial, Connective, Muscular, Nervous"
+  ],
+  [
+   "Epithelium – blood supply?",
+   "Avascular – relies on blood vessels of the adjacent connective tissue"
+  ],
+  [
+   "3 surfaces of an epithelial cell",
+   "Apical (faces lumen/surface)\nLateral (junctions to neighbors)\nBasal (on the basement membrane)"
+  ],
+  [
+   "Basement membrane – 2 layers",
+   "Basal lamina (secreted by epithelial cells; collagen + laminin)\nReticular lamina (collagen made by fibroblasts)"
+  ],
+  [
+   "What anchors epithelial cells to the basement membrane?",
+   "Laminin binding to integrins"
+  ],
+  [
+   "Epithelium is classified by…",
+   "1) Arrangement in layers (simple / pseudostratified / stratified)\n2) Cell shape (squamous / cuboidal / columnar / transitional)"
+  ],
+  [
+   "Pseudostratified epithelium",
+   "A SIMPLE epithelium that looks layered: nuclei at different levels, not all cells reach the apical surface"
+  ],
+  [
+   "Simple squamous – where & why?",
+   "Blood vessels, lung alveoli – diffusion"
+  ],
+  [
+   "Simple cuboidal – where?",
+   "Kidney tubules, thyroid, salivary glands – secretion"
+  ],
+  [
+   "Simple columnar – where?",
+   "Stomach, intestines – secretion & absorption"
+  ],
+  [
+   "Stratified squamous – where?",
+   "Skin, mouth, esophagus, anus, vagina – resists abrasion"
+  ],
+  [
+   "Pseudostratified ciliated columnar – where?",
+   "Conducting part of the respiratory tract (mucous membrane)"
+  ],
+  [
+   "Transitional epithelium – where?",
+   "Urinary bladder – changes shape as it stretches"
+  ],
+  [
+   "Endocrine vs. Exocrine gland",
+   "Endocrine: NO duct, hormones → blood\nExocrine: secretes into ducts → surface / lumen"
+  ],
+  [
+   "Exocrine gland examples",
+   "Sweat, sebaceous, ceruminous, salivary, digestive glands of the pancreas"
+  ],
+  [
+   "ECM of connective tissue = ?",
+   "Ground substance + Fibers"
+  ],
+  [
+   "Proteoglycans",
+   "Polysaccharide–protein complexes in the ground substance"
+  ],
+  [
+   "Main adhesion protein of CT",
+   "Fibronectin – links collagen, ground substance and cells"
+  ],
+  [
+   "3 fiber types in CT",
+   "Collagen (strong, ~25% of body protein)\nElastic (elastin + fibrillin, stretch to 150%)\nReticular (fine collagen + glycoprotein coat)"
+  ],
+  [
+   "Fibroblasts",
+   "The ONLY cells always present in CT proper; the most abundant"
+  ],
+  [
+   "Fibrocytes",
+   "2nd most abundant fixed cell; derived from fibroblasts; maintain fibers"
+  ],
+  [
+   "Mesenchymal cells",
+   "Stem cells → fibroblasts, macrophages and other CT cells"
+  ],
+  [
+   "Mast cells",
+   "Near blood vessels; granules of histamine (inflammation) & heparin"
+  ],
+  [
+   "Melanocytes",
+   "Make melanin; in skin epithelium and CT of the eye"
+  ],
+  [
+   "Areolar CT",
+   "Most widespread – \"packing material\": under skin, around vessels, nerves, organs"
+  ],
+  [
+   "Adipose tissue – function",
+   "Reduces heat loss, energy reserve, cushions organs"
+  ],
+  [
+   "Reticular CT – where?",
+   "Stroma of liver, spleen, lymph nodes; red bone marrow"
+  ],
+  [
+   "Dense regular CT",
+   "Parallel collagen bundles → tendons, ligaments, aponeuroses"
+  ],
+  [
+   "Dense irregular CT",
+   "Irregular collagen → dermis, periosteum, perichondrium, fasciae, joint & organ capsules"
+  ],
+  [
+   "Elastic CT",
+   "Lungs, elastic arteries, trachea, bronchi, vocal cords – stretch & recoil"
+  ],
+  [
+   "Intercalated discs contain…",
+   "Desmosomes (hold cells together) + Gap junctions (fast electrical conduction)"
+  ],
+  [
+   "Nervous tissue – 2 cell types",
+   "Neurons + Glia (neuroglia)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following tissues is avascular (has no blood vessels of its own)?",
+   "o": [
+    "Dense regular connective tissue",
+    "Epithelial tissue",
+    "Skeletal muscle tissue",
+    "Areolar connective tissue"
+   ],
+   "a": 1,
+   "e": "רקמת אפיתל היא אווסקולרית – היא נשענת על כלי הדם של רקמת החיבור הסמוכה.",
+   "eEn": "Epithelial tissue is avascular – it relies on the blood vessels of the neighboring connective tissue."
+  },
+  {
+   "q": "The basal lamina of the basement membrane is secreted by:",
+   "o": [
+    "Fibroblasts",
+    "Mast cells",
+    "The epithelial cells",
+    "Macrophages"
+   ],
+   "a": 2,
+   "e": "ה-basal lamina קרובה לתאי האפיתל ומופרשת על ידם (collagen + laminin). ה-reticular lamina מיוצרת ע\"י fibroblasts.",
+   "eEn": "The basal lamina is close to the epithelial cells and is secreted by them (collagen + laminin). The reticular lamina is made by fibroblasts."
+  },
+  {
+   "q": "Laminin molecules attach epithelial cells to the basement membrane by binding to:",
+   "o": [
+    "Integrins",
+    "Fibronectin",
+    "Elastin",
+    "Histamine"
+   ],
+   "a": 0,
+   "e": "ה-laminin נקשר ל-integrins שעל תאי האפיתל, וכך מעגן אותם ל-basement membrane.",
+   "eEn": "Laminin binds integrins on the epithelial cells, anchoring them to the basement membrane."
+  },
+  {
+   "q": "Which epithelium lines the alveoli of the lungs and blood vessels?",
+   "o": [
+    "Simple cuboidal",
+    "Stratified squamous",
+    "Simple columnar",
+    "Simple squamous"
+   ],
+   "a": 3,
+   "e": "Simple squamous: שכבה אחת של תאים דקים, מתאימה לדיפוזיה מהירה.",
+   "eEn": "Simple squamous: one layer of thin cells, suited for fast diffusion."
+  },
+  {
+   "q": "The conducting portions of the respiratory tract are lined by:",
+   "o": [
+    "Transitional epithelium",
+    "Pseudostratified ciliated columnar epithelium",
+    "Stratified squamous epithelium",
+    "Simple cuboidal epithelium"
+   ],
+   "a": 1,
+   "e": "האפיתל הזה יוצר את הקרום הרירי (mucous membrane) של דרכי הנשימה.",
+   "eEn": "This epithelium forms the mucous membrane of the airways."
+  },
+  {
+   "q": "Which statement about pseudostratified epithelium is correct?",
+   "o": [
+    "It is a stratified epithelium with 2–3 true layers",
+    "It is found mainly in the urinary bladder",
+    "It is a simple epithelium whose nuclei are at different levels, and not all cells reach the apical surface",
+    "All of its cells reach the apical surface"
+   ],
+   "a": 2,
+   "e": "למרות שהוא נראה רב-שכבתי, זה אפיתל חד-שכבתי (simple).",
+   "eEn": "Although it looks multilayered, it is a single-layer (simple) epithelium."
+  },
+  {
+   "q": "Epithelium that changes from squamous to cuboidal as the organ stretches is found in the:",
+   "o": [
+    "Urinary bladder",
+    "Esophagus",
+    "Thyroid gland",
+    "Small intestine"
+   ],
+   "a": 0,
+   "e": "Transitional epithelium משנה צורה כשהשלפוחית מתמלאת ומתרוקנת.",
+   "eEn": "Transitional epithelium changes shape as the bladder fills and empties."
+  },
+  {
+   "q": "Kidney tubules, the thyroid gland and salivary glands are lined mainly by:",
+   "o": [
+    "Simple squamous",
+    "Simple cuboidal",
+    "Stratified squamous",
+    "Transitional"
+   ],
+   "a": 1,
+   "e": "Simple cuboidal מתמחה בהפרשה.",
+   "eEn": "Simple cuboidal specializes in secretion."
+  },
+  {
+   "q": "Which of the following is an EXOCRINE gland?",
+   "o": [
+    "Pituitary gland",
+    "Adrenal gland",
+    "Sebaceous gland",
+    "Thymus"
+   ],
+   "a": 2,
+   "e": "בלוטה אקסוקרינית מפרישה דרך צינור (duct): זיעה, sebaceous, ceruminous, רוק. השאר אנדוקריניות ומפרישות ישירות לדם.",
+   "eEn": "An exocrine gland secretes through a duct: sweat, sebaceous, ceruminous, saliva. The others are endocrine and secrete directly into the blood."
+  },
+  {
+   "q": "The main adhesion protein of connective tissue, linking collagen fibers, ground substance and cells, is:",
+   "o": [
+    "Laminin",
+    "Elastin",
+    "Fibronectin",
+    "Fibrillin"
+   ],
+   "a": 2,
+   "e": "Fibronectin. מלכודת: laminin שייך ל-basal lamina של האפיתל.",
+   "eEn": "Fibronectin. Trap: laminin belongs to the basal lamina of epithelium."
+  },
+  {
+   "q": "Which protein makes up about 25% of the total protein in the body?",
+   "o": [
+    "Elastin",
+    "Collagen",
+    "Actin",
+    "Keratin"
+   ],
+   "a": 1,
+   "e": "Collagen הוא החלבון הנפוץ ביותר בגוף.",
+   "eEn": "Collagen is the most abundant protein in the body."
+  },
+  {
+   "q": "Elastic fibers can be stretched up to ___ of their relaxed length without breaking.",
+   "o": [
+    "50%",
+    "100%",
+    "150%",
+    "300%"
+   ],
+   "a": 2,
+   "e": "סיבים אלסטיים (elastin + fibrillin) נמתחים עד 150% וחוזרים לצורתם.",
+   "eEn": "Elastic fibers (elastin + fibrillin) stretch up to 150% and spring back."
+  },
+  {
+   "q": "The only cells ALWAYS present in connective tissue proper, and the most abundant, are:",
+   "o": [
+    "Macrophages",
+    "Adipocytes",
+    "Mast cells",
+    "Fibroblasts"
+   ],
+   "a": 3,
+   "e": "Fibroblasts. ה-Fibrocytes הם השניים בשכיחותם ומתמיינים מהם.",
+   "eEn": "Fibroblasts. Fibrocytes are the second most common and differentiate from them."
+  },
+  {
+   "q": "Which cell contains granules of histamine and heparin?",
+   "o": [
+    "Mast cell",
+    "Melanocyte",
+    "Lymphocyte",
+    "Fibrocyte"
+   ],
+   "a": 0,
+   "e": "Mast cells. ה-histamine משתחרר בפציעה או בזיהום ומעורר דלקת.",
+   "eEn": "Mast cells. Histamine is released on injury or infection and triggers inflammation."
+  },
+  {
+   "q": "Tendons, most ligaments and aponeuroses are made of:",
+   "o": [
+    "Dense irregular connective tissue",
+    "Areolar connective tissue",
+    "Dense regular connective tissue",
+    "Elastic connective tissue"
+   ],
+   "a": 2,
+   "e": "Dense regular: צרורות קולגן מקבילים, חיבור חזק בכיוון אחד.",
+   "eEn": "Dense regular: parallel collagen bundles, strong attachment in one direction."
+  },
+  {
+   "q": "The periosteum, perichondrium, fasciae and the deep dermis are made of:",
+   "o": [
+    "Dense irregular connective tissue",
+    "Dense regular connective tissue",
+    "Reticular connective tissue",
+    "Adipose tissue"
+   ],
+   "a": 0,
+   "e": "Dense irregular: קולגן בסידור לא סדיר, חוזק בכמה כיוונים.",
+   "eEn": "Dense irregular: collagen in an irregular arrangement, strength in several directions."
+  },
+  {
+   "q": "The stroma (supporting framework) of the liver, spleen and lymph nodes is:",
+   "o": [
+    "Elastic connective tissue",
+    "Reticular connective tissue",
+    "Hyaline cartilage",
+    "Adipose tissue"
+   ],
+   "a": 1,
+   "e": "Reticular connective tissue. בטחול הוא גם מסנן תאי דם בלויים, ובבלוטות הלימפה – חיידקים.",
+   "eEn": "Reticular connective tissue. In the spleen it also filters worn-out blood cells, and in lymph nodes – bacteria."
+  },
+  {
+   "q": "Which muscle tissue has branched, striated fibers joined by intercalated discs?",
+   "o": [
+    "Skeletal",
+    "Smooth",
+    "Cardiac",
+    "Both skeletal and smooth"
+   ],
+   "a": 2,
+   "e": "שריר הלב: מסועף, מפוספס, גרעין מרכזי אחד, intercalated discs.",
+   "eEn": "Cardiac muscle: branched, striated, one central nucleus, intercalated discs."
+  },
+  {
+   "q": "Areolar connective tissue is called the \"packing material\" of the body. Its main function is:",
+   "o": [
+    "Storage of triglycerides",
+    "Strength, elasticity and support",
+    "Filtering worn-out blood cells",
+    "Producing hormones"
+   ],
+   "a": 1,
+   "e": "אגירת שומן היא תפקיד של adipose, וסינון – של reticular.",
+   "eEn": "Fat storage is the job of adipose tissue, and filtering – of reticular tissue."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "epith",
+    "t": "משטחי תא האפיתל וה-basement membrane"
+   }
+  ],
+  "sort": [
+   {
+    "t": "איזה סוג אפיתל נמצא כאן?",
+    "bins": {
+     "ss": "Simple squamous",
+     "sc": "Simple cuboidal",
+     "scol": "Simple columnar",
+     "st": "Stratified squamous",
+     "ps": "Pseudostratified ciliated columnar",
+     "tr": "Transitional"
+    },
+    "items": [
+     [
+      "Lining of blood vessels",
+      "ss",
+      "שכבה דקה אחת: דיפוזיה מהירה."
+     ],
+     [
+      "Alveoli of the lungs",
+      "ss",
+      "חילוף גזים בדיפוזיה דרך שכבה דקה."
+     ],
+     [
+      "Kidney tubules",
+      "sc",
+      "הפרשה וספיגה."
+     ],
+     [
+      "Thyroid gland",
+      "sc",
+      "תאים קובייתיים שמפרישים."
+     ],
+     [
+      "Salivary glands",
+      "sc",
+      "תאים קובייתיים בבלוטות."
+     ],
+     [
+      "Stomach lining",
+      "scol",
+      "הפרשה וספיגה."
+     ],
+     [
+      "Intestines",
+      "scol",
+      "עמודים עם microvilli לספיגה."
+     ],
+     [
+      "Skin (epidermis)",
+      "st",
+      "הגנה משחיקה."
+     ],
+     [
+      "Esophagus and mouth",
+      "st",
+      "הגנה משחיקה."
+     ],
+     [
+      "Conducting airways",
+      "ps",
+      "נראה רב-שכבתי, אבל בעצם simple. יוצר mucous membrane."
+     ],
+     [
+      "Urinary bladder",
+      "tr",
+      "משנה צורה ונמתח כשהשלפוחית מתמלאת."
+     ]
+    ]
+   },
+   {
+    "t": "Endocrine או Exocrine?",
+    "bins": {
+     "en": "Endocrine (בלי צינור)",
+     "ex": "Exocrine (דרך צינור)"
+    },
+    "items": [
+     [
+      "Pituitary gland",
+      "en",
+      "הורמונים ישר לנוזל הבין-תאי ולדם."
+     ],
+     [
+      "Thyroid gland",
+      "en",
+      "הורמונים לדם."
+     ],
+     [
+      "Adrenal glands",
+      "en",
+      "הורמונים לדם."
+     ],
+     [
+      "Pineal gland",
+      "en",
+      "מפריש melatonin לדם."
+     ],
+     [
+      "Thymus",
+      "en",
+      "בלוטה אנדוקרינית."
+     ],
+     [
+      "Ovaries and testes",
+      "en",
+      "מפרישים הורמוני מין לדם."
+     ],
+     [
+      "Sweat glands",
+      "ex",
+      "מפרישות דרך צינור אל פני העור."
+     ],
+     [
+      "Sebaceous glands",
+      "ex",
+      "מפרישות sebum דרך צינור לזקיק."
+     ],
+     [
+      "Ceruminous glands",
+      "ex",
+      "מפרישות cerumen לתעלת האוזן."
+     ],
+     [
+      "Salivary glands",
+      "ex",
+      "מפרישות רוק דרך צינור לפה."
+     ],
+     [
+      "Digestive glands of the pancreas",
+      "ex",
+      "מפרישות אנזימי עיכול דרך צינור."
+     ]
+    ]
+   },
+   {
+    "t": "איזו רקמה?",
+    "bins": {
+     "ep": "Epithelial",
+     "co": "Connective",
+     "mu": "Muscular",
+     "ne": "Nervous"
+    },
+    "items": [
+     [
+      "Covers surfaces and lines cavities",
+      "ep"
+     ],
+     [
+      "Forms glands",
+      "ep"
+     ],
+     [
+      "Avascular – fed by the tissue below",
+      "ep",
+      "אין כלי דם; חומרי המזון מגיעים מרקמת החיבור."
+     ],
+     [
+      "Protects, supports and binds organs",
+      "co"
+     ],
+     [
+      "Stores fat",
+      "co"
+     ],
+     [
+      "Immunity",
+      "co"
+     ],
+     [
+      "Matrix of ground substance + fibers",
+      "co"
+     ],
+     [
+      "Contracts and generates force",
+      "mu"
+     ],
+     [
+      "Produces heat",
+      "mu"
+     ],
+     [
+      "Detects changes and responds with electrical signals",
+      "ne"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מהאפיתל כלפי מטה",
+    "steps": [
+     "Epithelial cells",
+     "Basal lamina",
+     "Reticular lamina",
+     "Connective tissue"
+    ],
+    "note": "ה-basal lamina מופרשת על ידי האפיתל, וה-reticular lamina מיוצרת על ידי fibroblasts ברקמת החיבור."
+   }
+  ]
+ }
+}

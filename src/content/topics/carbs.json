@@ -1,0 +1,425 @@
+{
+ "id": "carbs",
+ "subject": "bio",
+ "group": "basic",
+ "title": "פחמימות",
+ "en": "1.8 Carbohydrates",
+ "summary": "\n<h3>Monosaccharides – סוכרים פשוטים</h3>\n<ul>\n<li>נוסחה = כפולה של <b>CH₂O</b>; השם בדרך כלל מסתיים ב-<b>ose</b>.</li>\n<li>קבוצת <b>carbonyl</b> (C=O) וכמה <b>hydroxyl</b> (OH). לפי מיקום ה-C=O: <b>aldose</b> (אלדהיד) או <b>ketose</b> (קטון).</li>\n<li>לפי מספר הפחמנים: <b>trioses</b> (3), <b>pentoses</b> (5: ribose, ribulose), <b>hexoses</b> (6: <b>glucose</b> – הנפוץ ביותר, <b>galactose</b>, <b>fructose</b> – סוכר פירות).</li>\n<li>קוטביים ← יוצרים קשרי מימן עם מים ← <b>מסיסים</b>.</li>\n<li>בתמיסה הם יוצרים <b>טבעת</b>. ה-OH החדש על <b>C-1</b>: <b>α</b> = <b>מתחת</b> למישור הטבעת, <b>β</b> = <b>מעל</b>. ‏C-6 לא חלק מהטבעת.</li>\n</ul>\n\n<h3>Disaccharides – דו-סוכרים</h3>\n<p>שני חד-סוכרים מחוברים ב-<b>glycosidic bond</b> (קשר קוולנטי מדהידרציה).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>דו-סוכר</th><th>שם עממי</th><th>מורכב מ...</th></tr>\n<tr><td><b>Sucrose</b></td><td>סוכר שולחן</td><td>glucose + <b>fructose</b></td></tr>\n<tr><td><b>Lactose</b></td><td>סוכר חלב</td><td>glucose + <b>galactose</b></td></tr>\n<tr><td><b>Maltose</b></td><td>סוכר לתת</td><td>glucose + <b>glucose</b></td></tr></table></div>\n<ul>\n<li><b>α-1,4</b> לעומת <b>β-1,4</b>: שניהם בין C-1 ל-C-4; α/β = כיוון ה-OH של C-1 (מתחת/מעל).</li>\n<li>כדי להשתמש באנרגיה מפרקים דו-סוכרים לחד-סוכרים.</li>\n<li><b>Lactose intolerance</b> – חסר האנזים <b>lactase</b>; חיידקי המעי מפרקים את הלקטוז ← גזים והתכווצויות.</li>\n</ul>\n\n<h3>Polysaccharides – רב-סוכרים</h3>\n<p>מאות עד אלפי חד-סוכרים. המבנה והתפקיד נקבעים לפי <b>המונומרים</b> ו<b>מיקום הקשרים</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>רב-סוכר</th><th>תפקיד</th><th>מונומר וקשר</th><th>פרטים</th></tr>\n<tr><td><b>Starch</b></td><td><b>אגירה בצמחים</b></td><td>α-glucose, בעיקר <b>α-1,4</b></td><td><b>Amylose</b> – לא מסועף; <b>amylopectin</b> – מסועף עם <b>α-1,6</b> (הסתעפות כל ~30). בני אדם מפרקים עם <b>amylase</b></td></tr>\n<tr><td><b>Glycogen</b></td><td><b>אגירה בבעלי חיים</b></td><td>α-glucose</td><td>סלילי, כמו amylopectin אבל <b>מסועף יותר</b> (כל <b>10</b>). בכבד ובשרירים</td></tr>\n<tr><td><b>Cellulose</b></td><td><b>מבני בצמחים</b></td><td>glucose, <b>β-1,4</b></td><td>כל יחידה הפוכה ← מולקולה <b>ישרה</b>; <b>קשרי מימן</b> בין שרשראות מקבילות ← סיבים. <b>בני אדם לא מפרקים</b> (amylase שובר רק α)</td></tr>\n<tr><td><b>Chitin</b></td><td><b>מבני</b> – דופן פטריות, שלד חיצוני של חרקים וסרטנים, חלק מהפרוטיסטים</td><td><b>NAG</b>, ‏β-1,4</td><td>שרשראות מקבילות עם קשרי מימן, כמו צלולוזה</td></tr>\n<tr><td><b>Peptidoglycan</b></td><td><b>מבני בחיידקים</b></td><td><b>NAG + NAM</b> לסירוגין, β-1,4</td><td>ל-NAM שרשרת חומצות אמינו קצרה על C-3; השרשראות מחוברות ב<b>קשרים פפטידיים</b></td></tr></table></div>\n\n<h3>פחמימות וזהות התא</h3>\n<ul>\n<li><b>Oligosaccharides</b> – שרשראות קצרות (עד 10 חד-סוכרים).</li>\n<li><b>Glycolipid</b> / <b>glycoprotein</b> – ליפיד / חלבון עם פחמימה קשורה קוולנטית, בולטים החוצה מפני התא.</li>\n<li>תפקידים: <b>cell–cell recognition</b> (סוג הדם A, B, AB, O נקבע לפי ה-oligosaccharides) ו-<b>cell–cell signaling</b> (תיאום בין תאים).</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>α = OH <b>מתחת</b> לטבעת; β = <b>מעל</b>.</li>\n<li>Sucrose = גלוקוז + <b>פרוקטוז</b>; lactose = גלוקוז + <b>גלקטוז</b>; maltose = 2 גלוקוז.</li>\n<li>Glycogen מסועף יותר מ-amylopectin (כל 10 לעומת כל 30).</li>\n<li>צלולוזה – β-1,4, ולכן בני אדם לא מפרקים אותה.</li>\n<li>Chitin – NAG; peptidoglycan – NAG + NAM, מחובר בקשרים <b>פפטידיים</b> (לא מימן).</li>\n<li>עמילן – צמחים; גליקוגן – בעלי חיים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Monosaccharides – simple sugars</h3>\n<ul>\n<li>Formula = a multiple of <b>CH₂O</b>; names usually end in <b>-ose</b>.</li>\n<li>A <b>carbonyl</b> group (C=O) and several <b>hydroxyl</b> (OH) groups. By the position of C=O: <b>aldose</b> (aldehyde) or <b>ketose</b> (ketone).</li>\n<li>By number of carbons: <b>trioses</b> (3), <b>pentoses</b> (5: ribose, ribulose), <b>hexoses</b> (6: <b>glucose</b> – the most common, <b>galactose</b>, <b>fructose</b> – fruit sugar).</li>\n<li>Polar → hydrogen bonds with water → <b>soluble</b>.</li>\n<li>In solution they form a <b>ring</b>. The new OH on <b>C-1</b>: <b>α</b> = <b>below</b> the ring plane, <b>β</b> = <b>above</b>. C-6 is not part of the ring.</li>\n</ul>\n\n<h3>Disaccharides</h3>\n<p>Two monosaccharides joined by a <b>glycosidic bond</b> (a covalent bond formed by dehydration).</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disaccharide</th><th>Common name</th><th>Made of</th></tr>\n<tr><td><b>Sucrose</b></td><td>Table sugar</td><td>glucose + <b>fructose</b></td></tr>\n<tr><td><b>Lactose</b></td><td>Milk sugar</td><td>glucose + <b>galactose</b></td></tr>\n<tr><td><b>Maltose</b></td><td>Malt sugar</td><td>glucose + <b>glucose</b></td></tr></table></div>\n<ul>\n<li><b>α-1,4</b> vs. <b>β-1,4</b>: both between C-1 and C-4; α/β = orientation of the C-1 OH (below/above).</li>\n<li>To use them for energy, disaccharides are broken into monosaccharides.</li>\n<li><b>Lactose intolerance</b> – lack of the enzyme <b>lactase</b>; gut bacteria break down the lactose → gas and cramping.</li>\n</ul>\n\n<h3>Polysaccharides</h3>\n<p>Hundreds to thousands of monosaccharides. Structure and function depend on the <b>monomers</b> and the <b>positions of the bonds</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Polysaccharide</th><th>Role</th><th>Monomer and bond</th><th>Details</th></tr>\n<tr><td><b>Starch</b></td><td><b>Storage in plants</b></td><td>α-glucose, mostly <b>α-1,4</b></td><td><b>Amylose</b> – unbranched; <b>amylopectin</b> – branched with <b>α-1,6</b> (a branch every ~30). Humans digest it with <b>amylase</b></td></tr>\n<tr><td><b>Glycogen</b></td><td><b>Storage in animals</b></td><td>α-glucose</td><td>Helical, like amylopectin but <b>more branched</b> (every <b>10</b>). In liver and muscle</td></tr>\n<tr><td><b>Cellulose</b></td><td><b>Structural in plants</b></td><td>glucose, <b>β-1,4</b></td><td>Each unit flipped → a <b>straight</b> molecule; <b>hydrogen bonds</b> between parallel strands → fibers. <b>Humans cannot digest it</b> (amylase breaks only α bonds)</td></tr>\n<tr><td><b>Chitin</b></td><td><b>Structural</b> – fungal walls, exoskeletons of insects and crustaceans, some protists</td><td><b>NAG</b>, β-1,4</td><td>Parallel strands with hydrogen bonds, like cellulose</td></tr>\n<tr><td><b>Peptidoglycan</b></td><td><b>Structural in bacteria</b></td><td><b>NAG + NAM</b> alternating, β-1,4</td><td>NAM carries a short amino-acid chain on C-3; strands linked by <b>peptide bonds</b></td></tr></table></div>\n\n<h3>Carbohydrates and cell identity</h3>\n<ul>\n<li><b>Oligosaccharides</b> – short chains (up to 10 monosaccharides).</li>\n<li><b>Glycolipid</b> / <b>glycoprotein</b> – a lipid / protein with a covalently bonded carbohydrate, projecting out from the cell surface.</li>\n<li>Roles: <b>cell–cell recognition</b> (blood types A, B, AB, O are set by the oligosaccharides) and <b>cell–cell signaling</b> (coordination between cells).</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>α = OH <b>below</b> the ring; β = <b>above</b>.</li>\n<li>Sucrose = glucose + <b>fructose</b>; lactose = glucose + <b>galactose</b>; maltose = 2 glucose.</li>\n<li>Glycogen is more branched than amylopectin (every 10 vs. every 30).</li>\n<li>Cellulose – β-1,4, so humans cannot digest it.</li>\n<li>Chitin – NAG; peptidoglycan – NAG + NAM, linked by <b>peptide</b> bonds (not hydrogen bonds).</li>\n<li>Starch – plants; glycogen – animals.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Monosaccharide formula and naming",
+   "Multiple of CH₂O; names end in -ose"
+  ],
+  [
+   "Aldose vs. ketose",
+   "Aldose: aldehyde sugar (C=O at the end)\nKetose: ketone sugar (C=O inside the chain)"
+  ],
+  [
+   "Trioses, pentoses, hexoses",
+   "3, 5 and 6 carbons (e.g. ribose = pentose; glucose = hexose)"
+  ],
+  [
+   "Hexose examples",
+   "Glucose (most common), galactose, fructose (fruit sugar)"
+  ],
+  [
+   "α vs. β ring form",
+   "OH on C-1 below the ring plane (α) or above it (β)"
+  ],
+  [
+   "Glycosidic bond",
+   "Covalent bond joining monosaccharides, formed by dehydration"
+  ],
+  [
+   "Sucrose",
+   "Table sugar: glucose + fructose"
+  ],
+  [
+   "Lactose",
+   "Milk sugar: glucose + galactose"
+  ],
+  [
+   "Maltose",
+   "Malt sugar: glucose + glucose"
+  ],
+  [
+   "Lactose intolerance",
+   "Lack of lactase; gut bacteria break down lactose → gas and cramps"
+  ],
+  [
+   "Starch",
+   "Plant storage polysaccharide; mostly α-1,4 bonds"
+  ],
+  [
+   "Amylose vs. amylopectin",
+   "Amylose: unbranched\nAmylopectin: branched with α-1,6 links (every ~30)"
+  ],
+  [
+   "Glycogen",
+   "Animal storage polysaccharide, branched every 10; stored in liver and muscle"
+  ],
+  [
+   "Cellulose",
+   "Plant structural polysaccharide; β-1,4 glucose; straight strands joined by hydrogen bonds"
+  ],
+  [
+   "Why can’t humans digest cellulose?",
+   "We lack enzymes that break β-glycosidic bonds (amylase breaks only α)"
+  ],
+  [
+   "Chitin",
+   "β-1,4 polymer of NAG; fungal cell walls and arthropod exoskeletons"
+  ],
+  [
+   "Peptidoglycan",
+   "Bacterial wall: alternating NAG and NAM, strands linked by peptide bonds"
+  ],
+  [
+   "Oligosaccharide",
+   "Short chain of up to 10 monosaccharides"
+  ],
+  [
+   "Roles of glycolipids and glycoproteins",
+   "Cell–cell recognition (e.g. blood types) and cell–cell signaling"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Monosaccharides have molecular formulas that are multiples of:",
+   "o": [
+    "CH₂O",
+    "CO₂",
+    "C₂H₅OH",
+    "CH₄"
+   ],
+   "a": 0,
+   "e": "נוסחה כללית (CH₂O)ₙ.",
+   "eEn": "General formula (CH₂O)ₙ."
+  },
+  {
+   "q": "A sugar whose carbonyl group is part of an aldehyde is called a(n):",
+   "o": [
+    "Aldose",
+    "Disaccharide",
+    "Pentose",
+    "Ketose"
+   ],
+   "a": 0,
+   "e": "Aldose = סוכר אלדהידי; ketose = סוכר קטוני.",
+   "eEn": "Aldose = aldehyde sugar; ketose = ketone sugar."
+  },
+  {
+   "q": "Ribose is a:",
+   "o": [
+    "Hexose",
+    "Triose",
+    "Pentose",
+    "Disaccharide"
+   ],
+   "a": 2,
+   "e": "Ribose – 5 פחמנים.",
+   "eEn": "Ribose – 5 carbons."
+  },
+  {
+   "q": "In the β ring form of glucose, the OH group on C-1 is:",
+   "o": [
+    "On C-6",
+    "Above the plane of the ring",
+    "Absent",
+    "Below the plane of the ring"
+   ],
+   "a": 1,
+   "e": "β = מעל; α = מתחת.",
+   "eEn": "β = above; α = below."
+  },
+  {
+   "q": "Sucrose is formed from:",
+   "o": [
+    "Fructose and galactose",
+    "Glucose and galactose",
+    "Glucose and fructose",
+    "Two glucose molecules"
+   ],
+   "a": 2,
+   "e": "סוכר שולחן = גלוקוז + פרוקטוז.",
+   "eEn": "Table sugar = glucose + fructose."
+  },
+  {
+   "q": "Lactose (milk sugar) is made of:",
+   "o": [
+    "Galactose + fructose",
+    "Glucose + glucose",
+    "Glucose + galactose",
+    "Glucose + fructose"
+   ],
+   "a": 2,
+   "e": "לקטוז = גלוקוז + גלקטוז.",
+   "eEn": "Lactose = glucose + galactose."
+  },
+  {
+   "q": "Maltose consists of:",
+   "o": [
+    "Two glucose molecules",
+    "Glucose and galactose",
+    "NAG and NAM",
+    "Glucose and fructose"
+   ],
+   "a": 0,
+   "e": "מלטוז = שתי מולקולות גלוקוז.",
+   "eEn": "Maltose = two glucose molecules."
+  },
+  {
+   "q": "Lactose intolerance is caused by a lack of:",
+   "o": [
+    "Lactase",
+    "Lipase",
+    "Amylase",
+    "Pepsin"
+   ],
+   "a": 0,
+   "e": "בלי lactase חיידקי המעי מפרקים את הלקטוז ← גזים.",
+   "eEn": "Without lactase, gut bacteria break down lactose → gas."
+  },
+  {
+   "q": "The storage polysaccharide in plants is:",
+   "o": [
+    "Cellulose",
+    "Starch",
+    "Glycogen",
+    "Chitin"
+   ],
+   "a": 1,
+   "e": "עמילן – אגירה בצמחים; גליקוגן – בבעלי חיים.",
+   "eEn": "Starch – plant storage; glycogen – animal storage."
+  },
+  {
+   "q": "Amylopectin differs from amylose in that amylopectin:",
+   "o": [
+    "Is found only in animals",
+    "Has β bonds",
+    "Is branched, with α-1,6 linkages at the branch points",
+    "Is made of fructose"
+   ],
+   "a": 2,
+   "e": "Amylose לא מסועף; amylopectin מסועף עם α-1,6.",
+   "eEn": "Amylose is unbranched; amylopectin is branched with α-1,6."
+  },
+  {
+   "q": "Compared with amylopectin, glycogen is:",
+   "o": [
+    "Made of β-glucose",
+    "More branched (a branch every 10 monomers)",
+    "Found in plant cell walls",
+    "Less branched"
+   ],
+   "a": 1,
+   "e": "גליקוגן מסועף כל 10; amylopectin כל ~30.",
+   "eEn": "Glycogen branches every 10; amylopectin every ~30."
+  },
+  {
+   "q": "In humans, glycogen is stored mainly in:",
+   "o": [
+    "Blood plasma",
+    "Bones and skin",
+    "Liver and muscle",
+    "Brain only"
+   ],
+   "a": 2,
+   "e": "גליקוגן נאגר בכבד ובשרירים.",
+   "eEn": "Glycogen is stored in liver and muscle."
+  },
+  {
+   "q": "Humans cannot digest cellulose because:",
+   "o": [
+    "It is a lipid",
+    "It is too small",
+    "It contains no glucose",
+    "We lack enzymes that break β-glycosidic bonds"
+   ],
+   "a": 3,
+   "e": "Amylase שובר רק קשרי α; בצלולוזה יש β-1,4.",
+   "eEn": "Amylase breaks only α bonds; cellulose has β-1,4."
+  },
+  {
+   "q": "The β-1,4 linkages in cellulose cause:",
+   "o": [
+    "Straight molecules with hydrogen bonds between parallel strands",
+    "Solubility in water",
+    "Storage of energy",
+    "Helical, branched molecules"
+   ],
+   "a": 0,
+   "e": "כל יחידה הפוכה ← מולקולה ישרה ← סיבים בקשרי מימן.",
+   "eEn": "Each unit flipped → straight molecule → fibers held by hydrogen bonds."
+  },
+  {
+   "q": "The exoskeleton of insects and crustaceans is mainly made of:",
+   "o": [
+    "Peptidoglycan",
+    "Cellulose",
+    "Glycogen",
+    "Chitin"
+   ],
+   "a": 3,
+   "e": "Chitin – פולימר של NAG.",
+   "eEn": "Chitin – a polymer of NAG."
+  },
+  {
+   "q": "Peptidoglycan strands in bacterial walls are held together by:",
+   "o": [
+    "Ionic bonds",
+    "Peptide bonds between short amino-acid chains",
+    "Disulfide bridges",
+    "Hydrogen bonds"
+   ],
+   "a": 1,
+   "e": "בניגוד לצלולוזה וכיטין (קשרי מימן) – קשרים פפטידיים.",
+   "eEn": "Unlike cellulose and chitin (hydrogen bonds) – peptide bonds."
+  },
+  {
+   "q": "Blood types A, B, AB and O are determined by:",
+   "o": [
+    "The number of red cells",
+    "Cellulose in the membrane",
+    "Different amounts of glycogen",
+    "Different oligosaccharides on the surface of red blood cells"
+   ],
+   "a": 3,
+   "e": "Glycolipids שונים על פני תאי הדם – זיהוי תא-תא.",
+   "eEn": "Different glycolipids on the red cell surface – cell–cell recognition."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה רב-סוכר?",
+    "bins": {
+     "st": "Starch",
+     "gl": "Glycogen",
+     "ce": "Cellulose",
+     "ch": "Chitin",
+     "pg": "Peptidoglycan"
+    },
+    "items": [
+     [
+      "Plant energy storage",
+      "st"
+     ],
+     [
+      "Amylose and amylopectin",
+      "st"
+     ],
+     [
+      "Animal energy storage",
+      "gl"
+     ],
+     [
+      "Branch every 10 monomers",
+      "gl"
+     ],
+     [
+      "Stored in liver and muscle",
+      "gl"
+     ],
+     [
+      "β-1,4 glucose fibers in plants",
+      "ce"
+     ],
+     [
+      "Humans cannot digest it",
+      "ce"
+     ],
+     [
+      "Exoskeleton of insects",
+      "ch"
+     ],
+     [
+      "Fungal cell walls",
+      "ch"
+     ],
+     [
+      "NAG and NAM linked by peptide bonds",
+      "pg"
+     ],
+     [
+      "Bacterial cell walls",
+      "pg"
+     ]
+    ]
+   },
+   {
+    "t": "ממה בנוי הדו-סוכר?",
+    "bins": {
+     "su": "Glucose + fructose",
+     "la": "Glucose + galactose",
+     "ma": "Glucose + glucose"
+    },
+    "items": [
+     [
+      "Sucrose",
+      "su"
+     ],
+     [
+      "Table sugar",
+      "su"
+     ],
+     [
+      "Lactose",
+      "la"
+     ],
+     [
+      "Milk sugar",
+      "la"
+     ],
+     [
+      "Maltose",
+      "ma"
+     ],
+     [
+      "Malt sugar",
+      "ma"
+     ]
+    ]
+   },
+   {
+    "t": "סוג הסוכר לפי מספר הפחמנים",
+    "bins": {
+     "tri": "Triose (3)",
+     "pen": "Pentose (5)",
+     "hex": "Hexose (6)"
+    },
+    "items": [
+     [
+      "Glyceraldehyde",
+      "tri"
+     ],
+     [
+      "Ribose",
+      "pen"
+     ],
+     [
+      "Ribulose",
+      "pen"
+     ],
+     [
+      "Deoxyribose",
+      "pen"
+     ],
+     [
+      "Glucose",
+      "hex"
+     ],
+     [
+      "Fructose",
+      "hex"
+     ],
+     [
+      "Galactose",
+      "hex"
+     ]
+    ]
+   }
+  ]
+ }
+}

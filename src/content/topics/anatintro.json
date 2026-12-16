@@ -1,0 +1,478 @@
+{
+ "id": "anatintro",
+ "subject": "bio",
+ "group": "anat",
+ "title": "מבוא לאנטומיה",
+ "en": "1.1 Introduction to Anatomy",
+ "summary": "\n<h3>מה זו אנטומיה?</h3>\n<ul>\n<li><b>Anatomy</b> – הענף בביולוגיה שחוקר את <b>המבנה</b> של יצורים וחלקיהם.</li>\n<li>שפת האנטומיה = <b>medical terminology</b>; רוב המונחים מיוונית או לטינית.</li>\n</ul>\n\n<h3>אזורי הגוף (regional anatomy)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מונח</th><th>אזור</th><th>מונח</th><th>אזור</th></tr>\n<tr><td><b>Cephalic</b></td><td>ראש (cranial – גולגולת, facial – פנים)</td><td><b>Cervical</b></td><td>צוואר</td></tr>\n<tr><td><b>Orbital</b></td><td>עין</td><td><b>Otical</b></td><td>אוזן</td></tr>\n<tr><td><b>Nasal</b></td><td>אף</td><td><b>Oral</b></td><td>פה</td></tr>\n<tr><td><b>Axillary</b></td><td>בית השחי</td><td><b>Sternal</b></td><td>עצם החזה</td></tr>\n<tr><td><b>Brachial</b></td><td>זרוע</td><td><b>Antebrachial</b></td><td>אמה</td></tr>\n<tr><td><b>Carpal</b></td><td>שורש כף היד</td><td><b>Palmar / volar</b></td><td>כף היד</td></tr>\n<tr><td><b>Digital / phalangeal</b></td><td>אצבעות</td><td><b>Thoracic</b></td><td>חזה</td></tr>\n<tr><td><b>Abdominal</b></td><td>בטן</td><td><b>Umbilical</b></td><td>טבור</td></tr>\n<tr><td><b>Pelvic</b></td><td>אגן</td><td><b>Pubic</b></td><td>ערווה</td></tr>\n<tr><td><b>Femoral</b></td><td>ירך</td><td><b>Patellar</b></td><td>פיקת הברך</td></tr>\n<tr><td><b>Crural</b></td><td>שוק</td><td><b>Tarsal</b></td><td>קרסול</td></tr>\n<tr><td><b>Pedal</b></td><td>כף רגל</td><td><b>Plantar</b></td><td>כף הרגל (הסוליה)</td></tr>\n<tr><td><b>Scapular</b></td><td>שכמה</td><td><b>Vertebral</b></td><td>עמוד השדרה</td></tr>\n<tr><td><b>Dorsal</b></td><td>גב</td><td><b>Lumbar</b></td><td>מותן</td></tr>\n<tr><td><b>Sacral</b></td><td>בין הירכיים (עצה)</td><td><b>Gluteal</b></td><td>ישבן</td></tr>\n<tr><td><b>Perineal</b></td><td>פי הטבעת ואיברי המין החיצוניים</td><td><b>Calcaneal</b></td><td>עקב</td></tr></table></div>\n<p><b>Dorsum</b> = גב כף היד או החלק העליון של כף הרגל.</p>\n\n<h3>חללי הגוף</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלל</th><th>מה יש בו</th></tr>\n<tr><td><b>Cranial cavity</b></td><td>נוצר מעצמות הגולגולת; <b>המוח</b></td></tr>\n<tr><td><b>Vertebral canal</b></td><td>נוצר מעמוד השדרה; <b>חוט השדרה</b></td></tr>\n<tr><td><b>Thoracic cavity</b></td><td>חלל החזה: חללי <b>הפלאורה</b> (ריאות), חלל <b>הפריקרד</b> (לב) וה-<b>mediastinum</b></td></tr>\n<tr><td><b>Abdominal cavity</b></td><td>קיבה, טחול, כבד, כיס מרה, מעי דק ורוב המעי הגס</td></tr>\n<tr><td><b>Pelvic cavity</b></td><td>שלפוחית השתן, חלקים מהמעי הגס, איברי רבייה פנימיים</td></tr></table></div>\n<ul>\n<li>Abdominal + pelvic = <b>abdominopelvic cavity</b>. ה-<b>diaphragm</b> מפריד בינו לבין חלל החזה.</li>\n<li><b>Pleura</b> – הקרום סביב הריאות: <b>parietal</b> (על דופן החלל) ו-<b>visceral</b> (על הריאה עצמה).</li>\n<li><b>Pericardium</b> – הקרום סביב הלב: parietal ו-visceral.</li>\n<li><b>Mediastinum</b> – האזור בין שני חללי הפלאורה (שם הלב).</li>\n</ul>\n\n<h3>כיוונים אנטומיים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מונח</th><th>משמעות</th><th>ההפך</th></tr>\n<tr><td><b>Superior</b></td><td>למעלה, לכיוון הראש</td><td><b>Inferior</b> – למטה</td></tr>\n<tr><td><b>Anterior / ventral</b></td><td>קדמי</td><td><b>Posterior / dorsal</b> – אחורי</td></tr>\n<tr><td><b>Medial</b></td><td>קרוב לקו האמצע</td><td><b>Lateral</b> – רחוק מקו האמצע</td></tr>\n<tr><td><b>Proximal</b></td><td>קרוב לנקודת החיבור לגוף (בגפיים)</td><td><b>Distal</b> – רחוק ממנה</td></tr>\n<tr><td><b>Superficial</b></td><td>קרוב לעור</td><td><b>Deep</b> – עמוק בגוף</td></tr>\n<tr><td><b>Ipsilateral</b></td><td>באותו צד</td><td><b>Contralateral</b> – בצד הנגדי</td></tr></table></div>\n\n<h3>מישורים אנטומיים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מישור</th><th>מחלק ל...</th></tr>\n<tr><td><b>Frontal</b> (coronal)</td><td><b>קדמי ואחורי</b></td></tr>\n<tr><td><b>Sagittal</b></td><td><b>ימין ושמאל</b></td></tr>\n<tr><td><b>Transverse</b></td><td><b>עליון ותחתון</b> (חתך רוחב)</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Brachial = זרוע; antebrachial = אמה. ‏Femoral = ירך; crural = שוק.</li>\n<li>Palmar = כף היד; plantar = סוליית כף הרגל; dorsum = הצד העליון/האחורי.</li>\n<li>Proximal/distal – בעיקר לגפיים; medial/lateral – ביחס לקו האמצע.</li>\n<li>Sagittal = ימין/שמאל; frontal = קדימה/אחורה; transverse = למעלה/למטה.</li>\n<li>Visceral pleura על הריאה; parietal pleura על דופן החלל.</li>\n<li>שלפוחית השתן בחלל האגן; הכבד והקיבה בחלל הבטן.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is anatomy?</h3>\n<ul>\n<li><b>Anatomy</b> – the branch of biology that studies the <b>structure</b> of organisms and their parts.</li>\n<li>The language of anatomy = <b>medical terminology</b>; most terms come from Greek or Latin.</li>\n</ul>\n\n<h3>Body regions (regional anatomy)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>Region</th><th>Term</th><th>Region</th></tr>\n<tr><td><b>Cephalic</b></td><td>Head (cranial – skull, facial – face)</td><td><b>Cervical</b></td><td>Neck</td></tr>\n<tr><td><b>Orbital</b></td><td>Eye</td><td><b>Otical</b></td><td>Ear</td></tr>\n<tr><td><b>Nasal</b></td><td>Nose</td><td><b>Oral</b></td><td>Mouth</td></tr>\n<tr><td><b>Axillary</b></td><td>Armpit</td><td><b>Sternal</b></td><td>Breastbone</td></tr>\n<tr><td><b>Brachial</b></td><td>Arm</td><td><b>Antebrachial</b></td><td>Forearm</td></tr>\n<tr><td><b>Carpal</b></td><td>Wrist</td><td><b>Palmar / volar</b></td><td>Palm</td></tr>\n<tr><td><b>Digital / phalangeal</b></td><td>Fingers</td><td><b>Thoracic</b></td><td>Chest</td></tr>\n<tr><td><b>Abdominal</b></td><td>Abdomen</td><td><b>Umbilical</b></td><td>Navel</td></tr>\n<tr><td><b>Pelvic</b></td><td>Pelvis</td><td><b>Pubic</b></td><td>Pubis</td></tr>\n<tr><td><b>Femoral</b></td><td>Thigh</td><td><b>Patellar</b></td><td>Kneecap</td></tr>\n<tr><td><b>Crural</b></td><td>Leg</td><td><b>Tarsal</b></td><td>Ankle</td></tr>\n<tr><td><b>Pedal</b></td><td>Foot</td><td><b>Plantar</b></td><td>Sole</td></tr>\n<tr><td><b>Scapular</b></td><td>Shoulder blade</td><td><b>Vertebral</b></td><td>Spinal column</td></tr>\n<tr><td><b>Dorsal</b></td><td>Back</td><td><b>Lumbar</b></td><td>Loin</td></tr>\n<tr><td><b>Sacral</b></td><td>Between the hips</td><td><b>Gluteal</b></td><td>Buttocks</td></tr>\n<tr><td><b>Perineal</b></td><td>Anus and external genitals</td><td><b>Calcaneal</b></td><td>Heel</td></tr></table></div>\n<p><b>Dorsum</b> = the back of the hand or the top of the foot.</p>\n\n<h3>Body cavities</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cavity</th><th>Contents</th></tr>\n<tr><td><b>Cranial cavity</b></td><td>Formed by the cranial bones; the <b>brain</b></td></tr>\n<tr><td><b>Vertebral canal</b></td><td>Formed by the vertebral column; the <b>spinal cord</b></td></tr>\n<tr><td><b>Thoracic cavity</b></td><td>The chest: the <b>pleural</b> cavities (lungs), the <b>pericardial</b> cavity (heart) and the <b>mediastinum</b></td></tr>\n<tr><td><b>Abdominal cavity</b></td><td>Stomach, spleen, liver, gallbladder, small intestine and most of the large intestine</td></tr>\n<tr><td><b>Pelvic cavity</b></td><td>Urinary bladder, parts of the large intestine, internal reproductive organs</td></tr></table></div>\n<ul>\n<li>Abdominal + pelvic = the <b>abdominopelvic cavity</b>. The <b>diaphragm</b> separates it from the thoracic cavity.</li>\n<li><b>Pleura</b> – the membrane around the lungs: <b>parietal</b> (on the cavity wall) and <b>visceral</b> (on the lung itself).</li>\n<li><b>Pericardium</b> – the membrane around the heart: parietal and visceral.</li>\n<li><b>Mediastinum</b> – the region between the two pleural cavities (where the heart is).</li>\n</ul>\n\n<h3>Anatomical directions</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>Meaning</th><th>Opposite</th></tr>\n<tr><td><b>Superior</b></td><td>Up, toward the head</td><td><b>Inferior</b> – down</td></tr>\n<tr><td><b>Anterior / ventral</b></td><td>Front</td><td><b>Posterior / dorsal</b> – back</td></tr>\n<tr><td><b>Medial</b></td><td>Close to the midline</td><td><b>Lateral</b> – away from the midline</td></tr>\n<tr><td><b>Proximal</b></td><td>Close to the attachment point (in limbs)</td><td><b>Distal</b> – far from it</td></tr>\n<tr><td><b>Superficial</b></td><td>Close to the skin</td><td><b>Deep</b> – inside the body</td></tr>\n<tr><td><b>Ipsilateral</b></td><td>On the same side</td><td><b>Contralateral</b> – on opposite sides</td></tr></table></div>\n\n<h3>Anatomical planes</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Plane</th><th>Divides into</th></tr>\n<tr><td><b>Frontal</b> (coronal)</td><td><b>Front and back</b></td></tr>\n<tr><td><b>Sagittal</b></td><td><b>Right and left</b></td></tr>\n<tr><td><b>Transverse</b></td><td><b>Upper and lower</b> (cross-section)</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Brachial = arm; antebrachial = forearm. Femoral = thigh; crural = leg.</li>\n<li>Palmar = palm; plantar = sole; dorsum = the upper/back side.</li>\n<li>Proximal/distal – mainly for limbs; medial/lateral – relative to the midline.</li>\n<li>Sagittal = right/left; frontal = front/back; transverse = upper/lower.</li>\n<li>Visceral pleura on the lung; parietal pleura on the cavity wall.</li>\n<li>The urinary bladder is in the pelvic cavity; the liver and stomach in the abdominal cavity.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Anatomy",
+   "The study of the structure of organisms and their parts"
+  ],
+  [
+   "Cephalic / cervical",
+   "Head / neck"
+  ],
+  [
+   "Brachial / antebrachial",
+   "Arm / forearm"
+  ],
+  [
+   "Carpal / palmar",
+   "Wrist / palm"
+  ],
+  [
+   "Axillary",
+   "Armpit"
+  ],
+  [
+   "Femoral / crural",
+   "Thigh / leg"
+  ],
+  [
+   "Patellar",
+   "Kneecap"
+  ],
+  [
+   "Tarsal / pedal / plantar",
+   "Ankle / foot / sole"
+  ],
+  [
+   "Gluteal / lumbar / sacral",
+   "Buttocks / loin / between the hips"
+  ],
+  [
+   "Calcaneal",
+   "Heel"
+  ],
+  [
+   "Orbital / otical / nasal / oral",
+   "Eye / ear / nose / mouth"
+  ],
+  [
+   "Umbilical / pubic",
+   "Navel / pubis"
+  ],
+  [
+   "Cranial cavity / vertebral canal",
+   "Brain / spinal cord"
+  ],
+  [
+   "Thoracic cavity contents",
+   "Pleural cavities, pericardial cavity, mediastinum"
+  ],
+  [
+   "Abdominal cavity contents",
+   "Stomach, spleen, liver, gallbladder, small intestine, most of the large intestine"
+  ],
+  [
+   "Pelvic cavity contents",
+   "Urinary bladder, parts of the large intestine, internal reproductive organs"
+  ],
+  [
+   "Parietal vs. visceral pleura",
+   "Parietal: lines the cavity wall\nVisceral: covers the lung"
+  ],
+  [
+   "Mediastinum",
+   "Region between the two pleural cavities, containing the heart"
+  ],
+  [
+   "Superior / inferior",
+   "Toward the head / away from the head"
+  ],
+  [
+   "Anterior (ventral) / posterior (dorsal)",
+   "Front / back"
+  ],
+  [
+   "Medial / lateral",
+   "Toward the midline / away from the midline"
+  ],
+  [
+   "Proximal / distal",
+   "Near the trunk attachment / farther from it"
+  ],
+  [
+   "Superficial / deep",
+   "Close to the skin / inside the body"
+  ],
+  [
+   "Ipsilateral / contralateral",
+   "Same side / opposite sides"
+  ],
+  [
+   "Frontal (coronal) plane",
+   "Divides the body into front and back"
+  ],
+  [
+   "Sagittal plane",
+   "Divides the body into right and left"
+  ],
+  [
+   "Transverse plane",
+   "Divides the body into upper and lower parts"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Anatomy is the study of:",
+   "o": [
+    "The function of body parts",
+    "Chemical reactions in cells",
+    "The structure of organisms and their parts",
+    "Heredity"
+   ],
+   "a": 2,
+   "e": "אנטומיה = מבנה; פיזיולוגיה = תפקוד.",
+   "eEn": "Anatomy = structure; physiology = function."
+  },
+  {
+   "q": "The antebrachial region is the:",
+   "o": [
+    "Wrist",
+    "Forearm",
+    "Armpit",
+    "Arm"
+   ],
+   "a": 1,
+   "e": "Brachial = זרוע; antebrachial = אמה.",
+   "eEn": "Brachial = arm; antebrachial = forearm."
+  },
+  {
+   "q": "The femoral region refers to the:",
+   "o": [
+    "Heel",
+    "Leg below the knee",
+    "Thigh",
+    "Kneecap"
+   ],
+   "a": 2,
+   "e": "Femoral = ירך; crural = שוק.",
+   "eEn": "Femoral = thigh; crural = leg."
+  },
+  {
+   "q": "The plantar region is the:",
+   "o": [
+    "Ankle",
+    "Top of the foot",
+    "Palm of the hand",
+    "Sole of the foot"
+   ],
+   "a": 3,
+   "e": "Plantar = סוליה; palmar = כף יד.",
+   "eEn": "Plantar = sole; palmar = palm."
+  },
+  {
+   "q": "The axillary region is the:",
+   "o": [
+    "Navel",
+    "Armpit",
+    "Neck",
+    "Buttocks"
+   ],
+   "a": 1,
+   "e": "Axillary = בית השחי.",
+   "eEn": "Axillary = armpit."
+  },
+  {
+   "q": "The gluteal region is the:",
+   "o": [
+    "Thigh",
+    "Buttocks",
+    "Heel",
+    "Lower back"
+   ],
+   "a": 1,
+   "e": "Gluteal = ישבן.",
+   "eEn": "Gluteal = buttocks."
+  },
+  {
+   "q": "The spinal cord is enclosed in the:",
+   "o": [
+    "Pelvic cavity",
+    "Cranial cavity",
+    "Thoracic cavity",
+    "Vertebral canal"
+   ],
+   "a": 3,
+   "e": "חוט השדרה בתעלה שיוצר עמוד השדרה.",
+   "eEn": "The spinal cord is in the canal formed by the vertebral column."
+  },
+  {
+   "q": "Which organ is located in the pelvic cavity?",
+   "o": [
+    "Liver",
+    "Urinary bladder",
+    "Spleen",
+    "Stomach"
+   ],
+   "a": 1,
+   "e": "שלפוחית השתן ואיברי הרבייה הפנימיים – באגן.",
+   "eEn": "The bladder and internal reproductive organs – in the pelvis."
+  },
+  {
+   "q": "The heart is located in the:",
+   "o": [
+    "Mediastinum, within the pericardial cavity",
+    "Pleural cavity",
+    "Abdominal cavity",
+    "Vertebral canal"
+   ],
+   "a": 0,
+   "e": "הלב בחלל הפריקרד, בתוך ה-mediastinum.",
+   "eEn": "The heart is in the pericardial cavity within the mediastinum."
+  },
+  {
+   "q": "The membrane covering the surface of the lung itself is the:",
+   "o": [
+    "Diaphragm",
+    "Parietal pleura",
+    "Visceral pleura",
+    "Parietal pericardium"
+   ],
+   "a": 2,
+   "e": "Visceral – על האיבר; parietal – על דופן החלל.",
+   "eEn": "Visceral – on the organ; parietal – on the cavity wall."
+  },
+  {
+   "q": "The wrist is ___ to the elbow.",
+   "o": [
+    "Proximal",
+    "Distal",
+    "Medial",
+    "Superior"
+   ],
+   "a": 1,
+   "e": "רחוק יותר מנקודת החיבור לגוף = distal.",
+   "eEn": "Farther from the trunk attachment = distal."
+  },
+  {
+   "q": "The nose is ___ to the ears.",
+   "o": [
+    "Medial",
+    "Distal",
+    "Posterior",
+    "Lateral"
+   ],
+   "a": 0,
+   "e": "האף קרוב יותר לקו האמצע.",
+   "eEn": "The nose is closer to the midline."
+  },
+  {
+   "q": "The skin is ___ to the muscles.",
+   "o": [
+    "Deep",
+    "Superficial",
+    "Contralateral",
+    "Proximal"
+   ],
+   "a": 1,
+   "e": "Superficial = קרוב לעור.",
+   "eEn": "Superficial = close to the skin."
+  },
+  {
+   "q": "The right arm and the right leg are:",
+   "o": [
+    "Medial",
+    "Contralateral",
+    "Ipsilateral",
+    "Bilateral opposites"
+   ],
+   "a": 2,
+   "e": "Ipsilateral = באותו צד.",
+   "eEn": "Ipsilateral = on the same side."
+  },
+  {
+   "q": "A plane that divides the body into right and left parts is the:",
+   "o": [
+    "Frontal plane",
+    "Sagittal plane",
+    "Transverse plane",
+    "Coronal plane"
+   ],
+   "a": 1,
+   "e": "Sagittal = ימין/שמאל.",
+   "eEn": "Sagittal = right/left."
+  },
+  {
+   "q": "A transverse plane divides the body into:",
+   "o": [
+    "Right and left",
+    "Superficial and deep",
+    "Front and back",
+    "Upper and lower parts"
+   ],
+   "a": 3,
+   "e": "חתך רוחב – עליון ותחתון.",
+   "eEn": "A cross-section – upper and lower."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה אזור בגוף?",
+    "bins": {
+     "arm": "Upper limb",
+     "leg": "Lower limb",
+     "head": "Head and neck",
+     "trunk": "Trunk"
+    },
+    "items": [
+     [
+      "Brachial",
+      "arm"
+     ],
+     [
+      "Antebrachial",
+      "arm"
+     ],
+     [
+      "Carpal",
+      "arm"
+     ],
+     [
+      "Palmar",
+      "arm"
+     ],
+     [
+      "Femoral",
+      "leg"
+     ],
+     [
+      "Crural",
+      "leg"
+     ],
+     [
+      "Patellar",
+      "leg"
+     ],
+     [
+      "Plantar",
+      "leg"
+     ],
+     [
+      "Calcaneal",
+      "leg"
+     ],
+     [
+      "Orbital",
+      "head"
+     ],
+     [
+      "Otical",
+      "head"
+     ],
+     [
+      "Cervical",
+      "head"
+     ],
+     [
+      "Sternal",
+      "trunk"
+     ],
+     [
+      "Umbilical",
+      "trunk"
+     ],
+     [
+      "Lumbar",
+      "trunk"
+     ],
+     [
+      "Gluteal",
+      "trunk"
+     ]
+    ]
+   },
+   {
+    "t": "באיזה חלל?",
+    "bins": {
+     "cr": "Cranial cavity",
+     "vc": "Vertebral canal",
+     "th": "Thoracic cavity",
+     "ab": "Abdominal cavity",
+     "pe": "Pelvic cavity"
+    },
+    "items": [
+     [
+      "Brain",
+      "cr"
+     ],
+     [
+      "Spinal cord",
+      "vc"
+     ],
+     [
+      "Heart",
+      "th"
+     ],
+     [
+      "Lungs",
+      "th"
+     ],
+     [
+      "Mediastinum",
+      "th"
+     ],
+     [
+      "Liver",
+      "ab"
+     ],
+     [
+      "Stomach",
+      "ab"
+     ],
+     [
+      "Spleen",
+      "ab"
+     ],
+     [
+      "Small intestine",
+      "ab"
+     ],
+     [
+      "Urinary bladder",
+      "pe"
+     ],
+     [
+      "Internal reproductive organs",
+      "pe"
+     ]
+    ]
+   },
+   {
+    "t": "איזה מישור?",
+    "bins": {
+     "fr": "Frontal",
+     "sa": "Sagittal",
+     "tr": "Transverse"
+    },
+    "items": [
+     [
+      "Divides front and back",
+      "fr"
+     ],
+     [
+      "Also called coronal",
+      "fr"
+     ],
+     [
+      "Divides right and left",
+      "sa"
+     ],
+     [
+      "Divides upper and lower",
+      "tr"
+     ],
+     [
+      "A cross-section of the abdomen",
+      "tr"
+     ]
+    ]
+   }
+  ]
+ }
+}

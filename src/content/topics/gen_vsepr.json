@@ -1,0 +1,342 @@
+{
+ "id": "gen_vsepr",
+ "subject": "chem",
+ "group": "bond",
+ "title": "VSEPR וקוטביות מולקולות",
+ "en": "C2.5 VSEPR",
+ "summary": "\n<h3>תורת VSEPR</h3>\n<p>Valence Shell Electron Pair Repulsion: <b>קבוצות אלקטרונים</b> (זוגות לא קושרים, קשרים בודדים, כפולים, משולשים) דוחות זו את זו, וצורת המולקולה היא זו שבה הן <b>הכי רחוקות</b> זו מזו. קשר כפול או משולש נחשב <b>קבוצה אחת</b>.</p>\n\n<h3>חמש הצורות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>צורה</th><th>זווית</th><th>קשרים / זוגות לא קושרים</th><th>דוגמה</th></tr>\n<tr><td><b>Linear</b></td><td>180°</td><td>2 / 0 (או 3 אטומים)</td><td>CO₂, HCN</td></tr>\n<tr><td><b>Bent</b></td><td>&lt;180°</td><td>2 / 1 או 2</td><td>SO₂, H₂O, H₂S</td></tr>\n<tr><td><b>Trigonal planar</b></td><td>~120°</td><td>3 / 0</td><td>BF₃, H₂CO</td></tr>\n<tr><td><b>Trigonal pyramidal</b></td><td>~109.5°</td><td>3 / 1</td><td>NH₃, NCl₃, PCl₃</td></tr>\n<tr><td><b>Tetrahedral</b></td><td>~109.5°</td><td>4 / 0</td><td>CH₄, CCl₄</td></tr></table></div>\n\n<h3>כלל אצבע לקביעת הצורה</h3>\n<ul>\n<li><b>3 אטומים</b>: אין זוג לא קושר על האטום המרכזי → <b>linear</b>; יש → <b>bent</b>.</li>\n<li><b>4 אטומים</b>: אין זוג לא קושר → <b>trigonal planar</b>; יש → <b>trigonal pyramidal</b>.</li>\n<li><b>5 אטומים</b>: <b>tetrahedral</b>.</li>\n<li>רק מולקולות של 3 אטומים יכולות להיות לינאריות (בקורס).</li>\n</ul>\n\n<h3>קוטביות מולקולה</h3>\n<ul>\n<li><b>Dipole</b> = הפרדת מטען. מולקולה <b>לא קוטבית</b> אם יש בה רק קשרים לא קוטביים (H₂, Cl₂), או שיש קשרים קוטביים אך הדיפולים <b>מבטלים זה את זה</b> בגלל סימטריה (CO₂, CCl₄, BF₃).</li>\n<li>דיפול בודד אף פעם לא מתבטל, ולכן HCl קוטבית. מולקולה דו-אטומית: זהים = לא קוטבית, שונים = קוטבית.</li>\n<li><b>Bent ו-trigonal pyramidal תמיד קוטביות.</b> Linear, trigonal planar ו-tetrahedral יכולות להיות קוטביות <b>או לא</b>.</li>\n<li>לגבי האחרונות: אם <b>כל האטומים הצדדיים זהים</b> → לא קוטבית. אם לא זהים → קוטבית (CH₃Cl קוטבית; CFCl₃ קוטבית).</li>\n<li>H₂O קוטבית יותר מ-H₂S, כי O אלקטרושלילי יותר מ-S.</li>\n</ul>\n\n<h3>צורה מקומית במולקולות גדולות</h3>\n<p>מסתכלים על אטום אחד ועל שכניו בלבד: פחמן עם 4 שכנים → tetrahedral (~109.5°); פחמן עם 3 שכנים → planar (~120°); חנקן עם 3 שכנים ועוד זוג לא קושר → pyramidal (~109.5°).</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>BF₃ הוא הדוגמה ל<b>קשרים קוטביים אבל מולקולה לא קוטבית</b>: אין זוג לא קושר ו-3 אטומים זהים.</li>\n<li>NCl₃, PCl₃, OCl₂ קוטביות (יש זוג לא קושר על האטום המרכזי).</li>\n<li>H₂S הוא bent, לא linear.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>VSEPR theory</h3>\n<p>Valence Shell Electron Pair Repulsion: <b>electron groups</b> (lone pairs, single, double and triple bonds) repel each other, and the molecular shape is the one in which they are <b>as far apart</b> as possible. A double or triple bond counts as <b>one group</b>.</p>\n\n<h3>The five shapes</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Shape</th><th>Angle</th><th>Bonds / lone pairs</th><th>Example</th></tr>\n<tr><td><b>Linear</b></td><td>180°</td><td>2 / 0 (or 3 atoms)</td><td>CO₂, HCN</td></tr>\n<tr><td><b>Bent</b></td><td>&lt;180°</td><td>2 / 1 or 2</td><td>SO₂, H₂O, H₂S</td></tr>\n<tr><td><b>Trigonal planar</b></td><td>~120°</td><td>3 / 0</td><td>BF₃, H₂CO</td></tr>\n<tr><td><b>Trigonal pyramidal</b></td><td>~109.5°</td><td>3 / 1</td><td>NH₃, NCl₃, PCl₃</td></tr>\n<tr><td><b>Tetrahedral</b></td><td>~109.5°</td><td>4 / 0</td><td>CH₄, CCl₄</td></tr></table></div>\n\n<h3>Rule of thumb for the shape</h3>\n<ul>\n<li><b>3 atoms</b>: no lone pair on the central atom → <b>linear</b>; lone pair → <b>bent</b>.</li>\n<li><b>4 atoms</b>: no lone pair → <b>trigonal planar</b>; lone pair → <b>trigonal pyramidal</b>.</li>\n<li><b>5 atoms</b>: <b>tetrahedral</b>.</li>\n<li>Only 3-atom molecules can be linear (in this course).</li>\n</ul>\n\n<h3>Molecular polarity</h3>\n<ul>\n<li>A <b>dipole</b> = separation of charge. A molecule is <b>nonpolar</b> if it has only nonpolar bonds (H₂, Cl₂), or polar bonds whose dipoles <b>cancel</b> due to symmetry (CO₂, CCl₄, BF₃).</li>\n<li>A single dipole never cancels, so HCl is polar. Diatomic: identical atoms = nonpolar, different atoms = polar.</li>\n<li><b>Bent and trigonal pyramidal molecules are always polar.</b> Linear, trigonal planar and tetrahedral can be polar <b>or</b> nonpolar.</li>\n<li>For the latter: if <b>all side atoms are identical</b> → nonpolar. If not → polar (CH₃Cl is polar; CFCl₃ is polar).</li>\n<li>H₂O is more polar than H₂S, because O is more electronegative than S.</li>\n</ul>\n\n<h3>Local shape in larger molecules</h3>\n<p>Look at one atom and its neighbors only: a carbon with 4 neighbors → tetrahedral (~109.5°); a carbon with 3 neighbors → planar (~120°); a nitrogen with 3 neighbors plus a lone pair → pyramidal (~109.5°).</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>BF₃ is the classic example of <b>polar bonds but a nonpolar molecule</b>: no lone pair and 3 identical atoms.</li>\n<li>NCl₃, PCl₃, OCl₂ are polar (a lone pair on the central atom).</li>\n<li>H₂S is bent, not linear.</li>\n</ul></div>",
+ "cards": [
+  [
+   "VSEPR theory",
+   "Electron groups repel each other; the shape is the one where they are farthest apart"
+  ],
+  [
+   "Electron group",
+   "Lone pair, or a single/double/triple bond (a multiple bond counts as one group)"
+  ],
+  [
+   "Linear",
+   "180°; 3 atoms with no lone pair on the center (CO₂, HCN)"
+  ],
+  [
+   "Bent",
+   "<180°; 3 atoms with lone pair(s) on the center (H₂O, SO₂, H₂S)"
+  ],
+  [
+   "Trigonal planar",
+   "~120°; 4 atoms, no lone pair (BF₃)"
+  ],
+  [
+   "Trigonal pyramidal",
+   "~109.5°; 4 atoms with a lone pair on the center (NH₃, NCl₃)"
+  ],
+  [
+   "Tetrahedral",
+   "~109.5°; 5 atoms (CH₄, CCl₄)"
+  ],
+  [
+   "Which shapes are always polar?",
+   "Bent and trigonal pyramidal"
+  ],
+  [
+   "When are linear, planar, tetrahedral nonpolar?",
+   "When all side atoms are identical"
+  ],
+  [
+   "Polar bonds, nonpolar molecule",
+   "Symmetric shape with identical side atoms: CO₂, CCl₄, BF₃"
+  ],
+  [
+   "Diatomic polarity",
+   "Identical atoms (O₂): nonpolar\nDifferent atoms (HCl): polar"
+  ],
+  [
+   "H₂O vs. H₂S polarity",
+   "H₂O is more polar (O is more electronegative than S)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The molecular structure of NCl₃ is:",
+   "o": [
+    "Linear",
+    "Tetrahedral",
+    "Bent",
+    "Trigonal pyramidal"
+   ],
+   "a": 3,
+   "e": "4 אטומים ויש זוג לא קושר על N: trigonal pyramidal.",
+   "eEn": "4 atoms and a lone pair on N: trigonal pyramidal."
+  },
+  {
+   "q": "Which species is linear (VSEPR)?",
+   "o": [
+    "H₂CO",
+    "HCN",
+    "H₂S",
+    "BF₃"
+   ],
+   "a": 1,
+   "e": "ב-HCN ל-C אין זוג לא קושר ויש 3 אטומים. ‏H₂S כפוף.",
+   "eEn": "In HCN, C has no lone pair and there are 3 atoms. H₂S is bent."
+  },
+  {
+   "q": "Which compound is nonpolar?",
+   "o": [
+    "OF₂",
+    "CO₂",
+    "NH₃",
+    "CH₃Cl"
+   ],
+   "a": 1,
+   "e": "‏CO₂ לינארית וסימטרית ולכן הדיפולים מתבטלים. האחרות קוטביות.",
+   "eEn": "CO₂ is linear and symmetric so the dipoles cancel. The others are polar."
+  },
+  {
+   "q": "Which molecule has polar bonds but is nonpolar?",
+   "o": [
+    "NCl₃",
+    "BF₃",
+    "OCl₂",
+    "PCl₃"
+   ],
+   "a": 1,
+   "e": "ב-BF₃ אין זוג לא קושר, והאטומים הצדדיים זהים, ולכן הדיפולים מתבטלים.",
+   "eEn": "BF₃ has no lone pair and identical side atoms, so the dipoles cancel."
+  },
+  {
+   "q": "Which molecule is the most polar?",
+   "o": [
+    "CH₄",
+    "CO₂",
+    "H₂S",
+    "H₂O"
+   ],
+   "a": 3,
+   "e": "H₂O ו-H₂S כפופות, אבל O אלקטרושלילי יותר ולכן הדיפולים חזקים יותר.",
+   "eEn": "H₂O and H₂S are bent, but O is more electronegative so its dipoles are stronger."
+  },
+  {
+   "q": "CH₃Cl is:",
+   "o": [
+    "Nonpolar (tetrahedral)",
+    "Polar (tetrahedral with different side atoms)",
+    "Linear",
+    "Trigonal planar"
+   ],
+   "a": 1,
+   "e": "5 אטומים → tetrahedral, אך האטומים הצדדיים אינם זהים (3 H ו-Cl), ולכן קוטבית.",
+   "eEn": "5 atoms → tetrahedral, but the side atoms are not identical (3 H and Cl), so it is polar."
+  },
+  {
+   "q": "The bond angle around a carbon bonded to 3 atoms (no lone pair) is about:",
+   "o": [
+    "90°",
+    "180°",
+    "120°",
+    "109.5°"
+   ],
+   "a": 2,
+   "e": "3 שכנים ובלי זוג לא קושר = trigonal planar, ‏~120°.",
+   "eEn": "3 neighbors and no lone pair = trigonal planar, ~120°."
+  },
+  {
+   "q": "The bond angle around a nitrogen bonded to 3 atoms with a lone pair is about:",
+   "o": [
+    "90°",
+    "180°",
+    "120°",
+    "109.5°"
+   ],
+   "a": 3,
+   "e": "חנקן עם זוג לא קושר הוא pyramidal, ‏~109.5°.",
+   "eEn": "Nitrogen with a lone pair is pyramidal, ~109.5°."
+  },
+  {
+   "q": "Which of the following is always polar?",
+   "o": [
+    "A diatomic molecule of identical atoms",
+    "CO₂",
+    "A bent molecule",
+    "CCl₄"
+   ],
+   "a": 2,
+   "e": "מולקולה כפופה תמיד קוטבית.",
+   "eEn": "A bent molecule is always polar."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה צורת המולקולה?",
+    "bins": {
+     "lin": "Linear",
+     "bent": "Bent",
+     "tp": "Trigonal planar",
+     "pyr": "Trigonal pyramidal",
+     "tet": "Tetrahedral"
+    },
+    "items": [
+     [
+      "CO₂",
+      "lin"
+     ],
+     [
+      "HCN",
+      "lin"
+     ],
+     [
+      "H₂O",
+      "bent",
+      "שני זוגות בודדים על החמצן מכופפים את המולקולה."
+     ],
+     [
+      "SO₂",
+      "bent"
+     ],
+     [
+      "H₂S",
+      "bent"
+     ],
+     [
+      "BF₃",
+      "tp"
+     ],
+     [
+      "CH₂O",
+      "tp"
+     ],
+     [
+      "NH₃",
+      "pyr",
+      "זוג בודד אחד על החנקן."
+     ],
+     [
+      "NCl₃",
+      "pyr"
+     ],
+     [
+      "CH₄",
+      "tet"
+     ],
+     [
+      "CCl₄",
+      "tet"
+     ]
+    ]
+   },
+   {
+    "t": "מולקולה קוטבית או לא קוטבית?",
+    "bins": {
+     "p": "Polar",
+     "n": "Nonpolar"
+    },
+    "items": [
+     [
+      "H₂O",
+      "p"
+     ],
+     [
+      "NH₃",
+      "p"
+     ],
+     [
+      "HCl",
+      "p"
+     ],
+     [
+      "SO₂",
+      "p"
+     ],
+     [
+      "H₂S",
+      "p"
+     ],
+     [
+      "CHCl₃",
+      "p",
+      "צורה טטרהדרלית אבל אטומי צד שונים: לא סימטרית."
+     ],
+     [
+      "CH₂Cl₂",
+      "p"
+     ],
+     [
+      "CO₂",
+      "n",
+      "קשרים קוטביים, אבל מולקולה לינארית סימטרית."
+     ],
+     [
+      "CCl₄",
+      "n"
+     ],
+     [
+      "BF₃",
+      "n"
+     ],
+     [
+      "CH₄",
+      "n"
+     ],
+     [
+      "O₂",
+      "n"
+     ]
+    ]
+   },
+   {
+    "t": "כמה קבוצות אלקטרונים על האטום המרכזי?",
+    "bins": {
+     "2": "2",
+     "3": "3",
+     "4": "4"
+    },
+    "items": [
+     [
+      "CO₂",
+      "2",
+      "קשר כפול נספר כקבוצה אחת."
+     ],
+     [
+      "HCN",
+      "2"
+     ],
+     [
+      "BF₃",
+      "3"
+     ],
+     [
+      "SO₂",
+      "3",
+      "שתי קבוצות קושרות ועוד זוג בודד."
+     ],
+     [
+      "CH₂O",
+      "3"
+     ],
+     [
+      "H₂O",
+      "4"
+     ],
+     [
+      "NH₃",
+      "4"
+     ],
+     [
+      "CH₄",
+      "4"
+     ],
+     [
+      "CCl₄",
+      "4"
+     ],
+     [
+      "H₂S",
+      "4"
+     ]
+    ]
+   }
+  ]
+ }
+}

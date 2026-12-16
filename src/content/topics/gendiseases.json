@@ -1,0 +1,414 @@
+{
+ "id": "gendiseases",
+ "subject": "bio",
+ "group": "gen",
+ "title": "מחלות גנטיות",
+ "en": "5.6 Genetic Diseases",
+ "summary": "\n<h3>מחלות של גן יחיד</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תורשה</th><th>מחלה</th><th>מה חשוב לדעת</th></tr>\n<tr><td rowspan=\"5\"><b>אוטוזומלית רצסיבית</b></td><td><b>PKU</b> (Phenylketonuria)</td><td>חסר אנזים שהופך <b>phenylalanine ← tyrosine</b>. טיפול: <b>דיאטה מיוחדת</b></td></tr>\n<tr><td><b>Sickle cell anemia</b></td><td>בחמצן נמוך תאי הדם בצורת <b>חרמש/חצי ירח</b>, נתקעים בכלי דם קטנים ← אנמיה קשה</td></tr>\n<tr><td><b>Cystic fibrosis</b></td><td>בעיקר <b>מערכת הנשימה</b>: ריר סמיך חוסם את דרכי האוויר ומשמש מצע לחיידקים</td></tr>\n<tr><td><b>Tay-Sachs</b></td><td>פוגעת ב<b>מערכת העצבים המרכזית</b>: עיוורון, פיגור קשה, מוות עד <b>גיל 5</b></td></tr>\n<tr><td><b>Albinism</b></td><td>פגיעה בייצור <b>melanin</b>: קשתית כחולה-חיוורת או ורודה, עור ושיער בהירים מאוד, רגישות לאור</td></tr>\n<tr><td><b>אוטוזומלית דומיננטית</b></td><td><b>Huntington’s disease</b></td><td>פגיעה במערכת העצבים: הידרדרות נפשית וגופנית, עוויתות, שינויי אישיות. התסמינים מופיעים בסביבות <b>גיל 40</b> (אחרי שאולי כבר נולדו ילדים). <b>קטלנית</b></td></tr>\n<tr><td><b>X-linked רצסיבית</b></td><td><b>Hemophilia</b> (\"המחלה המלכותית\")</td><td>חסר חלבון קרישה ← דימום פנימי קשה. בעיקר <b>זכרים</b>, שנולדים לאמהות נשאיות</td></tr></table></div>\n\n<h3>הפרעות כרומוזומליות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תסמונת</th><th>סיבה</th><th>מה חשוב לדעת</th></tr>\n<tr><td><b>Down</b></td><td><b>Trisomy 21</b> (47)</td><td>שינויים בפנים ובגוף, מוגבלות שכלית</td></tr>\n<tr><td><b>Klinefelter</b></td><td><b>XXY</b> (47)</td><td><b>זכרים עקרים</b> (יש Y), גבוהים מאוד, חזה נשי. יש <b>Barr body</b> (שני X)</td></tr>\n<tr><td><b>Turner</b></td><td><b>X0</b> (45)</td><td>כרומוזום מין אחד. <b>נקבות עקרות</b> (אין Y)</td></tr>\n<tr><td><b>XYY</b></td><td>XYY (47)</td><td><b>זכרים פוריים</b>, גבוהים, אקנה חמורה. <b>לא</b> אגרסיביים</td></tr>\n<tr><td><b>Triple X</b></td><td><b>XXX</b> (47)</td><td><b>נקבות פוריות</b>; חלקן בלי תסמינים, חלקן עיכוב התפתחותי וקשיי למידה</td></tr>\n<tr><td><b>Cri du chat</b></td><td>חסר חלק בזרוע הקצרה של <b>כרומוזום 5</b> (deletion)</td><td>ראש קטן, \"פני ירח\", בכי כמו <b>חתלתול</b>, מוגבלות שכלית קשה</td></tr>\n<tr><td><b>Fragile X</b></td><td>אתר שביר על X: שלישיית <b>CGG</b> חוזרת יותר מדי</td><td>פוגעת בחלבון <b>FMRP</b>. <b>הגורם התורשתי הנפוץ ביותר למוגבלות שכלית</b></td></tr></table></div>\n<p>טריזומיה ומונוזומיה נגרמות על ידי <b>nondisjunction</b> במיוזה.</p>\n<div class=\"tip\">כלל אצבע: <b>יש Y = זכר</b>, <b>אין Y = נקבה</b>, בלי קשר למספר ה-X.</div>\n\n<h3>בדיקות וייעוץ גנטי</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>בדיקה</th><th>מה זה</th><th>פרטים</th></tr>\n<tr><td><b>Amniocentesis</b></td><td>דגימה מ<b>מי השפיר</b>, שמכילים תאי עובר</td><td>בהנחיית <b>אולטרסאונד</b>; בשבועות <b>16–20</b>; תוצאות תוך כמה שבועות. רוב ההפרעות שמתגלות לא ניתנות לריפוי</td></tr>\n<tr><td><b>PGD</b> (Preimplantation genetic diagnosis)</td><td>עם <b>IVF</b>: ביציות מופרות במעבדה, והעוברים נבדקים <b>לפני ההחזרה לרחם</b></td><td>כששני ההורים נשאים (Tay-Sachs, המופיליה). חוסך דילמה של הפסקת היריון, אבל <b>פחות מדויק</b> מ-amniocentesis ויש שאלות מוסריות</td></tr>\n<tr><td><b>Genetic screening</b></td><td>חיפוש שיטתי באוכלוסייה</td><td><b>יילודים</b> (PKU, sickle cell) – רפואה מונעת; <b>מבוגרים</b> – איתור נשאים של מחלות רצסיביות</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Huntington היא <b>דומיננטית</b>; שאר המחלות האוטוזומליות ברשימה – רצסיביות.</li>\n<li>Klinefelter (XXY) = זכר עקר עם Barr body; Turner (X0) = נקבה עקרה.</li>\n<li>XYY ו-XXX – <b>פוריים</b>. XYY לא אלימים.</li>\n<li>Cri du chat = deletion בכרומוזום 5 (לא טריזומיה).</li>\n<li>Fragile X = חזרות CGG; הגורם התורשתי הנפוץ ביותר למוגבלות שכלית.</li>\n<li>PGD פחות מדויק מ-amniocentesis.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Single-gene diseases</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Inheritance</th><th>Disease</th><th>Key points</th></tr>\n<tr><td rowspan=\"5\"><b>Autosomal recessive</b></td><td><b>PKU</b> (Phenylketonuria)</td><td>Lacks the enzyme converting <b>phenylalanine → tyrosine</b>. Treated with a <b>special diet</b></td></tr>\n<tr><td><b>Sickle cell anemia</b></td><td>At low oxygen, red cells become <b>half-moon/sickle</b> shaped and get stuck in small vessels → severe anemia</td></tr>\n<tr><td><b>Cystic fibrosis</b></td><td>Mostly the <b>respiratory system</b>: thick mucus clogs the airways and becomes a growth medium for bacteria</td></tr>\n<tr><td><b>Tay-Sachs</b></td><td>Affects the <b>central nervous system</b>: blindness, severe intellectual disability, death by <b>age 5</b></td></tr>\n<tr><td><b>Albinism</b></td><td>Impaired <b>melanin</b> production: pale blue or pink irises, very pale skin and hair, cannot tolerate bright light</td></tr>\n<tr><td><b>Autosomal dominant</b></td><td><b>Huntington’s disease</b></td><td>Nervous system: severe mental and physical deterioration, spasms, personality changes. Symptoms appear around <b>age 40</b> (often after having children). <b>Fatal</b></td></tr>\n<tr><td><b>X-linked recessive</b></td><td><b>Hemophilia</b> (“the royal disease”)</td><td>Missing clotting protein → severe internal bleeding. Mostly <b>males</b>, born to carrier mothers</td></tr></table></div>\n\n<h3>Chromosomal abnormalities</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Syndrome</th><th>Cause</th><th>Key points</th></tr>\n<tr><td><b>Down</b></td><td><b>Trisomy 21</b> (47)</td><td>Facial and bodily abnormalities, intellectual disability</td></tr>\n<tr><td><b>Klinefelter</b></td><td><b>XXY</b> (47)</td><td><b>Sterile males</b> (have a Y), very tall, female-like breasts. Have a <b>Barr body</b> (two X’s)</td></tr>\n<tr><td><b>Turner</b></td><td><b>X0</b> (45)</td><td>One sex chromosome. <b>Sterile females</b> (no Y)</td></tr>\n<tr><td><b>XYY</b></td><td>XYY (47)</td><td><b>Fertile males</b>, tall, severe acne. <b>Not</b> aggressive</td></tr>\n<tr><td><b>Triple X</b></td><td><b>XXX</b> (47)</td><td><b>Fertile females</b>; some without symptoms, some with developmental delays and learning disabilities</td></tr>\n<tr><td><b>Cri du chat</b></td><td>Missing part of the short arm of <b>chromosome 5</b> (deletion)</td><td>Small head, “moon face”, a cry like a <b>kitten</b>, severe intellectual disability</td></tr>\n<tr><td><b>Fragile X</b></td><td>A fragile site on the X: the <b>CGG</b> triplet repeats too many times</td><td>Disrupts the <b>FMRP</b> protein. <b>The most common inherited cause of intellectual disability</b></td></tr></table></div>\n<p>Trisomy and monosomy are caused by <b>nondisjunction</b> in meiosis.</p>\n<div class=\"tip\">Rule of thumb: <b>Y present = male</b>, <b>no Y = female</b>, whatever the number of X’s.</div>\n\n<h3>Genetic testing and counseling</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Test</th><th>What it is</th><th>Details</th></tr>\n<tr><td><b>Amniocentesis</b></td><td>Sampling the <b>amniotic fluid</b>, which contains fetal cells</td><td>Guided by <b>ultrasound</b>; weeks <b>16–20</b>; results within a few weeks. Most detectable disorders cannot be cured</td></tr>\n<tr><td><b>PGD</b> (Preimplantation genetic diagnosis)</td><td>With <b>IVF</b>: eggs fertilized in the lab, embryos screened <b>before implantation</b></td><td>When both parents are carriers (Tay-Sachs, hemophilia). Spares the dilemma of terminating a pregnancy, but <b>less accurate</b> than amniocentesis, with moral issues</td></tr>\n<tr><td><b>Genetic screening</b></td><td>A systematic search through a population</td><td><b>Newborns</b> (PKU, sickle cell) – preventive medicine; <b>adults</b> – finding carriers of recessive disorders</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Huntington’s is <b>dominant</b>; the other autosomal diseases in the list are recessive.</li>\n<li>Klinefelter (XXY) = sterile male with a Barr body; Turner (X0) = sterile female.</li>\n<li>XYY and XXX are <b>fertile</b>. XYY males are not violent.</li>\n<li>Cri du chat = a deletion on chromosome 5 (not a trisomy).</li>\n<li>Fragile X = CGG repeats; the most common inherited cause of intellectual disability.</li>\n<li>PGD is less accurate than amniocentesis.</li>\n</ul></div>",
+ "cards": [
+  [
+   "PKU",
+   "Autosomal recessive; lacks the enzyme turning phenylalanine into tyrosine; special diet"
+  ],
+  [
+   "Sickle cell anemia",
+   "Autosomal recessive; sickle-shaped red cells at low oxygen get stuck in small vessels"
+  ],
+  [
+   "Cystic fibrosis",
+   "Autosomal recessive; thick mucus clogs the airways and grows bacteria"
+  ],
+  [
+   "Tay-Sachs disease",
+   "Autosomal recessive; CNS damage, blindness, death by age 5"
+  ],
+  [
+   "Albinism",
+   "Autosomal recessive; no melanin – pale skin, hair and irises, light-sensitive"
+  ],
+  [
+   "Huntington’s disease",
+   "Autosomal dominant; nervous system deterioration starting around age 40; fatal"
+  ],
+  [
+   "Hemophilia",
+   "X-linked recessive “royal disease”; missing clotting protein; mostly males"
+  ],
+  [
+   "Down syndrome",
+   "Trisomy 21 (47 chromosomes)"
+  ],
+  [
+   "Klinefelter syndrome",
+   "XXY; sterile, tall males with a Barr body"
+  ],
+  [
+   "Turner syndrome",
+   "X0 (45 chromosomes); sterile females"
+  ],
+  [
+   "XYY syndrome",
+   "Fertile, tall males with severe acne; not aggressive"
+  ],
+  [
+   "Triple X syndrome",
+   "XXX; fertile females, sometimes learning disabilities"
+  ],
+  [
+   "Cri du chat syndrome",
+   "Deletion in the short arm of chromosome 5; kitten-like cry, small head"
+  ],
+  [
+   "Fragile X syndrome",
+   "Too many CGG repeats on the X disrupt FMRP; most common inherited intellectual disability"
+  ],
+  [
+   "Cause of trisomy and monosomy",
+   "Nondisjunction in meiosis"
+  ],
+  [
+   "Amniocentesis",
+   "Sampling amniotic fluid with fetal cells; weeks 16–20, ultrasound-guided"
+  ],
+  [
+   "PGD",
+   "Screening IVF embryos before implantation; less accurate than amniocentesis"
+  ],
+  [
+   "Genetic screening",
+   "Systematic population search: newborns (PKU, sickle cell) and adult carriers"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which disease is inherited as an autosomal dominant trait?",
+   "o": [
+    "Cystic fibrosis",
+    "PKU",
+    "Huntington’s disease",
+    "Tay-Sachs disease"
+   ],
+   "a": 2,
+   "e": "Huntington – אוטוזומלית דומיננטית; השאר רצסיביות.",
+   "eEn": "Huntington’s – autosomal dominant; the others are recessive."
+  },
+  {
+   "q": "In PKU, the missing enzyme normally converts:",
+   "o": [
+    "Tryptophan to serotonin",
+    "Tyrosine to melanin",
+    "Phenylalanine to tyrosine",
+    "Glucose to glycogen"
+   ],
+   "a": 2,
+   "e": "PKU – חסר האנזים שהופך phenylalanine ל-tyrosine. מטפלים בדיאטה.",
+   "eEn": "PKU – lacks the enzyme turning phenylalanine into tyrosine. Treated with diet."
+  },
+  {
+   "q": "Red blood cells shaped like half-moons that get stuck in small vessels under low oxygen are typical of:",
+   "o": [
+    "Albinism",
+    "Hemophilia",
+    "Cystic fibrosis",
+    "Sickle cell anemia"
+   ],
+   "a": 3,
+   "e": "Sickle cell anemia – אוטוזומלית רצסיבית.",
+   "eEn": "Sickle cell anemia – autosomal recessive."
+  },
+  {
+   "q": "Thick mucus that clogs the airways and becomes a medium for bacteria is characteristic of:",
+   "o": [
+    "Huntington’s",
+    "Fragile X",
+    "Cystic fibrosis",
+    "Tay-Sachs"
+   ],
+   "a": 2,
+   "e": "Cystic fibrosis פוגעת בעיקר במערכת הנשימה.",
+   "eEn": "Cystic fibrosis mainly affects the respiratory system."
+  },
+  {
+   "q": "Tay-Sachs disease:",
+   "o": [
+    "Affects the central nervous system and causes death by about age 5",
+    "Appears around age 40",
+    "Affects melanin production",
+    "Is X-linked"
+   ],
+   "a": 0,
+   "e": "פוגעת במערכת העצבים המרכזית: עיוורון, פיגור קשה, מוות עד גיל 5.",
+   "eEn": "Affects the CNS: blindness, severe intellectual disability, death by age 5."
+  },
+  {
+   "q": "Why can Huntington’s disease be passed on even though it is fatal and dominant?",
+   "o": [
+    "Carriers are always healthy",
+    "It skips generations",
+    "It is carried only on the Y chromosome",
+    "Symptoms appear only around age 40, often after having children"
+   ],
+   "a": 3,
+   "e": "התסמינים מופיעים מאוחר, כשאולי כבר נולדו ילדים.",
+   "eEn": "Symptoms appear late, often after children are born."
+  },
+  {
+   "q": "Hemophilia mostly affects males because:",
+   "o": [
+    "It is autosomal dominant",
+    "It is Y-linked",
+    "It is X-linked recessive",
+    "It is caused by trisomy"
+   ],
+   "a": 2,
+   "e": "X-linked רצסיבית – הבנים נולדים לאמהות נשאיות.",
+   "eEn": "X-linked recessive – the sons are born to carrier mothers."
+  },
+  {
+   "q": "Down syndrome is caused by:",
+   "o": [
+    "CGG repeats",
+    "Monosomy X",
+    "A deletion on chromosome 5",
+    "Trisomy 21"
+   ],
+   "a": 3,
+   "e": "Trisomy 21 – 47 כרומוזומים.",
+   "eEn": "Trisomy 21 – 47 chromosomes."
+  },
+  {
+   "q": "A tall, sterile male with an XXY karyotype has:",
+   "o": [
+    "XYY syndrome",
+    "Klinefelter syndrome",
+    "Triple X syndrome",
+    "Turner syndrome"
+   ],
+   "a": 1,
+   "e": "Klinefelter – יש Y ולכן זכר; שני X ← Barr body.",
+   "eEn": "Klinefelter – has a Y, so male; two X’s → Barr body."
+  },
+  {
+   "q": "Turner syndrome (X0) produces:",
+   "o": [
+    "Fertile males",
+    "Sterile females",
+    "Sterile males",
+    "Fertile females"
+   ],
+   "a": 1,
+   "e": "אין Y ← נקבה; כרומוזום מין אחד ← עקרה.",
+   "eEn": "No Y → female; one sex chromosome → sterile."
+  },
+  {
+   "q": "Which statement about XYY syndrome is correct?",
+   "o": [
+    "They are sterile females",
+    "They are fertile males, often tall with severe acne, and not aggressive",
+    "They always have intellectual disability",
+    "They have a Barr body"
+   ],
+   "a": 1,
+   "e": "זכרים פוריים; למרות המיתוס – לא אגרסיביים.",
+   "eEn": "Fertile males; despite the myth – not aggressive."
+  },
+  {
+   "q": "A baby with a small head and a cry like a mewing kitten most likely has:",
+   "o": [
+    "Fragile X syndrome",
+    "Turner syndrome",
+    "Down syndrome",
+    "Cri du chat syndrome"
+   ],
+   "a": 3,
+   "e": "Cri du chat – חסר בזרוע הקצרה של כרומוזום 5.",
+   "eEn": "Cri du chat – missing part of the short arm of chromosome 5."
+  },
+  {
+   "q": "The most common inherited cause of intellectual disability is:",
+   "o": [
+    "Klinefelter syndrome",
+    "Fragile X syndrome",
+    "PKU",
+    "Down syndrome"
+   ],
+   "a": 1,
+   "e": "Fragile X – חזרות CGG שפוגעות בחלבון FMRP.",
+   "eEn": "Fragile X – CGG repeats that disrupt the FMRP protein."
+  },
+  {
+   "q": "Trisomies and monosomies are caused by:",
+   "o": [
+    "Frameshift mutations",
+    "Nondisjunction during meiosis",
+    "Point mutations",
+    "Telomerase activity"
+   ],
+   "a": 1,
+   "e": "כרומוזומים שלא נפרדו כראוי במיוזה.",
+   "eEn": "Chromosomes that failed to separate properly in meiosis."
+  },
+  {
+   "q": "Amniocentesis is typically performed:",
+   "o": [
+    "Between weeks 16 and 20 of pregnancy",
+    "Right after birth",
+    "During IVF before implantation",
+    "Before fertilization"
+   ],
+   "a": 0,
+   "e": "שבועות 16–20, בהנחיית אולטרסאונד.",
+   "eEn": "Weeks 16–20, guided by ultrasound."
+  },
+  {
+   "q": "Preimplantation genetic diagnosis (PGD):",
+   "o": [
+    "Uses amniotic fluid",
+    "Is more accurate than amniocentesis",
+    "Screens IVF embryos before they are implanted",
+    "Is done on newborns"
+   ],
+   "a": 2,
+   "e": "עם IVF – העוברים נבדקים לפני ההחזרה לרחם. פחות מדויק מ-amniocentesis.",
+   "eEn": "With IVF – embryos are screened before implantation. Less accurate than amniocentesis."
+  },
+  {
+   "q": "Newborn genetic screening commonly looks for:",
+   "o": [
+    "Huntington’s disease",
+    "Turner syndrome only",
+    "Fragile X only",
+    "PKU and sickle cell anemia"
+   ],
+   "a": 3,
+   "e": "סריקת יילודים – רפואה מונעת, למשל PKU ו-sickle cell.",
+   "eEn": "Newborn screening – preventive medicine, e.g. PKU and sickle cell."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו דרך תורשה?",
+    "bins": {
+     "ar": "Autosomal recessive",
+     "ad": "Autosomal dominant",
+     "xr": "X-linked recessive"
+    },
+    "items": [
+     [
+      "PKU",
+      "ar"
+     ],
+     [
+      "Sickle cell anemia",
+      "ar"
+     ],
+     [
+      "Cystic fibrosis",
+      "ar"
+     ],
+     [
+      "Tay-Sachs disease",
+      "ar"
+     ],
+     [
+      "Albinism",
+      "ar"
+     ],
+     [
+      "Huntington’s disease",
+      "ad"
+     ],
+     [
+      "Hemophilia",
+      "xr"
+     ]
+    ]
+   },
+   {
+    "t": "מה הקריוטיפ?",
+    "bins": {
+     "t21": "Trisomy 21",
+     "xxy": "XXY",
+     "x0": "X0",
+     "xyy": "XYY",
+     "xxx": "XXX",
+     "d5": "Deletion on chromosome 5"
+    },
+    "items": [
+     [
+      "Down syndrome",
+      "t21"
+     ],
+     [
+      "Klinefelter syndrome",
+      "xxy"
+     ],
+     [
+      "Sterile male with a Barr body",
+      "xxy"
+     ],
+     [
+      "Turner syndrome",
+      "x0"
+     ],
+     [
+      "Sterile female with 45 chromosomes",
+      "x0"
+     ],
+     [
+      "Fertile tall male with severe acne",
+      "xyy"
+     ],
+     [
+      "Triple X syndrome",
+      "xxx"
+     ],
+     [
+      "Cri du chat syndrome",
+      "d5"
+     ]
+    ]
+   },
+   {
+    "t": "איזו בדיקה גנטית?",
+    "bins": {
+     "am": "Amniocentesis",
+     "pgd": "PGD",
+     "sc": "Genetic screening"
+    },
+    "items": [
+     [
+      "Sample of amniotic fluid",
+      "am"
+     ],
+     [
+      "Weeks 16–20 with ultrasound",
+      "am"
+     ],
+     [
+      "Embryos tested before implantation",
+      "pgd"
+     ],
+     [
+      "Used with IVF",
+      "pgd"
+     ],
+     [
+      "Less accurate, raises moral issues",
+      "pgd"
+     ],
+     [
+      "Newborns tested for PKU",
+      "sc"
+     ],
+     [
+      "Adults tested to find carriers",
+      "sc"
+     ]
+    ]
+   }
+  ]
+ }
+}

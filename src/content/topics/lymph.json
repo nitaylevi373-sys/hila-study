@@ -1,0 +1,395 @@
+{
+ "id": "lymph",
+ "subject": "bio",
+ "group": "cardio",
+ "title": "מערכת הלימפה",
+ "en": "2.2A The Lymphatic System",
+ "summary": "\n<h3>מבנה ותפקידים</h3>\n<ul>\n<li>שני חלקים: <b>כלי לימפה (lymphatics)</b> שמובילים <b>lymph</b> (נוזל שקוף שנוצר מהנוזל הבין-תאי), ו<b>רקמת לימפה</b> – רקמת חיבור עשירה ב-lymphocytes. היא מאורגנת ב<b>lymph nodes</b> (קטנים) וב<b>איברי לימפה</b> (tonsils, thymus, spleen).</li>\n<li>3 תפקידים: (1) מחזירה נוזל בין-תאי לדם, (2) מתחילה תגובות חיסוניות, (3) סופגת <b>שומנים</b> ממערכת העיכול.</li>\n</ul>\n<h3>הומאוסטזיס של נוזלים</h3>\n<ul>\n<li>בכל יום הולכים <b>4–8 ליטר</b> נוזל (ומעט חלבוני דם) מהנימים לרקמות; המערכת הלימפתית מחזירה אותם לדם.</li>\n<li>הנוזל נכנס דרך <b>lymphatic capillaries</b> ← מתמזגים לכלי לימפה גדולים (כמו \"ורידים\"). <b>אין עורקי לימפה.</b></li>\n<li>הלימפה חוזרת לדם באזור הכתף דרך שני צינורות שנשפכים ל-<b>subclavian veins</b>: <b>thoracic duct</b> (שמאל) ו-<b>right lymphatic duct</b> (ימין).</li>\n<li>מסתמים חד-כיווניים ושריר חלק סביב הכלים הגדולים דוחפים את הלימפה נגד כוח הכבידה.</li>\n</ul>\n<h3>איברי לימפה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>איברים</th><th>תפקיד</th></tr>\n<tr><td><b>Primary</b></td><td>Red bone marrow, Thymus</td><td>מייצרים lymphocytes מתאי אב לא בשלים</td></tr>\n<tr><td><b>Secondary</b></td><td>Lymph nodes, Spleen, Tonsils</td><td>מחזיקים lymphocytes בשלים ומתחילים תגובה חיסונית</td></tr></table></div>\n\n<h3>Red bone marrow</h3>\n<ul>\n<li>מייצר RBC וכל סוגי ה-WBC. בילד – ברוב העצמות; במבוגר רק ב-<b>sternum, חוליות, צלעות, חלק מהאגן וקצוות עליונים של humerus ו-femur</b>.</li>\n<li>עם הגיל <b>yellow marrow</b> (אגירת שומן) מחליף אותו.</li>\n</ul>\n<h3>Thymus</h3>\n<ul>\n<li>בחלל החזה בין ה-trachea ל-sternum, מעל הלב; <b>שתי אונות</b>. מתחיל להצטמק לפני גיל ההתבגרות.</li>\n<li>תפקיד: <b>התבגרות T lymphocytes</b>. תאי T לא בשלים מגיעים ממח העצם דרך הדם; רק ~5% יוצאים.</li>\n<li>מבנה: קפסולה ← מחיצות (septa) ← lobules (~2 מ\"מ) עם <b>cortex</b> צפוף (T cells מתחלקים) ו-<b>medulla</b> בהיר (T cells בוגרים עוברים אליו, ואחרי ~3 שבועות יוצאים דרך כלי דם).</li>\n<li><b>Hassall's (thymic) corpuscles</b> ב-medulla – כנראה מסדירים התפתחות T cells.</li>\n</ul>\n<h3>Spleen (טחול)</h3>\n<ul>\n<li>איבר הלימפה <b>הגדול ביותר</b>; בצד שמאל עליון של הבטן, מאחורי הקיבה. מחולק ע\"י <b>trabeculae</b>.</li>\n<li><b>Red pulp</b> – מסנן דם ב-sinuses; macrophages בולעים פתוגנים ו-RBC בלויים.</li>\n<li><b>White pulp</b> – germinal centers עם B cells, T cells, macrophages ו-dendritic cells; אחד המקומות שבהם מתחילה תגובה חיסונית.</li>\n<li>קפסולה דקה – זיהום או מכה עלולים לפוצץ אותו. בלי טחול יש רגישות לזיהומים, לפעמים נדרשים אנטיביוטיקה ללא הגבלה.</li>\n</ul>\n<h3>Lymph nodes ו-Tonsils</h3>\n<ul>\n<li><b>Lymph nodes</b> לאורך כלי הלימפה: מסננים לימפה ומתחילים תגובה חיסונית. הכי הרבה בצוואר (cervical), בבית השחי (<b>axillary</b>) ובמפשעה (<b>inguinal</b>). נקראים לפי מיקום.</li>\n<li><b>Tonsils</b> – טבעת רקמת לימפה סביב ה-pharynx, תפקיד כמו lymph nodes. פוגשים ראשונים פתוגנים מהאף והפה, ולפעמים נדבקים בעצמם.</li>\n</ul>\n<h3>Lymphedema</h3>\n<p>נפיחות בזרוע או ברגל בגלל חסימה בניקוז הלימפה; נפוצה בעיקר אחרי הסרה או פגיעה ב-lymph nodes בטיפול בסרטן.</p>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Primary = מח עצם ו-thymus (מייצרים/מבשילים); secondary = nodes, spleen, tonsils.</li>\n<li>הטחול מסנן <b>דם</b>; ה-lymph nodes מסננים <b>לימפה</b>.</li>\n<li>תאי T מבשילים ב-<b>thymus</b> (T = Thymus), לא ב-bone marrow.</li>\n<li>הלימפה נשפכת ל-subclavian <b>veins</b>.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Structure and functions</h3>\n<ul>\n<li>Two parts: <b>lymphatic vessels</b> carrying <b>lymph</b> (clear fluid formed from interstitial fluid), and <b>lymph tissue</b> – connective tissue rich in lymphocytes, organized into <b>lymph nodes</b> (small) and <b>lymphatic organs</b> (tonsils, thymus, spleen).</li>\n<li>3 functions: (1) returns interstitial fluid to the blood, (2) launches immune responses, (3) absorbs <b>lipids</b> from the digestive tract.</li>\n</ul>\n<h3>Fluid homeostasis</h3>\n<ul>\n<li>Each day <b>4–8 liters</b> of fluid (and a few blood proteins) leave the capillaries into tissues; the lymphatic system returns them to the blood.</li>\n<li>Fluid enters through <b>lymphatic capillaries</b> → merge into larger lymphatics (like “lymph veins”). <b>There are no lymph arteries.</b></li>\n<li>Lymph returns to the blood at the shoulder through two ducts draining into the <b>subclavian veins</b>: the <b>thoracic duct</b> (left) and the <b>right lymphatic duct</b> (right).</li>\n<li>One-way valves and smooth muscle around larger vessels push lymph up against gravity.</li>\n</ul>\n<h3>Lymphatic organs</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Organs</th><th>Role</th></tr>\n<tr><td><b>Primary</b></td><td>Red bone marrow, Thymus</td><td>Generate lymphocytes from immature progenitors</td></tr>\n<tr><td><b>Secondary</b></td><td>Lymph nodes, Spleen, Tonsils</td><td>Hold mature lymphocytes and start immune responses</td></tr></table></div>\n\n<h3>Red bone marrow</h3>\n<ul>\n<li>Makes RBCs and all WBC types. In a child, most bones; in an adult only the <b>sternum, vertebrae, ribs, part of the pelvis and upper ends of the humerus and femur</b>.</li>\n<li>With age <b>yellow marrow</b> (fat storage) replaces it.</li>\n</ul>\n<h3>Thymus</h3>\n<ul>\n<li>In the thoracic cavity between the trachea and sternum, above the heart; <b>two lobes</b>. Starts to shrink before puberty.</li>\n<li>Function: <b>maturation of T lymphocytes</b>. Immature T cells arrive from bone marrow via the blood; only ~5% leave.</li>\n<li>Structure: capsule → septa → lobules (~2 mm) with a dense <b>cortex</b> (T cells dividing) and a paler <b>medulla</b> (mature T cells move in, leave after ~3 weeks via blood vessels).</li>\n<li><b>Hassall’s (thymic) corpuscles</b> in the medulla – probably regulate T cell development.</li>\n</ul>\n<h3>Spleen</h3>\n<ul>\n<li>The <b>largest</b> lymphatic organ; upper left abdomen, behind the stomach. Divided by <b>trabeculae</b>.</li>\n<li><b>Red pulp</b> – filters blood in sinuses; macrophages engulf pathogens and worn-out RBCs.</li>\n<li><b>White pulp</b> – germinal centers with B cells, T cells, macrophages and dendritic cells; one site where immune responses start.</li>\n<li>Thin capsule – infection or a blow can rupture it. Without a spleen people are more prone to infection, sometimes needing lifelong antibiotics.</li>\n</ul>\n<h3>Lymph nodes and tonsils</h3>\n<ul>\n<li><b>Lymph nodes</b> lie along lymphatic vessels: filter lymph and start immune responses. Most numerous in the neck, armpits (<b>axillary</b>) and groin (<b>inguinal</b>). Named by location.</li>\n<li><b>Tonsils</b> – ring of lymphoid tissue around the pharynx, same function as lymph nodes. First to meet pathogens entering via nose and mouth; sometimes become infected themselves.</li>\n</ul>\n<h3>Lymphedema</h3>\n<p>Swelling of an arm or leg from a blockage that prevents lymph draining; most often caused by removal or damage of lymph nodes during cancer treatment.</p>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Primary = bone marrow and thymus (produce/mature); secondary = nodes, spleen, tonsils.</li>\n<li>The spleen filters <b>blood</b>; lymph nodes filter <b>lymph</b>.</li>\n<li>T cells mature in the <b>thymus</b> (T = Thymus), not in the bone marrow.</li>\n<li>Lymph drains into the subclavian <b>veins</b>.</li>\n</ul></div>",
+ "cards": [
+  [
+   "2 parts of the lymphatic system",
+   "Lymphatic vessels (carry lymph) and lymph tissue (nodes + organs rich in lymphocytes)"
+  ],
+  [
+   "Lymph",
+   "Clear watery fluid formed from interstitial fluid"
+  ],
+  [
+   "3 functions of the lymphatic system",
+   "1) Return interstitial fluid to blood\n2) Launch immune responses\n3) Absorb lipids from the digestive tract"
+  ],
+  [
+   "Fluid lost from capillaries daily",
+   "4–8 liters (plus a few blood proteins), returned by lymphatics"
+  ],
+  [
+   "Are there lymph arteries?",
+   "No – lymph capillaries merge into larger lymphatics (\"lymph veins\")"
+  ],
+  [
+   "Where does lymph return to the blood?",
+   "Subclavian veins, via the thoracic duct (left) and the right lymphatic duct (right)"
+  ],
+  [
+   "What moves lymph against gravity?",
+   "One-way valves and smooth muscle around large lymphatics"
+  ],
+  [
+   "Primary lymphatic organs",
+   "Red bone marrow and thymus – generate lymphocytes"
+  ],
+  [
+   "Secondary lymphatic organs",
+   "Lymph nodes, spleen, tonsils – hold mature lymphocytes, start immune responses"
+  ],
+  [
+   "Red bone marrow in an adult",
+   "Sternum, vertebrae, ribs, part of pelvis, upper humerus and femur"
+  ],
+  [
+   "Yellow bone marrow",
+   "Replaces red marrow with age; stores fat"
+  ],
+  [
+   "Thymus – location and shape",
+   "Thoracic cavity between trachea and sternum, above the heart; two lobes"
+  ],
+  [
+   "Thymus – main function",
+   "Maturation of T lymphocytes (only ~5% of immature T cells leave)"
+  ],
+  [
+   "Thymus size over life",
+   "Starts shrinking before puberty; much smaller in adults"
+  ],
+  [
+   "Thymus – cortex vs. medulla",
+   "Cortex: dense, T cells actively dividing\nMedulla: paler; mature T cells, Hassall's corpuscles"
+  ],
+  [
+   "Hassall's corpuscles",
+   "In the thymic medulla; probably regulate T cell development"
+  ],
+  [
+   "Spleen – size and location",
+   "Largest lymphatic organ; upper left abdomen behind the stomach"
+  ],
+  [
+   "Spleen – red pulp",
+   "Filters blood in sinuses; macrophages engulf pathogens and worn-out RBCs"
+  ],
+  [
+   "Spleen – white pulp",
+   "Germinal centers with B cells, T cells, macrophages, dendritic cells – starts immune responses"
+  ],
+  [
+   "Why can the spleen rupture?",
+   "Thin outer capsule – infection or a blow"
+  ],
+  [
+   "Lymph nodes – function and sites",
+   "Filter lymph, start immune response; many in neck, armpits (axillary), groin (inguinal)"
+  ],
+  [
+   "Tonsils",
+   "Ring of lymphoid tissue around the pharynx; first to meet pathogens from nose and mouth"
+  ],
+  [
+   "Lymphedema",
+   "Swelling of arm/leg from lymphatic blockage; often after node removal in cancer treatment"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is a primary lymphatic organ?",
+   "o": [
+    "Lymph node",
+    "Tonsil",
+    "Spleen",
+    "Thymus"
+   ],
+   "a": 3,
+   "e": "Primary: מח עצם אדום ו-thymus. Secondary: nodes, spleen, tonsils.",
+   "eEn": "Primary: red bone marrow and thymus. Secondary: nodes, spleen, tonsils."
+  },
+  {
+   "q": "Lymph is returned to the bloodstream through the:",
+   "o": [
+    "Inferior vena cava",
+    "Pulmonary veins",
+    "Carotid arteries",
+    "Subclavian veins"
+   ],
+   "a": 3,
+   "e": "שני צינורות הלימפה נשפכים ל-subclavian veins.",
+   "eEn": "The two lymph ducts drain into the subclavian veins."
+  },
+  {
+   "q": "The thoracic duct drains lymph from:",
+   "o": [
+    "Only the head",
+    "The left side of the body (and below the diaphragm)",
+    "The lungs only",
+    "Only the right arm"
+   ],
+   "a": 1,
+   "e": "ה-thoracic duct משרת את הצד השמאלי; ה-right lymphatic duct את הימני העליון.",
+   "eEn": "The thoracic duct serves the left side; the right lymphatic duct the right side."
+  },
+  {
+   "q": "Which statement about lymphatic vessels is correct?",
+   "o": [
+    "They carry lymph away from the veins",
+    "They have no valves",
+    "There are lymph capillaries and lymph \"veins\", but no lymph arteries",
+    "They contain pumping heart-like chambers"
+   ],
+   "a": 2,
+   "e": "אין עורקי לימפה, ויש מסתמים חד-כיווניים.",
+   "eEn": "There are no lymph arteries, and the vessels have one-way valves."
+  },
+  {
+   "q": "Which function is NOT performed by the lymphatic system?",
+   "o": [
+    "Returning interstitial fluid to the blood",
+    "Carrying oxygen to tissues",
+    "Launching immune responses",
+    "Absorbing lipids from the gut"
+   ],
+   "a": 1,
+   "e": "נשיאת חמצן היא תפקיד של RBC.",
+   "eEn": "Oxygen transport is the job of RBCs."
+  },
+  {
+   "q": "T lymphocytes mature in the:",
+   "o": [
+    "Red bone marrow",
+    "Spleen",
+    "Tonsils",
+    "Thymus"
+   ],
+   "a": 3,
+   "e": "T cells נוצרים במח העצם ומבשילים ב-thymus.",
+   "eEn": "T cells arise in bone marrow and mature in the thymus."
+  },
+  {
+   "q": "Hassall's corpuscles are found in the:",
+   "o": [
+    "Lymph node cortex",
+    "Red pulp of the spleen",
+    "Tonsil crypts",
+    "Medulla of the thymus"
+   ],
+   "a": 3,
+   "e": "Hassall's corpuscles ב-medulla של ה-thymus.",
+   "eEn": "Hassall's corpuscles are in the thymic medulla."
+  },
+  {
+   "q": "The thymus is largest in:",
+   "o": [
+    "Middle age",
+    "Old age",
+    "Adulthood after 40",
+    "Childhood"
+   ],
+   "a": 3,
+   "e": "ה-thymus מתחיל להצטמק לפני גיל ההתבגרות.",
+   "eEn": "The thymus starts shrinking before puberty."
+  },
+  {
+   "q": "Worn-out red blood cells are filtered and removed mainly in the:",
+   "o": [
+    "Tonsils",
+    "White pulp of the spleen",
+    "Thymus cortex",
+    "Red pulp of the spleen"
+   ],
+   "a": 3,
+   "e": "ב-red pulp ה-macrophages בולעים RBC בלויים.",
+   "eEn": "In the red pulp macrophages engulf worn-out RBCs."
+  },
+  {
+   "q": "Which is the largest lymphatic organ?",
+   "o": [
+    "Thymus",
+    "Tonsil",
+    "Axillary node",
+    "Spleen"
+   ],
+   "a": 3,
+   "e": "הטחול, בצד שמאל עליון של הבטן.",
+   "eEn": "The spleen, in the upper left abdomen."
+  },
+  {
+   "q": "A person whose spleen was removed is more susceptible to:",
+   "o": [
+    "Infections",
+    "Anemia only",
+    "Lymphedema in all limbs",
+    "Hormone deficiency"
+   ],
+   "a": 0,
+   "e": "הטחול מסנן דם ומתחיל תגובה חיסונית, ובלעדיו יש פגיעות לזיהומים.",
+   "eEn": "The spleen filters blood and starts immune responses; without it infections are more likely."
+  },
+  {
+   "q": "The tonsils function similarly to:",
+   "o": [
+    "The spleen only",
+    "Lymph nodes",
+    "Red bone marrow",
+    "The thymus"
+   ],
+   "a": 1,
+   "e": "הטונסילות מבצעות את אותם תפקידים כמו lymph nodes.",
+   "eEn": "Tonsils perform the same functions as lymph nodes."
+  },
+  {
+   "q": "Where does adult red bone marrow remain?",
+   "o": [
+    "Only the hand bones",
+    "All long bones",
+    "Sternum, vertebrae, ribs and parts of pelvis and long bones",
+    "Only the skull"
+   ],
+   "a": 2,
+   "e": "בבוגר נשאר רק במספר עצמות; בילד ברוב העצמות.",
+   "eEn": "In adults only in certain bones; in children in most bones."
+  },
+  {
+   "q": "Lymphedema is most commonly caused by:",
+   "o": [
+    "Removal or damage of lymph nodes (e.g. during cancer treatment)",
+    "Excess protein in the diet",
+    "A clot in the coronary artery",
+    "Low RBC count"
+   ],
+   "a": 0,
+   "e": "חסימת הניקוז הלימפתי גורמת לנפיחות.",
+   "eEn": "A blocked lymphatic drainage causes swelling."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איבר לימפתי ראשוני או שניוני?",
+    "bins": {
+     "pri": "Primary",
+     "sec": "Secondary"
+    },
+    "items": [
+     [
+      "Red bone marrow",
+      "pri"
+     ],
+     [
+      "Thymus",
+      "pri"
+     ],
+     [
+      "Lymph nodes",
+      "sec"
+     ],
+     [
+      "Spleen",
+      "sec"
+     ],
+     [
+      "Tonsils",
+      "sec"
+     ],
+     [
+      "Peyer’s patches",
+      "sec"
+     ],
+     [
+      "Generates lymphocytes",
+      "pri"
+     ],
+     [
+      "Where mature lymphocytes start immune responses",
+      "sec"
+     ],
+     [
+      "T cells mature here",
+      "pri"
+     ],
+     [
+      "Filters lymph",
+      "sec"
+     ]
+    ]
+   },
+   {
+    "t": "אחרי איזה איבר?",
+    "bins": {
+     "thy": "Thymus",
+     "spl": "Spleen",
+     "nod": "Lymph node",
+     "bm": "Bone marrow"
+    },
+    "items": [
+     [
+      "Maturation of T cells",
+      "thy"
+     ],
+     [
+      "Hassall’s corpuscles",
+      "thy"
+     ],
+     [
+      "Shrinks with age",
+      "thy"
+     ],
+     [
+      "Largest lymphatic organ",
+      "spl"
+     ],
+     [
+      "Removes old red blood cells",
+      "spl"
+     ],
+     [
+      "Filters blood",
+      "spl"
+     ],
+     [
+      "Filters lymph",
+      "nod"
+     ],
+     [
+      "Bean-shaped",
+      "nod"
+     ],
+     [
+      "Swells in an infection",
+      "nod"
+     ],
+     [
+      "Source of all blood cells",
+      "bm"
+     ],
+     [
+      "B cells mature here",
+      "bm"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "דרכו של הנוזל הבין-תאי",
+    "steps": [
+     "Interstitial fluid",
+     "Lymph capillary",
+     "Larger lymphatic vessel",
+     "Lymph node",
+     "Thoracic duct or right lymphatic duct",
+     "Subclavian vein"
+    ],
+    "note": "הלימפה חוזרת לדם בורידים התת-בריחיים."
+   }
+  ]
+ }
+}

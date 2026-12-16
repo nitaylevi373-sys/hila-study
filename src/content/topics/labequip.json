@@ -1,0 +1,214 @@
+{
+ "id": "labequip",
+ "subject": "bio",
+ "group": "basic",
+ "title": "ציוד מעבדה",
+ "en": "1.5 Laboratory Equipment",
+ "summary": "\n<h3>מיקרוסקופים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מיקרוסקופ</th><th>איך עובד</th><th>הגדלה / הפרדה</th><th>מה רואים</th></tr>\n<tr><td><b>Light microscope</b></td><td>אור נראה עובר דרך הדגימה ועדשות זכוכית</td><td>הגדלה עד <b>×1,000</b>; הפרדה <b>0.2 µm = 200 nm</b></td><td>תאים, חלק מהאברונים הגדולים</td></tr>\n<tr><td><b>TEM</b> (Transmission EM)</td><td>אלקטרונים <b>עוברים דרך</b> הדגימה ← תמונה <b>דו-ממדית</b></td><td>עד <b>0.05 nm</b></td><td><b>המבנה הפנימי</b></td></tr>\n<tr><td><b>SEM</b> (Scanning EM)</td><td>סורק את <b>פני השטח</b>, אלקטרונים <b>מוחזרים</b></td><td>~<b>0.5 nm</b></td><td><b>צורה תלת-ממדית</b> של פני השטח</td></tr></table></div>\n<div class=\"tip\"><b>T</b>EM = <b>T</b>hrough (דרך הדגימה, פנים) · <b>S</b>EM = <b>S</b>urface (פני שטח, 3D).</div>\n\n<h3>מכשירי ניתוח</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מכשיר</th><th>למה משמש</th><th>עיקרון</th></tr>\n<tr><td><b>Optical spectrometer / spectrophotometer</b></td><td>זיהוי <b>הרכב כימי</b> (אילו יסודות יש)</td><td>לכל יסוד דפוס אופייני של <b>פליטה או בליעה של אור</b> באורכי גל שונים</td></tr>\n<tr><td><b>Mass spectrometer</b></td><td>מדידת <b>מסה</b> של חלקיקים (למשל חלבונים)</td><td>מיננים את החלקיקים ומפעילים כוח <b>אלקטרומגנטי</b>; התנועה תלויה במסה</td></tr>\n<tr><td><b>Centrifuge</b></td><td><b>הפרדה</b> של חלקיקים כבדים וקלים בנוזל; בידוד מולקולות ותאים</td><td>סיבוב מהיר ← הכבדים נדחפים <b>החוצה</b> (לתחתית המבחנה)</td></tr></table></div>\n\n<h3>ציוד בסיסי</h3>\n<p><b>Beaker</b> (כוס כימית) · <b>Erlenmeyer flask</b> (ארלנמייר) · <b>Test tubes</b> (מבחנות) · <b>Bunsen burner</b> (מבער בונזן) · <b>Pipettes</b> (פיפטות) · <b>Petri dish</b> (צלחת פטרי).</p>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>TEM = פנים, דו-ממדי, הפרדה הכי טובה (0.05 nm). ‏SEM = פני שטח, תלת-ממדי (0.5 nm).</li>\n<li>מיקרוסקופ אור: עד ×1,000 והפרדה 0.2 µm – לא רואים ריבוזומים.</li>\n<li>Spectrometer = יסודות (אור); mass spectrometer = מסה (שדה אלקטרומגנטי).</li>\n<li>בצנטריפוגה הכבדים שוקעים/נדחפים החוצה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Microscopes</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Microscope</th><th>How it works</th><th>Magnification / resolution</th><th>What you see</th></tr>\n<tr><td><b>Light microscope</b></td><td>Visible light passes through the specimen and glass lenses</td><td>Magnifies up to <b>×1,000</b>; resolution <b>0.2 µm = 200 nm</b></td><td>Cells, some large organelles</td></tr>\n<tr><td><b>TEM</b> (Transmission EM)</td><td>Electrons <b>pass through</b> the specimen → a <b>2D</b> image</td><td>Down to <b>0.05 nm</b></td><td><b>Internal structure</b></td></tr>\n<tr><td><b>SEM</b> (Scanning EM)</td><td>Scans the <b>surface</b>; electrons are <b>reflected</b></td><td>~<b>0.5 nm</b></td><td><b>3D shape</b> of the surface</td></tr></table></div>\n<div class=\"tip\"><b>T</b>EM = <b>T</b>hrough (inside) · <b>S</b>EM = <b>S</b>urface (3D).</div>\n\n<h3>Analytical instruments</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Instrument</th><th>Used for</th><th>Principle</th></tr>\n<tr><td><b>Optical spectrometer / spectrophotometer</b></td><td>Identifying <b>chemical composition</b> (which elements)</td><td>Each element has a characteristic pattern of <b>emitting or absorbing light</b> at different wavelengths</td></tr>\n<tr><td><b>Mass spectrometer</b></td><td>Measuring the <b>mass</b> of particles (e.g. proteins)</td><td>Particles are ionized and subjected to an <b>electromagnetic</b> force; their motion depends on mass</td></tr>\n<tr><td><b>Centrifuge</b></td><td><b>Separating</b> heavy and light particles in a fluid; isolating molecules and cells</td><td>Fast spinning → heavier particles are pushed <b>outward</b> (to the bottom of the tube)</td></tr></table></div>\n\n<h3>Simple equipment</h3>\n<p><b>Beaker</b> · <b>Erlenmeyer flask</b> · <b>Test tubes</b> · <b>Bunsen burner</b> · <b>Pipettes</b> · <b>Petri dish</b>.</p>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>TEM = inside, 2D, best resolution (0.05 nm). SEM = surface, 3D (0.5 nm).</li>\n<li>Light microscope: up to ×1,000 and 0.2 µm resolution – ribosomes are not visible.</li>\n<li>Spectrometer = elements (light); mass spectrometer = mass (electromagnetic field).</li>\n<li>In a centrifuge the heavy particles are pushed outward.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Light microscope – magnification and resolution",
+   "Up to ~×1,000; cannot resolve details finer than 0.2 µm (200 nm)"
+  ],
+  [
+   "TEM",
+   "Electrons pass through the specimen; 2D image of internal structure; resolution down to 0.05 nm"
+  ],
+  [
+   "SEM",
+   "Electrons reflected from the surface; 3D shape; resolution ~0.5 nm"
+  ],
+  [
+   "Which microscope shows internal structure best?",
+   "Transmission electron microscope (TEM)"
+  ],
+  [
+   "Which microscope shows 3D surface shape?",
+   "Scanning electron microscope (SEM)"
+  ],
+  [
+   "Optical spectrometer",
+   "Identifies elements by their characteristic light emission/absorption pattern"
+  ],
+  [
+   "Mass spectrometer",
+   "Measures particle mass: ionized particles move in an electromagnetic field according to mass"
+  ],
+  [
+   "Centrifuge",
+   "Spins tubes fast; heavier particles are pushed outward, separating them from lighter ones"
+  ],
+  [
+   "Simple lab equipment",
+   "Beaker, Erlenmeyer flask, test tubes, Bunsen burner, pipettes, Petri dish"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A light microscope can magnify effectively up to about:",
+   "o": [
+    "×100,000",
+    "×100",
+    "×1,000",
+    "×1,000,000"
+   ],
+   "a": 2,
+   "e": "בערך פי 1,000.",
+   "eEn": "About ×1,000."
+  },
+  {
+   "q": "The resolution limit of a light microscope is about:",
+   "o": [
+    "0.05 nm",
+    "0.5 nm",
+    "2 mm",
+    "0.2 µm (200 nm)"
+   ],
+   "a": 3,
+   "e": "פרטים קטנים מ-0.2 µm לא נראים.",
+   "eEn": "Details smaller than 0.2 µm cannot be seen."
+  },
+  {
+   "q": "Which microscope passes electrons through the specimen to produce a 2D image of its interior?",
+   "o": [
+    "Light microscope",
+    "Spectrometer",
+    "SEM",
+    "TEM"
+   ],
+   "a": 3,
+   "e": "TEM – Transmission, דרך הדגימה.",
+   "eEn": "TEM – transmission, through the specimen."
+  },
+  {
+   "q": "To study the 3D surface shape of a pollen grain, the best instrument is:",
+   "o": [
+    "Light microscope",
+    "TEM",
+    "SEM",
+    "Mass spectrometer"
+   ],
+   "a": 2,
+   "e": "SEM סורק את פני השטח ונותן תמונה תלת-ממדית.",
+   "eEn": "SEM scans the surface and gives a 3D image."
+  },
+  {
+   "q": "Which instrument has the best resolution (down to about 0.05 nm)?",
+   "o": [
+    "TEM",
+    "SEM",
+    "Light microscope",
+    "Centrifuge"
+   ],
+   "a": 0,
+   "e": "TEM ‏0.05 nm; ‏SEM ‏0.5 nm; אור 200 nm.",
+   "eEn": "TEM 0.05 nm; SEM 0.5 nm; light 200 nm."
+  },
+  {
+   "q": "Which instrument identifies the elements in a sample by the pattern of light they emit or absorb?",
+   "o": [
+    "SEM",
+    "Optical spectrometer",
+    "Centrifuge",
+    "Mass spectrometer"
+   ],
+   "a": 1,
+   "e": "לכל יסוד דפוס אור אופייני.",
+   "eEn": "Each element has a characteristic light pattern."
+  },
+  {
+   "q": "A mass spectrometer measures mass by:",
+   "o": [
+    "Weighing them on a balance",
+    "Ionizing particles and measuring their motion in an electromagnetic field",
+    "Spinning particles in tubes",
+    "Passing light through them"
+   ],
+   "a": 1,
+   "e": "חלקיקים טעונים זזים בשדה לפי המסה שלהם.",
+   "eEn": "Charged particles move in the field according to their mass."
+  },
+  {
+   "q": "In a centrifuge:",
+   "o": [
+    "Heavier particles are pushed outward and separate from lighter ones",
+    "Particles are ionized",
+    "Light passes through the sample",
+    "Lighter particles move to the bottom"
+   ],
+   "a": 0,
+   "e": "הסיבוב דוחף את הכבדים החוצה.",
+   "eEn": "Spinning pushes the heavy particles outward."
+  },
+  {
+   "q": "A shallow dish used to grow bacteria is a:",
+   "o": [
+    "Petri dish",
+    "Pipette",
+    "Erlenmeyer flask",
+    "Beaker"
+   ],
+   "a": 0,
+   "e": "צלחת פטרי – לגידול מושבות.",
+   "eEn": "A Petri dish – for growing colonies."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה מכשיר מתאים?",
+    "bins": {
+     "lm": "Light microscope",
+     "tem": "TEM",
+     "sem": "SEM",
+     "os": "Optical spectrometer",
+     "ms": "Mass spectrometer",
+     "ce": "Centrifuge"
+    },
+    "items": [
+     [
+      "Up to ×1,000 with glass lenses",
+      "lm"
+     ],
+     [
+      "Resolution 0.2 µm",
+      "lm"
+     ],
+     [
+      "Electrons pass through – internal structure",
+      "tem"
+     ],
+     [
+      "Resolution 0.05 nm",
+      "tem"
+     ],
+     [
+      "3D image of a surface",
+      "sem"
+     ],
+     [
+      "Reflected electrons",
+      "sem"
+     ],
+     [
+      "Identifies elements by their light spectrum",
+      "os"
+     ],
+     [
+      "Measures the mass of a protein",
+      "ms"
+     ],
+     [
+      "Ionized particles in an electromagnetic field",
+      "ms"
+     ],
+     [
+      "Separates heavy and light particles",
+      "ce"
+     ]
+    ]
+   }
+  ]
+ }
+}

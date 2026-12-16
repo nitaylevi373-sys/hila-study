@@ -1,0 +1,365 @@
+{
+ "id": "origin",
+ "subject": "bio",
+ "group": "evo",
+ "title": "מקור החיים",
+ "en": "6.4 Origin of Life",
+ "summary": "\n<h3>תיאוריות מוקדמות</h3>\n<ul>\n<li><b>Spontaneous generation</b> – חיים פשוטים נוצרים מחומר דומם (פרעושים מאבק). נשארה עד המאה ה-19; ב-1859 Pasteur ואחריו Tyndall הוכיחו: במרק מעוקר דבר לא גדל אלא אם תאים מבחוץ נכנסו.</li>\n</ul>\n<h3>4 שלבים</h3>\n<p><b>Chemical evolution</b>: מולקולות אורגניות פשוטות ← פולימרים. <b>Biological evolution</b>: protocells ← תאים חיים ושכפול עצמי.</p>\n<h3>שלב 1: מולקולות אורגניות ראשונות</h3>\n<ul>\n<li><b>Oparin–Haldane (primordial soup)</b>: אטמוספרה <b>מחזרת</b> (CH₄, NH₃, אדי מים, H₂, ללא חמצן חופשי) + ברקים ו-UV ← <b>abiotic synthesis</b> ← \"מרק\" באוקיינוס.</li>\n<li><b>Miller–Urey (1953)</b>: סימלו אטמוספרה מחזרת (H₂O, N₂, NH₃, CO₂, CO, CH₄, H₂) עם ניצוצות חשמל; אחרי שבוע נוצרו חומצות אמינו ו-HCN; בחזרות נוצר גם <b>adenine</b>.</li>\n<li><b>Iron-sulfur world</b>: פתחי חום (thermal vents) בקרקעית – חום, מרכיבים (NH₃, CO) ומינרלים של גופרית ברזל וניקל כ<b>זרזים</b>.</li>\n<li><b>Extraterrestrial origins</b>: חומצות אמינו נמצאו במטאוריטים.</li>\n</ul>\n<h3>שלב 2: פולימרים</h3>\n<ul>\n<li><b>Iron-sulfur</b>: חומצות אמינו יוצרות peptides ליד גופרית ברזל-ניקל.</li>\n<li><b>Protein-first</b>: חלבונים לפני RNA/DNA; חומצות אמינו מתפלמרות בחום יבש ← פוליפפטידים עם יכולת קטליטית.</li>\n<li><b>Clay</b> – קושר מונומרים; יוני <b>zinc ו-iron</b> כזרזים אפשריים.</li>\n</ul>\n<h3>שלב 3: Protocells (protobionts)</h3>\n<ul>\n<li>שלפוחיות עם מקרומולקולות, מוקפות ממברנה, עם התחלות של חילוף חומרים.</li>\n<li>ממברנות ראשונות מ-<b>fatty acids</b> (ראש הידרופילי וזנב הידרופובי) ← <b>micelles</b> ← vesicles דו-שכבתיים. <b>Liposomes</b> – בועות שומנים דו-שכבתיות בגודל תא. <b>Microspheres</b> – מים + פוליפפטידים.</li>\n</ul>\n<h3>שלב 4: שכפול עצמי</h3>\n<ul>\n<li>רק RNA ו-DNA מסוגלים להשתכפל. <b>RNA world</b>: RNA הוא מולקולת המידע הראשונה; <b>ribozymes</b> – RNA קטליטי שזירז סינתזת חלבונים. DNA התפתח מ-RNA והפך למאגר המידע המועדף בגלל <b>יציבותו</b>.</li>\n</ul>\n<h3>התאים הראשונים</h3>\n<ul>\n<li><b>Prokaryotes</b> (כנראה חיידקים), <b>אנאירוביים</b>; heterotrophs עם fermentation, או chemoautotrophs ליד פתחי חום.</li>\n<li>פוטוסינתזה: קודם עם <b>H₂S</b>, אחר כך עם <b>H₂O</b> (cyanobacteria) ← שחרור <b>O₂</b> ← תאים אירוביים, ומות אנאירוביים רבים.</li>\n<li><b>LUCA</b> – Last Universal Common Ancestor; ראיות: קוד גנטי אחיד ורצפים משותפים.</li>\n<li><b>Endosymbiotic theory</b>: מיטוכונדריה (קרובי חיידקי גופרית סגולים; נכנסו קודם) ואחר כך כלורופלסטים (<b>cyanobacteria</b>) נבלעו בתא אאוקריוטי. הראשונים הפוטוסינתטיים: אצות ירוקות ואדומות. רב-תאיות התפתחה באופן בלתי תלוי בכמה קבוצות (צמחים, בעלי חיים).</li>\n</ul>\n<h3>ציר זמן ותיארוך</h3>\n<ul>\n<li>כדור הארץ נוצר לפני <b>4.6 מיליארד שנה</b>. מחולק ל-4 eons ← eras ← periods ← epochs.</li>\n<li><b>Paleontology</b> – חקר החיים לפי מאובנים (בסלע משקע). <b>Relative age</b> – שכבות (strata): ישן למטה; <b>index fossils</b>. <b>Absolute age</b> – radiometric dating: <b>¹⁴C</b> (חצי חיים 5,730 שנה; עד ~100,000 שנה) ו-<b>Uranium-238</b> (4.5 מיליארד שנה; סלעי משקע).</li>\n<li><b>Mass extinctions</b>: לפחות 5, 60%–90% מהמינים. החמורה – סוף ה-Permian, <b>251 mya</b>, 90% (אולי עודף CO₂). ה-Cretaceous, <b>66 mya</b>, הדינוזאורים (מטאוריט – bolide).</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>האטמוספרה הקדומה <b>מחזרת</b>, ללא O₂.</li>\n<li>Miller–Urey – חומצות אמינו (לא חלבונים); ribozymes = RNA קטליטי.</li>\n<li>פוטוסינתזה עם H₂S קדמה לזו עם H₂O.</li>\n<li>¹⁴C לצעירים, U-238 לעתיקים מאוד.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Early theories</h3>\n<ul>\n<li><b>Spontaneous generation</b> – simple life arises from non-living matter (fleas from dust). Held until the 19th century; by 1859 Pasteur, followed by Tyndall, showed nothing grows in sterilized broth unless outside cells enter.</li>\n</ul>\n<h3>Stages</h3>\n<p><b>Chemical evolution</b>: simple organic molecules → polymers. <b>Biological evolution</b>: protocells → living cells and self-replication.</p>\n<h3>Stage 1: first organic molecules</h3>\n<ul>\n<li><b>Oparin–Haldane (primordial soup)</b>: a <b>reducing</b> atmosphere (CH₄, NH₃, water vapor, H₂, no free oxygen) + lightning and UV → <b>abiotic synthesis</b> → a “soup” in the ocean.</li>\n<li><b>Miller–Urey (1953)</b>: simulated a reducing atmosphere (H₂O, N₂, NH₃, CO₂, CO, CH₄, H₂) with electric sparks; after a week amino acids and HCN formed; repeats also produced <b>adenine</b>.</li>\n<li><b>Iron-sulfur world</b>: seafloor thermal vents – heat, building blocks (NH₃, CO) and iron and nickel sulfide minerals as <b>catalysts</b>.</li>\n<li><b>Extraterrestrial origins</b>: amino acids found in meteorites.</li>\n</ul>\n<h3>Stage 2: polymers</h3>\n<ul>\n<li><b>Iron-sulfur</b>: amino acids form peptides near iron-nickel sulfides.</li>\n<li><b>Protein-first</b>: proteins before RNA/DNA; amino acids polymerize with dry heat → polypeptides with catalytic properties.</li>\n<li><b>Clay</b> binds monomers; <b>zinc and iron</b> ions may act as catalysts.</li>\n</ul>\n<h3>Stage 3: protocells (protobionts)</h3>\n<ul>\n<li>Vesicles with macromolecules, enclosed by a membrane, with beginnings of metabolism.</li>\n<li>First membranes from <b>fatty acids</b> (hydrophilic head, hydrophobic tail) → <b>micelles</b> → bilayer vesicles. <b>Liposomes</b> – bilayer lipid bubbles the size of a cell. <b>Microspheres</b> – water + polypeptides.</li>\n</ul>\n<h3>Stage 4: self-replication</h3>\n<ul>\n<li>Only RNA and DNA can self-replicate. <b>RNA world</b>: RNA was the first information molecule; <b>ribozymes</b> – catalytic RNA that catalyzed protein synthesis. DNA evolved from RNA and became the preferred information store due to its <b>stability</b>.</li>\n</ul>\n<h3>The first cells</h3>\n<ul>\n<li><b>Prokaryotes</b> (probably bacteria), <b>anaerobic</b>; heterotrophs using fermentation, or chemoautotrophs near thermal vents.</li>\n<li>Photosynthesis: first with <b>H₂S</b>, later with <b>H₂O</b> (cyanobacteria) → released <b>O₂</b> → aerobic cells, killing many anaerobes.</li>\n<li><b>LUCA</b> – Last Universal Common Ancestor; evidence: universal genetic code and shared sequences.</li>\n<li><b>Endosymbiotic theory</b>: mitochondria (relatives of purple sulfur bacteria; first) and later chloroplasts (<b>cyanobacteria</b>) were engulfed by a eukaryotic cell. First photosynthetic eukaryotes: green and red algae. Multicellularity arose independently in several lineages (plants, animals).</li>\n</ul>\n<h3>Timeline and dating</h3>\n<ul>\n<li>Earth formed <b>4.6 billion years ago</b>. Divided into 4 eons → eras → periods → epochs.</li>\n<li><b>Paleontology</b> – the study of life’s history from fossils (in sedimentary rock). <b>Relative age</b> – strata: older below; <b>index fossils</b>. <b>Absolute age</b> – radiometric dating: <b>¹⁴C</b> (half-life 5,730 years; up to ~100,000 years) and <b>uranium-238</b> (4.5 billion years; sedimentary rocks).</li>\n<li><b>Mass extinctions</b>: at least 5, wiping out 60%–90% of species. Worst – end of the Permian, <b>251 mya</b>, 90% (possibly excess CO₂). Cretaceous, <b>66 mya</b>, the dinosaurs (meteorite – bolide).</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>The early atmosphere was <b>reducing</b>, without O₂.</li>\n<li>Miller–Urey produced amino acids (not proteins); ribozymes = catalytic RNA.</li>\n<li>H₂S photosynthesis preceded H₂O photosynthesis.</li>\n<li>¹⁴C for young samples, U-238 for very old ones.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Spontaneous generation",
+   "Old theory that life arises from non-living matter; disproved by Pasteur and Tyndall (1859)"
+  ],
+  [
+   "Chemical vs. biological evolution",
+   "Chemical: organic molecules and polymers\nBiological: protocells, cells, self-replication"
+  ],
+  [
+   "Oparin–Haldane hypothesis",
+   "Reducing atmosphere + lightning/UV produced organic molecules (abiotic synthesis) – primordial soup"
+  ],
+  [
+   "Early atmosphere",
+   "Reducing: methane, ammonia, water vapor, hydrogen; no free oxygen"
+  ],
+  [
+   "Miller–Urey experiment",
+   "1953; gas mixture + sparks → amino acids, HCN (and adenine in repeats)"
+  ],
+  [
+   "Iron-sulfur world hypothesis",
+   "Thermal vents provide heat, building blocks, and iron/nickel sulfide catalysts"
+  ],
+  [
+   "Extraterrestrial origin hypothesis",
+   "Organic molecules and amino acids found in meteorites"
+  ],
+  [
+   "Protein-first hypothesis",
+   "Proteins formed before RNA/DNA; amino acids polymerize in dry heat"
+  ],
+  [
+   "Role of clay",
+   "Binds monomers; zinc and iron ions may catalyze polymerization"
+  ],
+  [
+   "Protocells (protobionts)",
+   "Membrane-enclosed vesicles with macromolecules and early metabolism"
+  ],
+  [
+   "Micelles, liposomes, microspheres",
+   "Micelles: fatty-acid spheres\nLiposomes: lipid bilayer bubbles\nMicrospheres: polypeptides + water"
+  ],
+  [
+   "RNA world hypothesis",
+   "RNA was the first information-carrying and catalytic molecule"
+  ],
+  [
+   "Ribozymes",
+   "Catalytic RNA molecules"
+  ],
+  [
+   "Why DNA replaced RNA as information store",
+   "Higher stability"
+  ],
+  [
+   "Early cells",
+   "Anaerobic prokaryotes (bacteria); heterotrophs or chemoautotrophs"
+  ],
+  [
+   "Evolution of photosynthesis",
+   "First with H₂S as electron source, then H₂O (cyanobacteria) releasing O₂"
+  ],
+  [
+   "LUCA",
+   "Last Universal Common Ancestor; evidence: universal genetic code"
+  ],
+  [
+   "Endosymbiotic theory",
+   "Mitochondria (first) and chloroplasts (cyanobacteria) were bacteria engulfed by eukaryotic cells"
+  ],
+  [
+   "Age of Earth",
+   "~4.6 billion years"
+  ],
+  [
+   "Relative vs. absolute dating",
+   "Relative: rock layers, index fossils\nAbsolute: radiometric dating"
+  ],
+  [
+   "Radiocarbon dating",
+   "¹⁴C, half-life 5,730 years; up to ~100,000 years"
+  ],
+  [
+   "Uranium-238",
+   "Half-life 4.5 billion years; dates sedimentary rocks"
+  ],
+  [
+   "Largest mass extinction",
+   "End of Permian, 251 mya, 90% of species"
+  ],
+  [
+   "Cretaceous extinction",
+   "66 mya; dinosaurs; probably a large meteorite (bolide)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Spontaneous generation was disproved by:",
+   "o": [
+    "Darwin",
+    "Oparin",
+    "Miller",
+    "Pasteur"
+   ],
+   "a": 3,
+   "e": "ואחריו Tyndall.",
+   "eEn": "Followed by Tyndall."
+  },
+  {
+   "q": "The early Earth’s atmosphere was:",
+   "o": [
+    "Identical to today’s",
+    "Reducing, without free oxygen",
+    "Rich in nitrogen and oxygen",
+    "Oxidizing and rich in O₂"
+   ],
+   "a": 1,
+   "e": "CH₄, NH₃, H₂, אדי מים.",
+   "eEn": "CH₄, NH₃, H₂, water vapor."
+  },
+  {
+   "q": "Miller and Urey produced:",
+   "o": [
+    "Living cells",
+    "Amino acids from gases and sparks",
+    "Ribozymes",
+    "Proteins and DNA"
+   ],
+   "a": 1,
+   "e": "גם HCN ו-adenine.",
+   "eEn": "Also HCN and adenine."
+  },
+  {
+   "q": "Which hypothesis involves thermal vents and metal sulfides?",
+   "o": [
+    "RNA world",
+    "Primordial soup",
+    "Iron-sulfur world",
+    "Protein-first"
+   ],
+   "a": 2,
+   "e": "זרזים.",
+   "eEn": "Catalysts."
+  },
+  {
+   "q": "Evidence for extraterrestrial origins comes from:",
+   "o": [
+    "Fossils on Mars",
+    "Clay",
+    "Amino acids in meteorites",
+    "Ozone"
+   ],
+   "a": 2,
+   "e": "חומרים אורגניים.",
+   "eEn": "Organic molecules."
+  },
+  {
+   "q": "Fatty acids in water spontaneously form:",
+   "o": [
+    "Peptides",
+    "Nucleotides",
+    "Micelles",
+    "Ribozymes"
+   ],
+   "a": 2,
+   "e": "ואז vesicles.",
+   "eEn": "Then vesicles."
+  },
+  {
+   "q": "Catalytic RNA is called:",
+   "o": [
+    "Liposome",
+    "Micelle",
+    "Ribozyme",
+    "Microsphere"
+   ],
+   "a": 2,
+   "e": "RNA world.",
+   "eEn": "RNA world."
+  },
+  {
+   "q": "DNA became the preferred genetic material mainly because it is:",
+   "o": [
+    "Smaller",
+    "Single-stranded",
+    "More stable",
+    "Catalytic"
+   ],
+   "a": 2,
+   "e": "מאגר מידע.",
+   "eEn": "Information storage."
+  },
+  {
+   "q": "The first photosynthesis used ___ as electron source:",
+   "o": [
+    "CO₂",
+    "H₂O",
+    "H₂S",
+    "O₂"
+   ],
+   "a": 2,
+   "e": "אחר כך H₂O.",
+   "eEn": "Later H₂O."
+  },
+  {
+   "q": "Cyanobacteria are important because they:",
+   "o": [
+    "Lack DNA",
+    "Were the first eukaryotes",
+    "Were the first heterotrophs",
+    "Released O₂ from water photosynthesis"
+   ],
+   "a": 3,
+   "e": "אירובים עלו.",
+   "eEn": "Aerobes arose."
+  },
+  {
+   "q": "According to endosymbiotic theory, chloroplasts derive from:",
+   "o": [
+    "Fungi",
+    "Archaea",
+    "Cyanobacteria",
+    "Purple sulfur bacteria"
+   ],
+   "a": 2,
+   "e": "מיטוכונדריה – חיידקי גופרית סגולים.",
+   "eEn": "Mitochondria – purple sulfur bacteria."
+  },
+  {
+   "q": "Radiocarbon dating is suitable for:",
+   "o": [
+    "Only meteorites",
+    "Rocks formed at Earth’s origin",
+    "Fossils up to ~100,000 years old",
+    "Billion-year-old rocks"
+   ],
+   "a": 2,
+   "e": "חצי חיים 5,730.",
+   "eEn": "Half-life 5,730."
+  },
+  {
+   "q": "The largest mass extinction occurred at the end of the:",
+   "o": [
+    "Cretaceous",
+    "Triassic",
+    "Cambrian",
+    "Permian"
+   ],
+   "a": 3,
+   "e": "251 mya, 90%.",
+   "eEn": "251 mya, 90%."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו תקופה?",
+    "bins": {
+     "ear": "Early Earth (prebiotic)",
+     "lif": "Early life"
+    },
+    "items": [
+     [
+      "Reducing atmosphere with no free oxygen",
+      "ear"
+     ],
+     [
+      "Lightning and UV energy",
+      "ear"
+     ],
+     [
+      "Formation of organic monomers",
+      "ear"
+     ],
+     [
+      "Miller–Urey experiment",
+      "ear"
+     ],
+     [
+      "RNA world",
+      "lif"
+     ],
+     [
+      "Protocells with membranes",
+      "lif"
+     ],
+     [
+      "First prokaryotes",
+      "lif"
+     ],
+     [
+      "Photosynthetic cyanobacteria",
+      "lif"
+     ]
+    ]
+   },
+   {
+    "t": "תיאוריה או ראיה?",
+    "bins": {
+     "the": "Theory of origin",
+     "evi": "Evidence"
+    },
+    "items": [
+     [
+      "Primordial soup",
+      "the"
+     ],
+     [
+      "Hydrothermal vent hypothesis",
+      "the"
+     ],
+     [
+      "RNA world hypothesis",
+      "the"
+     ],
+     [
+      "Endosymbiosis",
+      "the"
+     ],
+     [
+      "Stromatolite fossils",
+      "evi"
+     ],
+     [
+      "Amino acids made in the Miller–Urey flask",
+      "evi"
+     ],
+     [
+      "Mitochondria have their own DNA",
+      "evi"
+     ],
+     [
+      "Ribozymes that catalyze reactions",
+      "evi"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מהחומר הדומם לתא",
+    "steps": [
+     "Simple inorganic molecules",
+     "Organic monomers form",
+     "Polymers form",
+     "Self-replicating RNA",
+     "Protocells with a membrane",
+     "First prokaryotic cells"
+    ],
+    "note": "התאים הראשונים היו פרוקריוטים."
+   }
+  ]
+ }
+}

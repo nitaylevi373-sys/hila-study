@@ -1,0 +1,208 @@
+[
+ {
+  "id": "stripes",
+  "slot": "body",
+  "e": "👕",
+  "he": "חולצת הפסים הירוקה של ליאו",
+  "en": "Leo’s green striped shirt",
+  "dogs": [
+   "leo"
+  ],
+  "unlock": {
+   "start": 1
+  },
+  "svg": "<path d=\"M44 26 H117 Q123 26 123 32 V49 Q100 56 78 55 Q54 56 36 50 Q29 46 30 38 Q32 26 44 26 Z\" fill=\"url(#jpStripe)\"/><rect x=\"116\" y=\"27\" width=\"8\" height=\"27\" rx=\"4\" fill=\"#1d5a36\"/>"
+ },
+ {
+  "id": "coatRed",
+  "slot": "body",
+  "e": "🧥",
+  "he": "המעיל האדום",
+  "en": "The red coat",
+  "dogs": "all",
+  "unlock": {
+   "start": 1
+  },
+  "svg": "<path d=\"M44 26 H117 Q123 26 123 32 V49 Q100 56 78 55 Q54 56 36 50 Q29 46 30 38 Q32 26 44 26 Z\" fill=\"#d62839\"/><path d=\"M40 49 Q60 55 80 54 Q102 55 121 48\" stroke=\"#a51d2c\" stroke-width=\"2\" fill=\"none\"/><rect x=\"113\" y=\"25\" width=\"11\" height=\"30\" rx=\"5.5\" fill=\"#f6eadb\"/>"
+ },
+ {
+  "id": "coatBrown",
+  "slot": "body",
+  "e": "🧥",
+  "he": "המעיל החום",
+  "en": "The brown coat",
+  "dogs": "all",
+  "unlock": {
+   "start": 1
+  },
+  "svg": "<path d=\"M44 26 H117 Q123 26 123 32 V49 Q100 56 78 55 Q54 56 36 50 Q29 46 30 38 Q32 26 44 26 Z\" fill=\"#5e3820\"/><path d=\"M50 27 L40 50 M66 27 L56 54 M82 27 L72 55 M98 27 L88 55 M112 27 L104 53\" stroke=\"#7d5133\" stroke-width=\"1.6\"/><rect x=\"113\" y=\"25\" width=\"11\" height=\"30\" rx=\"5.5\" fill=\"#e6d3b5\"/>"
+ },
+ {
+  "id": "santa",
+  "slot": "hat",
+  "e": "🎅",
+  "he": "כובע סנטה",
+  "en": "Santa hat",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 1
+  },
+  "svg": "<path d=\"M125 15 Q130 -2 116 -9 Q139 -8 152 13 Z\" fill=\"#d62839\"/><rect x=\"123\" y=\"10\" width=\"31\" height=\"7\" rx=\"3.5\" fill=\"#fff\"/><circle cx=\"115\" cy=\"-9\" r=\"4.2\" fill=\"#fff\"/>"
+ },
+ {
+  "id": "antlers",
+  "slot": "hat",
+  "e": "🦌",
+  "he": "קרני אייל ואף אדום",
+  "en": "Reindeer antlers and a red nose",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 2
+  },
+  "svg": "<path d=\"M134 14 Q130 4 126 -5 M130 5 Q124 3 120 -1 M144 12 Q146 2 151 -6 M146 3 Q152 2 157 -2\" stroke=\"#8b5a2b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"166\" cy=\"29.5\" r=\"4.6\" fill=\"#e63946\"/><circle cx=\"164.6\" cy=\"28\" r=\"1.2\" fill=\"#fff\" opacity=\".8\"/>"
+ },
+ {
+  "id": "sweater",
+  "slot": "body",
+  "e": "🎄",
+  "he": "סוודר חג המולד",
+  "en": "Christmas sweater",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 3
+  },
+  "svg": "<path d=\"M44 26 H117 Q123 26 123 32 V49 Q100 56 78 55 Q54 56 36 50 Q29 46 30 38 Q32 26 44 26 Z\" fill=\"#c8102e\"/><polyline points=\"36,41 44,35 52,41 60,35 68,41 76,35 84,41 92,35 100,41 108,35 116,41\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\"/><g fill=\"#fff\"><circle cx=\"48\" cy=\"48\" r=\"1.6\"/><circle cx=\"64\" cy=\"49\" r=\"1.6\"/><circle cx=\"80\" cy=\"49\" r=\"1.6\"/><circle cx=\"96\" cy=\"49\" r=\"1.6\"/><circle cx=\"56\" cy=\"30\" r=\"1.4\"/><circle cx=\"88\" cy=\"30\" r=\"1.4\"/></g><path d=\"M72 27 L76 33 L68 33 Z M72 30 L77 37 L67 37 Z\" fill=\"#1f7a3a\"/><rect x=\"114\" y=\"26\" width=\"10\" height=\"28\" rx=\"5\" fill=\"#1f7a3a\"/>"
+ },
+ {
+  "id": "elf",
+  "slot": "body",
+  "e": "🧝",
+  "he": "תחפושת שדון",
+  "en": "Elf costume",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 4
+  },
+  "svg": "<path d=\"M44 26 H117 Q123 26 123 32 V49 Q100 56 78 55 Q54 56 36 50 Q29 46 30 38 Q32 26 44 26 Z\" fill=\"#2e9e4f\"/><rect x=\"70\" y=\"26\" width=\"8\" height=\"29\" fill=\"#2b2b2b\"/><rect x=\"69\" y=\"36\" width=\"10\" height=\"8\" rx=\"1.5\" fill=\"none\" stroke=\"#f2c14e\" stroke-width=\"2\"/><path d=\"M114 26 l5 6 l5 -6 v28 l-5 -6 l-5 6 Z\" fill=\"#d62839\"/><circle cx=\"124\" cy=\"55\" r=\"3.4\" fill=\"#f2c14e\"/>"
+ },
+ {
+  "id": "elfhat",
+  "slot": "hat",
+  "e": "🧝",
+  "he": "כובע שדון",
+  "en": "Elf hat",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 4
+  },
+  "svg": "<path d=\"M125 15 Q140 -12 161 -3 Q150 5 153 13 Z\" fill=\"#2e9e4f\"/><rect x=\"123\" y=\"10\" width=\"31\" height=\"6\" rx=\"3\" fill=\"#d62839\"/><circle cx=\"162\" cy=\"-3\" r=\"3.4\" fill=\"#f2c14e\"/>"
+ },
+ {
+  "id": "beanie",
+  "slot": "hat",
+  "e": "🧶",
+  "he": "כובע גרב ורוד",
+  "en": "Pink beanie",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 5
+  },
+  "svg": "<path d=\"M124 16 Q138 -4 153 14 Z\" fill=\"#ff8fb8\"/><rect x=\"122\" y=\"11\" width=\"33\" height=\"7\" rx=\"3.5\" fill=\"#ffd1e1\"/><circle cx=\"138\" cy=\"1\" r=\"4.5\" fill=\"#fff0f6\"/>"
+ },
+ {
+  "id": "scarf",
+  "slot": "neck",
+  "e": "🧣",
+  "he": "צעיף חורף",
+  "en": "Winter scarf",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 5
+  },
+  "svg": "<rect x=\"114\" y=\"26\" width=\"13\" height=\"28\" rx=\"6\" fill=\"#e63946\"/><path d=\"M114 33 h13 M114 41 h13\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M116 50 l-6 15 h7 l4 -13 Z\" fill=\"#e63946\"/><path d=\"M112 60 h6\" stroke=\"#fff\" stroke-width=\"2\"/>"
+ },
+ {
+  "id": "doctor",
+  "slot": "body",
+  "e": "🥼",
+  "he": "חלוק רופא",
+  "en": "Doctor’s coat",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 6
+  },
+  "svg": "<path d=\"M44 26 H117 Q123 26 123 32 V49 Q100 56 78 55 Q54 56 36 50 Q29 46 30 38 Q32 26 44 26 Z\" fill=\"#fdfdfd\" stroke=\"#cfd9e3\" stroke-width=\"1.2\"/><rect x=\"58\" y=\"38\" width=\"12\" height=\"9\" rx=\"1.5\" fill=\"none\" stroke=\"#cfd9e3\" stroke-width=\"1.2\"/><path d=\"M98 32 h8 M102 28 v8\" stroke=\"#e63946\" stroke-width=\"2.6\"/><path d=\"M114 26 L108 54\" stroke=\"#cfd9e3\" stroke-width=\"1.4\"/>"
+ },
+ {
+  "id": "stetho",
+  "slot": "neck",
+  "e": "🩺",
+  "he": "סטטוסקופ",
+  "en": "Stethoscope",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 6
+  },
+  "svg": "<path d=\"M117 27 Q108 40 112 52 M126 29 Q124 42 116 52\" stroke=\"#6b7a8c\" stroke-width=\"2.2\" fill=\"none\"/><circle cx=\"113\" cy=\"55\" r=\"4\" fill=\"#9aa7b6\" stroke=\"#6b7a8c\" stroke-width=\"1.5\"/>"
+ },
+ {
+  "id": "cape",
+  "slot": "body",
+  "e": "🦸‍♀️",
+  "he": "גלימת גיבורה",
+  "en": "Hero cape",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 7
+  },
+  "svg": "<path d=\"M122 29 Q96 14 56 20 Q42 28 32 48 Q60 40 88 44 Q106 46 122 44 Z\" fill=\"#ff5d9e\"/><path d=\"M122 29 Q100 22 70 24\" stroke=\"#ffd1e1\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"121\" cy=\"33\" r=\"3\" fill=\"#f2c14e\"/>"
+ },
+ {
+  "id": "crown",
+  "slot": "hat",
+  "e": "👑",
+  "he": "כתר",
+  "en": "Crown",
+  "dogs": "all",
+  "unlock": {
+   "lvl": 7
+  },
+  "svg": "<path d=\"M126 13 L128 1 L134 8 L139 -1 L144 8 L150 1 L152 13 Z\" fill=\"#f2c14e\" stroke=\"#d49a1f\" stroke-width=\"1\"/><circle cx=\"139\" cy=\"5\" r=\"1.8\" fill=\"#e63946\"/>"
+ },
+ {
+  "id": "flowers",
+  "slot": "hat",
+  "e": "🌸",
+  "he": "זר פרחים",
+  "en": "Flower crown",
+  "dogs": "all",
+  "unlock": {
+   "badge": "s7"
+  },
+  "svg": "<path d=\"M124 14 Q138 6 153 13\" stroke=\"#5a9e5a\" stroke-width=\"2\" fill=\"none\"/><g><circle cx=\"126\" cy=\"13\" r=\"3.4\" fill=\"#ff8fb8\"/><circle cx=\"132\" cy=\"9.5\" r=\"3.4\" fill=\"#fff\"/><circle cx=\"139\" cy=\"8.5\" r=\"3.6\" fill=\"#ffd166\"/><circle cx=\"146\" cy=\"9.5\" r=\"3.4\" fill=\"#ff8fb8\"/><circle cx=\"152\" cy=\"12.5\" r=\"3.2\" fill=\"#fff\"/></g>"
+ },
+ {
+  "id": "shades",
+  "slot": "face",
+  "e": "🕶️",
+  "he": "משקפי שמש",
+  "en": "Sunglasses",
+  "dogs": "all",
+  "unlock": {
+   "badge": "e1"
+  },
+  "svg": "<rect x=\"137\" y=\"16.5\" width=\"13\" height=\"8\" rx=\"3.5\" fill=\"#222\"/><path d=\"M137 19 L127 18\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M139.5 18.5 l3 0\" stroke=\"#fff\" stroke-width=\"1\" opacity=\".6\"/>"
+ },
+ {
+  "id": "gradcap",
+  "slot": "hat",
+  "e": "🎓",
+  "he": "כובע סיום",
+  "en": "Graduation cap",
+  "dogs": "all",
+  "unlock": {
+   "badge": "r1"
+  },
+  "svg": "<rect x=\"129\" y=\"7\" width=\"20\" height=\"8\" rx=\"2\" fill=\"#2b2b2b\"/><path d=\"M122 6 L139 0 L156 6 L139 12 Z\" fill=\"#333\"/><path d=\"M152 7 v9\" stroke=\"#f2c14e\" stroke-width=\"1.6\"/><circle cx=\"152\" cy=\"17\" r=\"1.8\" fill=\"#f2c14e\"/>"
+ }
+]

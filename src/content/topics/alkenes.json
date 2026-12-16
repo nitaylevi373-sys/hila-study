@@ -1,0 +1,610 @@
+{
+ "id": "alkenes",
+ "subject": "chem",
+ "group": "org",
+ "title": "אלקנים ואלקינים",
+ "en": "8.3 Alkenes and Alkynes",
+ "summary": "\n<h3>פחמימנים לא רוויים</h3>\n<ul>\n<li><b>Alkenes</b> – קשר <b>כפול</b> C=C. ‏<b>Alkynes</b> – קשר <b>משולש</b> C≡C.</li>\n<li><b>Unsaturated</b>: פחות מימנים מהמקסימום (כמו באלקנים).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>משפחה</th><th>קשר</th><th>נוסחה</th><th>סיומת</th><th>גאומטריה סביב הפחמן</th></tr>\n<tr><td>Alkane</td><td>C–C</td><td>CₙH₂ₙ₊₂</td><td>-ane</td><td>Tetrahedral (109.5°)</td></tr>\n<tr><td>Alkene</td><td>C=C</td><td>CₙH₂ₙ</td><td>-ene</td><td>Trigonal planar (120°)</td></tr>\n<tr><td>Alkyne</td><td>C≡C</td><td>CₙH₂ₙ₋₂</td><td>-yne</td><td><b>Linear</b> (180°) – רק 2 קבוצות אלקטרונים</td></tr></table></div>\n<div class=\"tip\">CₙH₂ₙ יכול להיות גם cycloalkane! כל טבעת וכל קשר כפול \"לוקחים\" 2 מימנים.</div>\n\n<h3>מתן שם – הסדר</h3>\n<ol>\n<li><b>שרשרת הבסיס</b> = השרשרת הארוכה ביותר <b>שמכילה את שני הפחמנים של הקשר הכפול/המשולש</b> – גם אם היא לא הארוכה ביותר במולקולה! סיומת ‎-ene / ‎-yne.</li>\n<li><b>מספור</b> מהקצה <b>הקרוב לקשר הכפול</b>. כותבים את מספר הפחמן <b>הראשון</b> של הקשר לפני השם (2-butene). בשרשרות של עד 3 פחמנים אין צורך במספר (propene).<br>\nאם הקשר הכפול בדיוק באמצע ← מתחילים מהקצה הקרוב ל<b>מתמיר</b>.</li>\n<li>כמה קשרים כפולים: <b>diene</b> (2), ‏<b>triene</b> (3), ‏<b>tetraene</b> (4), עם מספר לכל קשר: <b>1,3-butadiene</b>.</li>\n<li>מתמירים: מיקום + שם, <b>לפי אלף-בית</b>, לפני שם הבסיס.</li>\n</ol>\n<div class=\"formula\">3,4-dimethyl-3-octene   ·   3-isopropyl-4-methyl-1-pentyne   ·   2,3-dimethyl-2-hexene   ·   5-methyl-1-heptene</div>\n<ul>\n<li><b>1-methyl-1-butene</b> – שם שגוי: ה-methyl מאריך את השרשרת ← <b>2-pentene</b>.</li>\n<li>Alkynes – בדיוק אותם כללים, רק ‎-yne.</li>\n</ul>\n\n<h3>Cycloalkenes / Cycloalkynes</h3>\n<ul>\n<li>בלי מתמיר ← <b>בלי מספר</b> (cyclohexene).</li>\n<li>עם מתמיר: פחמני הקשר הכפול = <b>1 ו-2</b>, והכיוון נבחר כך שהמתמיר יקבל מספר <b>נמוך</b>.</li>\n<li>כמה קשרים כפולים בטבעת: אחד מקבל 1,2 והכיוון נותן לאחרים מספרים נמוכים.</li>\n</ul>\n<div class=\"formula\">3-ethyl-5-methylcyclohexene   (ethyl before methyl – alphabetical)</div>\n\n<h3>Cis–Trans isomers (geometric isomers)</h3>\n<ul>\n<li>הקשר הכפול <b>קשיח – אין סיבוב</b> סביבו ← הקבוצות \"נעולות\" בצד אחד או בצד השני.</li>\n<li><b>Cis</b> – המתמירים <b>באותו צד</b>. ‏<b>Trans</b> – <b>בצדדים מנוגדים</b>.</li>\n<li>תנאי: <b>כל אחד</b> משני פחמני הקשר הכפול קשור ל<b>שתי קבוצות שונות</b>. אם על פחמן אחד יש שתי קבוצות זהות ← אין cis/trans (למשל 1,1-dichloropropene, ‏propene, ‏1-butene).</li>\n<li>דוגמה קלאסית: <b>cis-2-butene / trans-2-butene</b> (בכל פחמן: H ו-CH₃).</li>\n</ul>\n\n<h3>תגובות סיפוח (Addition)</h3>\n<p>התגובה האופיינית לאלקנים: הקשר הכפול נשבר בקלות, ואטומים נקשרים לשני הפחמנים שלו.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>שם</th><th>מגיב</th><th>מוצר</th><th>Markovnikov?</th></tr>\n<tr><td><b>Hydrogenation</b></td><td>H₂ + קטליזטור מתכתי <b>Pt / Ni / Pd</b></td><td>Alkane</td><td>לא רלוונטי</td></tr>\n<tr><td><b>Halogenation</b></td><td>Cl₂ או Br₂</td><td>Dihaloalkane (הלוגן על כל פחמן)</td><td>לא רלוונטי</td></tr>\n<tr><td><b>Hydrohalogenation</b></td><td>HCl או HBr</td><td>Haloalkane</td><td><b>כן</b></td></tr>\n<tr><td><b>Hydration</b></td><td>H₂O + חומצה חזקה (H₂SO₄ / H⁺)</td><td><b>Alcohol</b></td><td><b>כן</b></td></tr></table></div>\n<div class=\"formula\">CH₃–CH₂–CH=CH₂ + H₂ → CH₃–CH₂–CH₂–CH₃ (butane)   ·   cyclohexene + Br₂ → 1,2-dibromocyclohexane</div>\n<div class=\"formula\">CH₂=CH₂ + H₂O → CH₃–CH₂OH (ethanol)</div>\n\n<h3>חוק Markovnikov</h3>\n<ul>\n<li>כשמוסיפים מגיב קוטבי (HCl, HBr, H₂O) לאלקן <b>לא סימטרי</b>: הקצה <b>החיובי (H)</b> הולך לפחמן שיש לו <b>יותר מימנים קשורים ישירות</b>. ‏(\"<b>greedy carbon</b>\" – העשיר מתעשר.)</li>\n<li>ה-X (Cl, Br, OH) הולך לפחמן <b>השני</b> – עם פחות H.</li>\n<li>אלקן <b>סימטרי</b> ← מוצר אחד. מספר H שווה בשני הפחמנים ← שני המוצרים בכמות דומה.</li>\n<li>לא רלוונטי ל-H₂ ול-Cl₂/Br₂ (שני החצאים זהים).</li>\n</ul>\n<div class=\"formula\">CH₂=C(CH₃)–CH₂–CH₂–CH₃ + HBr → CH₃–CBr(CH₃)–CH₂–CH₂–CH₃   (2-methyl-1-pentene → 2-bromo-2-methylpentane)</div>\n<div class=\"formula\">CH≡C–CH₂–CH₃ + 1 HCl → CH₂=CCl–CH₂–CH₃ (2-chloro-1-butene)   ·   + 2 HCl → 2,2-dichlorobutane</div>\n<div class=\"tip\">טריק: סופרים H על כל פחמן של הקשר הכפול. ה-H החדש הולך למי שכבר יש לו יותר; ה-Br / Cl / OH נוחת על הפחמן ה\"מסועף\" יותר. ‏CH₃–CH=CH₂ + H₂O ← ה-OH על פחמן 2 (2-propanol).</div>\n\n<h3>תכונות פיזיקליות</h3>\n<ul>\n<li>דומות לאלקנים: קשרים <b>לא קוטביים</b> ← רק London dispersion.</li>\n<li>עד 4 פחמנים ← <b>גזים</b> בטמפ' החדר; נקודת הרתיחה עולה עם הגודל.</li>\n<li>לא מתמוססים במים, מתמוססים בממסים לא קוטביים, <b>פחות צפופים ממים</b>.</li>\n<li><b>דליקים</b> ולא רעילים.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>שרשרת הבסיס חייבת לכלול את הקשר הכפול – גם אם יש שרשרת ארוכה יותר בלעדיו.</li>\n<li>המספור נקבע לפי הקשר הכפול, לא לפי המתמירים (הם רק שוברים תיקו).</li>\n<li>Cis/trans רק אם בכל פחמן של הקשר יש שתי קבוצות שונות.</li>\n<li>Markovnikov רק באלקן לא סימטרי ועם HX או H₂O. ‏CH₂=CH₂ ו-CH₃CH=CHCH₃ סימטריים.</li>\n<li>מול אחד של HCl עם אלקין ← עוצרים בקשר כפול (haloalkene).</li>\n<li>Hydrogenation צריך קטליזטור מתכתי; hydration צריך חומצה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Unsaturated hydrocarbons</h3>\n<ul>\n<li><b>Alkenes</b> – a C=C <b>double</b> bond. <b>Alkynes</b> – a C≡C <b>triple</b> bond.</li>\n<li><b>Unsaturated</b>: fewer hydrogens than the maximum (found in alkanes).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Family</th><th>Bond</th><th>Formula</th><th>Suffix</th><th>Geometry around the carbon</th></tr>\n<tr><td>Alkane</td><td>C–C</td><td>CₙH₂ₙ₊₂</td><td>-ane</td><td>Tetrahedral (109.5°)</td></tr>\n<tr><td>Alkene</td><td>C=C</td><td>CₙH₂ₙ</td><td>-ene</td><td>Trigonal planar (120°)</td></tr>\n<tr><td>Alkyne</td><td>C≡C</td><td>CₙH₂ₙ₋₂</td><td>-yne</td><td><b>Linear</b> (180°) – only 2 electron groups</td></tr></table></div>\n<div class=\"tip\">CₙH₂ₙ can also be a cycloalkane! Every ring and every double bond “costs” 2 hydrogens.</div>\n\n<h3>Naming – the order</h3>\n<ol>\n<li><b>Base chain</b> = the longest chain <b>that contains both carbons of the double/triple bond</b> – even if it is not the longest chain in the molecule! Suffix -ene / -yne.</li>\n<li><b>Numbering</b> from the end <b>nearest the double bond</b>. Write the number of the <b>first</b> carbon of the bond before the name (2-butene). Chains of up to 3 carbons need no number (propene).<br>\nIf the double bond is exactly in the middle → start from the end closer to a <b>substituent</b>.</li>\n<li>Several double bonds: <b>diene</b> (2), <b>triene</b> (3), <b>tetraene</b> (4), with a number for each bond: <b>1,3-butadiene</b>.</li>\n<li>Substituents: position + name, in <b>alphabetical order</b>, before the base name.</li>\n</ol>\n<div class=\"formula\">3,4-dimethyl-3-octene   ·   3-isopropyl-4-methyl-1-pentyne   ·   2,3-dimethyl-2-hexene   ·   5-methyl-1-heptene</div>\n<ul>\n<li><b>1-methyl-1-butene</b> – a wrong name: the methyl extends the chain → <b>2-pentene</b>.</li>\n<li>Alkynes – exactly the same rules, just -yne.</li>\n</ul>\n\n<h3>Cycloalkenes / Cycloalkynes</h3>\n<ul>\n<li>No substituent → <b>no number</b> (cyclohexene).</li>\n<li>With a substituent: the double-bond carbons = <b>1 and 2</b>, and the direction is chosen so the substituent gets a <b>low</b> number.</li>\n<li>Several double bonds in a ring: one gets 1,2 and the direction gives the others low numbers.</li>\n</ul>\n<div class=\"formula\">3-ethyl-5-methylcyclohexene   (ethyl before methyl – alphabetical)</div>\n\n<h3>Cis–trans isomers (geometric isomers)</h3>\n<ul>\n<li>The double bond is <b>rigid – no rotation</b> around it → groups are “locked” on one side or the other.</li>\n<li><b>Cis</b> – substituents on the <b>same side</b>. <b>Trans</b> – on <b>opposite sides</b>.</li>\n<li>Condition: <b>each</b> of the two double-bond carbons carries <b>two different groups</b>. If one carbon carries two identical groups → no cis/trans (e.g., 1,1-dichloropropene, propene, 1-butene).</li>\n<li>Classic example: <b>cis-2-butene / trans-2-butene</b> (each carbon: H and CH₃).</li>\n</ul>\n\n<h3>Addition reactions</h3>\n<p>The characteristic reaction of alkenes: the double bond breaks easily, and atoms bond to both of its carbons.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Name</th><th>Reagent</th><th>Product</th><th>Markovnikov?</th></tr>\n<tr><td><b>Hydrogenation</b></td><td>H₂ + metal catalyst <b>Pt / Ni / Pd</b></td><td>Alkane</td><td>Not relevant</td></tr>\n<tr><td><b>Halogenation</b></td><td>Cl₂ or Br₂</td><td>Dihaloalkane (a halogen on each carbon)</td><td>Not relevant</td></tr>\n<tr><td><b>Hydrohalogenation</b></td><td>HCl or HBr</td><td>Haloalkane</td><td><b>Yes</b></td></tr>\n<tr><td><b>Hydration</b></td><td>H₂O + strong acid (H₂SO₄ / H⁺)</td><td><b>Alcohol</b></td><td><b>Yes</b></td></tr></table></div>\n<div class=\"formula\">CH₃–CH₂–CH=CH₂ + H₂ → CH₃–CH₂–CH₂–CH₃ (butane)   ·   cyclohexene + Br₂ → 1,2-dibromocyclohexane</div>\n<div class=\"formula\">CH₂=CH₂ + H₂O → CH₃–CH₂OH (ethanol)</div>\n\n<h3>Markovnikov’s rule</h3>\n<ul>\n<li>When a polar reagent (HCl, HBr, H₂O) adds to an <b>asymmetrical</b> alkene: the <b>positive end (H)</b> goes to the carbon that has <b>more hydrogens directly attached</b> (the “<b>greedy carbon</b>” – the rich get richer).</li>\n<li>The X (Cl, Br, OH) goes to the <b>other</b> carbon – the one with fewer H.</li>\n<li><b>Symmetrical</b> alkene → one product. Equal H count on both carbons → both products in similar amounts.</li>\n<li>Not relevant for H₂ and Cl₂/Br₂ (both halves are identical).</li>\n</ul>\n<div class=\"formula\">CH₂=C(CH₃)–CH₂–CH₂–CH₃ + HBr → CH₃–CBr(CH₃)–CH₂–CH₂–CH₃   (2-methyl-1-pentene → 2-bromo-2-methylpentane)</div>\n<div class=\"formula\">CH≡C–CH₂–CH₃ + 1 HCl → CH₂=CCl–CH₂–CH₃ (2-chloro-1-butene)   ·   + 2 HCl → 2,2-dichlorobutane</div>\n<div class=\"tip\">Trick: count the H atoms on each double-bond carbon. The new H goes to the one that already has more; the Br / Cl / OH lands on the more branched carbon. CH₃–CH=CH₂ + H₂O → the OH on carbon 2 (2-propanol).</div>\n\n<h3>Physical properties</h3>\n<ul>\n<li>Similar to alkanes: <b>nonpolar</b> bonds → only London dispersion forces.</li>\n<li>Up to 4 carbons → <b>gases</b> at room temperature; boiling point rises with size.</li>\n<li>Insoluble in water, soluble in nonpolar solvents, <b>less dense than water</b>.</li>\n<li><b>Flammable</b> and nontoxic.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>The base chain must include the double bond – even if a longer chain exists without it.</li>\n<li>Numbering is set by the double bond, not by the substituents (they only break ties).</li>\n<li>Cis/trans only if each carbon of the bond carries two different groups.</li>\n<li>Markovnikov only for an asymmetrical alkene with HX or H₂O. CH₂=CH₂ and CH₃CH=CHCH₃ are symmetrical.</li>\n<li>One mole of HCl with an alkyne → stop at a double bond (a haloalkene).</li>\n<li>Hydrogenation needs a metal catalyst; hydration needs an acid.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Alkene",
+   "Hydrocarbon with a C=C double bond; suffix -ene"
+  ],
+  [
+   "Alkyne",
+   "Hydrocarbon with a C≡C triple bond; suffix -yne"
+  ],
+  [
+   "Unsaturated hydrocarbon",
+   "Has fewer than the maximum number of H atoms"
+  ],
+  [
+   "Alkene general formula",
+   "CₙH₂ₙ"
+  ],
+  [
+   "Alkyne general formula",
+   "CₙH₂ₙ₋₂"
+  ],
+  [
+   "Geometry of a carbon in a triple bond",
+   "Linear (180°) – only two electron groups"
+  ],
+  [
+   "Geometry of a carbon in a double bond",
+   "Trigonal planar (120°)"
+  ],
+  [
+   "Base chain of an alkene",
+   "Longest chain that contains BOTH carbons of the double bond"
+  ],
+  [
+   "Numbering an alkene",
+   "From the end nearest the double bond; the first C of the bond is the number in the name"
+  ],
+  [
+   "Double bond exactly in the middle",
+   "Number from the end closer to a substituent"
+  ],
+  [
+   "When is the double-bond number not needed?",
+   "Chains of up to 3 carbons (ethene, propene)"
+  ],
+  [
+   "diene / triene / tetraene",
+   "2 / 3 / 4 double bonds (e.g., 1,3-butadiene)"
+  ],
+  [
+   "1-methyl-1-butene – correct name?",
+   "2-pentene (the methyl extends the chain)"
+  ],
+  [
+   "Cycloalkene numbering",
+   "Double-bond carbons are 1 and 2; direction gives substituents the lowest numbers"
+  ],
+  [
+   "Why do cis–trans isomers exist?",
+   "No rotation around the rigid double bond"
+  ],
+  [
+   "Cis isomer",
+   "Substituents on the SAME side of the double bond"
+  ],
+  [
+   "Trans isomer",
+   "Substituents on OPPOSITE sides of the double bond"
+  ],
+  [
+   "Condition for cis–trans isomers",
+   "Each double-bond carbon has two DIFFERENT groups"
+  ],
+  [
+   "Hydrogenation",
+   "Alkene + H₂ (Pt, Ni or Pd catalyst) → alkane"
+  ],
+  [
+   "Halogenation of an alkene",
+   "Alkene + Cl₂ or Br₂ → one halogen on each double-bond carbon"
+  ],
+  [
+   "Hydrohalogenation",
+   "Alkene + HCl or HBr → haloalkane"
+  ],
+  [
+   "Hydration",
+   "Alkene + H₂O (H₂SO₄ / H⁺ catalyst) → alcohol"
+  ],
+  [
+   "Markovnikov’s rule",
+   "H adds to the double-bond carbon that already has MORE H atoms (“greedy carbon”)"
+  ],
+  [
+   "When does Markovnikov’s rule apply?",
+   "Polar reagent (HX, H₂O) + asymmetrical alkene"
+  ],
+  [
+   "2-methyl-1-pentene + HBr",
+   "2-bromo-2-methylpentane"
+  ],
+  [
+   "1-butyne + 1 mol HCl",
+   "2-chloro-1-butene"
+  ],
+  [
+   "Ethene + H₂O",
+   "Ethanol (CH₃CH₂OH)"
+  ],
+  [
+   "Physical properties of alkenes/alkynes",
+   "Nonpolar, London forces, insoluble in water, less dense than water, flammable"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The term used to describe the geometry of a carbon atom involved in a triple bond is:",
+   "o": [
+    "Trigonal planar",
+    "Linear",
+    "Tetrahedral",
+    "Perpendicular"
+   ],
+   "a": 1,
+   "e": "לפחמן בקשר משולש יש רק 2 קבוצות אלקטרונים ← קווי, 180°.",
+   "eEn": "A carbon in a triple bond has only 2 electron groups → linear, 180°."
+  },
+  {
+   "q": "Which general formula fits an open-chain alkyne?",
+   "o": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ",
+    "CₙHₙ"
+   ],
+   "a": 1,
+   "e": "אלקן CₙH₂ₙ₊₂, אלקן עם קשר כפול CₙH₂ₙ, אלקין CₙH₂ₙ₋₂.",
+   "eEn": "Alkane CₙH₂ₙ₊₂, alkene CₙH₂ₙ, alkyne CₙH₂ₙ₋₂."
+  },
+  {
+   "q": "Which of the following is NOT a correct IUPAC name for an alkene?",
+   "o": [
+    "3-methyl-1-butene",
+    "1-methyl-1-butene",
+    "2-methyl-2-butene",
+    "2-methyl-1-butene"
+   ],
+   "a": 1,
+   "e": "methyl על פחמן 1 מאריך את השרשרת ל-5 ← השם הנכון 2-pentene.",
+   "eEn": "A methyl on carbon 1 extends the chain to 5 → the correct name is 2-pentene."
+  },
+  {
+   "q": "The IUPAC name for H₂C=CH–CH=CH₂ is:",
+   "o": [
+    "1,3-butadiene",
+    "1,3-dibutene",
+    "Butene-2",
+    "Butane-1,3"
+   ],
+   "a": 0,
+   "e": "4 פחמנים, שני קשרים כפולים על 1 ועל 3 ← 1,3-butadiene.",
+   "eEn": "4 carbons, two double bonds at 1 and 3 → 1,3-butadiene."
+  },
+  {
+   "q": "What is the IUPAC name of (CH₃)₂C=C(CH₃)–CH₂–CH₂–CH₃?",
+   "o": [
+    "2,3-dimethyl-2-hexene",
+    "2-methyl-4-propyl-2-butene",
+    "1,1,2-trimethyl-1-pentene",
+    "2,3-dimethyl-4-hexene"
+   ],
+   "a": 0,
+   "e": "שרשרת של 6 עם הקשר הכפול ← hexene; מספור משמאל ← הקשר על 2; ‏methyl על 2 ועל 3.",
+   "eEn": "6-carbon chain with the double bond → hexene; numbering from the left → the bond at 2; methyls on 2 and 3."
+  },
+  {
+   "q": "The IUPAC name of CH₂=CH–CH₂–CH₂–CH(CH₃)–CH₂–CH₃ is:",
+   "o": [
+    "5-methyl-1-heptene",
+    "2-ethyl-5-hexene",
+    "5-ethyl-1-hexene",
+    "3-methyl-6-heptene"
+   ],
+   "a": 0,
+   "e": "שרשרת של 7 ← heptene; מספור מהקצה של הקשר הכפול ← 1-heptene; ‏methyl על פחמן 5.",
+   "eEn": "7-carbon chain → heptene; numbering from the double-bond end → 1-heptene; methyl on carbon 5."
+  },
+  {
+   "q": "Which structure corresponds to 2,3-dimethyl-3-hexene?",
+   "o": [
+    "CH₂=C(CH₃)–CH(CH₃)–CH₂–CH₂–CH₃",
+    "CH₃–CH(CH₃)–C(CH₃)=CH–CH₃",
+    "CH₃–C(CH₃)=C(CH₃)–CH₂–CH₂–CH₃",
+    "CH₃–CH(CH₃)–C(CH₃)=CH–CH₂–CH₃"
+   ],
+   "a": 3,
+   "e": "6 פחמנים, קשר כפול בין 3 ל-4, ‏methyl על 2 ועל 3. האפשרות השנייה היא 2,3-dimethyl-2-hexene.",
+   "eEn": "6 carbons, double bond between 3 and 4, methyls on 2 and 3. The second option is 2,3-dimethyl-2-hexene."
+  },
+  {
+   "q": "The base chain of an alkene must:",
+   "o": [
+    "Contain all the substituents",
+    "Start at the most substituted carbon",
+    "Be the longest chain in the molecule, even without the double bond",
+    "Contain both carbons of the double bond"
+   ],
+   "a": 3,
+   "e": "גם אם יש שרשרת ארוכה יותר בלי הקשר הכפול – היא לא הבסיס.",
+   "eEn": "Even if a longer chain exists without the double bond, it is not the base."
+  },
+  {
+   "q": "What is the IUPAC name of HC≡C–CH(CH(CH₃)₂)–CH(CH₃)–CH₃?",
+   "o": [
+    "3-isopropyl-4-methyl-1-pentyne",
+    "4-methyl-3-isopropyl-1-pentyne",
+    "2-methyl-3-isopropylpentyne",
+    "3-isopropyl-2-methyl-4-pentyne"
+   ],
+   "a": 0,
+   "e": "מספור מהקשר המשולש ← 1-pentyne; מתמירים לפי אלף-בית: isopropyl לפני methyl.",
+   "eEn": "Numbering from the triple bond → 1-pentyne; substituents alphabetically: isopropyl before methyl."
+  },
+  {
+   "q": "A cyclohexene ring has an ethyl and a methyl substituent. Which name follows the IUPAC rules?",
+   "o": [
+    "5-methyl-3-ethylcyclohexene",
+    "3-ethyl-5-methylcyclohexene",
+    "2-ethyl-4-methyl-2-cyclohexene",
+    "3-methyl-5-ethylcyclohexene"
+   ],
+   "a": 1,
+   "e": "פחמני הקשר הכפול = 1 ו-2; מספרים נמוכים למתמירים; ‏ethyl לפני methyl באלף-בית.",
+   "eEn": "Double-bond carbons = 1 and 2; low numbers for the substituents; ethyl before methyl alphabetically."
+  },
+  {
+   "q": "Cis–trans isomers exist in alkenes because:",
+   "o": [
+    "The carbons are tetrahedral",
+    "The double bond can rotate freely",
+    "Alkenes are polar",
+    "There is no rotation around the double bond"
+   ],
+   "a": 3,
+   "e": "הקשר הכפול קשיח, ולכן הקבוצות נעולות בצד אחד או בשני.",
+   "eEn": "The double bond is rigid, so groups are locked on one side or the other."
+  },
+  {
+   "q": "In a trans isomer, the substituents are:",
+   "o": [
+    "On opposite sides of the double bond",
+    "On the same side of the double bond",
+    "Bonded by a triple bond",
+    "On the same carbon"
+   ],
+   "a": 0,
+   "e": "Trans = צדדים מנוגדים; cis = אותו צד.",
+   "eEn": "Trans = opposite sides; cis = same side."
+  },
+  {
+   "q": "Which compound can exist as cis and trans isomers?",
+   "o": [
+    "Cl₂C=CH–CH₃",
+    "(CH₃)₂C=CH–CH₃",
+    "CH₂=CH–CH₃",
+    "CH₃–CH=CH–CH₃"
+   ],
+   "a": 3,
+   "e": "2-butene: על כל פחמן H ו-CH₃. בשאר יש פחמן עם שתי קבוצות זהות.",
+   "eEn": "2-butene: each carbon has H and CH₃. The others have a carbon with two identical groups."
+  },
+  {
+   "q": "What is the product of CH₃–CH₂–CH=CH₂ + H₂ (Pt catalyst)?",
+   "o": [
+    "CH₃CH₂C≡CH, butyne",
+    "CH₃CH₂CH₂CH₃, butane",
+    "CH₃CH₂CHCH₃, butane",
+    "CH₃CH₂CH₂CH₃, propane"
+   ],
+   "a": 1,
+   "e": "H אחד לכל פחמן של הקשר הכפול ← butane. Hydrogenation צריך Pt / Ni / Pd.",
+   "eEn": "One H on each double-bond carbon → butane. Hydrogenation needs Pt / Ni / Pd."
+  },
+  {
+   "q": "Which product is formed by the bromination of cyclohexene?",
+   "o": [
+    "1,1-dibromocyclohexane",
+    "Bromobenzene",
+    "Bromocyclohexane",
+    "1,2-dibromocyclohexane"
+   ],
+   "a": 3,
+   "e": "Br₂: אטום Br על כל אחד משני פחמני הקשר הכפול.",
+   "eEn": "Br₂: a Br atom on each of the two double-bond carbons."
+  },
+  {
+   "q": "What product is obtained by the hydrobromination of 2-methyl-1-pentene?",
+   "o": [
+    "3,3-dibromo-2-methylpentane",
+    "1-bromo-2-methylpentane",
+    "2-bromo-2-methylpentane",
+    "2,3-dibromo-2-methylpentane"
+   ],
+   "a": 2,
+   "e": "Markovnikov: ה-H הולך לפחמן 1 (CH₂, יותר H), ה-Br לפחמן 2.",
+   "eEn": "Markovnikov: the H goes to carbon 1 (CH₂, more H), the Br to carbon 2."
+  },
+  {
+   "q": "Which is the product of the reaction of one mole of HCl with one mole of 1-butyne?",
+   "o": [
+    "2-chloro-1-butene",
+    "1-chloro-1-butene",
+    "1-chloro-2-butene",
+    "2,2-dichlorobutane"
+   ],
+   "a": 0,
+   "e": "H לפחמן 1 (Markovnikov), ‏Cl לפחמן 2. מול אחד בלבד ← נשאר קשר כפול.",
+   "eEn": "H to carbon 1 (Markovnikov), Cl to carbon 2. Only one mole → a double bond remains."
+  },
+  {
+   "q": "Markovnikov’s rule would apply to the reaction of HCl with:",
+   "o": [
+    "CH₂=CH–CH₃",
+    "CH₂=CH₂",
+    "CH₃–CH=CH–CH₃",
+    "CH₃–CH₂–CH₃"
+   ],
+   "a": 0,
+   "e": "רק אלקן לא סימטרי. השניים האמצעיים סימטריים; האחרון בכלל אלקן רווי.",
+   "eEn": "Only an asymmetrical alkene. The two middle options are symmetrical; the last is a saturated alkane."
+  },
+  {
+   "q": "CH₂=C(CH₃)–CH₃ reacts with HBr. The bromine attaches to:",
+   "o": [
+    "The CH₂ carbon",
+    "Both carbons equally",
+    "The methyl carbon",
+    "The central carbon (which has no H)"
+   ],
+   "a": 3,
+   "e": "ה-H הולך ל-CH₂ (יותר H); ה-Br לפחמן המרכזי ← 2-bromo-2-methylpropane.",
+   "eEn": "The H goes to CH₂ (more H); the Br to the central carbon → 2-bromo-2-methylpropane."
+  },
+  {
+   "q": "What is the product of CH₂=CH₂ + H₂O (H₂SO₄ catalyst)?",
+   "o": [
+    "CH₃CH₃",
+    "CH₃CH₂OH",
+    "HOCH₂CH₂OH",
+    "CH₃CH₂O"
+   ],
+   "a": 1,
+   "e": "Hydration: ‏H על פחמן אחד, ‏OH על השני ← ethanol.",
+   "eEn": "Hydration: H on one carbon, OH on the other → ethanol."
+  },
+  {
+   "q": "The major product of the hydration of propene (CH₃–CH=CH₂) is:",
+   "o": [
+    "2-propanol (CH₃CH(OH)CH₃)",
+    "Propane",
+    "1-propanol (CH₃CH₂CH₂OH)",
+    "Propanal"
+   ],
+   "a": 0,
+   "e": "Markovnikov: ה-H ל-CH₂ הקצה, ה-OH לפחמן האמצעי.",
+   "eEn": "Markovnikov: the H goes to the terminal CH₂, the OH to the middle carbon."
+  },
+  {
+   "q": "Which catalyst is used for the hydrogenation of alkenes?",
+   "o": [
+    "Light",
+    "KMnO₄",
+    "Pt, Ni or Pd",
+    "H₂SO₄"
+   ],
+   "a": 2,
+   "e": "קטליזטור מתכת מעבר. H₂SO₄ משמש ל-hydration.",
+   "eEn": "A transition-metal catalyst. H₂SO₄ is used for hydration."
+  },
+  {
+   "q": "Which statement about alkenes and alkynes is FALSE?",
+   "o": [
+    "They are nonpolar",
+    "They are less dense than water",
+    "They dissolve readily in water",
+    "Those with up to 4 carbons are gases at room temperature"
+   ],
+   "a": 2,
+   "e": "כמו אלקנים: לא קוטביים ← לא מתמוססים במים.",
+   "eEn": "Like alkanes: nonpolar → insoluble in water."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו תגובת סיפוח?",
+    "bins": {
+     "h": "Hydrogenation",
+     "x": "Halogenation",
+     "hx": "Hydrohalogenation",
+     "w": "Hydration"
+    },
+    "items": [
+     [
+      "Alkene + H₂ (Pt)",
+      "h"
+     ],
+     [
+      "Alkene + H₂ (Ni)",
+      "h"
+     ],
+     [
+      "Alkene + H₂ (Pd)",
+      "h"
+     ],
+     [
+      "Alkene + Br₂",
+      "x"
+     ],
+     [
+      "Alkene + Cl₂",
+      "x"
+     ],
+     [
+      "Alkene + HCl",
+      "hx"
+     ],
+     [
+      "Alkene + HBr",
+      "hx"
+     ],
+     [
+      "Alkene + H₂O (H₂SO₄)",
+      "w"
+     ],
+     [
+      "Alkene + H₂O (H⁺)",
+      "w"
+     ],
+     [
+      "Product: an alcohol",
+      "w"
+     ],
+     [
+      "Product: an alkane",
+      "h"
+     ],
+     [
+      "Product: a dihaloalkane",
+      "x"
+     ],
+     [
+      "Product: a haloalkane",
+      "hx"
+     ]
+    ]
+   },
+   {
+    "t": "לאיזו נוסחה כללית זה מתאים?",
+    "bins": {
+     "ane": "CₙH₂ₙ₊₂ (alkane)",
+     "ene": "CₙH₂ₙ (alkene / cycloalkane)",
+     "yne": "CₙH₂ₙ₋₂ (alkyne)"
+    },
+    "items": [
+     [
+      "C₅H₁₂",
+      "ane"
+     ],
+     [
+      "C₇H₁₆",
+      "ane"
+     ],
+     [
+      "C₁₉H₄₀",
+      "ane"
+     ],
+     [
+      "C₂H₄",
+      "ene"
+     ],
+     [
+      "C₆H₁₂",
+      "ene"
+     ],
+     [
+      "C₂₀H₄₀",
+      "ene",
+      "יכול להיות אלקן עם קשר כפול או טבעת."
+     ],
+     [
+      "C₂H₂",
+      "yne"
+     ],
+     [
+      "C₄H₆",
+      "yne"
+     ],
+     [
+      "C₅H₈",
+      "yne"
+     ]
+    ]
+   },
+   {
+    "t": "יש איזומרים cis/trans?",
+    "bins": {
+     "y": "Cis–trans possible",
+     "n": "No cis–trans"
+    },
+    "items": [
+     [
+      "CH₃–CH=CH–CH₃ (2-butene)",
+      "y"
+     ],
+     [
+      "CH₂=CH–CH₃ (propene)",
+      "n",
+      "בפחמן 1 יש שני H זהים."
+     ],
+     [
+      "CH₂=CH₂",
+      "n"
+     ],
+     [
+      "Cl₂C=CH–CH₃",
+      "n"
+     ],
+     [
+      "ClCH=CHCl",
+      "y"
+     ],
+     [
+      "CH₃–CH=CH–CH₂–CH₃ (2-pentene)",
+      "y"
+     ],
+     [
+      "(CH₃)₂C=CH–CH₃",
+      "n"
+     ],
+     [
+      "CH₂=CH–CH₂–CH₃ (1-butene)",
+      "n"
+     ],
+     [
+      "BrCH=CBr–CH₃",
+      "y"
+     ]
+    ]
+   },
+   {
+    "t": "Markovnikov: לאן נוחת ה-Br / Cl / OH?",
+    "bins": {
+     "c2": "The carbon with fewer H",
+     "both": "No preference"
+    },
+    "items": [
+     [
+      "CH₂=CH–CH₃ + HBr",
+      "c2",
+      "ה-H הולך ל-CH₂ (יותר H)."
+     ],
+     [
+      "CH₂=C(CH₃)–CH₃ + HCl",
+      "c2"
+     ],
+     [
+      "CH₂=CH–CH₂–CH₃ + H₂O (H⁺)",
+      "c2"
+     ],
+     [
+      "HC≡C–CH₂–CH₃ + 1 HCl",
+      "c2"
+     ],
+     [
+      "CH₃–CH=CH–CH₂–CH₃ + HBr (C2 vs C3)",
+      "both",
+      "לשני הפחמנים H אחד – אין העדפה."
+     ],
+     [
+      "CH₃–CH=CH–CH₃ + HCl (C2 vs C3)",
+      "both",
+      "אלקן סימטרי – אותו מוצר."
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מתן שם לאלקן או אלקין",
+    "steps": [
+     "Find the longest chain that contains both double-bond carbons",
+     "Number from the end nearest the double bond",
+     "Put the number of the first double-bond carbon before the -ene name",
+     "Locate and name each substituent",
+     "List substituents alphabetically before the base name"
+    ],
+    "note": "אם הקשר הכפול בדיוק באמצע – המתמיר הקרוב מכריע."
+   }
+  ]
+ }
+}

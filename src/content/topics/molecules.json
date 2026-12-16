@@ -1,0 +1,229 @@
+{
+ "id": "molecules",
+ "subject": "bio",
+ "group": "basic",
+ "title": "מולקולות החיים",
+ "en": "1.7 Molecules of Life",
+ "summary": "\n<h3>ארבע המולקולות של החיים</h3>\n<ul>\n<li>כל המולקולות הגדולות החשובות שייכות ל-<b>4 קבוצות</b>: <b>פחמימות, ליפידים, חלבונים, חומצות גרעין</b>.</li>\n<li>שלוש מהן – <b>פחמימות, חלבונים וחומצות גרעין</b> – ענקיות ולכן נקראות <b>macromolecules</b>. (ליפידים – לא.)</li>\n<li>הן <b>polymers</b>: מולקולות ארוכות משרשרת של אבני בניין דומות = <b>monomers</b>. חלק מהמונומרים פועלים גם בעצמם.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצה</th><th>מונומר</th><th>פולימר / דוגמה</th></tr>\n<tr><td><b>Carbohydrates</b></td><td>Monosaccharide (גלוקוז)</td><td>Polysaccharide (עמילן, גליקוגן, צלולוזה)</td></tr>\n<tr><td><b>Proteins</b></td><td>Amino acid</td><td>Polypeptide</td></tr>\n<tr><td><b>Nucleic acids</b></td><td>Nucleotide</td><td>DNA, RNA</td></tr>\n<tr><td><b>Lipids</b></td><td>– (לא פולימרים אמיתיים)</td><td>Fats, phospholipids, steroids</td></tr></table></div>\n\n<h3>בנייה ופירוק</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Dehydration (condensation)</th><th>Hydrolysis</th></tr>\n<tr><td>מה קורה</td><td><b>בנייה</b> – חיבור מונומרים לפולימר (polymerization)</td><td><b>פירוק</b> פולימר למונומרים</td></tr>\n<tr><td>מים</td><td><b>משתחררת</b> מולקולת מים: מונומר אחד נותן <b>OH</b>, השני <b>H</b></td><td><b>נדרשת</b> מולקולת מים: ה-H לאחד, ה-OH לשני</td></tr></table></div>\n<div class=\"tip\"><b>Hydro-lysis</b> = \"פירוק במים\". <b>De-hydration</b> = \"הוצאת מים\".</div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>ליפידים הם <b>לא</b> macromolecules ולא פולימרים אמיתיים.</li>\n<li>Dehydration <b>משחררת</b> מים ובונה; hydrolysis <b>צורכת</b> מים ומפרקת.</li>\n<li>בדהידרציה: OH ממונומר אחד ו-H מהשני.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The four molecules of life</h3>\n<ul>\n<li>All the important large molecules fall into <b>4 classes</b>: <b>carbohydrates, lipids, proteins, nucleic acids</b>.</li>\n<li>Three of them – <b>carbohydrates, proteins and nucleic acids</b> – are huge, so they are called <b>macromolecules</b>. (Lipids are not.)</li>\n<li>They are <b>polymers</b>: long molecules made of a chain of similar building blocks = <b>monomers</b>. Some monomers also have functions of their own.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Class</th><th>Monomer</th><th>Polymer / example</th></tr>\n<tr><td><b>Carbohydrates</b></td><td>Monosaccharide (glucose)</td><td>Polysaccharide (starch, glycogen, cellulose)</td></tr>\n<tr><td><b>Proteins</b></td><td>Amino acid</td><td>Polypeptide</td></tr>\n<tr><td><b>Nucleic acids</b></td><td>Nucleotide</td><td>DNA, RNA</td></tr>\n<tr><td><b>Lipids</b></td><td>– (not true polymers)</td><td>Fats, phospholipids, steroids</td></tr></table></div>\n\n<h3>Building and breaking down</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Dehydration (condensation)</th><th>Hydrolysis</th></tr>\n<tr><td>What happens</td><td><b>Building</b> – monomers joined into a polymer (polymerization)</td><td><b>Breaking</b> a polymer into monomers</td></tr>\n<tr><td>Water</td><td>A water molecule is <b>released</b>: one monomer gives <b>OH</b>, the other <b>H</b></td><td>A water molecule is <b>required</b>: H to one, OH to the other</td></tr></table></div>\n<div class=\"tip\"><b>Hydro-lysis</b> = “splitting with water”. <b>De-hydration</b> = “removing water”.</div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Lipids are <b>not</b> macromolecules and not true polymers.</li>\n<li>Dehydration <b>releases</b> water and builds; hydrolysis <b>uses</b> water and breaks down.</li>\n<li>In dehydration: OH from one monomer and H from the other.</li>\n</ul></div>",
+ "cards": [
+  [
+   "The 4 classes of biological molecules",
+   "Carbohydrates, lipids, proteins, nucleic acids"
+  ],
+  [
+   "Which 3 are macromolecules?",
+   "Carbohydrates, proteins and nucleic acids (not lipids)"
+  ],
+  [
+   "Polymer",
+   "A long molecule of many similar or identical building blocks"
+  ],
+  [
+   "Monomer",
+   "A small repeating unit that builds a polymer"
+  ],
+  [
+   "Monomer of proteins",
+   "Amino acid"
+  ],
+  [
+   "Monomer of nucleic acids",
+   "Nucleotide"
+  ],
+  [
+   "Monomer of carbohydrates",
+   "Monosaccharide"
+  ],
+  [
+   "Dehydration reaction",
+   "Joins monomers and releases a water molecule (OH from one, H from the other)"
+  ],
+  [
+   "Hydrolysis",
+   "Breaks a polymer into monomers using a water molecule"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which class of large biological molecules is NOT considered a macromolecule?",
+   "o": [
+    "Lipids",
+    "Carbohydrates",
+    "Nucleic acids",
+    "Proteins"
+   ],
+   "a": 0,
+   "e": "ליפידים לא פולימרים אמיתיים ולא מספיק גדולים.",
+   "eEn": "Lipids are not true polymers and not large enough."
+  },
+  {
+   "q": "The building blocks of a polymer are called:",
+   "o": [
+    "Monomers",
+    "Polymers",
+    "Macromolecules",
+    "Isomers"
+   ],
+   "a": 0,
+   "e": "מונומרים = אבני הבניין.",
+   "eEn": "Monomers = the building blocks."
+  },
+  {
+   "q": "The monomers of nucleic acids are:",
+   "o": [
+    "Amino acids",
+    "Nucleotides",
+    "Fatty acids",
+    "Monosaccharides"
+   ],
+   "a": 1,
+   "e": "נוקלאוטידים.",
+   "eEn": "Nucleotides."
+  },
+  {
+   "q": "The monomers of proteins are:",
+   "o": [
+    "Nucleotides",
+    "Amino acids",
+    "Glycerol",
+    "Glucose"
+   ],
+   "a": 1,
+   "e": "חומצות אמינו.",
+   "eEn": "Amino acids."
+  },
+  {
+   "q": "A reaction that joins two monomers and releases water is a(n):",
+   "o": [
+    "Oxidation",
+    "Denaturation",
+    "Hydrolysis",
+    "Dehydration reaction"
+   ],
+   "a": 3,
+   "e": "Dehydration/condensation – בונה ומשחרר מים.",
+   "eEn": "Dehydration/condensation – builds and releases water."
+  },
+  {
+   "q": "In a dehydration reaction:",
+   "o": [
+    "Water is added",
+    "One monomer provides –OH and the other provides –H",
+    "Both monomers lose an OH group",
+    "The polymer is broken down"
+   ],
+   "a": 1,
+   "e": "OH מאחד ו-H מהשני יוצרים מים.",
+   "eEn": "OH from one and H from the other form water."
+  },
+  {
+   "q": "Hydrolysis:",
+   "o": [
+    "Builds polymers and releases water",
+    "Happens only in lipids",
+    "Joins amino acids",
+    "Breaks polymers into monomers and requires water"
+   ],
+   "a": 3,
+   "e": "פירוק בעזרת מים – ההפך מדהידרציה.",
+   "eEn": "Breakdown using water – the reverse of dehydration."
+  },
+  {
+   "q": "Digesting starch into glucose in the intestine is an example of:",
+   "o": [
+    "Hydrolysis",
+    "Dehydration",
+    "Polymerization",
+    "Condensation"
+   ],
+   "a": 0,
+   "e": "פירוק פולימר למונומרים = hydrolysis.",
+   "eEn": "Breaking a polymer into monomers = hydrolysis."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה המונומר?",
+    "bins": {
+     "ms": "Monosaccharide",
+     "aa": "Amino acid",
+     "nu": "Nucleotide",
+     "no": "Not a true polymer"
+    },
+    "items": [
+     [
+      "Starch",
+      "ms"
+     ],
+     [
+      "Glycogen",
+      "ms"
+     ],
+     [
+      "Cellulose",
+      "ms"
+     ],
+     [
+      "Polypeptide",
+      "aa"
+     ],
+     [
+      "Enzyme",
+      "aa"
+     ],
+     [
+      "DNA",
+      "nu"
+     ],
+     [
+      "RNA",
+      "nu"
+     ],
+     [
+      "Triglyceride (fat)",
+      "no"
+     ],
+     [
+      "Cholesterol",
+      "no"
+     ]
+    ]
+   },
+   {
+    "t": "בנייה או פירוק?",
+    "bins": {
+     "de": "Dehydration",
+     "hy": "Hydrolysis"
+    },
+    "items": [
+     [
+      "Water is released",
+      "de"
+     ],
+     [
+      "Polymerization",
+      "de"
+     ],
+     [
+      "Two glucose molecules join into maltose",
+      "de"
+     ],
+     [
+      "Water is required",
+      "hy"
+     ],
+     [
+      "Digestion of proteins into amino acids",
+      "hy"
+     ],
+     [
+      "Breaking a polymer into monomers",
+      "hy"
+     ]
+    ]
+   }
+  ]
+ }
+}

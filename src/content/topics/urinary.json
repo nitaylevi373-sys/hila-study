@@ -1,0 +1,536 @@
+{
+ "id": "urinary",
+ "subject": "bio",
+ "group": "sys",
+ "title": "מערכת השתן",
+ "en": "2.5 The Urinary System",
+ "summary": "\n<h3>מבנה המערכת</h3>\n<ul>\n<li><b>2 kidneys</b> מייצרות שתן ← <b>2 ureters</b> ← <b>urinary bladder</b> (עד ~800 מ\"ל) ← <b>urethra</b>.</li>\n<li>שני sphincters ביציאה מהשלפוחית: <b>internal</b> – שריר חלק, לא רצוני (מערכת אוטונומית); <b>external</b> – שריר שלד, <b>רצוני</b> (מערכת סומטית).</li>\n<li><b>Urethra</b>: בגבר ארוכה, עוברת בפין ומוליכה גם שתן וגם זרע. באישה קצרה, רק שתן, ופתחה מעל פתח הנרתיק. האורך הארוך בגבר מקשה על חדירת חיידקים ← <b>דלקות שלפוחית שכיחות יותר בנשים</b>.</li>\n</ul>\n<h3>תפקידי הכליה</h3>\n<ul>\n<li><b>הפרשת פסולת</b>: <b>nitrogenous wastes</b> – <b>urea ו-ammonia</b> (deamination של חומצות אמינו), <b>creatinine</b> (creatine phosphate), <b>uric acid</b> (חומצות גרעין), <b>urobilin</b> (hemoglobin). וגם תרופות ורעלים.</li>\n<li>ויסות <b>יונים</b> בדם: Na⁺, K⁺, Ca²⁺, Cl⁻, HPO₄²⁻.</li>\n<li>ויסות <b>pH</b>: מפרישות H⁺ במשתנה ושומרות <b>bicarbonate</b>.</li>\n<li>ויסות <b>נפח דם</b> (שימור או הפרשת מים) ו<b>לחץ דם</b> – באמצעות האנזים <b>renin</b>.</li>\n<li>שמירה על <b>osmolarity</b> של הדם ~<b>300 mOsm/L</b>.</li>\n<li><b>הורמונים</b>: <b>calcitriol</b> (צורה פעילה של ויטמין D, סידן) ו-<b>erythropoietin</b>.</li>\n</ul>\n<h3>מבנה הכליה</h3>\n<ul>\n<li>מתחת ל-diaphragm, כגודל אגרוף, כמו שעועית. עטופה ב-<b>renal capsule</b>.</li>\n<li><b>Renal cortex</b> (חיצוני) ו-<b>renal medulla</b> (פנימי) שמכיל 8–10 <b>renal pyramids</b>; בין הפירמידות <b>renal columns</b>; קצה כל פירמידה = <b>renal papilla</b> עם נקבים של <b>collecting ducts</b>. השתן זורם ל-<b>renal pelvis</b> (משפך).</li>\n</ul>\n<h3>Nephron</h3>\n<ul>\n<li>עד מיליון ליחידות תפקודיות בכל כליה. 4 אזורים: <b>renal corpuscle</b> (<b>glomerulus</b> + <b>Bowman's capsule</b>) ← <b>proximal tubule</b> ← <b>loop of Henle</b> ← <b>distal tubule</b> ← collecting duct.</li>\n</ul>\n<h3>אספקת דם</h3>\n<div class=\"formula\">Renal artery → afferent arteriole → glomerulus → efferent arteriole → peritubular capillaries / vasa recta → renal vein</div>\n<ul>\n<li><b>Peritubular capillaries</b> סובבים את הצינוריות; <b>vasa recta</b> – נימי \"סיכת ראש\" שמשרתים את ה-medulla ואת ה-loop of Henle.</li>\n</ul>\n<h3>3 תהליכי יצירת שתן</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תהליך</th><th>מה קורה</th></tr>\n<tr><td><b>Glomerular filtration</b></td><td>מים וחומרים מומסים עוברים מהנימים ל-Bowman's capsule</td></tr>\n<tr><td><b>Tubular reabsorption</b></td><td>~99% מהמים וחומרים שימושיים חוזרים ל-peritubular capillaries</td></tr>\n<tr><td><b>Tubular secretion</b></td><td>פסולת, תרופות ויונים עודפים מהנימים אל הצינורית</td></tr></table></div>\n<h3>1. סינון</h3>\n<ul>\n<li>לחץ גבוה בנימי ה-glomerulus דוחף יותר מ-10% מהפלזמה. סינון לפי <b>גודל</b>: חלבוני פלזמה ותאים נשארים בדם.</li>\n<li>דופן ה-Bowman's capsule צמודה לנימים – תאי אפיתל מיוחדים, <b>podocytes</b>.</li>\n<li><b>GFR</b> = כמות הסינון בדקה: ~<b>125 mL/min</b> בגברים, ~<b>105</b> בנשים.</li>\n</ul>\n<h3>2. ספיגה חוזרת</h3>\n<ul>\n<li>~<b>180 ליטר</b> ביום מסוננים (פי 4.5 מכל הנוזל בגוף); ~<b>99%</b> נספג ונשארים ~<b>1.5 ליטר</b> שתן.</li>\n<li>תאי הצינורית: הרבה <b>microvilli</b> (שטח) והרבה <b>mitochondria</b> (אנרגיה להעברה פעילה).</li>\n<li>~<b>65%</b> נספג ב-<b>proximal convoluted tubule</b>: גלוקוז, חומצות אמינו וויטמינים נספגים <b>לגמרי</b>; Na, Cl, bicarbonate ו-K חלקית. ההמשך ב-loop of Henle וב-distal tubule.</li>\n</ul>\n<h3>3. הפרשה</h3>\n<ul>\n<li>בעיקר ב-<b>distal convoluted tubule</b>: K⁺, H⁺, NH₄⁺, ו-creatinine; תרופות כמו penicillin.</li>\n<li>הפרשת H⁺ ב-collecting ducts ← ויסות pH: דם חומצי מדי ← יותר H⁺ לשתן.</li>\n</ul>\n<h3>Osmolarity לאורך ה-nephron</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>אזור</th><th>Osmolarity</th></tr>\n<tr><td>כניסה ל-proximal tubule</td><td>300 mOsm/L (כמו הפלזמה)</td></tr>\n<tr><td><b>Descending</b> loop (חדיר למים, לא ליונים)</td><td>עולה עד <b>1200</b></td></tr>\n<tr><td><b>Ascending</b> loop (חדיר ליונים, לא למים)</td><td>יורד ל-100–200</td></tr>\n<tr><td>Distal tubule + collecting duct</td><td>משתנה, לפי הורמונים</td></tr></table></div>\n<h3>סוגי nephrons</h3>\n<ul>\n<li><b>Cortical</b> – 85%, glomeruli קטנים, בעיקר ב-cortex.</li>\n<li><b>Juxtamedullary</b> – 15%, glomeruli גדולים, loop of Henle ארוך שחודר עמוק ל-medulla ← <b>שתן מרוכז יותר</b>.</li>\n</ul>\n<h3>השתן</h3>\n<ul>\n<li>צבע צהוב-ענבר; כהה ← התייבשות; <b>אדום</b> ← RBC (נזק כלייתי). ריח מתקתק/פירותי בחולי סוכרת (ketones או גלוקוז).</li>\n<li><b>pH</b>: 4.6–8, ממוצע ~6.0.</li>\n<li>&gt;95% מים. סדר ריכוזים: Urea (9.3 g/L) &gt; Chloride &gt; Sodium &gt; Potassium &gt; Creatinine.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>שם</th><th>משמעות</th></tr>\n<tr><td><b>Proteinuria</b></td><td>חלבון בשתן, לרוב glomeruli דולפים/פגועים</td></tr>\n<tr><td><b>Oliguria</b></td><td>כמות שתן קטנה מהרגיל (הלם, נזק כלייתי)</td></tr>\n<tr><td><b>Polyuria</b></td><td>כמות גדולה מהרגיל, לרוב סוכרת</td></tr>\n<tr><td><b>Dysuria</b></td><td>מתן שתן כואב, לרוב UTI</td></tr>\n<tr><td><b>Hematuria</b></td><td>RBC בשתן (זיהום, פגיעה)</td></tr>\n<tr><td><b>Glycosuria</b></td><td>גלוקוז בשתן – עודף גלוקוז בסוכרת מעבר ליכולת הספיגה ב-proximal tubule</td></tr></table></div>\n<h3>בקרה הורמונלית</h3>\n<ul>\n<li><b>ADH (vasopressin)</b> – מה-<b>posterior pituitary</b>; נקשר לתאי ה-collecting duct ← <b>aquaporins</b> מוכנסים לממברנה ← יותר ספיגת מים ← פחות שתן.</li>\n<li><b>RAAS</b> (renin–angiotensin–aldosterone) – מגיב לירידה בנפח ולחץ הדם ע\"י הגברת ספיגת מים ו-Na⁺. מערב את ה-<b>juxtaglomerular apparatus (JGA)</b>: תאים ליד ה-afferent arteriole וה-distal tubule.</li>\n</ul>\n<h3>מחלות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה / תסמינים</th></tr>\n<tr><td><b>Kidney stones</b></td><td>משקעי מינרלים ומלחים בכליה (שתן מרוכז); כאב גב תחתון, דם בשתן, בחילה; לרוב עוברות לבד, לפעמים ניתוח</td></tr>\n<tr><td><b>Renal failure</b></td><td>ירידה בסינון; creatinine גבוה בדם; מתחת ל-10% תפקוד – dialysis או השתלה</td></tr>\n<tr><td><b>Diabetes insipidus</b></td><td>קשור ל-vasopressin; צמא תמידי ושתן עד 20 ליטר ביום</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>גלוקוז נספג כולו ב-proximal tubule; glycosuria מופיע רק כשהספיגה חרגה.</li>\n<li>Descending loop – חדיר למים; ascending – חדיר ליונים.</li>\n<li>ADH ← aquaporins ← פחות שתן; הוא משתחרר מה-posterior pituitary (נוצר ב-hypothalamus).</li>\n<li>Efferent מוביל דם <b>מ</b>-glomerulus ולנימים סביב-צינוריות.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Structure of the system</h3>\n<ul>\n<li><b>2 kidneys</b> make urine → <b>2 ureters</b> → <b>urinary bladder</b> (up to ~800 mL) → <b>urethra</b>.</li>\n<li>Two sphincters at the bladder exit: <b>internal</b> – smooth muscle, involuntary (autonomic); <b>external</b> – skeletal muscle, <b>voluntary</b> (somatic).</li>\n<li><b>Urethra</b>: in males long, passes through the penis, carries both urine and semen. In females short, only urine, opening just above the vagina. The long male urethra discourages bacteria → <b>bladder infections are more common in females</b>.</li>\n</ul>\n<h3>Functions of the kidney</h3>\n<ul>\n<li><b>Excretion of wastes</b>: <b>nitrogenous wastes</b> – <b>urea and ammonia</b> (deamination of amino acids), <b>creatinine</b> (creatine phosphate), <b>uric acid</b> (nucleic acids), <b>urobilin</b> (hemoglobin). Also drugs and toxins.</li>\n<li>Regulating blood <b>ions</b>: Na⁺, K⁺, Ca²⁺, Cl⁻, HPO₄²⁻.</li>\n<li>Regulating <b>pH</b>: excrete variable H⁺ and conserve <b>bicarbonate</b>.</li>\n<li>Regulating <b>blood volume</b> (keeping or losing water) and <b>blood pressure</b> – by the enzyme <b>renin</b>.</li>\n<li>Maintaining blood <b>osmolarity</b> ~<b>300 mOsm/L</b>.</li>\n<li><b>Hormones</b>: <b>calcitriol</b> (active vitamin D, calcium) and <b>erythropoietin</b>.</li>\n</ul>\n<h3>Structure of the kidney</h3>\n<ul>\n<li>Below the diaphragm, fist-sized, bean-shaped. Surrounded by the <b>renal capsule</b>.</li>\n<li><b>Renal cortex</b> (outer) and <b>renal medulla</b> (inner) containing 8–10 <b>renal pyramids</b>; <b>renal columns</b> between them; each pyramid tip = <b>renal papilla</b> with pores of <b>collecting ducts</b>. Urine drains into the <b>renal pelvis</b> (funnel).</li>\n</ul>\n<h3>Nephron</h3>\n<ul>\n<li>Up to a million functional units per kidney. 4 regions: <b>renal corpuscle</b> (<b>glomerulus</b> + <b>Bowman’s capsule</b>) → <b>proximal tubule</b> → <b>loop of Henle</b> → <b>distal tubule</b> → collecting duct.</li>\n</ul>\n<h3>Blood supply</h3>\n<div class=\"formula\">Renal artery → afferent arteriole → glomerulus → efferent arteriole → peritubular capillaries / vasa recta → renal vein</div>\n<ul>\n<li><b>Peritubular capillaries</b> surround the tubules; <b>vasa recta</b> – hairpin capillaries serving the medulla and loop of Henle.</li>\n</ul>\n<h3>The 3 processes of urine formation</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Process</th><th>What happens</th></tr>\n<tr><td><b>Glomerular filtration</b></td><td>Water and solutes move from capillaries into Bowman’s capsule</td></tr>\n<tr><td><b>Tubular reabsorption</b></td><td>~99% of water and useful solutes return to peritubular capillaries</td></tr>\n<tr><td><b>Tubular secretion</b></td><td>Wastes, drugs and excess ions pass from capillaries into the tubule</td></tr></table></div>\n<h3>1. Filtration</h3>\n<ul>\n<li>High pressure in the glomerular capillaries forces &gt;10% of the plasma out. Filtration is by <b>size</b>: plasma proteins and cells stay in the blood.</li>\n<li>The Bowman’s capsule wall touching the capillaries is made of special epithelial cells, <b>podocytes</b>.</li>\n<li><b>GFR</b> = filtrate formed per minute: ~<b>125 mL/min</b> in males, ~<b>105</b> in females.</li>\n</ul>\n<h3>2. Reabsorption</h3>\n<ul>\n<li>~<b>180 L</b> filtered per day (4.5× the body’s fluid); ~<b>99%</b> reabsorbed, leaving ~<b>1.5 L</b> of urine.</li>\n<li>Tubule cells: abundant <b>microvilli</b> (area) and many <b>mitochondria</b> (energy for active transport).</li>\n<li>~<b>65%</b> is reabsorbed in the <b>proximal convoluted tubule</b>: glucose, amino acids and vitamins are reabsorbed <b>completely</b>; Na, Cl, bicarbonate and K partially. It continues in the loop of Henle and distal tubule.</li>\n</ul>\n<h3>3. Secretion</h3>\n<ul>\n<li>Mainly in the <b>distal convoluted tubule</b>: K⁺, H⁺, NH₄⁺ and creatinine; drugs such as penicillin.</li>\n<li>H⁺ secretion in collecting ducts regulates pH: blood too acidic → more H⁺ into urine.</li>\n</ul>\n<h3>Osmolarity along the nephron</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Region</th><th>Osmolarity</th></tr>\n<tr><td>Entering the proximal tubule</td><td>300 mOsm/L (same as plasma)</td></tr>\n<tr><td><b>Descending</b> loop (permeable to water, not ions)</td><td>rises to <b>1200</b></td></tr>\n<tr><td><b>Ascending</b> loop (permeable to ions, not water)</td><td>falls to 100–200</td></tr>\n<tr><td>Distal tubule + collecting duct</td><td>variable, set by hormones</td></tr></table></div>\n<h3>Types of nephrons</h3>\n<ul>\n<li><b>Cortical</b> – 85%, small glomeruli, mostly in the cortex.</li>\n<li><b>Juxtamedullary</b> – 15%, large glomeruli, long loops of Henle reaching deep into the medulla → <b>more concentrated urine</b>.</li>\n</ul>\n<h3>Urine</h3>\n<ul>\n<li>Yellow-amber; dark → dehydration; <b>red</b> → RBCs (kidney damage). Sweet/fruity smell in diabetics (ketones or glucose).</li>\n<li><b>pH</b>: 4.6–8, average ~6.0.</li>\n<li>&gt;95% water. Order of concentration: Urea (9.3 g/L) &gt; Chloride &gt; Sodium &gt; Potassium &gt; Creatinine.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>Meaning</th></tr>\n<tr><td><b>Proteinuria</b></td><td>Protein in urine, often leaky/damaged glomeruli</td></tr>\n<tr><td><b>Oliguria</b></td><td>Abnormally small urine amount (shock, kidney damage)</td></tr>\n<tr><td><b>Polyuria</b></td><td>Abnormally large amount, often diabetes</td></tr>\n<tr><td><b>Dysuria</b></td><td>Painful urination, often UTI</td></tr>\n<tr><td><b>Hematuria</b></td><td>RBCs in urine (infection, injury)</td></tr>\n<tr><td><b>Glycosuria</b></td><td>Glucose in urine – excess glucose in diabetes beyond what the proximal tubule can reabsorb</td></tr></table></div>\n<h3>Hormonal control</h3>\n<ul>\n<li><b>ADH (vasopressin)</b> – from the <b>posterior pituitary</b>; binds collecting-duct cells → <b>aquaporins</b> inserted into the membrane → more water reabsorption → less urine.</li>\n<li><b>RAAS</b> (renin–angiotensin–aldosterone) – responds to a fall in blood volume and pressure by increasing water and Na⁺ reabsorption. Involves the <b>juxtaglomerular apparatus (JGA)</b>: cells near the afferent arteriole and distal tubule.</li>\n</ul>\n<h3>Diseases</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>What / symptoms</th></tr>\n<tr><td><b>Kidney stones</b></td><td>Hard mineral and salt deposits in the kidney (too-concentrated urine); lower back pain, blood in urine, nausea; usually passed, sometimes surgery</td></tr>\n<tr><td><b>Renal failure</b></td><td>Decreased filtration; high blood creatinine; below 10% function – dialysis or transplant</td></tr>\n<tr><td><b>Diabetes insipidus</b></td><td>Linked to vasopressin; constant thirst and up to 20 L of urine a day</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Glucose is fully reabsorbed in the proximal tubule; glycosuria appears only when that capacity is exceeded.</li>\n<li>Descending loop – permeable to water; ascending – permeable to ions.</li>\n<li>ADH → aquaporins → less urine; released from the posterior pituitary (made in the hypothalamus).</li>\n<li>The efferent arteriole carries blood <b>away from</b> the glomerulus to the peritubular capillaries.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Path of urine",
+   "Kidney → ureter → urinary bladder → urethra"
+  ],
+  [
+   "Internal vs. external urethral sphincter",
+   "Internal: smooth muscle, involuntary (autonomic)\nExternal: skeletal muscle, voluntary (somatic)"
+  ],
+  [
+   "Why are bladder infections more common in females?",
+   "Short urethra – the long male urethra discourages bacterial entry"
+  ],
+  [
+   "Nitrogenous wastes in urine",
+   "Urea, ammonia, creatinine, uric acid, urobilin"
+  ],
+  [
+   "Source of each nitrogenous waste",
+   "Urea/ammonia: deamination of amino acids\nCreatinine: creatine phosphate\nUric acid: nucleic acids\nUrobilin: hemoglobin"
+  ],
+  [
+   "Kidney hormones",
+   "Calcitriol (active vitamin D) and erythropoietin; also the enzyme renin"
+  ],
+  [
+   "Normal blood osmolarity",
+   "~300 mOsm/L"
+  ],
+  [
+   "Kidney layers",
+   "Renal capsule → cortex (outer) → medulla (inner, with renal pyramids)"
+  ],
+  [
+   "Renal papilla",
+   "Tip of a pyramid with pores of collecting ducts; drains into the renal pelvis"
+  ],
+  [
+   "Functional unit of the kidney",
+   "Nephron (up to 1 million per kidney)"
+  ],
+  [
+   "4 regions of the nephron",
+   "Renal corpuscle, proximal tubule, loop of Henle, distal tubule"
+  ],
+  [
+   "Renal corpuscle consists of…",
+   "Glomerulus + Bowman's (glomerular) capsule"
+  ],
+  [
+   "Blood flow through the kidney",
+   "Renal artery → afferent arteriole → glomerulus → efferent arteriole → peritubular capillaries/vasa recta → renal vein"
+  ],
+  [
+   "Vasa recta",
+   "Hairpin capillaries serving the renal medulla and loop of Henle"
+  ],
+  [
+   "3 processes of urine formation",
+   "Glomerular filtration, tubular reabsorption, tubular secretion"
+  ],
+  [
+   "Glomerular filtration – what determines it?",
+   "Pressure forces plasma out by size; plasma proteins and cells stay in the blood"
+  ],
+  [
+   "Podocytes",
+   "Specialized epithelial cells of Bowman's capsule wall in contact with glomerular capillaries"
+  ],
+  [
+   "GFR average",
+   "125 mL/min in males, 105 mL/min in females"
+  ],
+  [
+   "Daily filtrate vs. urine volume",
+   "~180 L filtered/day; ~99% reabsorbed; ~1.5 L excreted"
+  ],
+  [
+   "Why are renal tubule cells good at reabsorption?",
+   "Many microvilli (surface area) and mitochondria (energy for active transport)"
+  ],
+  [
+   "Reabsorption in the proximal convoluted tubule",
+   "~65% of filtrate; glucose, amino acids, vitamins fully reabsorbed; Na, Cl, bicarbonate, K partly"
+  ],
+  [
+   "Tubular secretion – where and what?",
+   "Mainly distal convoluted tubule: K⁺, H⁺, NH₄⁺, creatinine, drugs like penicillin"
+  ],
+  [
+   "Kidneys and blood pH",
+   "Secrete H⁺ into urine and conserve bicarbonate"
+  ],
+  [
+   "Descending vs. ascending loop of Henle",
+   "Descending: permeable to water, not ions → osmolarity rises to 1200\nAscending: permeable to ions, not water → falls to 100–200"
+  ],
+  [
+   "Cortical vs. juxtamedullary nephrons",
+   "Cortical (85%): small glomeruli, in cortex\nJuxtamedullary (15%): long loop of Henle deep in medulla → concentrated urine"
+  ],
+  [
+   "Normal urine pH",
+   "4.6–8, average ~6.0"
+  ],
+  [
+   "Most abundant solute in urine",
+   "Urea (9.3 g/L); urine is > 95% water"
+  ],
+  [
+   "Proteinuria / hematuria / glycosuria",
+   "Protein / red blood cells / glucose in the urine"
+  ],
+  [
+   "Oliguria vs. polyuria",
+   "Oliguria: abnormally little urine\nPolyuria: abnormally large amount (often diabetes)"
+  ],
+  [
+   "Dysuria",
+   "Painful urination, often from a UTI"
+  ],
+  [
+   "ADH (vasopressin) – action",
+   "From the posterior pituitary; inserts aquaporins in collecting ducts → more water reabsorbed → less urine"
+  ],
+  [
+   "RAAS",
+   "Renin–angiotensin–aldosterone system; responds to low blood volume/pressure by increasing water and Na⁺ reabsorption"
+  ],
+  [
+   "Juxtaglomerular apparatus (JGA)",
+   "Cells of the afferent arteriole and distal tubule; part of RAAS"
+  ],
+  [
+   "Kidney stones",
+   "Hard deposits of minerals and salts; back pain, hematuria"
+  ],
+  [
+   "Diabetes insipidus",
+   "Vasopressin-related; constant thirst, up to 20 L of urine a day"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The structure that carries urine from the kidney to the bladder is the:",
+   "o": [
+    "Urethra",
+    "Ureter",
+    "Collecting duct",
+    "Renal vein"
+   ],
+   "a": 1,
+   "e": "Kidney → ureter → bladder → urethra.",
+   "eEn": "Kidney → ureter → bladder → urethra."
+  },
+  {
+   "q": "The external urethral sphincter is controlled:",
+   "o": [
+    "By the hormone ADH",
+    "Only by the spinal reflex",
+    "Involuntarily, since it is smooth muscle",
+    "Voluntarily, since it is skeletal muscle"
+   ],
+   "a": 3,
+   "e": "Internal – שריר חלק, אוטונומי; external – שריר שלד, סומטי.",
+   "eEn": "Internal – smooth, autonomic; external – skeletal, somatic."
+  },
+  {
+   "q": "Which of the following is NOT a nitrogenous waste?",
+   "o": [
+    "Uric acid",
+    "Creatinine",
+    "Glucose",
+    "Urea"
+   ],
+   "a": 2,
+   "e": "Urea, ammonia, creatinine, uric acid ו-urobilin מכילים חנקן.",
+   "eEn": "Urea, ammonia, creatinine, uric acid and urobilin contain nitrogen."
+  },
+  {
+   "q": "Uric acid originates from the breakdown of:",
+   "o": [
+    "Nucleic acids",
+    "Hemoglobin",
+    "Creatine phosphate",
+    "Fatty acids"
+   ],
+   "a": 0,
+   "e": "Creatinine – creatine phosphate; urobilin – hemoglobin.",
+   "eEn": "Creatinine – creatine phosphate; urobilin – hemoglobin."
+  },
+  {
+   "q": "Which hormone made by the kidney stimulates red blood cell production?",
+   "o": [
+    "ADH",
+    "Calcitriol",
+    "Erythropoietin",
+    "Aldosterone"
+   ],
+   "a": 2,
+   "e": "Calcitriol קשור לסידן.",
+   "eEn": "Calcitriol relates to calcium."
+  },
+  {
+   "q": "The enzyme renin is released to:",
+   "o": [
+    "Digest proteins in urine",
+    "Raise blood pressure",
+    "Lower blood pressure",
+    "Reabsorb glucose"
+   ],
+   "a": 1,
+   "e": "Renin מפעיל את מערכת ה-RAAS.",
+   "eEn": "Renin activates the RAAS."
+  },
+  {
+   "q": "The outer region of the kidney is the:",
+   "o": [
+    "Pelvis",
+    "Medulla",
+    "Cortex",
+    "Papilla"
+   ],
+   "a": 2,
+   "e": "Medulla פנימי, ובו pyramids.",
+   "eEn": "The medulla is inner and contains the pyramids."
+  },
+  {
+   "q": "The functional unit of the kidney is the:",
+   "o": [
+    "Calyx",
+    "Renal pyramid",
+    "Nephron",
+    "Glomerulus only"
+   ],
+   "a": 2,
+   "e": "עד מיליון nephrons בכליה.",
+   "eEn": "Up to a million nephrons per kidney."
+  },
+  {
+   "q": "Blood leaves the glomerulus through the:",
+   "o": [
+    "Efferent arteriole",
+    "Afferent arteriole",
+    "Vasa recta",
+    "Renal vein directly"
+   ],
+   "a": 0,
+   "e": "Efferent ← peritubular capillaries.",
+   "eEn": "Efferent → peritubular capillaries."
+  },
+  {
+   "q": "Filtration in the glomerulus is based mainly on:",
+   "o": [
+    "Active transport",
+    "Osmosis through aquaporins",
+    "Electrical charge only",
+    "Size of the molecules"
+   ],
+   "a": 3,
+   "e": "חלבוני פלזמה ותאים גדולים מדי.",
+   "eEn": "Plasma proteins and cells are too large."
+  },
+  {
+   "q": "The average adult GFR in males is about:",
+   "o": [
+    "12.5 mL/min",
+    "1500 mL/min",
+    "1.25 L/min",
+    "125 mL/min"
+   ],
+   "a": 3,
+   "e": "כ-180 ליטר ביום.",
+   "eEn": "About 180 L per day."
+  },
+  {
+   "q": "About what percentage of filtered water is reabsorbed?",
+   "o": [
+    "99%",
+    "50%",
+    "75%",
+    "10%"
+   ],
+   "a": 0,
+   "e": "~1.5 ליטר שתן ליום.",
+   "eEn": "~1.5 L of urine per day."
+  },
+  {
+   "q": "Most of the filtrate (about 65%) is reabsorbed in the:",
+   "o": [
+    "Distal convoluted tubule",
+    "Proximal convoluted tubule",
+    "Ureter",
+    "Collecting duct"
+   ],
+   "a": 1,
+   "e": "גלוקוז וחומצות אמינו נספגים שם לחלוטין.",
+   "eEn": "Glucose and amino acids are completely reabsorbed there."
+  },
+  {
+   "q": "Glucose appears in urine (glycosuria) when:",
+   "o": [
+    "Plasma glucose exceeds the tubule's reabsorption capacity",
+    "ADH is absent",
+    "The glomerulus is too small",
+    "The loop of Henle is too short"
+   ],
+   "a": 0,
+   "e": "למשל בסוכרת.",
+   "eEn": "For example in diabetes."
+  },
+  {
+   "q": "Tubular secretion mainly occurs in the:",
+   "o": [
+    "Distal convoluted tubule",
+    "Proximal convoluted tubule only",
+    "Renal pelvis",
+    "Bowman's capsule"
+   ],
+   "a": 0,
+   "e": "H⁺, K⁺, creatinine ותרופות מופרשים.",
+   "eEn": "H⁺, K⁺, creatinine and drugs are secreted."
+  },
+  {
+   "q": "The descending limb of the loop of Henle is permeable to:",
+   "o": [
+    "Water but not ions",
+    "Neither",
+    "Ions but not water",
+    "Both"
+   ],
+   "a": 0,
+   "e": "המים יוצאים ← osmolarity עולה ל-1200.",
+   "eEn": "Water leaves → osmolarity rises to 1200."
+  },
+  {
+   "q": "Juxtamedullary nephrons produce more concentrated urine because they have:",
+   "o": [
+    "Thicker capsules",
+    "No glomerulus",
+    "Larger collecting ducts",
+    "Long loops of Henle reaching deep into the medulla"
+   ],
+   "a": 3,
+   "e": "הם 15% בלבד, והם בעלי glomeruli גדולים.",
+   "eEn": "They are only 15% and have large glomeruli."
+  },
+  {
+   "q": "Red urine most likely indicates:",
+   "o": [
+    "Dehydration",
+    "High ketones",
+    "Red blood cells in the urine",
+    "Excess protein"
+   ],
+   "a": 2,
+   "e": "Dark – התייבשות; red – RBC.",
+   "eEn": "Dark – dehydration; red – RBCs."
+  },
+  {
+   "q": "ADH increases water reabsorption by:",
+   "o": [
+    "Increasing GFR",
+    "Blocking renin",
+    "Inserting aquaporins in collecting duct cells",
+    "Secreting bicarbonate"
+   ],
+   "a": 2,
+   "e": "ADH מהיפופיזה האחורית.",
+   "eEn": "ADH comes from the posterior pituitary."
+  },
+  {
+   "q": "A person who produces up to 20 L of urine daily and is constantly thirsty may have:",
+   "o": [
+    "Kidney stones",
+    "Oliguria",
+    "Glomerulonephritis only",
+    "Diabetes insipidus"
+   ],
+   "a": 3,
+   "e": "הבעיה קשורה ל-vasopressin.",
+   "eEn": "The problem relates to vasopressin."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה מבנה במערכת השתן?",
+    "bins": {
+     "kid": "Inside the kidney (nephron)",
+     "out": "Outside the kidney"
+    },
+    "items": [
+     [
+      "Glomerulus",
+      "kid"
+     ],
+     [
+      "Bowman’s capsule",
+      "kid"
+     ],
+     [
+      "Proximal convoluted tubule",
+      "kid"
+     ],
+     [
+      "Loop of Henle",
+      "kid"
+     ],
+     [
+      "Collecting duct",
+      "kid"
+     ],
+     [
+      "Ureter",
+      "out"
+     ],
+     [
+      "Urinary bladder",
+      "out"
+     ],
+     [
+      "Urethra",
+      "out"
+     ]
+    ]
+   },
+   {
+    "t": "סינון, ספיגה חוזרת או הפרשה?",
+    "bins": {
+     "fil": "Filtration",
+     "rea": "Reabsorption",
+     "sec": "Secretion"
+    },
+    "items": [
+     [
+      "Occurs in the glomerulus",
+      "fil"
+     ],
+     [
+      "Driven by blood pressure",
+      "fil"
+     ],
+     [
+      "Water and small solutes leave the blood",
+      "fil"
+     ],
+     [
+      "Glucose returns to the blood",
+      "rea"
+     ],
+     [
+      "Most water is returned in the proximal tubule",
+      "rea"
+     ],
+     [
+      "Back into the peritubular capillaries",
+      "rea"
+     ],
+     [
+      "Drugs and H⁺ move into the tubule",
+      "sec"
+     ],
+     [
+      "Blood to filtrate",
+      "sec"
+     ]
+    ]
+   },
+   {
+    "t": "איזה הורמון משפיע על הכליה?",
+    "bins": {
+     "adh": "ADH",
+     "ald": "Aldosterone",
+     "epo": "Erythropoietin"
+    },
+    "items": [
+     [
+      "Increases water reabsorption",
+      "adh"
+     ],
+     [
+      "Released by the posterior pituitary",
+      "adh"
+     ],
+     [
+      "Makes concentrated urine",
+      "adh"
+     ],
+     [
+      "Increases Na⁺ reabsorption",
+      "ald"
+     ],
+     [
+      "Released by the adrenal cortex",
+      "ald"
+     ],
+     [
+      "Raises blood pressure and volume",
+      "ald"
+     ],
+     [
+      "Made by the kidney",
+      "epo"
+     ],
+     [
+      "Stimulates red blood cell production",
+      "epo"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול השתן",
+    "steps": [
+     "Nephron",
+     "Collecting duct",
+     "Renal pelvis",
+     "Ureter",
+     "Urinary bladder",
+     "Urethra"
+    ],
+    "note": "השופכן מוביל מהכליה לשלפוחית."
+   }
+  ]
+ }
+}

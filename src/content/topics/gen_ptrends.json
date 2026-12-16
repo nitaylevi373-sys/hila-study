@@ -1,0 +1,446 @@
+{
+ "id": "gen_ptrends",
+ "subject": "chem",
+ "group": "atom",
+ "title": "מגמות מחזוריות",
+ "en": "C1.6 Periodic Trends",
+ "summary": "\n<h3>רדיוס אטומי</h3>\n<ul>\n<li>בתוך קבוצה: <b>גדל ממעלה למטה</b> (שכבות נוספות, רחוקות מהגרעין).</li>\n<li>בתוך מחזור: <b>גדל מימין לשמאל</b> (פחות פרוטונים, משיכה חלשה יותר לאלקטרונים החיצוניים).</li>\n</ul>\n\n<h3>רדיוס יוני</h3>\n<ul>\n<li><b>קטיון קטן</b> מהאטום (איבד שכבה חיצונית). לדוגמה Na⁺ &lt; Na.</li>\n<li><b>אניון גדול</b> מהאטום (דחייה גדולה יותר בין האלקטרונים). לדוגמה Cl⁻ &gt; Cl.</li>\n</ul>\n\n<h3>אנרגיית יינון (Ionization energy)</h3>\n<ul>\n<li>האנרגיה הדרושה להסרת אלקטרון חיצוני אחד.</li>\n<li>עולה <b>כלפי מעלה</b> בקבוצה ו<b>משמאל לימין</b> במחזור. נמוכה במתכות וגבוהה באל-מתכות.</li>\n<li>אנרגיית היינון הראשונה נמוכה מהשנייה, והשנייה מהשלישית וכן הלאה.</li>\n<li><b>קפיצה גדולה</b> מתרחשת כשמסירים אלקטרון משכבה פנימית (שוברים אוקטט).</li>\n</ul>\n<div class=\"tip\">דוגמה: 738, 1451, 7733, 10,543 kJ/mol. הקפיצה אחרי האלקטרון השני → ל-X יש <b>2 אלקטרוני ערכיות</b> → <b>Mg</b>.</div>\n\n<div class=\"tw\"><table class=\"t\"><tr><th>תכונה</th><th>במורד קבוצה</th><th>משמאל לימין במחזור</th></tr>\n<tr><td>רדיוס אטומי</td><td>גדל</td><td>קטן</td></tr>\n<tr><td>אנרגיית יינון</td><td>קטנה</td><td>גדלה</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>הרדיוס הגדול ביותר: שמאל-תחתון. אנרגיית היינון הנמוכה ביותר: גם שמאל-תחתון (למשל K &lt; Na &lt; Li).</li>\n<li>הקפיצה באנרגיות היינון מגלה את מספר אלקטרוני הערכיות.</li>\n</ul></div>\n<h3>עוד פרטים מהשיעור</h3>\n<ul>\n<li>אנרגיית יינון בקבוצה עולה כלפי מעלה, כי אלקטרונים קרובים לגרעין נמשכים חזק יותר.</li>\n<li>בכל יסוד, אנרגיית היינון הבאה גדולה מהקודמת. הקפיצה הגדולה מראה כמה אלקטרוני ערכיות יש.</li>\n</ul>",
+ "summaryEn": "\n<h3>Atomic radius</h3>\n<ul>\n<li>Down a group: <b>increases</b> (extra shells, farther from the nucleus).</li>\n<li>Across a period: <b>increases from right to left</b> (fewer protons, weaker pull on the outer electrons).</li>\n</ul>\n\n<h3>Ionic radius</h3>\n<ul>\n<li>A <b>cation is smaller</b> than its atom (lost its outer shell). For example Na⁺ &lt; Na.</li>\n<li>An <b>anion is larger</b> than its atom (more electron–electron repulsion). For example Cl⁻ &gt; Cl.</li>\n</ul>\n\n<h3>Ionization energy</h3>\n<ul>\n<li>The energy needed to remove one outer electron.</li>\n<li>Increases <b>up</b> a group and <b>from left to right</b> across a period. Low for metals, high for nonmetals.</li>\n<li>The first ionization energy is lower than the second, the second lower than the third, and so on.</li>\n<li>A <b>large jump</b> occurs when an electron is removed from an inner shell (breaking an octet).</li>\n</ul>\n<div class=\"tip\">Example: 738, 1451, 7733, 10,543 kJ/mol. The jump after the second electron → X has <b>2 valence electrons</b> → <b>Mg</b>.</div>\n\n<div class=\"tw\"><table class=\"t\"><tr><th>Property</th><th>Down a group</th><th>Left to right across a period</th></tr>\n<tr><td>Atomic radius</td><td>increases</td><td>decreases</td></tr>\n<tr><td>Ionization energy</td><td>decreases</td><td>increases</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Largest radius: bottom-left. Lowest ionization energy: also bottom-left (for example K &lt; Na &lt; Li).</li>\n<li>The jump in successive ionization energies reveals the number of valence electrons.</li>\n</ul></div>\n<h3>More details from the lesson</h3>\n<ul>\n<li>Ionization energy rises going up a group, because electrons closer to the nucleus are held more strongly.</li>\n<li>For any element each further ionization energy is larger than the one before. The big jump shows how many valence electrons there are.</li>\n</ul>",
+ "cards": [
+  [
+   "Atomic radius trend",
+   "Increases down a group and from right to left across a period"
+  ],
+  [
+   "Cation vs. atom size",
+   "Cation is smaller than the atom (Na⁺ < Na)"
+  ],
+  [
+   "Anion vs. atom size",
+   "Anion is larger than the atom (Cl⁻ > Cl)"
+  ],
+  [
+   "Ionization energy",
+   "Energy needed to remove an outer electron"
+  ],
+  [
+   "Ionization energy trend",
+   "Increases up a group and left to right across a period"
+  ],
+  [
+   "Metals vs. nonmetals, ionization energy",
+   "Low in metals, high in nonmetals"
+  ],
+  [
+   "Successive ionization energies",
+   "Each is larger than the previous one; a huge jump marks removal from an inner shell"
+  ],
+  [
+   "738, 1451, 7733, 10543 kJ/mol suggests…",
+   "2 valence electrons (big jump after the 2nd) → Mg"
+  ],
+  [
+   "Why does radius grow down a group?",
+   "More shells: the valence electrons are farther from the nucleus"
+  ],
+  [
+   "Why does radius shrink left to right?",
+   "More protons pull the valence electrons closer"
+  ],
+  [
+   "Why is there a big jump in ionization energy?",
+   "The next electron comes from an inner shell, which breaks an octet"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which element has the largest atomic radius?",
+   "o": [
+    "P",
+    "S",
+    "Si",
+    "Al"
+   ],
+   "a": 3,
+   "e": "כולם באותו מחזור, והרדיוס גדל ככל שזזים שמאלה. Al הוא הכי שמאלי ולכן הגדול ביותר.",
+   "eEn": "All are in the same period. Radius increases toward the left, so Al (the leftmost) is the largest."
+  },
+  {
+   "q": "Which element has the lowest ionization energy?",
+   "o": [
+    "Li",
+    "K",
+    "Be",
+    "Na"
+   ],
+   "a": 1,
+   "e": "אשלגן הוא הנמוך ביותר בקבוצה 1A ובמחזור 4, ולכן הכי רחוק מהגרעין.",
+   "eEn": "Potassium is the lowest of those in group 1A, so its valence electron is farthest from the nucleus."
+  },
+  {
+   "q": "Which is larger?",
+   "o": [
+    "They are equal",
+    "Cl than Cl⁻",
+    "Na⁺ than Na",
+    "Cl⁻ than Cl"
+   ],
+   "a": 3,
+   "e": "אניון גדול מהאטום הניטרלי בגלל דחייה בין האלקטרונים.",
+   "eEn": "An anion is larger than its neutral atom because of electron repulsion."
+  },
+  {
+   "q": "The first four ionization energies of X are 738, 1451, 7733 and 10,543 kJ/mol. X is most likely:",
+   "o": [
+    "Cl",
+    "Al",
+    "Na",
+    "Mg"
+   ],
+   "a": 3,
+   "e": "הקפיצה אחרי האלקטרון השני מראה 2 אלקטרוני ערכיות: Mg.",
+   "eEn": "The jump after the second electron shows 2 valence electrons: Mg."
+  },
+  {
+   "q": "Moving left to right across a period, ionization energy generally:",
+   "o": [
+    "Stays constant",
+    "Falls then rises randomly",
+    "Decreases",
+    "Increases"
+   ],
+   "a": 3,
+   "e": "מטען הגרעין גדל ולכן נדרשת יותר אנרגיה להסרת אלקטרון.",
+   "eEn": "Nuclear charge increases, so more energy is needed to remove an electron."
+  },
+  {
+   "q": "Which has the largest ionization energy?",
+   "o": [
+    "Ne",
+    "Na",
+    "Cs",
+    "Mg"
+   ],
+   "a": 0,
+   "e": "ניאון מימין ובמעלה, וגם בעל אוקטט מלא, ולכן אנרגיית היינון שלו גבוהה ביותר.",
+   "eEn": "Neon is at the top right and has a full octet, so its ionization energy is the highest."
+  },
+  {
+   "q": "Going down a group, the atomic radius generally:",
+   "o": [
+    "Stays constant",
+    "Increases",
+    "Decreases",
+    "Increases and then decreases"
+   ],
+   "a": 1,
+   "e": "במורד קבוצה מתווספות שכבות, ולכן אלקטרוני הערכיות רחוקים יותר מהגרעין והרדיוס גדל.",
+   "eEn": "Going down a group, shells are added, so the valence electrons are farther from the nucleus and the radius grows."
+  },
+  {
+   "q": "Why does the first ionization energy rise from left to right across a period?",
+   "o": [
+    "The number of shells increases",
+    "The nuclear charge grows, so the valence electrons are held more tightly",
+    "The atoms get larger",
+    "Electrons repel each other less"
+   ],
+   "a": 1,
+   "e": "ככל שנעים ימינה יש יותר פרוטונים והמשיכה לאלקטרונים החיצוניים חזקה יותר, ולכן צריך יותר אנרגיה להסיר אלקטרון.",
+   "eEn": "Moving right there are more protons and a stronger pull on the outer electrons, so more energy is needed to remove one."
+  },
+  {
+   "q": "An element shows a huge jump in ionization energy after its third electron is removed. Which group is it most likely in?",
+   "o": [
+    "1A",
+    "4A",
+    "2A",
+    "3A"
+   ],
+   "a": 3,
+   "e": "הקפיצה הגדולה מתרחשת כשמתחילים להסיר אלקטרונים משכבה פנימית. אם זה אחרי האלקטרון השלישי, ל-X יש 3 אלקטרוני ערכיות: קבוצה 3A.",
+   "eEn": "The big jump appears when electrons start coming from an inner shell. After the third electron means 3 valence electrons: group 3A."
+  }
+ ],
+ "exam": [
+  {
+   "q": "Which atom has the smallest atomic radius?",
+   "o": [
+    "Li",
+    "F",
+    "Na",
+    "Cs"
+   ],
+   "a": 1,
+   "e": "הרדיוס קטן ימינה ולמעלה בטבלה. F נמצא הכי ימינה והכי למעלה מבין הארבעה.",
+   "eEn": "Radius shrinks to the right and upward. F is the farthest right and highest of the four."
+  },
+  {
+   "q": "Which of these is the largest?",
+   "o": [
+    "Br⁻",
+    "Br",
+    "Cl",
+    "Cl⁻"
+   ],
+   "a": 0,
+   "e": "ברום גדול מכלור (שכבה נוספת), ואניון גדול מהאטום שלו. לכן Br⁻ הגדול ביותר.",
+   "eEn": "Bromine is larger than chlorine (an extra shell), and an anion is larger than its atom. So Br⁻ is the largest."
+  },
+  {
+   "q": "Which element has the highest first ionization energy?",
+   "o": [
+    "I",
+    "F",
+    "Cl",
+    "Br"
+   ],
+   "a": 1,
+   "e": "אנרגיית היינון עולה כלפי מעלה בקבוצה. F נמצא הכי למעלה.",
+   "eEn": "Ionization energy rises going up a group. F is at the top."
+  },
+  {
+   "q": "The first four ionization energies of X (kJ/mol) are 496, 4562, 6912 and 9543. X is most likely in group:",
+   "o": [
+    "4A",
+    "3A",
+    "2A",
+    "1A"
+   ],
+   "a": 3,
+   "e": "הקפיצה הגדולה היא אחרי האלקטרון הראשון, כלומר אלקטרון ערכיות אחד: קבוצה 1A.",
+   "eEn": "The big jump comes after the first electron, meaning one valence electron: group 1A."
+  },
+  {
+   "q": "Which list shows increasing atomic radius?",
+   "o": [
+    "F < O < C < Li",
+    "C < Li < F < O",
+    "O < F < Li < C",
+    "Li < C < O < F"
+   ],
+   "a": 0,
+   "e": "כולם באותו מחזור, והרדיוס גדל ימינה לשמאל: F קטן מ-O, קטן מ-C, קטן מ-Li.",
+   "eEn": "All are in one period, and radius grows toward the left: F is smaller than O, smaller than C, smaller than Li."
+  },
+  {
+   "q": "Why is a cation smaller than its parent atom?",
+   "o": [
+    "It has typically lost its outermost shell of electrons",
+    "It has gained an extra shell",
+    "It has gained protons",
+    "Electron repulsion has increased"
+   ],
+   "a": 0,
+   "e": "קטיון איבד את אלקטרוני הערכיות, ולכן בדרך כלל נשארת לו שכבה חיצונית נמוכה יותר.",
+   "eEn": "A cation has lost its valence electrons, so it typically has one fewer outer shell."
+  },
+  {
+   "q": "Why is an anion larger than its parent atom?",
+   "o": [
+    "It has fewer shells",
+    "It has more protons",
+    "More electrons in the valence shell repel each other more",
+    "It has lost electrons"
+   ],
+   "a": 2,
+   "e": "באניון יש יותר אלקטרונים בשכבת הערכיות (בדרך כלל 8). הדחייה ביניהם גדולה יותר והרדיוס גדל.",
+   "eEn": "An anion has more electrons in the valence shell (usually 8). Their repulsion is larger, so the radius grows."
+  },
+  {
+   "q": "Which element has the lowest first ionization energy?",
+   "o": [
+    "Ca",
+    "Na",
+    "Mg",
+    "Rb"
+   ],
+   "a": 3,
+   "e": "האנרגיה נמוכה ביותר בשמאל ובתחתית הטבלה. Rb הוא הנמוך ביותר מבין הארבעה.",
+   "eEn": "Ionization energy is lowest at the left and bottom of the table. Rb is the lowest of the four."
+  },
+  {
+   "q": "Going down a group, the first ionization energy generally:",
+   "o": [
+    "Doubles",
+    "Stays the same",
+    "Decreases",
+    "Increases"
+   ],
+   "a": 2,
+   "e": "במורד קבוצה האלקטרונים רחוקים מהגרעין ולכן קל יותר להסיר אותם. האנרגיה יורדת.",
+   "eEn": "Going down a group the electrons are farther from the nucleus and easier to remove, so the energy falls."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "רדיוס גדול או קטן יותר?",
+    "bins": {
+     "big": "Larger radius",
+     "small": "Smaller radius"
+    },
+    "items": [
+     [
+      "Na (compared with Mg)",
+      "big",
+      "שמאלה במחזור = רדיוס גדול יותר."
+     ],
+     [
+      "K (compared with Na)",
+      "big"
+     ],
+     [
+      "Br (compared with Cl)",
+      "big"
+     ],
+     [
+      "C (compared with N)",
+      "big"
+     ],
+     [
+      "F (compared with Cl)",
+      "small"
+     ],
+     [
+      "Ne (compared with Na)",
+      "small"
+     ],
+     [
+      "Cl⁻ (compared with Cl)",
+      "big",
+      "אניון גדול מהאטום שלו."
+     ],
+     [
+      "O²⁻ (compared with O)",
+      "big"
+     ],
+     [
+      "Na⁺ (compared with Na)",
+      "small",
+      "קטיון קטן מהאטום שלו."
+     ],
+     [
+      "Mg²⁺ (compared with Mg)",
+      "small"
+     ]
+    ]
+   },
+   {
+    "t": "אנרגיית יינון גבוהה או נמוכה יותר?",
+    "bins": {
+     "hi": "Higher",
+     "lo": "Lower"
+    },
+    "items": [
+     [
+      "Na (compared with Mg)",
+      "lo"
+     ],
+     [
+      "K (compared with Na)",
+      "lo",
+      "מורד קבוצה = אלקטרון רחוק יותר, קל יותר להסיר."
+     ],
+     [
+      "Cs (compared with Li)",
+      "lo"
+     ],
+     [
+      "F (compared with Cl)",
+      "hi"
+     ],
+     [
+      "Cl (compared with Na)",
+      "hi"
+     ],
+     [
+      "Ne (compared with F)",
+      "hi"
+     ],
+     [
+      "He (compared with Li)",
+      "hi"
+     ],
+     [
+      "Mg (compared with Na)",
+      "hi"
+     ]
+    ]
+   },
+   {
+    "t": "כמה אלקטרוני ערכיות? (לפי אנרגיות היינון, kJ/mol)",
+    "bins": {
+     "1": "1",
+     "2": "2",
+     "3": "3"
+    },
+    "items": [
+     [
+      "496, 4562, 6912",
+      "1",
+      "הקפיצה הגדולה אחרי האלקטרון הראשון."
+     ],
+     [
+      "419, 3052, 4420",
+      "1"
+     ],
+     [
+      "738, 1451, 7733, 10543",
+      "2",
+      "הקפיצה אחרי האלקטרון השני: מגנזיום."
+     ],
+     [
+      "900, 1757, 14849",
+      "2"
+     ],
+     [
+      "590, 1145, 4912",
+      "2"
+     ],
+     [
+      "578, 1817, 2745, 11577",
+      "3",
+      "הקפיצה אחרי השלישי: קבוצה 3A."
+     ],
+     [
+      "520, 7298, 11815",
+      "1"
+     ],
+     [
+      "549, 1064, 4138",
+      "2"
+     ],
+     [
+      "801, 2427, 3660, 25026",
+      "3"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "לפי רדיוס אטומי עולה (מהקטן לגדול)",
+    "steps": [
+     "F",
+     "O",
+     "N",
+     "C",
+     "Li"
+    ],
+    "note": "כולם במחזור 2: הרדיוס גדל משמאל לימין בכיוון ההפוך."
+   },
+   {
+    "t": "לפי אנרגיית יינון ראשונה עולה (מהנמוכה לגבוהה)",
+    "steps": [
+     "Cs",
+     "Rb",
+     "K",
+     "Na",
+     "Li"
+    ],
+    "note": "בקבוצה 1A האנרגיה יורדת במורד הקבוצה."
+   }
+  ]
+ }
+}

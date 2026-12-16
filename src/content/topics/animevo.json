@@ -1,0 +1,508 @@
+{
+ "id": "animevo",
+ "subject": "bio",
+ "group": "evo",
+ "title": "אבולוציה של בעלי חיים",
+ "en": "6.3 Animal Evolution",
+ "summary": "\n<h3>מגמות אבולוציוניות</h3>\n<ul>\n<li><b>Germ layers</b>: <b>diploblastic</b> – ectoderm ו-endoderm (פשוטים); <b>triploblastic</b> – גם mesoderm.</li>\n<li><b>Symmetry</b>: radial או ללא (פשוטים, מדוזה); <b>bilateral</b> (מורכבים).</li>\n<li><b>Cephalization</b> – ראש (מוח, איברי חישה) וזנב (עיכול, הפרשה, רבייה).</li>\n<li><b>Coelom</b> – חלל גוף מלא נוזל ב-mesoderm. <b>Coelomates</b> (מפותח), <b>acoelomates</b> (ללא), <b>pseudocoelomates</b> (חלקי).</li>\n</ul>\n<h3>חסרי חוליות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Phylum</th><th>מאפיינים</th></tr>\n<tr><td><b>Cnidarians</b></td><td>diploblastic, ימיים, radial, <b>stinging cells</b> בזרועות. צורות: <b>medusa</b> (כיפה, פה כלפי מטה) ו-<b>polyp</b> (גלילי, מחובר לסלע). <b>Hydra</b> – התחדשות</td></tr>\n<tr><td><b>Flatworms</b></td><td>triploblastic, bilateral, גוף שטוח, ראש וזנב. <b>Planarians</b> (התחדשות) ו-<b>tapeworms</b> (טפילי מעי)</td></tr>\n<tr><td><b>Annelids</b></td><td>גוף מחולק לטבעות, coelom מפותח, <b>מחזור סגור</b>, מערכת עיכול מלאה. תולעי אדמה – נשימה דרך עור לח, שרירים מעגליים וארוכים, מאווררות אדמה. עלוקות – מוצצות דם; הרוק כולל חומר <b>נוגד קרישה</b></td></tr>\n<tr><td><b>Nematodes</b></td><td>תולעים עגולות, pseudocoelom, <b>cuticle</b> מותכת (molt), אין מערכת נשימה ייעודית, הפריה פנימית. <b>C. elegans</b> – שקוף, ~1000 תאים ממופים. טפילים: <b>hookworm</b> (מוצץ דם, אנמיה), trichinosis (בשר חזיר חי)</td></tr>\n<tr><td><b>Arthropods</b></td><td>מעל מיליון מינים. גוף מקטעי, <b>exoskeleton</b> (chitin וחלבון; מגן מאיבוד מים אך מגביל גודל), <b>jointed appendages</b>, <b>open circulation</b> עם <b>hemolymph</b> (ללא תאי דם אדומים, לא נושא חמצן), <b>compound eyes</b>, נשימה דרך <b>tracheae</b> ו-<b>spiracles</b></td></tr></table></div>\n<h3>מחלקות ארתרופודים</h3>\n<ul>\n<li><b>Arachnids</b> – עכבישים, עקרבים, קרציות, קדודים; 6 זוגות תוספות; עכבישים מייצרים <b>silk</b> (spinnerets); עכבישים אינם חרקים! <b>Ticks</b> מעבירים Lyme; <b>mites</b> – אלרגן.</li>\n<li><b>Crustaceans</b> – סרטנים, שרימפס, לובסטר; ראש, חזה ובטן; <b>שני זוגות מחושים</b>; זימים.</li>\n<li><b>Hexapods (insects)</b> – המחלקה הגדולה ביותר; ראש, חזה, בטן; <b>6 רגליים</b>; כנפיים מהחזה; מחזור חיים egg ← larva ← pupa ← adult; tracheae עם עד 20 פתחים.</li>\n</ul>\n<h3>בעלי חוליות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצה</th><th>מאפיינים</th></tr>\n<tr><td><b>Fishes</b></td><td>הראשונים – <b>jawless</b>. <b>Cartilaginous</b> (כרישים, שפיריות): שלד סחוס; חשים זרם חשמלי, <b>lateral line</b>, חוש ריח חד; אין swim bladder – חייבים לשחות. <b>Bony</b>: שלד עצם, <b>swim bladder</b> לשליטה בציפה</td></tr>\n<tr><td><b>Amphibians</b></td><td>ראשונים ליבשה. נשימה: ריאות מוגבלות, <b>pressure breathing</b>, <b>cutaneous</b>, זימים בראשנים. 4 רגליים; לב עם <b>חדר אחד</b> (הפרדה חלקית); ectothermic; הפריה חיצונית במים; התפתחות עקיפה (tadpole ← metamorphosis); הפרשת <b>urea</b></td></tr>\n<tr><td><b>Reptiles</b></td><td>עור יבש עם קשקשי keratin; <b>thoracic breathing</b>; <b>הפריה פנימית</b>; ביצים עם yolk ו-<b>amnion</b>; לב עם מחיצה חלקית בין חדרים; הפרשת <b>uric acid</b> (חוסך מים); ectothermic</td></tr>\n<tr><td><b>Birds</b></td><td>התפתחו מזוחלים. נוצות (keratin; עילוי ובידוד), שלד קל וחלול, שרירי חזה גדולים, ריאה <b>חד-כיוונית</b>, <b>לב מחולק לחלוטין</b>, <b>endothermic</b> (40–42°C), ללא שיניים</td></tr>\n<tr><td><b>Mammals</b></td><td>~5000 מינים. <b>שיער</b> (בידוד, הסוואה, חישה, הגנה), <b>mammary glands</b>, endothermic, <b>placenta</b> ברחם; <b>marsupials</b> – התפתחות בכיס</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>עכביש אינו חרק; לחרק 6 רגליים, לעכביש 8 (6 זוגות תוספות כולל פיות).</li>\n<li>Hemolymph לא נושא חמצן; הנשימה בארתרופודים דרך tracheae.</li>\n<li>דו-חיים: חדר אחד ו-urea; זוחלים: uric acid והפריה פנימית.</li>\n<li>כרישים ללא swim bladder; ציפורים וזוחלים – הציפורים endothermic.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Evolutionary trends</h3>\n<ul>\n<li><b>Germ layers</b>: <b>diploblastic</b> – ectoderm and endoderm (simple); <b>triploblastic</b> – also mesoderm.</li>\n<li><b>Symmetry</b>: radial or none (simple, medusa); <b>bilateral</b> (complex).</li>\n<li><b>Cephalization</b> – head (brain, sensory organs) and tail (digestion, excretion, reproduction).</li>\n<li><b>Coelom</b> – fluid-filled body cavity in the mesoderm. <b>Coelomates</b> (developed), <b>acoelomates</b> (none), <b>pseudocoelomates</b> (partial).</li>\n</ul>\n<h3>Invertebrates</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Phylum</th><th>Features</th></tr>\n<tr><td><b>Cnidarians</b></td><td>Diploblastic, marine, radial, <b>stinging cells</b> on tentacles. Forms: <b>medusa</b> (dome, mouth down) and <b>polyp</b> (cylinder attached to rock). <b>Hydra</b> – regeneration</td></tr>\n<tr><td><b>Flatworms</b></td><td>Triploblastic, bilateral, flat body, head and tail. <b>Planarians</b> (regeneration) and <b>tapeworms</b> (intestinal parasites)</td></tr>\n<tr><td><b>Annelids</b></td><td>Segmented body, well-developed coelom, <b>closed circulation</b>, complete digestive tract. Earthworms – breathe through moist skin, circular and longitudinal muscles, aerate soil. Leeches – feed on blood; saliva contains an <b>anticoagulant</b></td></tr>\n<tr><td><b>Nematodes</b></td><td>Roundworms, pseudocoelom, molted <b>cuticle</b>, no specialized respiratory system, internal fertilization. <b>C. elegans</b> – transparent, ~1000 mapped cells. Parasites: <b>hookworm</b> (sucks blood, anemia), trichinosis (raw pork)</td></tr>\n<tr><td><b>Arthropods</b></td><td>Over 1 million species. Segmented body, <b>exoskeleton</b> (chitin and protein; protects against water loss but limits size), <b>jointed appendages</b>, <b>open circulation</b> with <b>hemolymph</b> (no red blood cells, carries no oxygen), <b>compound eyes</b>, breathing via <b>tracheae</b> and <b>spiracles</b></td></tr></table></div>\n<h3>Classes of arthropods</h3>\n<ul>\n<li><b>Arachnids</b> – spiders, scorpions, ticks, mites; 6 pairs of appendages; spiders make <b>silk</b> (spinnerets); spiders are not insects! <b>Ticks</b> transmit Lyme disease; <b>mites</b> – allergen.</li>\n<li><b>Crustaceans</b> – crabs, shrimp, lobsters; head, thorax, abdomen; <b>two pairs of antennae</b>; gills.</li>\n<li><b>Hexapods (insects)</b> – the largest class; head, thorax, abdomen; <b>6 legs</b>; wings from the thorax; life cycle egg → larva → pupa → adult; tracheae with up to 20 openings.</li>\n</ul>\n<h3>Vertebrates</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Group</th><th>Features</th></tr>\n<tr><td><b>Fishes</b></td><td>First were <b>jawless</b>. <b>Cartilaginous</b> (sharks, rays): cartilage skeleton; sense electric currents, <b>lateral line</b>, keen smell; no swim bladder – must keep swimming. <b>Bony</b>: bone skeleton, <b>swim bladder</b> regulates buoyancy</td></tr>\n<tr><td><b>Amphibians</b></td><td>First on land. Breathing: limited lungs, <b>pressure breathing</b>, <b>cutaneous</b>, gills in tadpoles. Four legs; heart with <b>one ventricle</b> (partial separation); ectothermic; external fertilization in water; indirect development (tadpole → metamorphosis); excrete <b>urea</b></td></tr>\n<tr><td><b>Reptiles</b></td><td>Dry skin with keratin scales; <b>thoracic breathing</b>; <b>internal fertilization</b>; eggs with yolk and <b>amnion</b>; partial wall between ventricles; excrete <b>uric acid</b> (saves water); ectothermic</td></tr>\n<tr><td><b>Birds</b></td><td>Evolved from reptiles. Feathers (keratin; lift and insulation), light hollow skeleton, large breast muscles, <b>unidirectional</b> lung, <b>fully divided heart</b>, <b>endothermic</b> (40–42°C), no teeth</td></tr>\n<tr><td><b>Mammals</b></td><td>~5000 species. <b>Hair</b> (insulation, camouflage, sensing, defense), <b>mammary glands</b>, endothermic, <b>placenta</b> in a uterus; <b>marsupials</b> – development in a pouch</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>A spider is not an insect; insects have 6 legs, spiders 8.</li>\n<li>Hemolymph does not carry oxygen; arthropods breathe via tracheae.</li>\n<li>Amphibians: one ventricle and urea; reptiles: uric acid and internal fertilization.</li>\n<li>Sharks have no swim bladder; birds are endothermic, reptiles are not.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Diploblastic vs. triploblastic",
+   "Diploblastic: ectoderm + endoderm\nTriploblastic: also mesoderm"
+  ],
+  [
+   "Symmetry in simple vs. complex animals",
+   "Simple: radial or none\nComplex: bilateral"
+  ],
+  [
+   "Cephalization",
+   "Development of head (brain, senses) and tail ends"
+  ],
+  [
+   "Coelom",
+   "Fluid-filled body cavity within the mesoderm; coelomate, acoelomate, pseudocoelomate"
+  ],
+  [
+   "Cnidarian body forms",
+   "Medusa (dome, mouth down; jellyfish) and polyp (cylinder attached upward)"
+  ],
+  [
+   "Hydra",
+   "Freshwater cnidarian known for regeneration"
+  ],
+  [
+   "Flatworms",
+   "Triploblastic, bilateral, flat; planarians (regeneration) and tapeworms (parasites)"
+  ],
+  [
+   "Annelids",
+   "Segmented worms with a coelom and closed circulation (earthworms, leeches)"
+  ],
+  [
+   "Why do earthworms live in damp soil?",
+   "Moist skin allows direct gas exchange"
+  ],
+  [
+   "Leech saliva",
+   "Contains an anticoagulant keeping blood flowing"
+  ],
+  [
+   "Nematodes",
+   "Roundworms with pseudocoelom and molting cuticle; C. elegans, hookworm, trichinosis"
+  ],
+  [
+   "C. elegans",
+   "1 mm nematode, transparent, ~1000 mapped cells"
+  ],
+  [
+   "Arthropod characteristics",
+   "Segmented body, chitin exoskeleton, jointed appendages, open circulation, compound eyes, tracheae"
+  ],
+  [
+   "Hemolymph",
+   "Fluid of open circulation in arthropods; no red blood cells, doesn’t carry oxygen"
+  ],
+  [
+   "Spiracles and tracheae",
+   "Openings in the exoskeleton and branched ducts delivering oxygen directly to tissues"
+  ],
+  [
+   "Arachnids",
+   "Spiders, scorpions, ticks, mites; spiders make silk; not insects"
+  ],
+  [
+   "Ticks vs. mites",
+   "Ticks larger; transmit Lyme disease. Mites tiny; dust-mite allergens"
+  ],
+  [
+   "Crustaceans",
+   "Mostly marine; crabs, shrimp, lobsters; two pairs of antennae; gills"
+  ],
+  [
+   "Insects (hexapods)",
+   "Largest class; 6 legs; head, thorax, abdomen; egg→larva→pupa→adult"
+  ],
+  [
+   "Vertebrates",
+   "Animals with a spinal cord surrounded by cartilage or bone"
+  ],
+  [
+   "Cartilaginous fishes’ senses",
+   "Electroreception, lateral line (pressure), strong smell"
+  ],
+  [
+   "Swim bladder",
+   "Gas sac of bony fish regulating density; sharks lack it and must keep moving"
+  ],
+  [
+   "Amphibian respiration",
+   "Limited lungs with pressure breathing, cutaneous respiration, gills in tadpoles"
+  ],
+  [
+   "Amphibian heart",
+   "Partially divided; a single ventricle"
+  ],
+  [
+   "Amphibian reproduction",
+   "External fertilization in water; indirect development with metamorphosis"
+  ],
+  [
+   "Reptile adaptations to land",
+   "Dry keratin scales, thoracic breathing, internal fertilization, amniotic eggs, uric acid excretion"
+  ],
+  [
+   "Amphibian vs. reptile nitrogen waste",
+   "Amphibians: urea\nReptiles: uric acid (saves water)"
+  ],
+  [
+   "Bird adaptations",
+   "Feathers, light hollow bones, large flight muscles, unidirectional lungs, fully divided heart, endothermy"
+  ],
+  [
+   "Bird body temperature",
+   "40–42°C (endothermic)"
+  ],
+  [
+   "Mammal hallmarks",
+   "Hair, mammary glands, endothermy, placenta (most)"
+  ],
+  [
+   "Marsupials",
+   "Mammals whose young develop in a pouch after birth (kangaroo, koala)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Animals with two germ layers are called:",
+   "o": [
+    "Diploblastic",
+    "Coelomate",
+    "Bilateral",
+    "Triploblastic"
+   ],
+   "a": 0,
+   "e": "ectoderm ו-endoderm.",
+   "eEn": "Ectoderm and endoderm."
+  },
+  {
+   "q": "Which animal is radially symmetric?",
+   "o": [
+    "Jellyfish",
+    "Frog",
+    "Insect",
+    "Earthworm"
+   ],
+   "a": 0,
+   "e": "Bilateral – מורכבים.",
+   "eEn": "Bilateral – complex animals."
+  },
+  {
+   "q": "A coelom is:",
+   "o": [
+    "A sense organ",
+    "A germ layer",
+    "A fluid-filled cavity within the mesoderm",
+    "A type of symmetry"
+   ],
+   "a": 2,
+   "e": "מאפשר מערכות מורכבות.",
+   "eEn": "Allows complex organ systems."
+  },
+  {
+   "q": "The medusa form of cnidarians is:",
+   "o": [
+    "Dome-shaped with the mouth pointing down",
+    "Flat with a head",
+    "Cylindrical attached to rocks",
+    "Segmented"
+   ],
+   "a": 0,
+   "e": "Polyp – גלילי.",
+   "eEn": "Polyp is cylindrical."
+  },
+  {
+   "q": "Tapeworms belong to the:",
+   "o": [
+    "Arthropods",
+    "Nematodes",
+    "Flatworms",
+    "Annelids"
+   ],
+   "a": 2,
+   "e": "טפילי מעי.",
+   "eEn": "Intestinal parasites."
+  },
+  {
+   "q": "Leeches keep blood flowing with:",
+   "o": [
+    "A swim bladder",
+    "Chitin",
+    "An anticoagulant in their saliva",
+    "Hemolymph"
+   ],
+   "a": 2,
+   "e": "Annelids.",
+   "eEn": "Annelids."
+  },
+  {
+   "q": "Hookworms (nematodes) cause:",
+   "o": [
+    "Allergy",
+    "Trichinosis",
+    "Anemia by sucking blood",
+    "Lyme disease"
+   ],
+   "a": 2,
+   "e": "Trichinosis – בשר חזיר חי.",
+   "eEn": "Trichinosis – raw pork."
+  },
+  {
+   "q": "Arthropod hemolymph:",
+   "o": [
+    "Is identical to blood",
+    "Carries oxygen via hemoglobin",
+    "Flows in closed vessels",
+    "Carries no oxygen and has no red blood cells"
+   ],
+   "a": 3,
+   "e": "הנשימה דרך tracheae.",
+   "eEn": "Breathing is via tracheae."
+  },
+  {
+   "q": "Which is NOT a feature of arthropods?",
+   "o": [
+    "Jointed appendages",
+    "Compound eyes",
+    "Exoskeleton of chitin",
+    "Closed circulatory system"
+   ],
+   "a": 3,
+   "e": "מחזור פתוח.",
+   "eEn": "Open circulation."
+  },
+  {
+   "q": "Which statement about spiders is correct?",
+   "o": [
+    "They have antennae",
+    "They are arachnids, not insects",
+    "They are insects with 6 legs",
+    "They are crustaceans"
+   ],
+   "a": 1,
+   "e": "בונים silk.",
+   "eEn": "They make silk."
+  },
+  {
+   "q": "Ticks are important because they:",
+   "o": [
+    "Are crustaceans",
+    "Transmit Lyme disease",
+    "Make silk",
+    "Have gills"
+   ],
+   "a": 1,
+   "e": "מעבירים חיידקים.",
+   "eEn": "They transmit bacteria."
+  },
+  {
+   "q": "Sharks must keep swimming because:",
+   "o": [
+    "They are ectothermic",
+    "They breathe air",
+    "They lack a swim bladder",
+    "They have lungs"
+   ],
+   "a": 2,
+   "e": "צפיפותם גדולה ממים.",
+   "eEn": "Their bodies are denser than water."
+  },
+  {
+   "q": "Amphibian hearts have:",
+   "o": [
+    "One atrium only",
+    "Four chambers fully divided",
+    "A single ventricle",
+    "Two complete ventricles"
+   ],
+   "a": 2,
+   "e": "הפרדה חלקית.",
+   "eEn": "Partial separation."
+  },
+  {
+   "q": "Which is an amphibian feature?",
+   "o": [
+    "Uric acid excretion",
+    "External fertilization and indirect development",
+    "Amniotic eggs",
+    "Fully divided heart"
+   ],
+   "a": 1,
+   "e": "זוחלים – הפריה פנימית.",
+   "eEn": "Reptiles – internal fertilization."
+  },
+  {
+   "q": "Reptiles save water by excreting:",
+   "o": [
+    "Uric acid",
+    "Glucose",
+    "Urea",
+    "Ammonia only"
+   ],
+   "a": 0,
+   "e": "חשוב בסביבה יבשה.",
+   "eEn": "Important in dry environments."
+  },
+  {
+   "q": "Feathers evolved from:",
+   "o": [
+    "Fish fins",
+    "Reptile scales",
+    "Mammal hair",
+    "Insect wings"
+   ],
+   "a": 1,
+   "e": "עשויים keratin.",
+   "eEn": "Made of keratin."
+  },
+  {
+   "q": "Which trait distinguishes birds from reptiles?",
+   "o": [
+    "Amniotic eggs",
+    "Keratin scales",
+    "Fully divided heart and endothermy",
+    "Internal fertilization"
+   ],
+   "a": 2,
+   "e": "טמפרטורה 40–42°C.",
+   "eEn": "Temperature 40–42°C."
+  },
+  {
+   "q": "Which is unique to mammals?",
+   "o": [
+    "Feathers",
+    "Gills",
+    "Hemolymph",
+    "Mammary glands"
+   ],
+   "a": 3,
+   "e": "וגם שיער.",
+   "eEn": "And also hair."
+  },
+  {
+   "q": "Marsupial young develop:",
+   "o": [
+    "In water",
+    "In a placenta only",
+    "In an egg outside the body",
+    "In a pouch after birth"
+   ],
+   "a": 3,
+   "e": "קנגורו וקואלה.",
+   "eEn": "Kangaroo and koala."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה מערך גוף?",
+    "bins": {
+     "asy": "Asymmetrical",
+     "rad": "Radial symmetry",
+     "bil": "Bilateral symmetry"
+    },
+    "items": [
+     [
+      "Sponges",
+      "asy"
+     ],
+     [
+      "Jellyfish",
+      "rad"
+     ],
+     [
+      "Sea anemone",
+      "rad"
+     ],
+     [
+      "Hydra",
+      "rad"
+     ],
+     [
+      "Flatworm",
+      "bil"
+     ],
+     [
+      "Insect",
+      "bil"
+     ],
+     [
+      "Fish",
+      "bil"
+     ],
+     [
+      "Human",
+      "bil"
+     ],
+     [
+      "Has a head and a tail",
+      "bil"
+     ]
+    ]
+   },
+   {
+    "t": "פרוטוסטום או דאוטרוסטום?",
+    "bins": {
+     "pro": "Protostome",
+     "deu": "Deuterostome"
+    },
+    "items": [
+     [
+      "The mouth forms first",
+      "pro"
+     ],
+     [
+      "Insects",
+      "pro"
+     ],
+     [
+      "Mollusks",
+      "pro"
+     ],
+     [
+      "Annelids",
+      "pro"
+     ],
+     [
+      "The anus forms first",
+      "deu"
+     ],
+     [
+      "Echinoderms",
+      "deu"
+     ],
+     [
+      "Chordates",
+      "deu"
+     ],
+     [
+      "Humans",
+      "deu"
+     ]
+    ]
+   },
+   {
+    "t": "איזו מחלקה של חולייתנים?",
+    "bins": {
+     "fish": "Fish",
+     "amp": "Amphibians",
+     "rep": "Reptiles",
+     "bir": "Birds",
+     "mam": "Mammals"
+    },
+    "items": [
+     [
+      "Gills and fins",
+      "fish"
+     ],
+     [
+      "Shark",
+      "fish"
+     ],
+     [
+      "Metamorphosis from tadpole to frog",
+      "amp"
+     ],
+     [
+      "Moist permeable skin",
+      "amp"
+     ],
+     [
+      "Dry scaly skin and shelled eggs",
+      "rep"
+     ],
+     [
+      "Snake",
+      "rep"
+     ],
+     [
+      "Feathers",
+      "bir"
+     ],
+     [
+      "Hollow bones",
+      "bir"
+     ],
+     [
+      "Hair and mammary glands",
+      "mam"
+     ],
+     [
+      "Three middle-ear bones",
+      "mam"
+     ]
+    ]
+   }
+  ]
+ }
+}

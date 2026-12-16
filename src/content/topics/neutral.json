@@ -1,0 +1,276 @@
+{
+ "id": "neutral",
+ "subject": "chem",
+ "group": "acid",
+ "title": "נטרול וטיטרציה",
+ "en": "7.4 Neutralization",
+ "summary": "\n<h3>תגובת נטרול</h3>\n<div class=\"formula\">acid + base → water + salt   ·   HCl + NaOH → H₂O + NaCl   ·   net: H⁺ + OH⁻ → H₂O</div>\n<ul>\n<li>המים נוצרים מ-H⁺ (מהחומצה) + OH⁻ (מהבסיס); המלח – מהיונים שנשארו.</li>\n<li>נטרול מלא (חומצה חזקה + בסיס חזק) ← <b>pH = 7</b>.</li>\n</ul>\n\n<h3>סטויכיומטריה – הכלל</h3>\n<div class=\"formula\">n(H⁺) = n(OH⁻)   ·   C = n / V  (V בליטרים!)   ·   n = m / MW</div>\n<ol>\n<li>מוצאים מולים של החומצה/הבסיס (<b>n = C × V</b>).</li>\n<li>כופלים במספר ה-H⁺ או OH⁻ לכל מולקולה: <b>H₂SO₄ ×2</b>, <b>H₃PO₃ / H₃PO₄ ×3</b>, <b>Ca(OH)₂, Ba(OH)₂, Mg(OH)₂ ×2</b>.</li>\n<li>משווים: n(H⁺) = n(OH⁻).</li>\n<li>חוזרים לריכוז/נפח של הצד השני.</li>\n</ol>\n<div class=\"tip\">דוגמה: 3 L של 6M NaOH ← 18 mol OH⁻ ← צריך 18 mol HCl ← V = 18/2 = <b>9 L</b> של 2M HCl.<br>דוגמה קשה: 1 L של 3M H₃PO₃ ← 9 mol H⁺ ← 4.5 mol Ba(OH)₂ ← V = 4.5/3 = <b>1.5 L</b>.</div>\n\n<h3>ערבוב עם עודף</h3>\n<ul>\n<li>מחשבים n(H⁺) ו-n(OH⁻); מחסירים; את ה<b>עודף</b> מחלקים ב<b>נפח הכולל</b> ← pH (או pOH).</li>\n<li>דוגמה: 40 mL של 0.125 M Mg(OH)₂ ← 0.01 mol OH⁻; ‏150 mL של 0.125 M HCl ← 0.01875 mol H⁺. עודף 0.00875 mol H⁺ / 0.19 L = 0.046 M ← <b>pH 1.34</b>.</li>\n</ul>\n\n<h3>טיטרציה</h3>\n<ul>\n<li>שיטת מעבדה למציאת ריכוז לא ידוע של חומצה או בסיס.</li>\n<li>תמיסה אחת: <b>נפח ידוע, ריכוז לא ידוע</b>. השנייה = <b>titrant / standard solution</b> – <b>ריכוז ידוע</b>, מוסיפים אותה לאט עד נטרול.</li>\n<li>מהנפח שנדרש מחשבים את הריכוז הלא ידוע.</li>\n<li><b>אינדיקטורים</b>: <b>Litmus</b> – אדום בחומצה, כחול בבסיס. <b>Phenolphthalein</b> – <b>חסר צבע בחומצה</b>, <b>ורוד/אדום בבסיס</b>.</li>\n</ul>\n<div class=\"formula\">monoprotic: C(acid) × V(acid) = C(base) × V(base)</div>\n\n<h3>עקומת טיטרציה (pH curve)</h3>\n<ul>\n<li>חומצה חזקה שמטטרים עם בסיס חזק: מתחילה ב-pH נמוך ועולה.</li>\n<li><b>Equivalence point</b> – מולים של OH⁻ = מולים של H₃O⁺; לחזק-חזק: <b>pH = 7</b>.</li>\n<li>ליד נקודת השקילות ה-pH משתנה <b>מהר מאוד</b> (קפיצה חדה).</li>\n<li>בסיס חזק עם חומצה: מתחיל ב-pH גבוה, ואחרי נקודת השקילות נעשה חומצי.</li>\n<li>צורת העקומה תלויה גם ב<b>חוזק</b> החומצה/הבסיס.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>להמיר mL ל-L לפני C = n/V.</li>\n<li>H₂SO₄ נותנת 2 H⁺; Ca(OH)₂ ו-Mg(OH)₂ נותנים 2 OH⁻.</li>\n<li>אחרי ערבוב – לחלק בנפח <b>הכולל</b>.</li>\n<li>\"Before the equivalence point\" = עוד לא נוספו מספיק מולים מה-titrant.</li>\n<li>Phenolphthalein: חסר צבע ← ורוד במעבר לבסיסי.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The neutralization reaction</h3>\n<div class=\"formula\">acid + base → water + salt   ·   HCl + NaOH → H₂O + NaCl   ·   net: H⁺ + OH⁻ → H₂O</div>\n<ul>\n<li>Water forms from H⁺ (from the acid) + OH⁻ (from the base); the salt – from the remaining ions.</li>\n<li>Complete neutralization (strong acid + strong base) → <b>pH = 7</b>.</li>\n</ul>\n\n<h3>Stoichiometry – the rule</h3>\n<div class=\"formula\">n(H⁺) = n(OH⁻)   ·   C = n / V  (V in liters!)   ·   n = m / MW</div>\n<ol>\n<li>Find the moles of the acid/base (<b>n = C × V</b>).</li>\n<li>Multiply by the number of H⁺ or OH⁻ per molecule: <b>H₂SO₄ ×2</b>, <b>H₃PO₃ / H₃PO₄ ×3</b>, <b>Ca(OH)₂, Ba(OH)₂, Mg(OH)₂ ×2</b>.</li>\n<li>Set equal: n(H⁺) = n(OH⁻).</li>\n<li>Go back to the concentration/volume of the other side.</li>\n</ol>\n<div class=\"tip\">Example: 3 L of 6 M NaOH → 18 mol OH⁻ → need 18 mol HCl → V = 18/2 = <b>9 L</b> of 2 M HCl.<br>Harder example: 1 L of 3 M H₃PO₃ → 9 mol H⁺ → 4.5 mol Ba(OH)₂ → V = 4.5/3 = <b>1.5 L</b>.</div>\n\n<h3>Mixing with excess</h3>\n<ul>\n<li>Calculate n(H⁺) and n(OH⁻); subtract; divide the <b>excess</b> by the <b>total volume</b> → pH (or pOH).</li>\n<li>Example: 40 mL of 0.125 M Mg(OH)₂ → 0.01 mol OH⁻; 150 mL of 0.125 M HCl → 0.01875 mol H⁺. Excess 0.00875 mol H⁺ / 0.19 L = 0.046 M → <b>pH 1.34</b>.</li>\n</ul>\n\n<h3>Titration</h3>\n<ul>\n<li>A lab method for finding the unknown concentration of an acid or base.</li>\n<li>One solution: <b>known volume, unknown concentration</b>. The other = the <b>titrant / standard solution</b> – <b>known concentration</b>, added slowly until neutralization.</li>\n<li>From the volume needed, the unknown concentration is calculated.</li>\n<li><b>Indicators</b>: <b>Litmus</b> – red in acid, blue in base. <b>Phenolphthalein</b> – <b>colorless in acid</b>, <b>pink/red in base</b>.</li>\n</ul>\n<div class=\"formula\">monoprotic: C(acid) × V(acid) = C(base) × V(base)</div>\n\n<h3>Titration curve (pH curve)</h3>\n<ul>\n<li>A strong acid titrated with a strong base: starts at low pH and rises.</li>\n<li><b>Equivalence point</b> – moles of OH⁻ = moles of H₃O⁺; for strong–strong: <b>pH = 7</b>.</li>\n<li>Near the equivalence point the pH changes <b>very quickly</b> (a sharp jump).</li>\n<li>A strong base titrated with acid: starts at high pH, and after the equivalence point becomes acidic.</li>\n<li>The shape of the curve also depends on the <b>strength</b> of the acid/base.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Convert mL to L before C = n/V.</li>\n<li>H₂SO₄ gives 2 H⁺; Ca(OH)₂ and Mg(OH)₂ give 2 OH⁻.</li>\n<li>After mixing – divide by the <b>total</b> volume.</li>\n<li>“Before the equivalence point” = not enough moles of titrant added yet.</li>\n<li>Phenolphthalein: colorless → pink when turning basic.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Neutralization reaction",
+   "Acid + base → water + salt"
+  ],
+  [
+   "Net ionic equation of neutralization",
+   "H⁺ + OH⁻ → H₂O"
+  ],
+  [
+   "pH after complete strong acid–strong base neutralization",
+   "7"
+  ],
+  [
+   "Condition for neutralization",
+   "n(H⁺) = n(OH⁻)"
+  ],
+  [
+   "Molarity formula",
+   "C = n / V (V in liters)"
+  ],
+  [
+   "Moles from mass",
+   "n = m / MW"
+  ],
+  [
+   "H⁺ per H₂SO₄",
+   "2"
+  ],
+  [
+   "OH⁻ per Ca(OH)₂ / Ba(OH)₂ / Mg(OH)₂",
+   "2"
+  ],
+  [
+   "Volume of 2 M HCl to neutralize 3 L of 6 M NaOH",
+   "9 L"
+  ],
+  [
+   "Volume of 3 M Ba(OH)₂ to neutralize 1 L of 3 M H₃PO₃",
+   "1.5 L (9 mol H⁺ → 4.5 mol Ba(OH)₂)"
+  ],
+  [
+   "Mixing acid and base in excess – how to find pH?",
+   "Subtract moles, divide the excess by the TOTAL volume"
+  ],
+  [
+   "Titration",
+   "Lab procedure to find an unknown acid/base concentration"
+  ],
+  [
+   "Titrant (standard solution)",
+   "The solution of KNOWN concentration added slowly"
+  ],
+  [
+   "Acid–base indicator",
+   "Substance that changes color between acidic and basic"
+  ],
+  [
+   "Litmus colors",
+   "Red in acid, blue in base"
+  ],
+  [
+   "Phenolphthalein colors",
+   "Colorless in acid, pink/red in base"
+  ],
+  [
+   "Titration (pH) curve",
+   "Graph of solution pH during titration"
+  ],
+  [
+   "Equivalence point",
+   "Moles of OH⁻ = moles of H₃O⁺ (pH 7 for strong–strong)"
+  ],
+  [
+   "pH change near equivalence point",
+   "Very rapid (steep jump)"
+  ],
+  [
+   "Strong base titrated with strong acid – curve",
+   "Starts at high pH, becomes acidic after the equivalence point"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The products of a neutralization reaction between an acid and a base are:",
+   "o": [
+    "Water and a salt",
+    "Only water",
+    "An acid and a base",
+    "Hydrogen gas and a salt"
+   ],
+   "a": 0,
+   "e": "H⁺ + OH⁻ ← מים; היונים הנותרים ← מלח.",
+   "eEn": "H⁺ + OH⁻ → water; the remaining ions → salt."
+  },
+  {
+   "q": "Neutralization is reached when:",
+   "o": [
+    "The concentrations of acid and base are equal",
+    "The pH reaches 14",
+    "The number of moles of H⁺ equals the number of moles of OH⁻",
+    "The volumes of acid and base are equal"
+   ],
+   "a": 2,
+   "e": "לא נפחים ולא ריכוזים – מספר המולים של היונים.",
+   "eEn": "Not volumes and not concentrations – the number of moles of the ions."
+  },
+  {
+   "q": "What volume of 2 M HCl must be added to 3 L of 6 M NaOH to achieve a neutral solution?",
+   "o": [
+    "9 L",
+    "18 L",
+    "4.5 L",
+    "1 L"
+   ],
+   "a": 0,
+   "e": "18 mol OH⁻ ← 18 mol HCl ← V = 18/2 = 9 L.",
+   "eEn": "18 mol OH⁻ → 18 mol HCl → V = 18/2 = 9 L."
+  },
+  {
+   "q": "What volume of 3 M Ba(OH)₂ is needed to neutralize 1 L of 3 M H₃PO₃?",
+   "o": [
+    "4.5 L",
+    "3 L",
+    "1.5 L",
+    "1 L"
+   ],
+   "a": 2,
+   "e": "9 mol H⁺ ← 9 mol OH⁻ ← 4.5 mol Ba(OH)₂ ← 1.5 L.",
+   "eEn": "9 mol H⁺ → 9 mol OH⁻ → 4.5 mol Ba(OH)₂ → 1.5 L."
+  },
+  {
+   "q": "Calculate the volume of 0.2 M NaOH needed to neutralize 1.44 g of HCl (MW = 36).",
+   "o": [
+    "0.5 L",
+    "200 mL",
+    "100 mL",
+    "40 mL"
+   ],
+   "a": 1,
+   "e": "n = 1.44/36 = 0.04 mol ← V = 0.04/0.2 = 0.2 L = 200 mL.",
+   "eEn": "n = 1.44/36 = 0.04 mol → V = 0.04/0.2 = 0.2 L = 200 mL."
+  },
+  {
+   "q": "What volume of 0.010 M NaOH is needed to neutralize 40 mL of 10 mmol/L H₂SO₄?",
+   "o": [
+    "15 mL",
+    "80 mL",
+    "10 mL",
+    "40 mL"
+   ],
+   "a": 1,
+   "e": "n(H⁺) = 2 × 0.01 × 0.04 = 8×10⁻⁴ ← V = 8×10⁻⁴/0.01 = 0.08 L = 80 mL.",
+   "eEn": "n(H⁺) = 2 × 0.01 × 0.04 = 8×10⁻⁴ → V = 8×10⁻⁴/0.01 = 0.08 L = 80 mL."
+  },
+  {
+   "q": "The pH of a solution made by mixing 40.0 mL of 0.125 M Mg(OH)₂ and 150.0 mL of 0.125 M HCl is:",
+   "o": [
+    "1.14",
+    "5.78",
+    "6.29",
+    "1.34"
+   ],
+   "a": 3,
+   "e": "H⁺ = 0.01875, ‏OH⁻ = 0.01 ← עודף 0.00875 mol / 0.19 L = 0.046 M ← pH = 1.34.",
+   "eEn": "H⁺ = 0.01875, OH⁻ = 0.01 → excess 0.00875 mol / 0.19 L = 0.046 M → pH = 1.34."
+  },
+  {
+   "q": "A 25.0 mL sample of an unknown monoprotic acid required 30.0 mL of 0.200 M NaOH. What is the acid concentration?",
+   "o": [
+    "0.120 M",
+    "0.333 M",
+    "0.240 M",
+    "0.167 M"
+   ],
+   "a": 2,
+   "e": "n = 0.2 × 0.03 = 0.006 mol ← C = 0.006/0.025 = 0.24 M.",
+   "eEn": "n = 0.2 × 0.03 = 0.006 mol → C = 0.006/0.025 = 0.24 M."
+  },
+  {
+   "q": "25.0 mL of 0.100 M KOH is titrated with 0.150 M HCl. After 10.0 mL of HCl is added, the solution is:",
+   "o": [
+    "Basic and before the equivalence point",
+    "Basic and after the equivalence point",
+    "Acidic and after the equivalence point",
+    "Neutral and at the equivalence point"
+   ],
+   "a": 0,
+   "e": "OH⁻ = 0.0025 mol, ‏H⁺ = 0.0015 mol ← עדיין עודף בסיס.",
+   "eEn": "OH⁻ = 0.0025 mol, H⁺ = 0.0015 mol → still excess base."
+  },
+  {
+   "q": "In a titration, the titrant is the solution with:",
+   "o": [
+    "Known concentration",
+    "pH exactly 7",
+    "The indicator only",
+    "Unknown concentration and known volume"
+   ],
+   "a": 0,
+   "e": "Titrant = standard solution עם ריכוז ידוע.",
+   "eEn": "Titrant = standard solution with known concentration."
+  },
+  {
+   "q": "Phenolphthalein in a basic solution is:",
+   "o": [
+    "Colorless",
+    "Yellow",
+    "Blue",
+    "Pink/red"
+   ],
+   "a": 3,
+   "e": "חסר צבע בחומצה, ורוד/אדום בבסיס.",
+   "eEn": "Colorless in acid, pink/red in base."
+  },
+  {
+   "q": "At the equivalence point of a strong acid–strong base titration:",
+   "o": [
+    "pH changes very slowly",
+    "pH = 1",
+    "pH = 14",
+    "pH = 7"
+   ],
+   "a": 3,
+   "e": "מולים של OH⁻ = מולים של H₃O⁺. ה-pH קופץ מהר סביב הנקודה.",
+   "eEn": "Moles of OH⁻ = moles of H₃O⁺. The pH jumps quickly around this point."
+  },
+  {
+   "q": "On the pH curve of a strong base titrated with a strong acid, the curve:",
+   "o": [
+    "Stays at pH 7 throughout",
+    "Starts at low pH and rises",
+    "Starts at pH 7",
+    "Starts at high pH and becomes acidic after the equivalence point"
+   ],
+   "a": 3,
+   "e": "מתחיל בסיסי, ואחרי נקודת השקילות יש עודף חומצה.",
+   "eEn": "Starts basic, and after the equivalence point there is excess acid."
+  },
+  {
+   "q": "How many moles of OH⁻ are released by 0.5 mol of Ca(OH)₂?",
+   "o": [
+    "2.0 mol",
+    "1.0 mol",
+    "0.25 mol",
+    "0.5 mol"
+   ],
+   "a": 1,
+   "e": "כל Ca(OH)₂ משחרר 2 OH⁻.",
+   "eEn": "Each Ca(OH)₂ releases 2 OH⁻."
+  }
+ ],
+ "lab": {
+  "order": [
+   {
+    "t": "פתרון שאלת נטרול",
+    "steps": [
+     "n = C × V of the known solution",
+     "× number of H⁺ / OH⁻ per formula",
+     "n(H⁺) = n(OH⁻)",
+     "÷ ions per formula of the other compound",
+     "V = n / C"
+    ],
+    "note": "לא לשכוח להמיר mL לליטרים ולשים לב ל-H₂SO₄ ול-Ca(OH)₂."
+   }
+  ]
+ }
+}

@@ -1,0 +1,489 @@
+{
+ "id": "generegulation",
+ "subject": "bio",
+ "group": "cell",
+ "title": "בקרת ביטוי גנים",
+ "en": "2.8 Gene Regulation",
+ "summary": "\n<h3>למה לווסת גנים?</h3>\n<ul>\n<li>התא מבטא רק את הגנים שהוא צריך באותו רגע – <b>חוסך משאבים ואנרגיה</b>. דוגמה: <b>E. coli</b> מייצר טריפטופן רק אם אין לו במזון.</li>\n<li><b>Metabolic pathway</b> – שרשרת תגובות שבונה או מפרקת מולקולות: <b>anabolic</b> = בונה, צורך אנרגיה; <b>catabolic</b> = מפרק, משחרר אנרגיה.</li>\n<li><b>Transcriptional control</b> – שינוי כמות השעתוק ← יותר/פחות אנזימים. <b>הנפוץ</b>.</li>\n<li><b>Post-transcriptional control</b> – שינוי פעילות של אנזימים שכבר קיימים. <b>מהיר הרבה יותר</b>.</li>\n</ul>\n\n<h3>אופרונים (בחיידקים)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלק</th><th>תפקיד</th></tr>\n<tr><td><b>Structural genes</b></td><td>אשכול גנים קשורים, שמשועתקים יחד ל-<b>mRNA אחד</b></td></tr>\n<tr><td><b>Promoter</b></td><td>המקום שאליו נקשר RNA polymerase</td></tr>\n<tr><td><b>Operator</b></td><td>מתג <b>on/off</b> שמבקר את השעתוק</td></tr>\n<tr><td><b>Regulatory gene</b></td><td><b>מחוץ לאופרון</b>; מקודד ל<b>חלבון מבקר</b> שמפעיל או מכבה את ה-operator. מתבטא <b>כל הזמן</b></td></tr></table></div>\n\n<h3>בקרה שלילית וחיובית</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מי מבקר</th><th>מה קורה</th></tr>\n<tr><td><b>Negative control</b></td><td><b>Repressor</b></td><td>נקשר ל-operator ומפריע ל-RNA polymerase ← <b>מדכא</b> שעתוק</td></tr>\n<tr><td><b>Positive control</b></td><td><b>Activator</b></td><td>עוזר ל-RNA polymerase להיקשר ← <b>מגביר</b> שעתוק</td></tr></table></div>\n<div class=\"tw\"><table class=\"t\"><tr><th>אופרון בבקרה שלילית</th><th>מצב רגיל</th><th>מה משנה אותו</th></tr>\n<tr><td><b>Repressible</b> (למשל trp)</td><td><b>ON</b> – הרפרסור לא פעיל</td><td><b>Corepressor</b> מפעיל את הרפרסור ← OFF</td></tr>\n<tr><td><b>Inducible</b> (למשל lac)</td><td><b>OFF</b> – הרפרסור פעיל</td><td><b>Inducer</b> מעכב את הרפרסור ← ON</td></tr></table></div>\n\n<h3>אופרון trp</h3>\n<ul>\n<li>E. coli בונה טריפטופן ב-3 שלבים עם 3 אנזימים, שמקודדים על ידי <b>5 גנים</b> ביחידת שעתוק אחת.</li>\n<li><b>Repressible</b>, בקרה <b>שלילית</b>. בדרך כלל <b>דולק</b>.</li>\n<li>הרפרסור מקודד על ידי <b>trpR</b> (רחוק מהאופרון, עם promoter משלו) ונוצר <b>לא פעיל</b>. הוא <b>allosteric</b> – שתי צורות.</li>\n<li><b>Tryptophan</b> הוא ה-<b>corepressor</b>: נקשר לרפרסור, מפעיל אותו ← הרפרסור נקשר ל-operator ← האופרון נכבה.</li>\n</ul>\n<div class=\"tip\">הרבה טריפטופן ← לא צריך לייצר ← הטריפטופן עצמו מכבה את הייצור (משוב שלילי).</div>\n\n<h3>אופרון lac</h3>\n<ul>\n<li>לפירוק <b>לקטוז</b> (סוכר חלב) כשאין גלוקוז. האנזים <b>β-galactosidase</b> (גן <b>lacZ</b>) מפרק לקטוז. עוד 2 גנים באופרון.</li>\n<li>עם לקטוז – כמות האנזים עולה <b>פי 1,000 תוך 15 דקות</b>.</li>\n<li>האסטרטגיה: אין לקטוז ← לא לייצר · גם גלוקוז וגם לקטוז ← מעט · אין גלוקוז (ויש לקטוז) ← <b>הרבה</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>בקרה שלילית (inducible)</th><th>בקרה חיובית</th></tr>\n<tr><td>החלבון</td><td>Lac repressor (גן <b>lacI</b>) – <b>פעיל</b> במצבו הטבעי</td><td><b>CRP / CAP</b> – <b>לא פעיל</b> במצבו הטבעי</td></tr>\n<tr><td>המולקולה המבקרת</td><td><b>Allolactose</b> (נוצר מלקטוז) = <b>inducer</b>, מעכב את הרפרסור</td><td><b>cAMP</b> – מצטבר כש<b>הגלוקוז נמוך</b>, מפעיל את CRP</td></tr>\n<tr><td>התוצאה</td><td>אין רפרסור על ה-operator ← שעתוק מתאפשר</td><td>CRP נקשר ל-promoter ← זיקת RNA polymerase עולה ← <b>שעתוק מהיר</b></td></tr></table></div>\n<div class=\"formula\">lac ON at full speed = lactose present (allolactose) + glucose absent (cAMP–CRP)</div>\n\n<h3>בקרה באיקריוטים</h3>\n<ul>\n<li>תא אדם טיפוסי מבטא כ-<b>20%</b> מהגנים המקודדים לחלבון; תאים מובחנים מאוד (שריר, עצב) – עוד פחות.</li>\n<li>כל התאים בגוף מכילים <b>אותו גנום</b>; הם נבדלים רק ב<b>ביטוי הגנים</b>.</li>\n<li><b>Housekeeping genes</b> – מתבטאים ברוב התאים.</li>\n<li>בכל היצורים הבקרה היא <b>בעיקר בשעתוק</b>. באיקריוטים יש יותר הזדמנויות: מבנה הכרומטין, שעתוק, ואחרי שעתוק.</li>\n</ul>\n\n<h3>מבנה הכרומטין</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מנגנון</th><th>השפעה על ביטוי</th></tr>\n<tr><td><b>Heterochromatin</b> (דחוס מאוד)</td><td>גנים בדרך כלל <b>לא</b> מתבטאים</td></tr>\n<tr><td><b>Euchromatin</b> (לא דחוס)</td><td>גנים <b>יותר</b> סבירים להתבטא</td></tr>\n<tr><td><b>Histone acetylation</b> (–COCH₃ לזנב ההיסטון)</td><td>פותח את הכרומטין ← <b>מעודד</b> שעתוק</td></tr>\n<tr><td><b>Histone methylation</b> (–CH₃)</td><td>יכול לדחוס את הכרומטין ← <b>מפחית</b> שעתוק</td></tr>\n<tr><td><b>DNA methylation</b> (בדרך כלל על <b>C</b>)</td><td>אזורים ממותלים ← ביטוי <b>נמוך</b></td></tr></table></div>\n<div class=\"tip\"><b>A</b>cetylation = <b>A</b>ctivates. <b>M</b>ethylation = <b>M</b>utes.</div>\n\n<h3>בקרת שעתוק</h3>\n<ul>\n<li><b>Control elements</b> – קטעי DNA לא מקודדים שאליהם נקשרים <b>transcription factors</b> (activators מעלים, repressors מורידים).</li>\n<li><b>General transcription factors</b> – לכל הגנים; רבים נקשרים ל-<b>TATA box</b> שבתוך ה-promoter.</li>\n<li><b>Specific transcription factors</b> – רק לגנים מסוימים.</li>\n<li><b>Proximal control elements</b> – קרובים ל-promoter. <b>Enhancers</b> – רחוקים מה-promoter; לגן יכולים להיות כמה, ולרוב כל enhancer שייך לגן אחד.</li>\n</ul>\n\n<h3>בקרה אחרי שעתוק</h3>\n<ul>\n<li>מאפשרת <b>כוונון מהיר</b> בלי לשנות את דפוס השעתוק.</li>\n<li><b>Alternative splicing</b> – mRNA בוגרים שונים מאותו תעתיק. כנראה <b>יותר מ-90%</b> מהגנים באדם.</li>\n<li><b>בקרת התחלת התרגום</b> – חלבונים נקשרים ל-mRNA ומונעים היצמדות של ריבוזומים.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>trp = repressible (בדרך כלל ON); lac = inducible (בדרך כלל OFF).</li>\n<li>בטריפטופן הוא ה-<b>corepressor</b>; ב-lac ה-allolactose הוא ה-<b>inducer</b>.</li>\n<li>cAMP עולה כש<b>גלוקוז נמוך</b>, ומפעיל את CRP (בקרה חיובית).</li>\n<li>ה-regulatory gene נמצא <b>מחוץ</b> לאופרון ומתבטא כל הזמן.</li>\n<li>Acetylation מעודד ביטוי; methylation (של היסטון או DNA) מפחית.</li>\n<li>כל התאים – אותו DNA; ההבדל הוא בביטוי.</li>\n<li>Post-transcriptional מהיר יותר, transcriptional נפוץ יותר.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Why regulate genes?</h3>\n<ul>\n<li>The cell expresses only the genes it needs at a given time – <b>saving resources and energy</b>. Example: <b>E. coli</b> makes tryptophan only if it is not in its food.</li>\n<li><b>Metabolic pathway</b> – a series of reactions that build or break down molecules: <b>anabolic</b> = builds, requires energy; <b>catabolic</b> = breaks down, releases energy.</li>\n<li><b>Transcriptional control</b> – changing how much a gene is transcribed → more/fewer enzymes. <b>More common</b>.</li>\n<li><b>Post-transcriptional control</b> – changing the activity of enzymes already present. <b>Much faster</b>.</li>\n</ul>\n\n<h3>Operons (in bacteria)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Part</th><th>Role</th></tr>\n<tr><td><b>Structural genes</b></td><td>A cluster of related genes transcribed together into <b>one mRNA</b></td></tr>\n<tr><td><b>Promoter</b></td><td>Where RNA polymerase binds</td></tr>\n<tr><td><b>Operator</b></td><td>An <b>on/off</b> switch controlling transcription</td></tr>\n<tr><td><b>Regulatory gene</b></td><td><b>Outside the operon</b>; codes for a <b>regulatory protein</b> that turns the operator on or off. Expressed <b>continuously</b></td></tr></table></div>\n\n<h3>Negative and positive control</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Controlled by</th><th>What happens</th></tr>\n<tr><td><b>Negative control</b></td><td><b>Repressor</b></td><td>Binds the operator and blocks RNA polymerase → <b>represses</b> transcription</td></tr>\n<tr><td><b>Positive control</b></td><td><b>Activator</b></td><td>Helps RNA polymerase bind → <b>enhances</b> transcription</td></tr></table></div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Negatively controlled operon</th><th>Normal state</th><th>What changes it</th></tr>\n<tr><td><b>Repressible</b> (e.g. trp)</td><td><b>ON</b> – the repressor is inactive</td><td>A <b>corepressor</b> activates the repressor → OFF</td></tr>\n<tr><td><b>Inducible</b> (e.g. lac)</td><td><b>OFF</b> – the repressor is active</td><td>An <b>inducer</b> inhibits the repressor → ON</td></tr></table></div>\n\n<h3>The trp operon</h3>\n<ul>\n<li>E. coli makes tryptophan in 3 steps with 3 enzymes, encoded by <b>5 genes</b> in one transcription unit.</li>\n<li><b>Repressible</b>, <b>negative</b> control. Normally <b>on</b>.</li>\n<li>The repressor is encoded by <b>trpR</b> (far from the operon, with its own promoter) and is made <b>inactive</b>. It is <b>allosteric</b> – two shapes.</li>\n<li><b>Tryptophan</b> is the <b>corepressor</b>: it binds the repressor and activates it → the repressor binds the operator → the operon turns off.</li>\n</ul>\n<div class=\"tip\">Plenty of tryptophan → no need to make it → tryptophan itself switches off production (negative feedback).</div>\n\n<h3>The lac operon</h3>\n<ul>\n<li>Breaks down <b>lactose</b> (milk sugar) when glucose is unavailable. The enzyme <b>β-galactosidase</b> (gene <b>lacZ</b>) hydrolyzes lactose. Two more genes are in the operon.</li>\n<li>With lactose, the enzyme amount rises <b>1,000-fold within 15 minutes</b>.</li>\n<li>Strategy: no lactose → make none · glucose and lactose → a little · no glucose (with lactose) → <b>a lot</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Negative control (inducible)</th><th>Positive control</th></tr>\n<tr><td>The protein</td><td>Lac repressor (gene <b>lacI</b>) – <b>active</b> in its natural state</td><td><b>CRP / CAP</b> – <b>inactive</b> in its natural state</td></tr>\n<tr><td>Controlling molecule</td><td><b>Allolactose</b> (formed from lactose) = <b>inducer</b>, inhibits the repressor</td><td><b>cAMP</b> – accumulates when <b>glucose is low</b>, activates CRP</td></tr>\n<tr><td>Result</td><td>No repressor on the operator → transcription possible</td><td>CRP binds the promoter → RNA polymerase affinity rises → <b>fast transcription</b></td></tr></table></div>\n<div class=\"formula\">lac ON at full speed = lactose present (allolactose) + glucose absent (cAMP–CRP)</div>\n\n<h3>Regulation in eukaryotes</h3>\n<ul>\n<li>A typical human cell expresses about <b>20%</b> of its protein-coding genes; highly differentiated cells (muscle, nerve) even fewer.</li>\n<li>All body cells contain <b>the same genome</b>; they differ only in <b>gene expression</b>.</li>\n<li><b>Housekeeping genes</b> – expressed by most cells.</li>\n<li>In all organisms, control is <b>mainly at transcription</b>. Eukaryotes have more opportunities: chromatin structure, transcription, and after transcription.</li>\n</ul>\n\n<h3>Chromatin structure</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Mechanism</th><th>Effect on expression</th></tr>\n<tr><td><b>Heterochromatin</b> (highly condensed)</td><td>Genes usually <b>not</b> expressed</td></tr>\n<tr><td><b>Euchromatin</b> (not condensed)</td><td>Genes <b>more</b> likely to be expressed</td></tr>\n<tr><td><b>Histone acetylation</b> (–COCH₃ on a histone tail)</td><td>Opens chromatin → <b>promotes</b> transcription</td></tr>\n<tr><td><b>Histone methylation</b> (–CH₃)</td><td>Can condense chromatin → <b>reduces</b> transcription</td></tr>\n<tr><td><b>DNA methylation</b> (usually on <b>C</b>)</td><td>Methylated regions → <b>lower</b> expression</td></tr></table></div>\n<div class=\"tip\"><b>A</b>cetylation = <b>A</b>ctivates. <b>M</b>ethylation = <b>M</b>utes.</div>\n\n<h3>Transcriptional regulation</h3>\n<ul>\n<li><b>Control elements</b> – noncoding DNA segments bound by <b>transcription factors</b> (activators raise, repressors lower transcription).</li>\n<li><b>General transcription factors</b> – for all genes; many bind the <b>TATA box</b> within the promoter.</li>\n<li><b>Specific transcription factors</b> – only for certain genes.</li>\n<li><b>Proximal control elements</b> – close to the promoter. <b>Enhancers</b> – far from the promoter; a gene may have several, and each enhancer usually belongs to one gene.</li>\n</ul>\n\n<h3>Post-transcriptional regulation</h3>\n<ul>\n<li>Allows <b>rapid fine-tuning</b> without changing transcription patterns.</li>\n<li><b>Alternative splicing</b> – different mature mRNAs from the same transcript. Probably <b>over 90%</b> of human genes.</li>\n<li><b>Control of translation initiation</b> – proteins bind the mRNA and prevent ribosomes from attaching.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>trp = repressible (normally ON); lac = inducible (normally OFF).</li>\n<li>In trp, tryptophan is the <b>corepressor</b>; in lac, allolactose is the <b>inducer</b>.</li>\n<li>cAMP rises when <b>glucose is low</b> and activates CRP (positive control).</li>\n<li>The regulatory gene is <b>outside</b> the operon and is always expressed.</li>\n<li>Acetylation promotes expression; methylation (histone or DNA) reduces it.</li>\n<li>All cells have the same DNA; the difference is expression.</li>\n<li>Post-transcriptional control is faster; transcriptional control is more common.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Why regulate gene expression?",
+   "To express only needed genes and save resources and energy"
+  ],
+  [
+   "Anabolic vs. catabolic pathway",
+   "Anabolic: builds molecules, requires energy\nCatabolic: breaks down molecules, releases energy"
+  ],
+  [
+   "Transcriptional vs. post-transcriptional control (bacteria)",
+   "Transcriptional: changes enzyme amount – more common\nPost-transcriptional: changes enzyme activity – faster"
+  ],
+  [
+   "Operon",
+   "A DNA region with clustered structural genes, a promoter and an operator, transcribed as one mRNA"
+  ],
+  [
+   "Operator",
+   "An on/off switch controlling transcription of the structural genes"
+  ],
+  [
+   "Regulatory gene",
+   "Outside the operon; codes for a regulatory protein; expressed continuously"
+  ],
+  [
+   "Negative vs. positive control",
+   "Negative: a repressor blocks transcription\nPositive: an activator enhances transcription"
+  ],
+  [
+   "Repressible operon",
+   "Normally ON; a corepressor activates the repressor to turn it off (e.g. trp)"
+  ],
+  [
+   "Inducible operon",
+   "Normally OFF; an inducer inhibits the repressor to turn it on (e.g. lac)"
+  ],
+  [
+   "trp operon",
+   "5 genes for 3 enzymes making tryptophan; repressible, negative control"
+  ],
+  [
+   "trpR",
+   "Regulatory gene of the trp repressor; made in the inactive form"
+  ],
+  [
+   "Corepressor of the trp operon",
+   "Tryptophan – binds and activates the repressor"
+  ],
+  [
+   "β-galactosidase",
+   "Enzyme (lacZ) that hydrolyzes lactose; rises 1,000× within 15 minutes"
+  ],
+  [
+   "lacI",
+   "Regulatory gene of the lac repressor, which is active in its natural state"
+  ],
+  [
+   "Allolactose",
+   "Inducer of the lac operon; inhibits the repressor"
+  ],
+  [
+   "CRP / CAP",
+   "Activator of the lac operon; activated by cAMP when glucose is scarce"
+  ],
+  [
+   "When is the lac operon fully on?",
+   "Lactose present and glucose absent"
+  ],
+  [
+   "Fraction of genes expressed in a human cell",
+   "About 20% (less in highly differentiated cells)"
+  ],
+  [
+   "Housekeeping genes",
+   "Genes expressed by most cells of the body"
+  ],
+  [
+   "Heterochromatin vs. euchromatin",
+   "Heterochromatin: condensed, genes usually silent\nEuchromatin: open, genes more likely expressed"
+  ],
+  [
+   "Histone acetylation vs. methylation",
+   "Acetylation opens chromatin → more transcription\nMethylation condenses → less transcription"
+  ],
+  [
+   "DNA methylation",
+   "Methyl groups on DNA bases (usually C) → reduced expression"
+  ],
+  [
+   "General vs. specific transcription factors",
+   "General: all genes, many bind the TATA box\nSpecific: only certain genes"
+  ],
+  [
+   "Enhancers",
+   "Control elements far from the promoter; each usually serves one gene"
+  ],
+  [
+   "Post-transcriptional regulation in eukaryotes",
+   "Alternative splicing (>90% of genes) and control of translation initiation"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Why do cells regulate gene expression?",
+   "o": [
+    "To change their DNA sequence",
+    "To express only the genes they need and conserve energy",
+    "To stop DNA replication",
+    "To make all proteins at all times"
+   ],
+   "a": 1,
+   "e": "התא מבטא רק את מה שהוא צריך – חיסכון במשאבים ובאנרגיה.",
+   "eEn": "The cell expresses only what it needs – saving resources and energy."
+  },
+  {
+   "q": "A catabolic pathway:",
+   "o": [
+    "Breaks down molecules and releases energy",
+    "Builds molecules and requires energy",
+    "Is always controlled by an operon",
+    "Only occurs in plants"
+   ],
+   "a": 0,
+   "e": "Catabolic = פירוק, משחרר אנרגיה; anabolic = בנייה, צורך אנרגיה.",
+   "eEn": "Catabolic = breakdown, releases energy; anabolic = building, uses energy."
+  },
+  {
+   "q": "Compared with transcriptional control, post-transcriptional control in bacteria is:",
+   "o": [
+    "Only for structural genes",
+    "Slower",
+    "More common",
+    "Much faster"
+   ],
+   "a": 3,
+   "e": "שינוי פעילות של אנזימים קיימים מהיר בהרבה מייצור אנזימים חדשים.",
+   "eEn": "Changing the activity of existing enzymes is much faster than making new ones."
+  },
+  {
+   "q": "The operator of an operon is:",
+   "o": [
+    "The gene coding for the repressor",
+    "An on/off switch controlling transcription of the structural genes",
+    "The site where ribosomes bind",
+    "The first structural gene"
+   ],
+   "a": 1,
+   "e": "ה-operator הוא המתג שאליו נקשר הרפרסור.",
+   "eEn": "The operator is the switch that the repressor binds."
+  },
+  {
+   "q": "The regulatory gene of an operon is:",
+   "o": [
+    "Located outside the operon and expressed continuously",
+    "Only expressed when lactose is present",
+    "The operator itself",
+    "Part of the transcription unit"
+   ],
+   "a": 0,
+   "e": "הוא מחוץ לאופרון, עם promoter משלו, ומתבטא כל הזמן.",
+   "eEn": "It is outside the operon, with its own promoter, and is always expressed."
+  },
+  {
+   "q": "In a repressible operon:",
+   "o": [
+    "The operon is normally on, and a corepressor activates the repressor",
+    "There is no repressor",
+    "The operon is normally off",
+    "An inducer activates the repressor"
+   ],
+   "a": 0,
+   "e": "Repressible – בדרך כלל ON; ה-corepressor מפעיל את הרפרסור ומכבה.",
+   "eEn": "Repressible – normally ON; the corepressor activates the repressor and turns it off."
+  },
+  {
+   "q": "In an inducible operon:",
+   "o": [
+    "The repressor is naturally active, and an inducer inactivates it",
+    "An activator is always bound",
+    "The repressor is naturally inactive",
+    "Transcription is always on"
+   ],
+   "a": 0,
+   "e": "Inducible – בדרך כלל OFF; ה-inducer מעכב את הרפרסור.",
+   "eEn": "Inducible – normally OFF; the inducer inhibits the repressor."
+  },
+  {
+   "q": "In the trp operon, tryptophan acts as:",
+   "o": [
+    "A promoter",
+    "An activator",
+    "A corepressor",
+    "An inducer"
+   ],
+   "a": 2,
+   "e": "טריפטופן נקשר לרפרסור ומפעיל אותו ← האופרון נכבה.",
+   "eEn": "Tryptophan binds the repressor and activates it → the operon turns off."
+  },
+  {
+   "q": "When tryptophan levels are high in E. coli:",
+   "o": [
+    "The active repressor binds the operator and the trp operon is off",
+    "The trp operon is transcribed rapidly",
+    "cAMP activates CRP",
+    "Allolactose binds the repressor"
+   ],
+   "a": 0,
+   "e": "הרבה טריפטופן ← הרפרסור פעיל ← אין שעתוק של אנזימי הייצור.",
+   "eEn": "Lots of tryptophan → active repressor → the synthesis enzymes are not transcribed."
+  },
+  {
+   "q": "The trp operon is described as:",
+   "o": [
+    "Inducible with positive control",
+    "Repressible with negative control",
+    "Constitutive",
+    "Inducible with negative and positive control"
+   ],
+   "a": 1,
+   "e": "trp – repressible, בקרה שלילית בלבד.",
+   "eEn": "trp – repressible, negative control only."
+  },
+  {
+   "q": "Which enzyme encoded by the lac operon hydrolyzes lactose?",
+   "o": [
+    "β-galactosidase",
+    "Tryptophan synthase",
+    "Lactase-CRP",
+    "RNA polymerase"
+   ],
+   "a": 0,
+   "e": "β-galactosidase (גן lacZ) מפרק לקטוז לרכיביו.",
+   "eEn": "β-galactosidase (gene lacZ) splits lactose into its components."
+  },
+  {
+   "q": "In the lac operon, the inducer that inactivates the repressor is:",
+   "o": [
+    "Tryptophan",
+    "Allolactose",
+    "cAMP",
+    "Glucose"
+   ],
+   "a": 1,
+   "e": "Allolactose נוצר מלקטוז, נקשר לרפרסור ומשנה את צורתו.",
+   "eEn": "Allolactose forms from lactose, binds the repressor and changes its shape."
+  },
+  {
+   "q": "cAMP accumulates in E. coli when:",
+   "o": [
+    "Glucose is scarce",
+    "Lactose is absent",
+    "Tryptophan is high",
+    "Glucose is abundant"
+   ],
+   "a": 0,
+   "e": "כשהגלוקוז נמוך, cAMP עולה ומפעיל את CRP.",
+   "eEn": "When glucose is low, cAMP rises and activates CRP."
+  },
+  {
+   "q": "The lac operon is transcribed at a high rate when:",
+   "o": [
+    "Neither sugar is present",
+    "Glucose is present and lactose is absent",
+    "Lactose is present and glucose is absent",
+    "Glucose and lactose are both present"
+   ],
+   "a": 2,
+   "e": "לקטוז ← allolactose מסיר את הרפרסור; אין גלוקוז ← cAMP–CRP מגביר את השעתוק.",
+   "eEn": "Lactose → allolactose removes the repressor; no glucose → cAMP–CRP boosts transcription."
+  },
+  {
+   "q": "CRP (CAP) is an example of:",
+   "o": [
+    "A corepressor",
+    "An activator used in positive control",
+    "A repressor",
+    "An inducer"
+   ],
+   "a": 1,
+   "e": "CRP הפעיל נקשר ל-promoter ומגביר את זיקת RNA polymerase.",
+   "eEn": "Active CRP binds the promoter and raises RNA polymerase affinity."
+  },
+  {
+   "q": "Muscle cells and nerve cells in the same person differ mainly in:",
+   "o": [
+    "Which genes they express",
+    "Their genetic code",
+    "The number of chromosomes",
+    "Their DNA sequence"
+   ],
+   "a": 0,
+   "e": "לכל התאים אותו גנום; הם נבדלים בביטוי הגנים.",
+   "eEn": "All cells have the same genome; they differ in gene expression."
+  },
+  {
+   "q": "Genes located in heterochromatin are usually:",
+   "o": [
+    "Spliced",
+    "Expressed only in bacteria",
+    "Not expressed",
+    "Highly expressed"
+   ],
+   "a": 2,
+   "e": "Heterochromatin דחוס ← הגנים בדרך כלל לא מתבטאים.",
+   "eEn": "Heterochromatin is condensed → genes usually not expressed."
+  },
+  {
+   "q": "Histone acetylation generally:",
+   "o": [
+    "Opens chromatin and promotes transcription",
+    "Removes introns",
+    "Condenses chromatin and reduces transcription",
+    "Methylates cytosine"
+   ],
+   "a": 0,
+   "e": "Acetylation פותח את הכרומטין; methylation נוטה לדחוס.",
+   "eEn": "Acetylation opens chromatin; methylation tends to condense it."
+  },
+  {
+   "q": "DNA methylation usually occurs on ___ and tends to ___ gene expression.",
+   "o": [
+    "Guanine; increase",
+    "Cytosine; reduce",
+    "Adenine; increase",
+    "Uracil; reduce"
+   ],
+   "a": 1,
+   "e": "מתילציה של C באזורים ממותלים ← פחות ביטוי.",
+   "eEn": "Methylation of C in methylated regions → less expression."
+  },
+  {
+   "q": "Many general transcription factors bind to:",
+   "o": [
+    "The TATA box within the promoter",
+    "Enhancers far away",
+    "The poly-A tail",
+    "The ribosome"
+   ],
+   "a": 0,
+   "e": "General transcription factors נקשרים לכל הגנים, רבים ל-TATA box.",
+   "eEn": "General transcription factors bind all genes, many at the TATA box."
+  },
+  {
+   "q": "Enhancers are:",
+   "o": [
+    "Located only inside introns of bacteria",
+    "Proteins that splice mRNA",
+    "Control elements located far from the promoter",
+    "The same as the TATA box"
+   ],
+   "a": 2,
+   "e": "Enhancers רחוקים מה-promoter; proximal elements קרובים.",
+   "eEn": "Enhancers are far from the promoter; proximal elements are close to it."
+  },
+  {
+   "q": "Which is an example of post-transcriptional regulation in eukaryotes?",
+   "o": [
+    "Histone acetylation",
+    "Binding of general transcription factors",
+    "DNA methylation",
+    "Alternative splicing"
+   ],
+   "a": 3,
+   "e": "Alternative splicing – אחרי השעתוק; כנראה ביותר מ-90% מהגנים באדם.",
+   "eEn": "Alternative splicing – after transcription; probably in over 90% of human genes."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "האופרון דולק או כבוי?",
+    "bins": {
+     "on": "Transcribed",
+     "off": "Not transcribed",
+     "low": "Transcribed slowly"
+    },
+    "items": [
+     [
+      "trp operon, no tryptophan",
+      "on"
+     ],
+     [
+      "trp operon, high tryptophan",
+      "off",
+      "טריפטופן = corepressor ← הרפרסור פעיל."
+     ],
+     [
+      "lac operon, no lactose",
+      "off"
+     ],
+     [
+      "lac operon, lactose present, no glucose",
+      "on"
+     ],
+     [
+      "lac operon, lactose and glucose both present",
+      "low",
+      "הרפרסור הוסר, אבל בלי cAMP–CRP השעתוק איטי."
+     ],
+     [
+      "lac operon, glucose only",
+      "off"
+     ]
+    ]
+   },
+   {
+    "t": "מה התפקיד של המולקולה?",
+    "bins": {
+     "rep": "Repressor",
+     "act": "Activator",
+     "ind": "Inducer",
+     "cor": "Corepressor"
+    },
+    "items": [
+     [
+      "Lac repressor (lacI)",
+      "rep"
+     ],
+     [
+      "trp repressor (trpR)",
+      "rep"
+     ],
+     [
+      "CRP / CAP",
+      "act"
+     ],
+     [
+      "cAMP–CRP complex",
+      "act"
+     ],
+     [
+      "Allolactose",
+      "ind"
+     ],
+     [
+      "Tryptophan",
+      "cor"
+     ]
+    ]
+   },
+   {
+    "t": "מעלה או מוריד ביטוי גנים באיקריוטים?",
+    "bins": {
+     "up": "Increases expression",
+     "down": "Decreases expression"
+    },
+    "items": [
+     [
+      "Histone acetylation",
+      "up"
+     ],
+     [
+      "Euchromatin",
+      "up"
+     ],
+     [
+      "Activator bound to an enhancer",
+      "up"
+     ],
+     [
+      "Histone methylation",
+      "down"
+     ],
+     [
+      "DNA methylation of cytosine",
+      "down"
+     ],
+     [
+      "Heterochromatin",
+      "down"
+     ],
+     [
+      "Protein blocking ribosome binding to mRNA",
+      "down"
+     ]
+    ]
+   }
+  ]
+ }
+}

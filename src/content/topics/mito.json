@@ -1,0 +1,302 @@
+{
+ "id": "mito",
+ "subject": "bio",
+ "group": "cell",
+ "title": "מיטוכונדריה וכלורופלסטים",
+ "en": "2.14 Mitochondria and Chloroplasts",
+ "summary": "\n<h3>התאוריה האנדוסימביוטית</h3>\n<p>מיטוכונדריה וכלורופלסטים נוצרו כשתאים קדומים גדולים <b>בלעו חיידקים</b> קדומים.</p>\n<p><b>3 ראיות:</b></p>\n<ol>\n<li>הם <b>באותו גודל</b> כמו תאים פרוקריוטיים.</li>\n<li>הם <b>מתחלקים</b> בדרך דומה לפרוקריוטים.</li>\n<li>יש להם <b>DNA מעגלי</b> משלהם (כמו פרוקריוטים).</li>\n</ol>\n\n<h3>מיטוכונדריה</h3>\n<ul>\n<li>בכמעט כל האאוקריוטים: צמחים, בעלי חיים, פטריות, protists.</li>\n<li>גדולות מספיק כדי לראות אותן ב<b>מיקרוסקופ אור</b>.</li>\n<li>\"תחנת הכוח\" של התא – מייצרות <b>ATP</b>.</li>\n<li>הכי הרבה בתאים פעילים: <b>שריר, כבד</b>.</li>\n<li>התא לא בונה מיטוכונדריות חדשות בכל חלוקה – <b>הן מתחלקות בעצמן</b> ומתחלקות בין תאי הבת.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלק</th><th>מאפיינים</th></tr>\n<tr><td><b>Outer membrane</b></td><td>חלקה; מעבירה הרבה מולקולות קטנות</td></tr>\n<tr><td><b>Inner membrane</b></td><td>מקופלת ו<b>סלקטיבית מאוד</b>; הקפלים = <b>cristae</b> – מגדילים את שטח הפנים שבו נוצר ATP</td></tr>\n<tr><td><b>Intermembrane space</b></td><td>בין שתי הממברנות</td></tr>\n<tr><td><b>Matrix</b></td><td>בתוך הממברנה הפנימית; אנזימים שמפרקים מולקולות</td></tr></table></div>\n<ul><li>יש להן <b>DNA מעגלי וריבוזומים</b> משלהן, אבל הן <b>לא אוטונומיות</b> – רוב הגנים לאנזימים שלהן נמצאים ב-DNA של <b>הגרעין</b>.</li></ul>\n\n<h3>כלורופלסטים</h3>\n<ul>\n<li>הופכים אנרגיית אור לאנרגיה כימית – <b>photosynthesis</b>.</li>\n<li>בתאי <b>צמחים ואצות</b>. לאצה חד-תאית יכול להיות כלורופלסט אחד גדול; בתא עלה <b>20–100</b>.</li>\n<li>צורת דיסקית, עם מערכת ממברנות מקופלות.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלק</th><th>מה זה</th></tr>\n<tr><td>Outer + inner membrane</td><td>שתי ממברנות עם רווח קטן ביניהן</td></tr>\n<tr><td><b>Stroma</b></td><td>הנוזל בתוך הממברנה הפנימית; שם ה-DNA והריבוזומים</td></tr>\n<tr><td><b>Thylakoids</b></td><td>שקיקים דמויי דיסק בתוך הסטרומה</td></tr>\n<tr><td><b>Grana</b> (granum)</td><td>ערימות של thylakoids</td></tr>\n<tr><td><b>Thylakoid lumen</b></td><td>החלל בתוך כל thylakoid</td></tr></table></div>\n<div class=\"tip\">השוואה: matrix במיטוכונדריה ↔ stroma בכלורופלסט. cristae ↔ thylakoids.</div>\n\n<h3>פיגמנטים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>פיגמנט</th><th>בולע</th><th>צבע</th><th>עוד</th></tr>\n<tr><td><b>Chlorophyll</b></td><td>בעיקר <b>כחול ואדום</b></td><td>ירוק</td><td>בממברנת ה-thylakoid; אטום <b>Mg</b> במרכז</td></tr>\n<tr><td><b>Carotenoids</b></td><td>סגול עד ירוק</td><td>צהוב/כתום</td><td>פיגמנטים <b>עזר</b>; בולטים בסתיו כשהכלורופיל מתפרק</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>הממברנה ה<b>פנימית</b> של המיטוכונדריה מקופלת וסלקטיבית; החיצונית חלקה וחדירה.</li>\n<li>Grana = ערימות של thylakoids; stroma = הנוזל מסביב.</li>\n<li>הכלורופיל ירוק כי הוא <b>לא</b> בולע ירוק – הוא בולע כחול ואדום.</li>\n<li>במרכז הכלורופיל Mg, לא Fe.</li>\n<li>למיטוכונדריה יש DNA, אבל רוב הגנים שלה בגרעין.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The endosymbiotic theory</h3>\n<p>Mitochondria and chloroplasts arose when large ancient cells <b>engulfed ancient bacteria</b>.</p>\n<p><b>3 pieces of evidence:</b></p>\n<ol>\n<li>They are <b>the same size</b> as prokaryotic cells.</li>\n<li>They <b>divide</b> in a way similar to prokaryotes.</li>\n<li>They have their own <b>circular DNA</b> (like prokaryotes).</li>\n</ol>\n\n<h3>Mitochondria</h3>\n<ul>\n<li>In almost all eukaryotes: plants, animals, fungi, protists.</li>\n<li>Large enough to see with a <b>light microscope</b>.</li>\n<li>The cell’s “powerhouse” – they produce <b>ATP</b>.</li>\n<li>Most numerous in active cells: <b>muscle, liver</b>.</li>\n<li>The cell doesn’t build new mitochondria at each division – <b>they divide by themselves</b> and are shared between the daughter cells.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Part</th><th>Features</th></tr>\n<tr><td><b>Outer membrane</b></td><td>Smooth; lets many small molecules through</td></tr>\n<tr><td><b>Inner membrane</b></td><td>Folded and <b>highly selective</b>; the folds = <b>cristae</b> – increase the surface area where ATP is made</td></tr>\n<tr><td><b>Intermembrane space</b></td><td>Between the two membranes</td></tr>\n<tr><td><b>Matrix</b></td><td>Inside the inner membrane; enzymes that break down molecules</td></tr></table></div>\n<ul><li>They have their own <b>circular DNA and ribosomes</b>, but they are <b>not autonomous</b> – most genes for their enzymes are in the <b>nuclear</b> DNA.</li></ul>\n\n<h3>Chloroplasts</h3>\n<ul>\n<li>Convert light energy into chemical energy – <b>photosynthesis</b>.</li>\n<li>In <b>plant and algal</b> cells. A unicellular alga may have one large chloroplast; a leaf cell has <b>20–100</b>.</li>\n<li>Disk-shaped, with a system of folded membranes.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Part</th><th>What it is</th></tr>\n<tr><td>Outer + inner membrane</td><td>Two membranes with a small space between them</td></tr>\n<tr><td><b>Stroma</b></td><td>The fluid inside the inner membrane; contains the DNA and ribosomes</td></tr>\n<tr><td><b>Thylakoids</b></td><td>Disk-like sacs inside the stroma</td></tr>\n<tr><td><b>Grana</b> (granum)</td><td>Stacks of thylakoids</td></tr>\n<tr><td><b>Thylakoid lumen</b></td><td>The space inside each thylakoid</td></tr></table></div>\n<div class=\"tip\">Comparison: mitochondrial matrix ↔ chloroplast stroma. Cristae ↔ thylakoids.</div>\n\n<h3>Pigments</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Pigment</th><th>Absorbs</th><th>Color</th><th>More</th></tr>\n<tr><td><b>Chlorophyll</b></td><td>Mainly <b>blue and red</b></td><td>Green</td><td>In the thylakoid membrane; a <b>Mg</b> atom in the center</td></tr>\n<tr><td><b>Carotenoids</b></td><td>Violet to green</td><td>Yellow/orange</td><td><b>Accessory</b> pigments; stand out in autumn when chlorophyll breaks down</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>The <b>inner</b> mitochondrial membrane is folded and selective; the outer is smooth and permeable.</li>\n<li>Grana = stacks of thylakoids; stroma = the fluid around them.</li>\n<li>Chlorophyll is green because it does <b>not</b> absorb green – it absorbs blue and red.</li>\n<li>Chlorophyll has Mg in its center, not Fe.</li>\n<li>Mitochondria have DNA, but most of their genes are in the nucleus.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Endosymbiotic theory",
+   "Mitochondria & chloroplasts came from ancient bacteria engulfed by larger cells"
+  ],
+  [
+   "3 pieces of evidence for endosymbiosis",
+   "Same size as prokaryotes, divide like prokaryotes, own circular DNA"
+  ],
+  [
+   "Mitochondria – where?",
+   "Nearly all eukaryotes; most numerous in active cells (muscle, liver)"
+  ],
+  [
+   "How do mitochondria multiply?",
+   "They divide in two themselves and are split between daughter cells"
+  ],
+  [
+   "Mitochondrial outer membrane",
+   "Smooth; permeable to many small molecules"
+  ],
+  [
+   "Mitochondrial inner membrane",
+   "Folded into cristae; very selective; large area for ATP production"
+  ],
+  [
+   "Intermembrane space vs. Matrix",
+   "Between the two membranes / inside the inner membrane (enzymes)"
+  ],
+  [
+   "Are mitochondria autonomous?",
+   "No – most genes for their enzymes are in the nuclear DNA"
+  ],
+  [
+   "Chloroplasts – where & how many?",
+   "Plants & algae; unicellular alga may have 1, a leaf cell 20–100"
+  ],
+  [
+   "Stroma",
+   "Fluid inside the chloroplast inner membrane (contains DNA & ribosomes)"
+  ],
+  [
+   "Thylakoids & Grana",
+   "Thylakoids = disc-like sacs\nGrana = stacks of thylakoids"
+  ],
+  [
+   "Thylakoid lumen",
+   "Space inside each thylakoid"
+  ],
+  [
+   "Chlorophyll",
+   "In the thylakoid membrane; absorbs blue & red; green; Mg at the center"
+  ],
+  [
+   "Carotenoids",
+   "Accessory pigments (yellow/orange); absorb violet–green; seen in fall"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which is NOT evidence for the endosymbiotic theory?",
+   "o": [
+    "Mitochondria are found only in animal cells",
+    "Mitochondria have their own circular DNA",
+    "Mitochondria are about the size of prokaryotes",
+    "Mitochondria divide like prokaryotes"
+   ],
+   "a": 0,
+   "e": "מיטוכונדריה נמצאות כמעט בכל האאוקריוטים, כולל צמחים.",
+   "eEn": "Mitochondria are found in almost all eukaryotes, including plants."
+  },
+  {
+   "q": "Mitochondria are most numerous in:",
+   "o": [
+    "Adipocytes",
+    "Red blood cells",
+    "Skin epithelial cells",
+    "Muscle and liver cells"
+   ],
+   "a": 3,
+   "e": "תאים פעילים עם צריכת אנרגיה גבוהה.",
+   "eEn": "Active cells with high energy demand."
+  },
+  {
+   "q": "When a eukaryotic cell divides, its mitochondria:",
+   "o": [
+    "Divide in two themselves and are partitioned between the daughter cells",
+    "Stay only in one daughter cell",
+    "Disappear and reform from the ER",
+    "Are made from scratch in each daughter cell"
+   ],
+   "a": 0,
+   "e": "זו גם אחת הראיות לתאוריה האנדוסימביוטית.",
+   "eEn": "This is also one of the pieces of evidence for the endosymbiotic theory."
+  },
+  {
+   "q": "The cristae are:",
+   "o": [
+    "Mitochondrial ribosomes",
+    "Stacks of thylakoids",
+    "Folds of the outer mitochondrial membrane",
+    "Folds of the inner mitochondrial membrane"
+   ],
+   "a": 3,
+   "e": "הקפלים מגדילים את שטח הפנים שבו נוצר ATP.",
+   "eEn": "The folds increase the surface area where ATP is made."
+  },
+  {
+   "q": "Which mitochondrial membrane is very selective?",
+   "o": [
+    "The inner membrane",
+    "Both equally",
+    "The outer membrane",
+    "Neither"
+   ],
+   "a": 0,
+   "e": "הממברנה החיצונית חלקה ומעבירה הרבה מולקולות קטנות.",
+   "eEn": "The outer membrane is smooth and lets many small molecules through."
+  },
+  {
+   "q": "The mitochondrial compartment inside the inner membrane, containing enzymes, is the:",
+   "o": [
+    "Stroma",
+    "Matrix",
+    "Lumen",
+    "Intermembrane space"
+   ],
+   "a": 1,
+   "e": "Stroma הוא המקביל בכלורופלסט.",
+   "eEn": "The stroma is the equivalent in the chloroplast."
+  },
+  {
+   "q": "Why are mitochondria NOT fully autonomous?",
+   "o": [
+    "They have no DNA",
+    "They have no ribosomes",
+    "They cannot divide",
+    "Most genes encoding their enzymes are in the nuclear DNA"
+   ],
+   "a": 3,
+   "e": "יש להן DNA וריבוזומים, אבל רק לכמה גנים.",
+   "eEn": "They have DNA and ribosomes, but only for a few genes."
+  },
+  {
+   "q": "Stacks of thylakoids are called:",
+   "o": [
+    "Grana",
+    "Cristae",
+    "Stroma",
+    "Matrix"
+   ],
+   "a": 0,
+   "e": "Granum ביחיד.",
+   "eEn": "Granum in the singular."
+  },
+  {
+   "q": "In the chloroplast, the DNA and ribosomes are found in the:",
+   "o": [
+    "Grana",
+    "Thylakoid lumen",
+    "Intermembrane space",
+    "Stroma"
+   ],
+   "a": 3,
+   "e": "Stroma הוא הנוזל בתוך הממברנה הפנימית.",
+   "eEn": "The stroma is the fluid inside the inner membrane."
+  },
+  {
+   "q": "Chlorophyll mainly absorbs ___ light and contains a ___ atom at its center.",
+   "o": [
+    "yellow; Mg",
+    "blue and red; Mg",
+    "green; Fe",
+    "blue and red; Fe"
+   ],
+   "a": 1,
+   "e": "הוא נראה ירוק כי הוא מחזיר את האור הירוק.",
+   "eEn": "It looks green because it reflects green light."
+  },
+  {
+   "q": "Carotenoids become noticeable in autumn because:",
+   "o": [
+    "The thylakoids disappear",
+    "They are produced only in autumn",
+    "They absorb more red light",
+    "Chlorophyll breaks down"
+   ],
+   "a": 3,
+   "e": "הם פיגמנטי עזר צהובים-כתומים שבולעים סגול עד ירוק.",
+   "eEn": "They are yellow-orange accessory pigments that absorb violet to green light."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "mito",
+    "t": "המיטוכונדריה"
+   },
+   {
+    "svg": "chloro",
+    "t": "הכלורופלסט"
+   }
+  ],
+  "sort": [
+   {
+    "t": "מיטוכונדריה, כלורופלסט או שניהם?",
+    "bins": {
+     "m": "Mitochondrion",
+     "c": "Chloroplast",
+     "b": "Both"
+    },
+    "items": [
+     [
+      "Cristae",
+      "m"
+     ],
+     [
+      "Matrix",
+      "m"
+     ],
+     [
+      "Most cells of animals and fungi",
+      "m"
+     ],
+     [
+      "Thylakoids",
+      "c"
+     ],
+     [
+      "Grana",
+      "c"
+     ],
+     [
+      "Stroma",
+      "c"
+     ],
+     [
+      "Chlorophyll",
+      "c"
+     ],
+     [
+      "Circular DNA of its own",
+      "b"
+     ],
+     [
+      "Two membranes",
+      "b"
+     ],
+     [
+      "Its own ribosomes",
+      "b"
+     ],
+     [
+      "Divides on its own like a prokaryote",
+      "b"
+     ]
+    ]
+   },
+   {
+    "t": "מקבילים: מיטוכונדריה ↔ כלורופלסט",
+    "bins": {
+     "m": "Mitochondrion",
+     "c": "Chloroplast"
+    },
+    "items": [
+     [
+      "Matrix",
+      "m"
+     ],
+     [
+      "Stroma",
+      "c"
+     ],
+     [
+      "Cristae",
+      "m"
+     ],
+     [
+      "Thylakoids",
+      "c"
+     ],
+     [
+      "Produces ATP from food",
+      "m"
+     ],
+     [
+      "Converts light energy to chemical energy",
+      "c"
+     ]
+    ]
+   }
+  ]
+ }
+}

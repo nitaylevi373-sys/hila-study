@@ -1,0 +1,309 @@
+{
+ "id": "nucleus",
+ "subject": "bio",
+ "group": "cell",
+ "title": "הגרעין",
+ "en": "2.5 The Nucleus",
+ "summary": "\n<h3>הגרעין</h3>\n<ul>\n<li>נמצא <b>רק בתאים איקריוטיים</b>.</li>\n<li>בדרך כלל <b>האברון הגדול ביותר</b> בתא.</li>\n<li>החלק הנוזלי שלו נקרא <b>nucleoplasm</b>.</li>\n</ul>\n\n<h3>מעטפת הגרעין</h3>\n<ul>\n<li><b>Nuclear envelope</b> – עוטפת את הגרעין, בנויה מ<b>שתי שכבות שומן כפולות</b> (שני קרומים).</li>\n<li><b>Nuclear pore complexes</b> – מאפשרים מעבר של <b>חלבונים ו-RNA</b> פנימה והחוצה.</li>\n<li>רק חלבונים עם \"ברקוד\" קצר של <b>5–10 חומצות אמינו</b> – <b>NLS</b> (nuclear localization signal) – עוברים דרך הנקבוביות.</li>\n<li><b>Nuclear transport proteins</b> נושאים את החלבונים האלה דרך הנקבוביות – תהליך <b>שדורש אנרגיה</b>.</li>\n</ul>\n\n<h3>הגרעינון – Nucleolus</h3>\n<ul>\n<li>מבנה בולט בגרעין של תאים <b>שאינם מתחלקים</b>.</li>\n<li>כאן מיוצר <b>rRNA</b> (ribosomal RNA).</li>\n<li>כאן גם <b>מורכבים הריבוזומים</b>: שתי תת-יחידות (גדולה וקטנה), מ-rRNA וחלבונים שמיובאים מהציטופלזמה.</li>\n<li>ל<b>גרעינון אין קרום</b> משלו.</li>\n</ul>\n\n<h3>DNA, כרומטין וכרומוזומים</h3>\n<ul>\n<li>בגרעין נמצא <b>רוב</b> החומר הגנטי (קצת DNA יש גם במיטוכונדריה ובכלורופלסטים).</li>\n<li>ה-DNA הוא סליל כפול בקוטר <b>2 nm</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>רמה</th><th>מה זה</th><th>קוטר</th></tr>\n<tr><td><b>DNA</b></td><td>סליל כפול</td><td>2 nm</td></tr>\n<tr><td><b>Nucleosome</b></td><td>קטע DNA שמלופף סביב ליבה של <b>8 histones</b> (חלבונים <b>טעונים חיובית</b>)</td><td>11 nm</td></tr>\n<tr><td><b>Linker DNA</b></td><td>קטע בלי היסטונים בין שני נוקלאוזומים. היסטון מיוחד, <b>H1</b>, מחבר אותו לנוקלאוזום</td><td></td></tr>\n<tr><td><b>Chromatin</b></td><td>הנוקלאוזומים מתפתלים לחוטים, כשהתא <b>לא מתחלק</b>. החוטים מחוברים לפיגום חלבוני</td><td>30 nm</td></tr>\n<tr><td><b>Chromosome</b></td><td>ממש לפני החלוקה הכרומטין מתעבה. <b>עד פי 10,000</b> דחוס יותר מכרומטין ← נראה במיקרוסקופ אור</td><td></td></tr></table></div>\n<div class=\"formula\">DNA 2 nm → nucleosome 11 nm → chromatin 30 nm → chromosome</div>\n<p>לכל מין מספר כרומוזומים אופייני. בתא אדם: <b>23 זוגות = 46</b> (23 מכל הורה).</p>\n<div class=\"tip\">ההיסטונים חיוביים וה-DNA שלילי (בגלל הפוספטים) – לכן ה-DNA \"נדבק\" אליהם.</div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>לגרעינון <b>אין</b> קרום.</li>\n<li>מעטפת הגרעין = <b>שני</b> קרומים (שתי שכבות שומן כפולות).</li>\n<li>מעבר דרך הנקבוביות עם NLS <b>דורש אנרגיה</b>.</li>\n<li>נוקלאוזום = DNA סביב <b>8</b> היסטונים; ‏H1 מחבר את ה-linker DNA.</li>\n<li>2 – 11 – 30: DNA, נוקלאוזום, כרומטין.</li>\n<li>כרומוזומים נראים רק לפני החלוקה; בתא שלא מתחלק יש כרומטין.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The nucleus</h3>\n<ul>\n<li>Found <b>only in eukaryotic cells</b>.</li>\n<li>Usually <b>the largest organelle</b> in the cell.</li>\n<li>Its fluid part is called the <b>nucleoplasm</b>.</li>\n</ul>\n\n<h3>The nuclear envelope</h3>\n<ul>\n<li>The <b>nuclear envelope</b> encloses the nucleus and is built of <b>two lipid bilayers</b> (two membranes).</li>\n<li><b>Nuclear pore complexes</b> let <b>proteins and RNAs</b> pass in and out.</li>\n<li>Only proteins with a short “barcode” of <b>5–10 amino acids</b> – the <b>NLS</b> (nuclear localization signal) – pass through the pores.</li>\n<li><b>Nuclear transport proteins</b> carry these proteins through the pores – an <b>energy-demanding</b> process.</li>\n</ul>\n\n<h3>The nucleolus</h3>\n<ul>\n<li>A prominent structure in the nucleus of <b>non-dividing</b> cells.</li>\n<li>Here <b>rRNA</b> (ribosomal RNA) is synthesized.</li>\n<li>Here <b>ribosomes are assembled</b>: two subunits (large and small), from rRNA and proteins imported from the cytoplasm.</li>\n<li>The <b>nucleolus has no membrane</b> of its own.</li>\n</ul>\n\n<h3>DNA, chromatin and chromosomes</h3>\n<ul>\n<li>The nucleus holds <b>most</b> of the genetic material (some DNA is also in mitochondria and chloroplasts).</li>\n<li>DNA is a double helix <b>2 nm</b> in diameter.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Level</th><th>What it is</th><th>Diameter</th></tr>\n<tr><td><b>DNA</b></td><td>Double helix</td><td>2 nm</td></tr>\n<tr><td><b>Nucleosome</b></td><td>A DNA segment wound around a core of <b>8 histones</b> (<b>positively charged</b> proteins)</td><td>11 nm</td></tr>\n<tr><td><b>Linker DNA</b></td><td>A stretch without histones between two nucleosomes. A special histone, <b>H1</b>, connects it to a nucleosome</td><td></td></tr>\n<tr><td><b>Chromatin</b></td><td>Nucleosomes curl into threads when the cell is <b>not dividing</b>. The threads attach to a protein scaffold</td><td>30 nm</td></tr>\n<tr><td><b>Chromosome</b></td><td>Just before division chromatin condenses. <b>Up to 10,000×</b> more compact than chromatin → visible in a light microscope</td><td></td></tr></table></div>\n<div class=\"formula\">DNA 2 nm → nucleosome 11 nm → chromatin 30 nm → chromosome</div>\n<p>Every species has a characteristic chromosome number. A human cell: <b>23 pairs = 46</b> (23 from each parent).</p>\n<div class=\"tip\">Histones are positive and DNA is negative (because of its phosphates) – so DNA “sticks” to them.</div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>The nucleolus has <b>no</b> membrane.</li>\n<li>The nuclear envelope = <b>two</b> membranes (two lipid bilayers).</li>\n<li>Transport through the pores with an NLS <b>requires energy</b>.</li>\n<li>Nucleosome = DNA around <b>8</b> histones; H1 connects the linker DNA.</li>\n<li>2 – 11 – 30: DNA, nucleosome, chromatin.</li>\n<li>Chromosomes are visible only before division; a non-dividing cell has chromatin.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Where is a nucleus found?",
+   "Only in eukaryotic cells; usually the largest organelle"
+  ],
+  [
+   "Nucleoplasm",
+   "The fluid part of the nucleus"
+  ],
+  [
+   "Nuclear envelope",
+   "Two lipid bilayers enclosing the nucleus"
+  ],
+  [
+   "Nuclear pore complexes",
+   "Allow proteins and RNAs to pass into and out of the nucleus"
+  ],
+  [
+   "NLS (nuclear localization signal)",
+   "A 5–10 amino-acid “barcode” that lets a protein pass through nuclear pores"
+  ],
+  [
+   "Nuclear transport proteins",
+   "Carry NLS proteins through the pores – an energy-demanding process"
+  ],
+  [
+   "Nucleolus – functions",
+   "Synthesis of rRNA and assembly of ribosomal subunits"
+  ],
+  [
+   "Does the nucleolus have a membrane?",
+   "No"
+  ],
+  [
+   "Ribosome subunits",
+   "Large and small; built from rRNA and proteins imported from the cytoplasm"
+  ],
+  [
+   "DNA diameter",
+   "2 nm (double helix)"
+  ],
+  [
+   "Histones",
+   "Positively charged proteins; 8 form the core of a nucleosome"
+  ],
+  [
+   "Nucleosome",
+   "DNA wound around 8 histones; 11 nm in diameter"
+  ],
+  [
+   "Linker DNA and H1",
+   "Histone-free DNA between nucleosomes; histone H1 connects it to a nucleosome"
+  ],
+  [
+   "Chromatin",
+   "30 nm threads of coiled nucleosomes in a non-dividing cell"
+  ],
+  [
+   "Chromosomes",
+   "Condensed chromatin before division; up to 10,000× more compact, visible in a light microscope"
+  ],
+  [
+   "Human chromosome number",
+   "23 pairs = 46 (23 from each parent)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which statement about the nucleus is correct?",
+   "o": [
+    "It is usually the largest organelle in a eukaryotic cell",
+    "It is found in prokaryotes and eukaryotes",
+    "It has a single membrane",
+    "It contains all of the cell’s DNA"
+   ],
+   "a": 0,
+   "e": "הגרעין רק באיקריוטים, בדרך כלל האברון הגדול ביותר. יש גם DNA במיטוכונדריה ובכלורופלסטים.",
+   "eEn": "The nucleus is only in eukaryotes and is usually the largest organelle. There is also DNA in mitochondria and chloroplasts."
+  },
+  {
+   "q": "The nuclear envelope is made of:",
+   "o": [
+    "Two lipid bilayers",
+    "One lipid bilayer",
+    "A protein wall",
+    "Cellulose"
+   ],
+   "a": 0,
+   "e": "מעטפת הגרעין בנויה משתי שכבות שומן כפולות.",
+   "eEn": "The nuclear envelope is made of two lipid bilayers."
+  },
+  {
+   "q": "Which proteins can enter the nucleus through the nuclear pores?",
+   "o": [
+    "Only proteins made in the nucleolus",
+    "Only proteins with a nuclear localization signal (NLS)",
+    "Any protein smaller than 10 nm",
+    "Only histone H1"
+   ],
+   "a": 1,
+   "e": "רק חלבונים עם NLS – ברקוד של 5–10 חומצות אמינו.",
+   "eEn": "Only proteins with an NLS – a barcode of 5–10 amino acids."
+  },
+  {
+   "q": "Transport of NLS-equipped proteins through the nuclear pores:",
+   "o": [
+    "Requires energy and transport proteins",
+    "Happens only during mitosis",
+    "Is passive diffusion",
+    "Uses vesicles"
+   ],
+   "a": 0,
+   "e": "Nuclear transport proteins נושאים אותם דרך הנקבוביות – תהליך שדורש אנרגיה.",
+   "eEn": "Nuclear transport proteins carry them through the pores – an energy-demanding process."
+  },
+  {
+   "q": "The nucleolus is the site of:",
+   "o": [
+    "Lipid synthesis",
+    "Protein translation",
+    "DNA replication",
+    "rRNA synthesis and ribosome assembly"
+   ],
+   "a": 3,
+   "e": "בגרעינון מיוצר rRNA ומורכבות תת-יחידות הריבוזום.",
+   "eEn": "In the nucleolus rRNA is made and ribosomal subunits are assembled."
+  },
+  {
+   "q": "Which statement about the nucleolus is correct?",
+   "o": [
+    "It has no membrane of its own",
+    "It is found only in dividing cells",
+    "It is the site of transcription of all mRNAs",
+    "It is surrounded by a double membrane"
+   ],
+   "a": 0,
+   "e": "לגרעינון אין קרום; הוא בולט בתאים שאינם מתחלקים.",
+   "eEn": "The nucleolus has no membrane; it is prominent in non-dividing cells."
+  },
+  {
+   "q": "The proteins used to assemble ribosomes in the nucleolus come from:",
+   "o": [
+    "The mitochondria",
+    "The Golgi apparatus",
+    "The cytoplasm (they are imported)",
+    "The nucleoplasm itself"
+   ],
+   "a": 2,
+   "e": "חלבוני הריבוזום מיוצרים בציטופלזמה ומיובאים לגרעין.",
+   "eEn": "Ribosomal proteins are made in the cytoplasm and imported into the nucleus."
+  },
+  {
+   "q": "A nucleosome consists of:",
+   "o": [
+    "A chromosome and its centromere",
+    "RNA wound around 4 proteins",
+    "Two sister chromatids",
+    "DNA wound around a core of 8 histone proteins"
+   ],
+   "a": 3,
+   "e": "נוקלאוזום = קטע DNA סביב 8 היסטונים, קוטר 11 nm.",
+   "eEn": "Nucleosome = a DNA segment around 8 histones, 11 nm in diameter."
+  },
+  {
+   "q": "Histones bind DNA tightly because they are:",
+   "o": [
+    "Hydrophobic",
+    "Positively charged",
+    "Made of RNA",
+    "Negatively charged"
+   ],
+   "a": 1,
+   "e": "היסטונים טעונים חיובית וה-DNA טעון שלילית.",
+   "eEn": "Histones are positively charged and DNA is negatively charged."
+  },
+  {
+   "q": "The histone that connects linker DNA to a nucleosome is:",
+   "o": [
+    "H3",
+    "H2A",
+    "H1",
+    "H4"
+   ],
+   "a": 2,
+   "e": "H1 – היסטון מיוחד שמחבר את ה-linker DNA לנוקלאוזום.",
+   "eEn": "H1 – a special histone that connects the linker DNA to the nucleosome."
+  },
+  {
+   "q": "Which is the correct order of increasing diameter?",
+   "o": [
+    "Nucleosome → DNA → chromatin",
+    "DNA (2 nm) → nucleosome (11 nm) → chromatin (30 nm)",
+    "DNA → chromatin → nucleosome",
+    "Chromatin → nucleosome → DNA"
+   ],
+   "a": 1,
+   "e": "2 → 11 → 30 nm, ואז כרומוזום דחוס.",
+   "eEn": "2 → 11 → 30 nm, then a condensed chromosome."
+  },
+  {
+   "q": "In a non-dividing cell, the DNA is found mainly as:",
+   "o": [
+    "Chromatin threads",
+    "Free nucleotides",
+    "Plasmids",
+    "Condensed chromosomes"
+   ],
+   "a": 0,
+   "e": "כשהתא לא מתחלק, הנוקלאוזומים מתפתלים לחוטי כרומטין. כרומוזומים נוצרים רק לפני החלוקה.",
+   "eEn": "When the cell is not dividing, nucleosomes coil into chromatin threads. Chromosomes form only before division."
+  },
+  {
+   "q": "Chromosomes can be seen with a light microscope because:",
+   "o": [
+    "They leave the nucleus",
+    "They are stained by histones",
+    "They are made of RNA",
+    "They are up to 10,000 times more compact than chromatin"
+   ],
+   "a": 3,
+   "e": "ממש לפני החלוקה הכרומטין מתעבה עד פי 10,000.",
+   "eEn": "Just before division chromatin condenses up to 10,000-fold."
+  },
+  {
+   "q": "A human somatic cell contains:",
+   "o": [
+    "44 chromosomes",
+    "92 chromosomes",
+    "46 chromosomes (23 pairs)",
+    "23 chromosomes"
+   ],
+   "a": 2,
+   "e": "23 זוגות = 46, 23 מכל הורה.",
+   "eEn": "23 pairs = 46, 23 from each parent."
+  }
+ ],
+ "lab": {
+  "order": [
+   {
+    "t": "מה-DNA לכרומוזום: מהדק לעבה",
+    "steps": [
+     "DNA double helix (2 nm)",
+     "DNA wound around 8 histones",
+     "Nucleosome (11 nm)",
+     "Chromatin thread (30 nm)",
+     "Condensed chromosome before division"
+    ],
+    "note": "כרומוזום דחוס עד פי 10,000 מכרומטין."
+   }
+  ],
+  "sort": [
+   {
+    "t": "איפה זה בגרעין?",
+    "bins": {
+     "env": "Nuclear envelope",
+     "nuc": "Nucleolus",
+     "chr": "Chromatin / DNA packaging"
+    },
+    "items": [
+     [
+      "Two lipid bilayers",
+      "env"
+     ],
+     [
+      "Nuclear pore complexes",
+      "env"
+     ],
+     [
+      "Entry requires an NLS",
+      "env"
+     ],
+     [
+      "rRNA synthesis",
+      "nuc"
+     ],
+     [
+      "Ribosome assembly",
+      "nuc"
+     ],
+     [
+      "Has no membrane",
+      "nuc",
+      "הגרעינון הוא אזור בגרעין, בלי קרום."
+     ],
+     [
+      "Histones",
+      "chr"
+     ],
+     [
+      "Nucleosomes",
+      "chr"
+     ],
+     [
+      "Linker DNA and H1",
+      "chr"
+     ]
+    ]
+   }
+  ]
+ }
+}

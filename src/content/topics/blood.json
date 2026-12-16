@@ -1,0 +1,508 @@
+{
+ "id": "blood",
+ "subject": "bio",
+ "group": "cardio",
+ "title": "הדם",
+ "en": "2.1A The Blood",
+ "summary": "\n<h3>תפקידי הדם</h3>\n<ul>\n<li><b>מוביל</b>: גזים (O₂ מהריאות לרקמות, CO₂ בחזרה), חומרי מזון, הורמונים (מבלוטות אנדוקריניות לתאי מטרה) ופסולת (לכליות).</li>\n<li><b>מווסת</b> pH וריכוז יונים (Ca²⁺, K⁺) בנוזל הבין-תאי; סופח ומנטרל חומצות כמו lactic acid משרירים.</li>\n<li><b>מגן</b>: תאי דם לבנים נודדים לרקמות להילחם בזיהום; <b>antibodies</b> תוקפים גורמים זרים.</li>\n<li><b>מייצב טמפרטורה</b>: סופג חום משרירים ומפזר אותו. חם מדי ← החום אובד דרך העור; קר מדי ← דם חם מופנה למוח ולאיברים רגישים.</li>\n</ul>\n\n<h3>הרכב הדם</h3>\n<div class=\"formula\">נפח הדם: ~5 ליטר באישה · ~5.5 ליטר בגבר</div>\n<div class=\"formula\">Plasma ‏55% · Cells ‏45%</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>מרכיב</th><th>מה חשוב לזכור</th></tr>\n<tr><td><b>Plasma</b></td><td>~92% מים, ~7% חלבונים, מלחים, גזים, גלוקוז, הורמונים, פסולת. <b>pH ≈ 7.4</b> (טווח 7.35–7.45) – בסיסי קלות</td></tr>\n<tr><td><b>Albumins</b></td><td>רוב חלבוני הפלזמה; מובילים חומצות שומן, הורמוני בלוטת התריס וחלק מהסטרואידים</td></tr>\n<tr><td><b>Globulins</b></td><td>השניים בשכיחותם; כוללים <b>antibodies</b> וגלובולינים מובילים (למשל קושרי הורמונים)</td></tr>\n<tr><td><b>Fibrinogen</b></td><td>השלישי בשכיחותו; חלבון קרישה</td></tr></table></div>\n<p>שלושת החלבונים האלה = מעל 99% מחלבוני הפלזמה. סדר שכיחות: <b>Albumin &gt; Globulin &gt; Fibrinogen</b>.</p>\n\n<h3>Erythrocytes – כדוריות דם אדומות (RBC)</h3>\n<ul>\n<li>דיסק <b>biconcave</b> גמיש, קוטר 7–8 µm ועובי 1–2 µm. הצורה נותנת יחס גדול של <b>שטח פנים לנפח</b> ← דיפוזיה יעילה של O₂ ו-CO₂. שלד פנימי אלסטי מאפשר לעבור בכלים צרים מהתא עצמו.</li>\n<li>מכילים כמויות גדולות של <b>hemoglobin</b> (נושא O₂, נותן צבע אדום).</li>\n<li><b>אין גרעין, אין ribosomes ואין רוב האברונים</b> ← לא מתחלקים, לא מייצרים חלבונים ואנזימים ולא מתקנים את עצמם ← אורך חיים קצר, <b>~120 יום</b>.</li>\n<li>נוצרים ב<b>מח עצם אדום</b> (חוליות, צלעות, עצם החזה, גולגולת, עצמות ארוכות).</li>\n<li><b>Erythropoietin</b> – הורמון שהכליות מפרישות כשרמת החמצן נמוכה ← מגביר ייצור RBC.</li>\n</ul>\n\n<h3>Leukocytes – כדוריות דם לבנות (WBC)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>תפקיד</th></tr>\n<tr><td colspan=\"2\"><b>Granular</b> – גרעין גדול מאונף וגרנולות בציטופלזמה</td></tr>\n<tr><td><b>Neutrophils</b></td><td>הפגוציטים העיקריים בדם: בולעים חיידקים ותאים מתים</td></tr>\n<tr><td><b>Eosinophils</b></td><td>נלחמים בפרזיטים (אנזימי lysosome פוגעים בממברנה של תולעים ופרוטוזואה); מעודדים דלקת</td></tr>\n<tr><td><b>Basophils</b></td><td>גרנולות עם <b>histamine</b> (מרחיב כלי דם, מגביר חדירות נימים; תגובות אלרגיות) ו-<b>heparin</b> (מזרז סילוק שומן מהדם)</td></tr>\n<tr><td colspan=\"2\"><b>Agranular</b> – בלי גרנולות גדולות, גרעין עגול או בצורת כליה</td></tr>\n<tr><td><b>Lymphocytes</b></td><td>גרעין גדול. <b>B cells</b> ← plasma cells שמפרישים antibodies · <b>T cells</b> תוקפים תאים נגועים בווירוס, תאי סרטן ורקמה מושתלת · <b>NK cells</b> תוקפים מגוון מיקרובים וגידולים</td></tr>\n<tr><td><b>Monocytes</b></td><td>ה-WBC <b>הגדולים ביותר</b> (עד 20 µm). נודדים לרקמות ← <b>macrophages</b> (בולעים חיידקים ופסולת) או <b>dendritic cells</b> (עוזרים נגד וירוסים)</td></tr></table></div>\n\n<h3>Platelets – טסיות (Thrombocytes)</h3>\n<ul>\n<li><b>לא תא שלם</b> – שבר ציטופלזמה בתוך ממברנה, שנצבט מתאים ענקיים במח העצם.</li>\n<li>תפקיד בקרישה, וגם מגרות את מערכת החיסון.</li>\n<li>פציעה: <b>כלי הדם מתכווץ</b> ← הטסיות נדבקות לקצוות הפגוע ולסיבי collagen ← משחררות חומרים שמגייסים עוד טסיות ← תוך ~5 דקות <b>platelet plug</b> (קריש זמני) ← בינתיים נבנה קריש חזק וקבוע.</li>\n</ul>\n\n<h3>תאי גזע ודרכי ההתמיינות</h3>\n<ul>\n<li>כל תאי הדם מגיעים מ<b>תאי גזע</b> במח עצם אדום (צלעות, חוליות, sternum, אגן). תא גזע מתחלק לתא גזע + תא שמתמיין.</li>\n<li><b>Lymphoid progenitors</b> ← lymphocytes.</li>\n<li><b>Myeloid progenitors</b> ← כל שאר ה-WBC, RBC וטסיות.</li>\n</ul>\n\n<h3>מחלות דם</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה קורה</th><th>סיבה / תסמינים</th></tr>\n<tr><td><b>Anemia</b></td><td>ירידה ביכולת נשיאת החמצן (מעט RBC או חסר hemoglobin)</td><td>לרוב מחסור או ספיגה לקויה של ברזל. עייפות, אי-סבילות לקור, חיוורון; שכיחה בנשים, בעיקר בהיריון</td></tr>\n<tr><td><b>Sickle cell disease</b></td><td>RBC בצורת סהר בגלל hemoglobin לא תקין (<b>Hb-S</b>)</td><td>גנטית. חיים קצרים ← אנמיה; חוסמים כלי דם ← כאב, זיהומים ונזק לאיברים</td></tr>\n<tr><td><b>Hemophilia</b></td><td>חסר בקרישת דם</td><td>גנטית, פוגעת בגברים הרבה יותר מנשים (\"המחלה המלכותית\"). דימומים תת-עוריים ובשרירים, דימום מהאף, דם בשתן</td></tr>\n<tr><td><b>Leukemia</b></td><td>סרטן של מח עצם אדום: WBC מתרבים ללא שליטה (חריפה או כרונית)</td><td>אנמיה, ירידה במשקל, חום, הזעות לילה, דימומים, זיהומים חוזרים</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>טסיות הן <b>שברי תא</b>, לא תאים שלמים. RBC בוגרים בלי גרעין; ה-WBC הענק הוא monocyte.</li>\n<li>Erythropoietin מופרש מ<b>הכליות</b> (לא מהכבד או ממח העצם).</li>\n<li>Basophils: histamine + heparin. Eosinophils: פרזיטים. Neutrophils: חיידקים.</li>\n<li>Lymphoid ← lymphocytes בלבד; Myeloid ← כל השאר.</li>\n</ul></div>\n<div class=\"tip\">טריק לשכיחות WBC: <b>N</b>ever <b>L</b>et <b>M</b>onkeys <b>E</b>at <b>B</b>ananas – Neutrophils, Lymphocytes, Monocytes, Eosinophils, Basophils (מהנפוץ לנדיר).</div>",
+ "summaryEn": "\n<h3>Functions of the blood</h3>\n<ul>\n<li><b>Transports</b> gases (O₂ lungs → tissues, CO₂ back), nutrients, hormones (endocrine glands → target cells) and wastes (to the kidneys).</li>\n<li><b>Regulates</b> pH and ion concentration (Ca²⁺, K⁺) of the interstitial fluid; absorbs and neutralizes acids such as muscle lactic acid.</li>\n<li><b>Defends</b>: white blood cells migrate into tissues to fight infection; <b>antibodies</b> attack foreign invaders.</li>\n<li><b>Stabilizes temperature</b>: absorbs heat from active muscles and redistributes it. Too hot → heat is lost through the skin; too cold → warm blood is sent to the brain and other sensitive organs.</li>\n</ul>\n\n<h3>Components of blood</h3>\n<div class=\"formula\">Blood volume: ~5 L in an adult woman · ~5.5 L in an adult man</div>\n<div class=\"formula\">Plasma 55% · Cells 45%</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Component</th><th>Key points</th></tr>\n<tr><td><b>Plasma</b></td><td>~92% water, ~7% proteins, plus salts, gases, glucose, hormones, wastes. <b>pH ≈ 7.4</b> (range 7.35–7.45) – slightly basic</td></tr>\n<tr><td><b>Albumins</b></td><td>Most of the plasma proteins; carry fatty acids, thyroid hormones and some steroid hormones</td></tr>\n<tr><td><b>Globulins</b></td><td>2nd most abundant; include <b>antibodies</b> and transport globulins (e.g. hormone-binding proteins)</td></tr>\n<tr><td><b>Fibrinogen</b></td><td>3rd most abundant; clotting protein</td></tr></table></div>\n<p>These three make up more than 99% of plasma proteins. Order of abundance: <b>Albumin &gt; Globulin &gt; Fibrinogen</b>.</p>\n\n<h3>Erythrocytes – red blood cells (RBCs)</h3>\n<ul>\n<li>Flexible <b>biconcave</b> disc, 7–8 µm wide and 1–2 µm thick. The shape gives a high <b>surface-area-to-volume</b> ratio → efficient diffusion of O₂ and CO₂. An elastic internal framework lets the cell squeeze through vessels narrower than itself.</li>\n<li>Packed with <b>hemoglobin</b> (carries O₂, gives the red color).</li>\n<li><b>No nucleus, no ribosomes, almost no organelles</b> → cannot divide, make proteins or enzymes, or repair themselves → short life span, <b>~120 days</b>.</li>\n<li>Made in <b>red bone marrow</b> (vertebrae, ribs, sternum, skull, long bones).</li>\n<li><b>Erythropoietin</b> – hormone released by the <b>kidneys</b> when oxygen is low → increases RBC production.</li>\n</ul>\n\n<h3>Leukocytes – white blood cells (WBCs)</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Function</th></tr>\n<tr><td colspan=\"2\"><b>Granular</b> – large lobed nucleus and granules in the cytoplasm</td></tr>\n<tr><td><b>Neutrophils</b></td><td>Main phagocytes of the blood: ingest bacteria and dead cells</td></tr>\n<tr><td><b>Eosinophils</b></td><td>Fight parasites (lysosomal enzymes damage membranes of worms and protozoa); promote inflammation</td></tr>\n<tr><td><b>Basophils</b></td><td>Granules with <b>histamine</b> (dilates vessels, makes capillaries leakier; allergic responses) and <b>heparin</b> (speeds fat removal from blood)</td></tr>\n<tr><td colspan=\"2\"><b>Agranular</b> – no large granules; round or kidney-shaped nucleus</td></tr>\n<tr><td><b>Lymphocytes</b></td><td>Large nucleus. <b>B cells</b> → plasma cells that secrete antibodies · <b>T cells</b> attack virus-infected cells, cancer cells and transplanted tissue · <b>NK cells</b> attack many microbes and some tumor cells</td></tr>\n<tr><td><b>Monocytes</b></td><td>The <b>largest</b> WBCs (up to 20 µm). Migrate into tissues → <b>macrophages</b> (engulf bacteria and debris) or <b>dendritic cells</b> (help fight viruses)</td></tr></table></div>\n\n<h3>Platelets (thrombocytes)</h3>\n<ul>\n<li><b>Not whole cells</b> – membrane-enclosed cytoplasm fragments pinched off giant bone-marrow cells.</li>\n<li>Function in clotting; may also stimulate the immune system.</li>\n<li>Injury: <b>vessel constricts</b> → platelets stick to the cut edges and to collagen fibers → release substances that recruit more platelets → within ~5 min a <b>platelet plug</b> (temporary clot) → a stronger permanent clot develops.</li>\n</ul>\n\n<h3>Stem cells</h3>\n<ul>\n<li>All blood cells come from <b>stem cells</b> in red bone marrow (ribs, vertebrae, sternum, pelvis). A stem cell divides into one stem cell and one specializing cell.</li>\n<li><b>Lymphoid progenitors</b> → lymphocytes.</li>\n<li><b>Myeloid progenitors</b> → all other WBCs, RBCs and platelets.</li>\n</ul>\n\n<h3>Blood disorders</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>What happens</th><th>Cause / symptoms</th></tr>\n<tr><td><b>Anemia</b></td><td>Reduced oxygen-carrying capacity (few RBCs or too little hemoglobin)</td><td>Often too little iron intake or absorption. Fatigue, cold intolerance, pale skin; common in women, especially in pregnancy</td></tr>\n<tr><td><b>Sickle cell disease</b></td><td>Sickle-shaped RBCs from abnormal hemoglobin (<b>Hb-S</b>)</td><td>Genetic. Short life span → anemia; block vessels → pain, infections, organ damage</td></tr>\n<tr><td><b>Hemophilia</b></td><td>Deficient blood clotting</td><td>Genetic, affects males far more than females (“royal disease”). Bleeding under the skin and into muscles, nosebleeds, blood in urine</td></tr>\n<tr><td><b>Leukemia</b></td><td>Cancer of red bone marrow: WBCs multiply uncontrollably (acute or chronic)</td><td>Anemia, weight loss, fever, night sweats, excess bleeding, recurrent infections</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Platelets are cell <b>fragments</b>, not whole cells. Mature RBCs have no nucleus; the giant WBC is the monocyte.</li>\n<li>Erythropoietin comes from the <b>kidneys</b> (not the liver or marrow).</li>\n<li>Basophils: histamine + heparin. Eosinophils: parasites. Neutrophils: bacteria.</li>\n<li>Lymphoid → lymphocytes only; myeloid → everything else.</li>\n</ul></div>\n<div class=\"tip\">Memory trick for WBC abundance: <b>N</b>ever <b>L</b>et <b>M</b>onkeys <b>E</b>at <b>B</b>ananas – Neutrophils, Lymphocytes, Monocytes, Eosinophils, Basophils (most to least common).</div>",
+ "cards": [
+  [
+   "Functions of blood – 4 groups",
+   "Transport (gases, nutrients, hormones, wastes)\nRegulation of pH and ions\nDefense (WBCs, antibodies)\nTemperature stabilization"
+  ],
+  [
+   "Total blood volume",
+   "~5 L in an adult woman, ~5.5 L in an adult man"
+  ],
+  [
+   "Plasma vs. cells – % of blood volume",
+   "Plasma 55%, cells and platelets 45%"
+  ],
+  [
+   "Plasma composition",
+   "~92% water, ~7% proteins, plus salts, gases, glucose, hormones, wastes"
+  ],
+  [
+   "Normal blood pH",
+   "~7.4 (7.35–7.45) – slightly basic"
+  ],
+  [
+   "3 plasma proteins in order of abundance",
+   "Albumins > Globulins > Fibrinogen"
+  ],
+  [
+   "Albumins – function",
+   "Most abundant plasma protein; transport fatty acids, thyroid hormones, some steroids"
+  ],
+  [
+   "Globulins – function",
+   "Include antibodies and transport globulins (e.g. hormone-binding proteins)"
+  ],
+  [
+   "Fibrinogen – function",
+   "Clotting protein (3rd most abundant plasma protein)"
+  ],
+  [
+   "Shape of an RBC and why",
+   "Biconcave disc – high surface-area-to-volume ratio → efficient O₂/CO₂ diffusion; flexible to pass through narrow vessels"
+  ],
+  [
+   "Size of an RBC",
+   "7–8 µm diameter, 1–2 µm thick"
+  ],
+  [
+   "Why do RBCs live only ~120 days?",
+   "No nucleus or ribosomes → cannot make proteins/enzymes or repair themselves"
+  ],
+  [
+   "Where are RBCs produced?",
+   "Red bone marrow (vertebrae, ribs, sternum, skull, long bones)"
+  ],
+  [
+   "Erythropoietin – source and trigger",
+   "Released by the KIDNEYS in response to low oxygen; increases RBC production"
+  ],
+  [
+   "Hemoglobin",
+   "Oxygen-carrying protein of RBCs; gives blood its red color"
+  ],
+  [
+   "Neutrophils",
+   "Main phagocytes of the blood – ingest bacteria and dead cells"
+  ],
+  [
+   "Eosinophils",
+   "Fight parasitic worms and protozoa; promote inflammation"
+  ],
+  [
+   "Basophils",
+   "Granules with histamine (vasodilation, ↑ capillary permeability, allergy) and heparin (speeds fat removal from blood)"
+  ],
+  [
+   "Granular vs. agranular leukocytes",
+   "Granular: neutrophils, eosinophils, basophils (lobed nucleus)\nAgranular: lymphocytes, monocytes (round/kidney-shaped nucleus)"
+  ],
+  [
+   "B cells",
+   "Become plasma cells that secrete antibodies"
+  ],
+  [
+   "T cells",
+   "Attack virus-infected cells, cancer cells and transplanted tissue"
+  ],
+  [
+   "NK cells",
+   "Natural killer cells – attack many microbes and certain tumor cells"
+  ],
+  [
+   "Monocytes",
+   "Largest WBCs (up to 20 µm); become macrophages or dendritic cells in tissues"
+  ],
+  [
+   "Macrophages vs. dendritic cells",
+   "Macrophages: giant scavengers engulfing bacteria, dead cells, debris\nDendritic cells: help fight viral infections"
+  ],
+  [
+   "Platelets – what are they?",
+   "Membrane-enclosed cytoplasm fragments pinched off giant bone-marrow cells (not whole cells)"
+  ],
+  [
+   "Steps of clotting after vessel injury",
+   "1) Vessel constricts\n2) Platelets stick to the edges/collagen and recruit more platelets\n3) Platelet plug in ~5 min\n4) Stronger permanent clot forms"
+  ],
+  [
+   "Lymphoid vs. myeloid progenitors",
+   "Lymphoid → lymphocytes\nMyeloid → other WBCs, RBCs and platelets"
+  ],
+  [
+   "Where are blood stem cells located?",
+   "Red bone marrow (ribs, vertebrae, sternum, pelvis)"
+  ],
+  [
+   "Anemia",
+   "Reduced oxygen-carrying capacity (few RBCs or low hemoglobin); often iron deficiency; fatigue, pallor, cold intolerance"
+  ],
+  [
+   "Sickle cell disease",
+   "Genetic; abnormal hemoglobin Hb-S → sickle-shaped RBCs that live short, block vessels (pain, infections, organ damage)"
+  ],
+  [
+   "Hemophilia",
+   "Genetic clotting deficiency, mostly in males (\"royal disease\")"
+  ],
+  [
+   "Leukemia",
+   "Cancer of red bone marrow – WBCs multiply uncontrollably (acute or chronic)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which plasma protein is the most abundant?",
+   "o": [
+    "Fibrinogen",
+    "Albumin",
+    "Hemoglobin",
+    "Globulin"
+   ],
+   "a": 1,
+   "e": "Albumin הוא רוב חלבוני הפלזמה. Hemoglobin נמצא בתוך RBC ולא בפלזמה.",
+   "eEn": "Albumin makes up most plasma proteins. Hemoglobin is inside RBCs, not in plasma."
+  },
+  {
+   "q": "Which plasma protein is directly involved in blood clotting?",
+   "o": [
+    "Transferrin",
+    "Albumin",
+    "Fibrinogen",
+    "Gamma globulin"
+   ],
+   "a": 2,
+   "e": "Fibrinogen הוא חלבון הקרישה, השלישי בשכיחותו.",
+   "eEn": "Fibrinogen is the clotting protein, the third most abundant."
+  },
+  {
+   "q": "Which statement about mature human erythrocytes is correct?",
+   "o": [
+    "They lack a nucleus and ribosomes, so they cannot repair themselves",
+    "They synthesize new enzymes constantly",
+    "They divide in the bloodstream every 120 days",
+    "They contain a single large nucleus"
+   ],
+   "a": 0,
+   "e": "RBC בוגרים איבדו גרעין ואברונים; לכן אי אפשר לתקן אותם והם חיים כ-120 יום.",
+   "eEn": "Mature RBCs lost their nucleus and organelles, so they cannot repair themselves and live ~120 days."
+  },
+  {
+   "q": "The biconcave shape of RBCs is an advantage because it:",
+   "o": [
+    "Allows the cell to divide faster",
+    "Increases the amount of nuclear DNA",
+    "Makes the cell rigid and strong",
+    "Gives a high surface-area-to-volume ratio for gas diffusion"
+   ],
+   "a": 3,
+   "e": "שטח פנים גדול ביחס לנפח ← דיפוזיה יעילה. התא גם גמיש, לא קשיח.",
+   "eEn": "A large surface relative to volume speeds diffusion. The cell is also flexible, not rigid."
+  },
+  {
+   "q": "Erythropoietin is released by the ___ in response to ___.",
+   "o": [
+    "Bone marrow; infection",
+    "Kidneys; low oxygen levels",
+    "Liver; high blood pressure",
+    "Kidneys; high CO₂ only"
+   ],
+   "a": 1,
+   "e": "הכליות מפרישות erythropoietin כשרמת החמצן נמוכה, והוא מגביר ייצור RBC.",
+   "eEn": "The kidneys release erythropoietin when oxygen is low; it boosts RBC production."
+  },
+  {
+   "q": "The main phagocytic white blood cells in the blood are the:",
+   "o": [
+    "Neutrophils",
+    "B cells",
+    "Eosinophils",
+    "Basophils"
+   ],
+   "a": 0,
+   "e": "Neutrophils בולעים חיידקים ותאים מתים. Eosinophils מתמחים בפרזיטים.",
+   "eEn": "Neutrophils engulf bacteria and dead cells. Eosinophils specialize in parasites."
+  },
+  {
+   "q": "Which WBC contains histamine and heparin in its granules?",
+   "o": [
+    "Basophil",
+    "Monocyte",
+    "Eosinophil",
+    "Neutrophil"
+   ],
+   "a": 0,
+   "e": "Basophils משחררים histamine (אלרגיה, הרחבת כלי דם) ו-heparin.",
+   "eEn": "Basophils release histamine (allergy, vasodilation) and heparin."
+  },
+  {
+   "q": "A patient is infected with a parasitic worm. Which cell count is most likely to rise?",
+   "o": [
+    "Platelets",
+    "Neutrophils",
+    "Basophils",
+    "Eosinophils"
+   ],
+   "a": 3,
+   "e": "Eosinophils הורסים תולעים ופרוטוזואה באנזימי lysosome.",
+   "eEn": "Eosinophils destroy worms and protozoa with lysosomal enzymes."
+  },
+  {
+   "q": "Which is the largest type of white blood cell?",
+   "o": [
+    "Neutrophil",
+    "Monocyte",
+    "Lymphocyte",
+    "Basophil"
+   ],
+   "a": 1,
+   "e": "Monocyte מגיע עד 20 µm ונהפך ל-macrophage או dendritic cell.",
+   "eEn": "Monocytes reach 20 µm and become macrophages or dendritic cells."
+  },
+  {
+   "q": "Plasma cells, which secrete antibodies, develop from:",
+   "o": [
+    "NK cells",
+    "T cells",
+    "Monocytes",
+    "B cells"
+   ],
+   "a": 3,
+   "e": "B cells מתמיינים ל-plasma cells.",
+   "eEn": "B cells differentiate into plasma cells."
+  },
+  {
+   "q": "Which cell attacks virus-infected cells, cancer cells and transplanted tissue?",
+   "o": [
+    "Eosinophil",
+    "Platelet",
+    "T cell",
+    "B cell"
+   ],
+   "a": 2,
+   "e": "T cells אחראים על דחיית שתל ועל הריגת תאים נגועים וסרטניים.",
+   "eEn": "T cells kill infected and cancer cells and cause transplant rejection."
+  },
+  {
+   "q": "Platelets are best described as:",
+   "o": [
+    "Small nucleated cells",
+    "Cytoplasm fragments enclosed by a membrane",
+    "Lymphocytes without a nucleus",
+    "Immature red blood cells"
+   ],
+   "a": 1,
+   "e": "טסיות נצבטות מתאים ענקיים במח העצם; הן אינן תאים שלמים.",
+   "eEn": "Platelets are pinched off giant marrow cells; they are not whole cells."
+  },
+  {
+   "q": "What happens FIRST when a blood vessel is cut?",
+   "o": [
+    "The platelet plug dissolves",
+    "A permanent clot forms",
+    "Fibrinogen is destroyed",
+    "The vessel constricts"
+   ],
+   "a": 3,
+   "e": "ראשית הכלי מתכווץ, אחר כך נוצר platelet plug (כ-5 דקות), ואז קריש קבוע.",
+   "eEn": "First the vessel constricts, then a platelet plug forms (~5 min), then a permanent clot."
+  },
+  {
+   "q": "Myeloid progenitor cells give rise to:",
+   "o": [
+    "RBCs, platelets and all WBCs except lymphocytes",
+    "Only red blood cells",
+    "Only lymphocytes",
+    "Only platelets"
+   ],
+   "a": 0,
+   "e": "Lymphoid ← lymphocytes; Myeloid ← כל השאר.",
+   "eEn": "Lymphoid → lymphocytes; myeloid → everything else."
+  },
+  {
+   "q": "Sickle cell disease is caused by:",
+   "o": [
+    "A lack of iron in the diet",
+    "An abnormal hemoglobin (Hb-S)",
+    "Low platelet count",
+    "Uncontrolled WBC division"
+   ],
+   "a": 1,
+   "e": "Hb-S גורם לצורת סהר, לחסימת כלי דם ולאנמיה. זו מחלה גנטית.",
+   "eEn": "Hb-S makes RBCs sickle-shaped, blocking vessels and causing anemia. It is genetic."
+  },
+  {
+   "q": "Which disease mainly affects males and was once called the \"royal disease\"?",
+   "o": [
+    "Hemophilia",
+    "Sickle cell disease",
+    "Iron-deficiency anemia",
+    "Leukemia"
+   ],
+   "a": 0,
+   "e": "Hemophilia היא מחלה גנטית של קרישה שפוגעת בעיקר בגברים.",
+   "eEn": "Hemophilia is a genetic clotting disorder affecting mostly males."
+  },
+  {
+   "q": "Uncontrolled multiplication of WBCs in the red bone marrow characterizes:",
+   "o": [
+    "Leukemia",
+    "Sickle cell disease",
+    "Anemia",
+    "Hemophilia"
+   ],
+   "a": 0,
+   "e": "Leukemia היא סרטן של מח העצם האדום (חריפה או כרונית).",
+   "eEn": "Leukemia is a cancer of the red bone marrow (acute or chronic)."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה תפקיד התא?",
+    "bins": {
+     "rbc": "Red blood cell",
+     "neu": "Neutrophil",
+     "eos": "Eosinophil",
+     "bas": "Basophil",
+     "plt": "Platelet"
+    },
+    "items": [
+     [
+      "Carries oxygen with hemoglobin",
+      "rbc"
+     ],
+     [
+      "Biconcave disc with no nucleus",
+      "rbc"
+     ],
+     [
+      "Lives about 120 days",
+      "rbc"
+     ],
+     [
+      "Main phagocyte of the blood",
+      "neu"
+     ],
+     [
+      "First to arrive at an acute infection",
+      "neu"
+     ],
+     [
+      "Fights parasitic worms",
+      "eos"
+     ],
+     [
+      "Promotes inflammation in allergy and parasites",
+      "eos"
+     ],
+     [
+      "Releases histamine and heparin",
+      "bas"
+     ],
+     [
+      "Causes vasodilation in allergy",
+      "bas"
+     ],
+     [
+      "Cell fragment that starts clotting",
+      "plt"
+     ],
+     [
+      "Plugs a damaged vessel",
+      "plt"
+     ]
+    ]
+   },
+   {
+    "t": "איזה חלבון פלזמה?",
+    "bins": {
+     "alb": "Albumin",
+     "glo": "Globulin",
+     "fib": "Fibrinogen"
+    },
+    "items": [
+     [
+      "The most abundant plasma protein",
+      "alb"
+     ],
+     [
+      "Carries fatty acids and thyroid hormones",
+      "alb"
+     ],
+     [
+      "Keeps the osmotic pressure of the blood",
+      "alb"
+     ],
+     [
+      "Includes antibodies",
+      "glo"
+     ],
+     [
+      "Hormone transport proteins",
+      "glo"
+     ],
+     [
+      "Gamma globulins",
+      "glo"
+     ],
+     [
+      "Clotting protein",
+      "fib"
+     ],
+     [
+      "Becomes fibrin",
+      "fib"
+     ],
+     [
+      "The third most abundant plasma protein",
+      "fib"
+     ]
+    ]
+   },
+   {
+    "t": "פלזמה או תאי דם?",
+    "bins": {
+     "pl": "Plasma (55%)",
+     "ce": "Cells (45%)"
+    },
+    "items": [
+     [
+      "92% water",
+      "pl"
+     ],
+     [
+      "Albumin",
+      "pl"
+     ],
+     [
+      "Dissolved glucose and salts",
+      "pl"
+     ],
+     [
+      "Hormones in transport",
+      "pl"
+     ],
+     [
+      "Fibrinogen",
+      "pl"
+     ],
+     [
+      "Erythrocytes",
+      "ce"
+     ],
+     [
+      "Leukocytes",
+      "ce"
+     ],
+     [
+      "Platelets",
+      "ce"
+     ],
+     [
+      "Hemoglobin",
+      "ce"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "שליטה בייצור כדוריות דם אדומות",
+    "steps": [
+     "Low oxygen level in the blood",
+     "The kidneys release erythropoietin",
+     "Red bone marrow makes more RBCs",
+     "Oxygen delivery increases"
+    ],
+    "note": "משוב שלילי: כשחמצן חוזר לנורמה, ההפרשה יורדת."
+   }
+  ]
+ }
+}

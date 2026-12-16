@@ -1,0 +1,390 @@
+{
+ "id": "gen_carbs",
+ "subject": "chem",
+ "group": "biochem",
+ "title": "פחמימות",
+ "en": "C9.1 Carbohydrates",
+ "summary": "\n<h3>סוגי פחמימות</h3>\n<ul>\n<li><b>מונוסכרידים</b>: הבסיסיים (גלוקוז, גלקטוז, פרוקטוז, ריבוז).</li>\n<li><b>דיסכרידים</b>: שני מונוסכרידים בקשר קוולנטי (גליקוזידי).</li>\n<li><b>אוליגוסכרידים</b>: עד 10 יחידות, בגליקופרוטאינים וגליקוליפידים.</li>\n<li><b>פוליסכרידים</b>: שרשראות ארוכות, לאגירה (עמילן, גליקוגן) או למבנה (תאית).</li>\n</ul>\n\n<div class=\"tw\"><table class=\"t\"><tr><th>פחמימה</th><th>מקור</th><th>מבנה</th></tr>\n<tr><td><b>Glucose</b></td><td>פירות, דבש</td><td>אלדוהקסוז</td></tr>\n<tr><td><b>Galactose</b></td><td>פירוק לקטוז</td><td>אלדוהקסוז, אפימר של גלוקוז</td></tr>\n<tr><td><b>Fructose</b></td><td>פירות, דבש</td><td>קטוהקסוז</td></tr>\n<tr><td><b>Maltose</b></td><td>דגנים</td><td>גלוקוז + גלוקוז</td></tr>\n<tr><td><b>Lactose</b></td><td>חלב</td><td>גלוקוז + גלקטוז</td></tr>\n<tr><td><b>Sucrose</b></td><td>קנה סוכר, סלק</td><td>גלוקוז + פרוקטוז</td></tr>\n<tr><td><b>Amylose</b></td><td>דגנים</td><td>גלוקוז, קשרי α(1-4), לא מסועף</td></tr>\n<tr><td><b>Amylopectin</b></td><td>דגנים</td><td>גלוקוז, α(1-4) ו-α(1-6), מסועף</td></tr>\n<tr><td><b>Glycogen</b></td><td>כבד, שרירים</td><td>מסועף מאוד, אגירה בבעלי חיים</td></tr></table></div>\n\n<h3>מונוסכרידים ומבנה</h3>\n<ul>\n<li><b>Fischer projection</b>: שרשרת פחמן אנכית; קבוצת הקרבוניל למעלה; CH₂OH למטה; פחמנים כיראליים בצמתים.</li>\n<li><b>D ו-L</b>: לפי הצד של ה-OH בפחמן הכיראלי הרחוק ביותר מהקרבוניל. D = ימין, L = שמאל. בטבע בעיקר <b>D</b>.</li>\n<li>מולקולה עם n פחמנים כיראליים: עד 2ⁿ איזומרים (3 → 8).</li>\n<li>סיווג: <b>aldose</b> (אלדהיד) או <b>ketose</b> (קטון); לפי אורך: triose (3), tetrose (4), pentose (5), hexose (6). למשל aldohexose, ketohexose.</li>\n</ul>\n\n<div class=\"tw\"><table class=\"t\"><tr><th>סוכר</th><th>הערות</th></tr>\n<tr><td><b>D-Glyceraldehyde / Dihydroxyacetone</b></td><td>טריוזות, ביניים בגליקוליזה. הראשון כיראלי, השני לא</td></tr>\n<tr><td><b>D-Glucose</b></td><td>אלדוהקסוז; סוכר דם, דקסטרוז</td></tr>\n<tr><td><b>D-Galactose</b></td><td>אלדוהקסוז, אפימר של גלוקוז (היפוך בפחמן כיראלי אחד); \"סוכר מוח\"</td></tr>\n<tr><td><b>D-Fructose</b></td><td>קטוהקסוז; איזומר פונקציונלי של גלוקוז; הכי מתוק; טבעת של 5</td></tr>\n<tr><td><b>D-Ribose</b></td><td>אלדופנטוז, ב-RNA. 2-deoxyribose ב-DNA</td></tr></table></div>\n\n<h3>צורות טבעתיות</h3>\n<ul>\n<li>במים פנטוזות והקסוזות יוצרות טבעת, <b>hemiacetal</b>. נוצרים תמיד שני סטריאואיזומרים: <b>α ו-β</b>, הנקראים <b>anomers</b>.</li>\n<li>פחמן C1 (<b>anomeric carbon</b>) הופך לכיראלי בטבעת. הצורות בשיווי משקל (פתוח ⇌ α ⇌ β).</li>\n<li>גלוקוז וגלקטוז יוצרים טבעת של 6, פרוקטוז (קטון) טבעת של 5.</li>\n</ul>\n\n<h3>תגובות</h3>\n<ul>\n<li><b>חמצון</b> של אלדהיד לחומצה קרבוקסילית (תלוי בחוזק המחמצן).</li>\n<li><b>חיזור</b> של הקרבוניל לאלכוהול ← <b>סוכר-אלכוהול</b>. גלוקוז → D-glucitol = <b>sorbitol</b> (ממתיק במסטיק).</li>\n</ul>\n\n<h3>סוכרים מחזרים (Reducing sugars)</h3>\n<ul>\n<li>סוכר שנחמצן בקלות (בעל אלדהיד חופשי). בדיקה: <b>Fehling / Benedict</b> → משקע אדום <b>Cu₂O</b>; <b>Tollens</b> → מראת כסף.</li>\n<li>מחזרים: כל האלדוזות (גלוקוז, גלקטוז, ריבוז), <b>פרוקטוז</b> (למרות הקטון), <b>maltose</b> ו-<b>lactose</b>.</li>\n<li><b>Sucrose אינו מחזר.</b></li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>D-glucose ו-L-glucose הם <b>אננטיומרים</b> (גם איזומרים, אך הבחירה \"לא איזומרים\" היא גלוקוז/ריבוז: מספר פחמנים שונה).</li>\n<li>גלוקוז ופרוקטוז: אותו C₆H₁₂O₆, קבוצה פונקציונלית שונה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Types of carbohydrates</h3>\n<ul>\n<li><b>Monosaccharides</b>: the basic units (glucose, galactose, fructose, ribose).</li>\n<li><b>Disaccharides</b>: two monosaccharides joined by a covalent (glycosidic) bond.</li>\n<li><b>Oligosaccharides</b>: up to 10 units, found in glycoproteins and glycolipids.</li>\n<li><b>Polysaccharides</b>: long chains, for storage (starch, glycogen) or structure (cellulose).</li>\n</ul>\n\n<div class=\"tw\"><table class=\"t\"><tr><th>Carbohydrate</th><th>Found in</th><th>Structure</th></tr>\n<tr><td><b>Glucose</b></td><td>Fruit, honey</td><td>Aldohexose</td></tr>\n<tr><td><b>Galactose</b></td><td>Lactose hydrolysis</td><td>Aldohexose, epimer of glucose</td></tr>\n<tr><td><b>Fructose</b></td><td>Fruit, honey</td><td>Ketohexose</td></tr>\n<tr><td><b>Maltose</b></td><td>Grains</td><td>Glucose + glucose</td></tr>\n<tr><td><b>Lactose</b></td><td>Milk</td><td>Glucose + galactose</td></tr>\n<tr><td><b>Sucrose</b></td><td>Sugar cane, beets</td><td>Glucose + fructose</td></tr>\n<tr><td><b>Amylose</b></td><td>Grains</td><td>Glucose, α(1-4) bonds, unbranched</td></tr>\n<tr><td><b>Amylopectin</b></td><td>Grains</td><td>Glucose, α(1-4) and α(1-6), branched</td></tr>\n<tr><td><b>Glycogen</b></td><td>Liver, muscles</td><td>Highly branched, animal storage</td></tr></table></div>\n\n<h3>Monosaccharides and structure</h3>\n<ul>\n<li><b>Fischer projection</b>: vertical carbon chain; carbonyl group at the top; CH₂OH at the bottom; chiral carbons at the crossings.</li>\n<li><b>D and L</b>: by the side of the OH on the chiral carbon farthest from the carbonyl. D = right, L = left. Nature uses mostly <b>D</b>.</li>\n<li>A molecule with n chiral carbons has up to 2ⁿ isomers (3 → 8).</li>\n<li>Classification: <b>aldose</b> (aldehyde) or <b>ketose</b> (ketone); by length: triose (3), tetrose (4), pentose (5), hexose (6). For example aldohexose, ketohexose.</li>\n</ul>\n\n<div class=\"tw\"><table class=\"t\"><tr><th>Sugar</th><th>Notes</th></tr>\n<tr><td><b>D-Glyceraldehyde / Dihydroxyacetone</b></td><td>Trioses, intermediates in glycolysis. The first is chiral, the second is not</td></tr>\n<tr><td><b>D-Glucose</b></td><td>Aldohexose; blood sugar, dextrose</td></tr>\n<tr><td><b>D-Galactose</b></td><td>Aldohexose, epimer of glucose (one chiral center flipped); “brain sugar”</td></tr>\n<tr><td><b>D-Fructose</b></td><td>Ketohexose; functional isomer of glucose; sweetest; 5-membered ring</td></tr>\n<tr><td><b>D-Ribose</b></td><td>Aldopentose, in RNA. 2-deoxyribose in DNA</td></tr></table></div>\n\n<h3>Cyclic forms</h3>\n<ul>\n<li>In water pentoses and hexoses form a ring, a <b>hemiacetal</b>. Two stereoisomers always form: <b>α and β</b>, called <b>anomers</b>.</li>\n<li>Carbon C1 (the <b>anomeric carbon</b>) becomes chiral in the ring. The forms are in equilibrium (open chain ⇌ α ⇌ β).</li>\n<li>Glucose and galactose form a 6-membered ring; fructose (a ketone) forms a 5-membered ring.</li>\n</ul>\n\n<h3>Reactions</h3>\n<ul>\n<li><b>Oxidation</b> of the aldehyde to a carboxylic acid (depends on oxidant strength).</li>\n<li><b>Reduction</b> of the carbonyl to an alcohol → a <b>sugar alcohol</b>. Glucose → D-glucitol = <b>sorbitol</b> (sweetener in chewing gum).</li>\n</ul>\n\n<h3>Reducing sugars</h3>\n<ul>\n<li>A sugar that is easily oxidized (has a free aldehyde). Tests: <b>Fehling / Benedict</b> → red precipitate <b>Cu₂O</b>; <b>Tollens</b> → silver mirror.</li>\n<li>Reducing: all aldoses (glucose, galactose, ribose), <b>fructose</b> (even though a ketone), <b>maltose</b> and <b>lactose</b>.</li>\n<li><b>Sucrose is not reducing.</b></li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>D-glucose and L-glucose are <b>enantiomers</b> (isomers); “not isomers” is glucose/ribose, which have different numbers of carbons.</li>\n<li>Glucose and fructose: same C₆H₁₂O₆, different functional group.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Monosaccharide / disaccharide / oligo / poly",
+   "1 unit / 2 units / up to 10 / long chains"
+  ],
+  [
+   "Sucrose is made of…",
+   "Glucose + fructose"
+  ],
+  [
+   "Lactose is made of…",
+   "Glucose + galactose"
+  ],
+  [
+   "Maltose is made of…",
+   "Glucose + glucose"
+  ],
+  [
+   "Amylose vs. amylopectin",
+   "Amylose: unbranched, α(1-4)\nAmylopectin: branched, α(1-4) and α(1-6)"
+  ],
+  [
+   "Glycogen",
+   "Highly branched glucose polymer; stored in liver and muscle"
+  ],
+  [
+   "D vs. L isomer",
+   "OH on the chiral carbon farthest from the carbonyl: right = D, left = L"
+  ],
+  [
+   "Aldose vs. ketose",
+   "Aldose: aldehyde; ketose: ketone"
+  ],
+  [
+   "Glucose type",
+   "Aldohexose"
+  ],
+  [
+   "Fructose type",
+   "Ketohexose; functional isomer of glucose; forms a 5-ring"
+  ],
+  [
+   "Galactose vs. glucose",
+   "Epimers (one chiral center flipped)"
+  ],
+  [
+   "Ribose",
+   "Aldopentose; in RNA (2-deoxyribose in DNA)"
+  ],
+  [
+   "Cyclic form of a sugar",
+   "Hemiacetal ring; α and β anomers; C1 = anomeric carbon"
+  ],
+  [
+   "Reduction of glucose gives…",
+   "Sorbitol (D-glucitol), a sugar alcohol"
+  ],
+  [
+   "Tests for reducing sugars",
+   "Fehling/Benedict: red Cu₂O precipitate; Tollens: silver mirror"
+  ],
+  [
+   "Which disaccharide is non-reducing?",
+   "Sucrose"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which pair of saccharides are NOT isomers?",
+   "o": [
+    "Glucose / fructose",
+    "α-D-glucose / β-D-glucose",
+    "D-glucose / L-glucose",
+    "Glucose / ribose"
+   ],
+   "a": 3,
+   "e": "גלוקוז (C₆H₁₂O₆) וריבוז (C₅H₁₀O₅) הם בעלי נוסחה מולקולרית שונה.",
+   "eEn": "Glucose (C₆H₁₂O₆) and ribose (C₅H₁₀O₅) have different molecular formulas."
+  },
+  {
+   "q": "Which disaccharide is NOT a reducing sugar?",
+   "o": [
+    "Maltose",
+    "Sucrose",
+    "Lactose",
+    "All are reducing"
+   ],
+   "a": 1,
+   "e": "בסוכרוז שני הפחמנים האנומריים קשורים זה לזה ולכן אין אלדהיד חופשי.",
+   "eEn": "In sucrose both anomeric carbons are tied together, so there is no free aldehyde."
+  },
+  {
+   "q": "Fructose is classified as:",
+   "o": [
+    "Aldohexose",
+    "Ketohexose",
+    "Ketopentose",
+    "Aldopentose"
+   ],
+   "a": 1,
+   "e": "פרוקטוז הוא קטון עם 6 פחמנים.",
+   "eEn": "Fructose is a ketone with 6 carbons."
+  },
+  {
+   "q": "Lactose is composed of:",
+   "o": [
+    "Glucose + fructose",
+    "Glucose + glucose",
+    "Glucose + galactose",
+    "Galactose + fructose"
+   ],
+   "a": 2,
+   "e": "לקטוז (סוכר חלב) הוא גלוקוז וגלקטוז.",
+   "eEn": "Lactose (milk sugar) is glucose and galactose."
+  },
+  {
+   "q": "Which polysaccharide is highly branched and stored in muscles and liver?",
+   "o": [
+    "Amylopectin",
+    "Amylose",
+    "Glycogen",
+    "Cellulose"
+   ],
+   "a": 2,
+   "e": "גליקוגן הוא פולימר מסועף מאוד של גלוקוז.",
+   "eEn": "Glycogen is a highly branched glucose polymer."
+  },
+  {
+   "q": "Galactose is an ____ of glucose.",
+   "o": [
+    "Polymer",
+    "Enantiomer",
+    "Epimer",
+    "Anomer"
+   ],
+   "a": 2,
+   "e": "הם שונים בפחמן כיראלי אחד בלבד.",
+   "eEn": "They differ at only one chiral carbon."
+  },
+  {
+   "q": "A positive Benedict’s test gives:",
+   "o": [
+    "Blue solution",
+    "Silver mirror",
+    "Yellow gas",
+    "Red precipitate Cu₂O"
+   ],
+   "a": 3,
+   "e": "‏Benedict/Fehling מחזרים Cu²⁺ ל-Cu₂O אדום.",
+   "eEn": "Benedict/Fehling reagent is reduced from Cu²⁺ to red Cu₂O."
+  },
+  {
+   "q": "In the D isomer of a monosaccharide the OH on the chiral carbon farthest from the carbonyl is:",
+   "o": [
+    "On the carbonyl carbon",
+    "On the left",
+    "Absent",
+    "On the right"
+   ],
+   "a": 3,
+   "e": "‏D = ימין, L = שמאל.",
+   "eEn": "D = right, L = left."
+  },
+  {
+   "q": "Reduction of glucose gives:",
+   "o": [
+    "Fructose",
+    "Sorbitol",
+    "Gluconic acid",
+    "Sucrose"
+   ],
+   "a": 1,
+   "e": "חיזור הקרבוניל נותן סוכר-אלכוהול, סורביטול.",
+   "eEn": "Reduction of the carbonyl gives a sugar alcohol, sorbitol."
+  },
+  {
+   "q": "The anomeric carbon in cyclic glucose is:",
+   "o": [
+    "C5",
+    "C6",
+    "C1",
+    "C3"
+   ],
+   "a": 2,
+   "e": "‏C1 הוא הפחמן ההמיאצטלי שנוצר בסגירת הטבעת.",
+   "eEn": "C1 is the hemiacetal carbon formed on ring closure."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "חד-סוכר, דו-סוכר או רב-סוכר?",
+    "bins": {
+     "mono": "Monosaccharide",
+     "di": "Disaccharide",
+     "poly": "Polysaccharide"
+    },
+    "items": [
+     [
+      "Glucose",
+      "mono"
+     ],
+     [
+      "Fructose",
+      "mono"
+     ],
+     [
+      "Galactose",
+      "mono"
+     ],
+     [
+      "Ribose",
+      "mono"
+     ],
+     [
+      "Sucrose",
+      "di"
+     ],
+     [
+      "Lactose",
+      "di"
+     ],
+     [
+      "Maltose",
+      "di"
+     ],
+     [
+      "Starch",
+      "poly"
+     ],
+     [
+      "Glycogen",
+      "poly"
+     ],
+     [
+      "Cellulose",
+      "poly"
+     ],
+     [
+      "Amylose",
+      "poly"
+     ]
+    ]
+   },
+   {
+    "t": "סוכרוז, לקטוז או מלטוז?",
+    "bins": {
+     "suc": "Sucrose",
+     "lac": "Lactose",
+     "mal": "Maltose"
+    },
+    "items": [
+     [
+      "Glucose + fructose",
+      "suc"
+     ],
+     [
+      "Table sugar",
+      "suc"
+     ],
+     [
+      "The non-reducing disaccharide",
+      "suc",
+      "הקשר הגליקוזידי כולל את שני הפחמנים האנומריים, ולכן אין קבוצה מחזרת חופשית."
+     ],
+     [
+      "Glucose + galactose",
+      "lac"
+     ],
+     [
+      "Milk sugar",
+      "lac"
+     ],
+     [
+      "Contains galactose",
+      "lac"
+     ],
+     [
+      "Glucose + glucose",
+      "mal"
+     ],
+     [
+      "Malt sugar, from starch breakdown",
+      "mal"
+     ]
+    ]
+   },
+   {
+    "t": "אלדוז או קטוז?",
+    "bins": {
+     "al": "Aldose (aldehyde)",
+     "ke": "Ketose (ketone)"
+    },
+    "items": [
+     [
+      "Glucose",
+      "al"
+     ],
+     [
+      "Galactose",
+      "al"
+     ],
+     [
+      "Mannose",
+      "al"
+     ],
+     [
+      "Ribose",
+      "al"
+     ],
+     [
+      "Deoxyribose",
+      "al"
+     ],
+     [
+      "Glyceraldehyde",
+      "al"
+     ],
+     [
+      "Fructose",
+      "ke",
+      "פרוקטוז הוא קטוהקסוז, איזומר פונקציונלי של גלוקוז."
+     ],
+     [
+      "Dihydroxyacetone",
+      "ke"
+     ],
+     [
+      "Ribulose",
+      "ke"
+     ]
+    ]
+   },
+   {
+    "t": "עמילוז, עמילופקטין או גליקוגן?",
+    "bins": {
+     "amy": "Amylose",
+     "amp": "Amylopectin",
+     "gly": "Glycogen"
+    },
+    "items": [
+     [
+      "Unbranched chain",
+      "amy"
+     ],
+     [
+      "Forms a helix that binds iodine (blue)",
+      "amy"
+     ],
+     [
+      "Only α(1-4) links",
+      "amy"
+     ],
+     [
+      "Plant starch, branched",
+      "amp"
+     ],
+     [
+      "Branches use α(1-6) links",
+      "amp"
+     ],
+     [
+      "Animal storage polysaccharide",
+      "gly"
+     ],
+     [
+      "Stored in the liver and muscle",
+      "gly"
+     ],
+     [
+      "The most highly branched",
+      "gly"
+     ],
+     [
+      "Quickly mobilized to release glucose",
+      "gly"
+     ]
+    ]
+   }
+  ]
+ }
+}

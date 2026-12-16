@@ -1,0 +1,450 @@
+{
+ "id": "dnaprotein",
+ "subject": "bio",
+ "group": "cell",
+ "title": "מ-DNA לחלבון",
+ "en": "2.6 DNA to Protein",
+ "summary": "\n<h3>הדוגמה המרכזית</h3>\n<ul>\n<li><b>Gene</b> – היחידה הבסיסית של תורשה, בנויה מקטעי DNA. גנים הם \"הוראות\" לבניית חלבונים.</li>\n<li><b>Central dogma</b>: המידע הגנטי זורם <b>DNA ← RNA ← חלבון</b>.</li>\n<li><b>Gene expression</b> – פענוח הגן לחלבון פעיל. שני תהליכים:</li>\n</ul>\n<div class=\"formula\">DNA → (transcription, nucleus) → mRNA → (translation, cytoplasm) → protein</div>\n\n<h3>שעתוק – Transcription</h3>\n<ol>\n<li><b>Initiation</b> – האנזים <b>RNA polymerase</b> נקשר ל-<b>promoter</b> (רצף שמסמן את תחילת הגן) ופותח את הסליל.</li>\n<li><b>Elongation</b> – גדיל אחד משמש תבנית (<b>template strand</b>); השני נקרא <b>non-template strand</b>. ה-RNA polymerase מוסיף נוקלאוטידים משלימים. הסינתזה בכיוון <b>5′ ← 3′</b>.</li>\n<li><b>Termination</b> – כשמגיעים לרצף <b>terminator</b>.</li>\n</ol>\n\n<h3>עיבוד ה-mRNA (באיקריוטים, בגרעין)</h3>\n<p>ה-mRNA החדש נקרא <b>pre-mRNA</b> (primary mRNA). אחרי העיבוד – <b>mature mRNA</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>שלב</th><th>מה קורה</th></tr>\n<tr><td><b>Capping</b></td><td>בקצה <b>5′</b> מוסיפים כובע של <b>guanine</b> משונה</td></tr>\n<tr><td><b>Poly-A tail</b></td><td>בקצה <b>3′</b> מוסיפים זנב של <b>יותר מ-100</b> נוקלאוטידי adenine</td></tr>\n<tr><td><b>Splicing</b></td><td>חותכים ומסדרים מחדש: <b>exons</b> נשארים, <b>introns</b> נזרקים. מבצע: <b>spliceosome</b> (חלבונים + RNA), שמשתמש ב-<b>snRNA</b></td></tr></table></div>\n<ul>\n<li>ה-cap וה-poly-A tail נותנים ל-mRNA <b>יציבות</b>.</li>\n<li><b>Alternative splicing</b> – exons שונים נכללים או לא, לפי צורכי התא ← חלבונים עם רצף ותפקוד שונים <b>מאותו גן</b>.</li>\n</ul>\n<div class=\"tip\"><b>Ex</b>ons = <b>ex</b>pressed (נשארים) · <b>In</b>trons = <b>in</b> the way (נזרקים).</div>\n\n<h3>הקוד הגנטי</h3>\n<ul>\n<li>RNA בנוי מ-4 בסיסים (A, C, G, U); חלבונים מ-20 חומצות אמינו.</li>\n<li>מילה של אות אחת ← 4 אפשרויות; שתי אותיות ← 16; <b>שלוש אותיות ← 64</b>. לכן הקוד משתמש ב<b>שלישיות</b>.</li>\n<li><b>Codon</b> – שלישייה ב-mRNA שמקודדת לחומצת אמינו אחת.</li>\n<li><b>61</b> קודונים לחומצות אמינו + <b>3 stop codons</b>.</li>\n<li>הקודון של <b>methionine</b> (<b>AUG</b>) הוא גם ה-<b>start codon</b>.</li>\n<li>רוב חומצות האמינו מקודדות על ידי <b>כמה</b> קודונים ← הגנה מפני מוטציות.</li>\n<li>הקוד <b>אוניברסלי</b> – כמעט כל היצורים משתמשים בו (חריגים נדירים, למשל מיטוכונדריה).</li>\n</ul>\n\n<h3>תרגום – Translation</h3>\n<ul>\n<li><b>tRNA</b> – RNA חד-גדילי שמתקפל לצורת <b>תלתן</b>. חומצת האמינו נקשרת לקצה <b>3′</b>; באמצע יש <b>anticodon</b> – שלושה בסיסים משלימים לקודון. לפחות tRNA אחד לכל אחת מ-20 חומצות האמינו.</li>\n<li><b>Ribosome</b> – שתי תת-יחידות מחלבונים ו-<b>rRNA</b>. ה-rRNA עושה את העבודה העיקרית – דוגמה נדירה ל<b>זרז שהוא RNA</b> ולא חלבון. ה-rRNA מיוצר בגרעינון.</li>\n</ul>\n<ol>\n<li><b>Initiation</b> – תת-היחידה <b>הקטנה</b> נקשרת ל-mRNA ליד ה-start codon (<b>AUG</b>), ואז מצטרפת הגדולה.</li>\n<li><b>Elongation</b> – tRNA נקשר לקודון (רק אם ה-anticodon מתאים), חומצת האמינו מועברת לשרשרת. תנועת הריבוזום על ה-mRNA = <b>translocation</b>.</li>\n<li><b>Termination</b> – כשמגיעים ל-<b>stop codon</b>: ה-mRNA והפוליפפטיד משתחררים והריבוזום מתפרק.</li>\n</ol>\n<p>אותו mRNA יכול לשמש ליצירת עותקים רבים; תרגום חדש יכול להתחיל עוד לפני שהקודם הסתיים.</p>\n\n<h3>איקריוטים לעומת פרוקריוטים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Eukaryotes</th><th>Prokaryotes</th></tr>\n<tr><td>מקום השעתוק</td><td>בגרעין</td><td>בציטופלזמה (אין גרעין)</td></tr>\n<tr><td>עיבוד mRNA</td><td>Cap, poly-A, splicing</td><td>אין</td></tr>\n<tr><td>שעתוק ותרגום</td><td>מופרדים במקום ובזמן</td><td>יכולים לקרות <b>בו-זמנית</b></td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>שעתוק בגרעין, תרגום בציטופלזמה.</li>\n<li>Cap בקצה 5′, poly-A בקצה 3′.</li>\n<li>Exons נשארים, introns נזרקים.</li>\n<li>64 קודונים: 61 לחומצות אמינו + 3 stop. ‏AUG = start = methionine.</li>\n<li>Anticodon נמצא על ה-tRNA; codon על ה-mRNA.</li>\n<li>ב-ribosome ה-rRNA הוא הזרז – לא חלבון.</li>\n<li>תת-היחידה הקטנה נקשרת ראשונה ל-mRNA.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The central dogma</h3>\n<ul>\n<li>A <b>gene</b> – the basic unit of inheritance, made of DNA sections. Genes are “instructions” for making proteins.</li>\n<li><b>Central dogma</b>: genetic information flows <b>DNA → RNA → protein</b>.</li>\n<li><b>Gene expression</b> – interpreting a gene into a functioning protein. Two processes:</li>\n</ul>\n<div class=\"formula\">DNA → (transcription, nucleus) → mRNA → (translation, cytoplasm) → protein</div>\n\n<h3>Transcription</h3>\n<ol>\n<li><b>Initiation</b> – the enzyme <b>RNA polymerase</b> binds a <b>promoter</b> (a sequence marking the start of a gene) and opens the helix.</li>\n<li><b>Elongation</b> – one strand serves as the <b>template strand</b>; the other is the <b>non-template strand</b>. RNA polymerase adds complementary nucleotides. Synthesis is <b>5′ → 3′</b>.</li>\n<li><b>Termination</b> – at a <b>terminator</b> sequence.</li>\n</ol>\n\n<h3>mRNA processing (eukaryotes, in the nucleus)</h3>\n<p>The new mRNA is called <b>pre-mRNA</b> (primary mRNA). After processing – <b>mature mRNA</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Step</th><th>What happens</th></tr>\n<tr><td><b>Capping</b></td><td>A cap of altered <b>guanine</b> is added to the <b>5′</b> end</td></tr>\n<tr><td><b>Poly-A tail</b></td><td>A tail of <b>over 100</b> adenine nucleotides is added to the <b>3′</b> end</td></tr>\n<tr><td><b>Splicing</b></td><td>Cut and rearranged: <b>exons</b> are kept, <b>introns</b> discarded. Done by the <b>spliceosome</b> (proteins + RNA), which uses <b>snRNA</b></td></tr></table></div>\n<ul>\n<li>The cap and poly-A tail give the mRNA <b>stability</b>.</li>\n<li><b>Alternative splicing</b> – different exons are included or excluded as the cell needs → proteins with different sequences and functions <b>from the same gene</b>.</li>\n</ul>\n<div class=\"tip\"><b>Ex</b>ons = <b>ex</b>pressed (kept) · <b>In</b>trons = <b>in</b> the way (removed).</div>\n\n<h3>The genetic code</h3>\n<ul>\n<li>RNA has 4 bases (A, C, G, U); proteins have 20 amino acids.</li>\n<li>A one-letter word → 4 options; two letters → 16; <b>three letters → 64</b>. So the code uses <b>triplets</b>.</li>\n<li><b>Codon</b> – an mRNA triplet coding for one amino acid.</li>\n<li><b>61</b> codons for amino acids + <b>3 stop codons</b>.</li>\n<li>The <b>methionine</b> codon (<b>AUG</b>) is also the <b>start codon</b>.</li>\n<li>Most amino acids are coded by <b>several</b> codons → protection against mutations.</li>\n<li>The code is <b>universal</b> – almost all organisms use it (rare exceptions, e.g. mitochondria).</li>\n</ul>\n\n<h3>Translation</h3>\n<ul>\n<li><b>tRNA</b> – single-stranded RNA folded into a <b>cloverleaf</b>. The amino acid binds the <b>3′</b> end; the middle has an <b>anticodon</b> – three bases complementary to a codon. At least one tRNA for each of the 20 amino acids.</li>\n<li><b>Ribosome</b> – two subunits of proteins and <b>rRNA</b>. rRNA does the main work – a rare example of a <b>catalyst that is RNA</b>, not protein. rRNA is made in the nucleolus.</li>\n</ul>\n<ol>\n<li><b>Initiation</b> – the <b>small</b> subunit binds the mRNA near the start codon (<b>AUG</b>), then the large subunit joins.</li>\n<li><b>Elongation</b> – a tRNA binds the codon (only if its anticodon matches), its amino acid is added to the chain. Movement of the ribosome along the mRNA = <b>translocation</b>.</li>\n<li><b>Termination</b> – at a <b>stop codon</b>: the mRNA and polypeptide are released and the ribosome comes apart.</li>\n</ol>\n<p>The same mRNA can make many copies; a new translation can start even before the previous one is over.</p>\n\n<h3>Eukaryotes vs. prokaryotes</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Eukaryotes</th><th>Prokaryotes</th></tr>\n<tr><td>Where transcription happens</td><td>In the nucleus</td><td>In the cytoplasm (no nucleus)</td></tr>\n<tr><td>mRNA processing</td><td>Cap, poly-A, splicing</td><td>None</td></tr>\n<tr><td>Transcription and translation</td><td>Separated in place and time</td><td>Can happen <b>at the same time</b></td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Transcription in the nucleus, translation in the cytoplasm.</li>\n<li>Cap on the 5′ end, poly-A on the 3′ end.</li>\n<li>Exons are kept, introns are removed.</li>\n<li>64 codons: 61 for amino acids + 3 stop. AUG = start = methionine.</li>\n<li>The anticodon is on the tRNA; the codon is on the mRNA.</li>\n<li>In the ribosome, rRNA is the catalyst – not a protein.</li>\n<li>The small subunit binds the mRNA first.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Gene",
+   "The basic physical and functional unit of inheritance; DNA sections that instruct protein synthesis"
+  ],
+  [
+   "Central dogma",
+   "DNA → RNA → protein"
+  ],
+  [
+   "Transcription vs. translation – location",
+   "Transcription: nucleus\nTranslation: cytoplasm"
+  ],
+  [
+   "Promoter",
+   "DNA sequence marking the beginning of a gene, where RNA polymerase binds"
+  ],
+  [
+   "Template strand",
+   "The DNA strand used to build the complementary mRNA"
+  ],
+  [
+   "Direction of mRNA synthesis",
+   "5′ → 3′"
+  ],
+  [
+   "Terminator",
+   "DNA sequence that signals RNA polymerase to stop"
+  ],
+  [
+   "Pre-mRNA",
+   "Newly made mRNA that must be processed before use"
+  ],
+  [
+   "5′ cap",
+   "Altered guanine nucleotide added to the 5′ end; gives stability"
+  ],
+  [
+   "Poly-A tail",
+   "Over 100 adenine nucleotides added to the 3′ end; gives stability"
+  ],
+  [
+   "Exons vs. introns",
+   "Exons are kept in the mature mRNA; introns are cut out"
+  ],
+  [
+   "Spliceosome",
+   "Protein–RNA complex that splices mRNA using snRNA"
+  ],
+  [
+   "Alternative splicing",
+   "Different exons included or excluded → different proteins from the same gene"
+  ],
+  [
+   "Why codons are triplets",
+   "4 bases: 4¹ = 4, 4² = 16, 4³ = 64 – enough for 20 amino acids"
+  ],
+  [
+   "Number of codons",
+   "64: 61 code for amino acids, 3 are stop codons"
+  ],
+  [
+   "Start codon",
+   "AUG – codes for methionine"
+  ],
+  [
+   "Redundancy of the genetic code",
+   "Most amino acids have several codons – protection against mutations"
+  ],
+  [
+   "Universal code",
+   "Almost all organisms use the same code (rare exceptions, e.g. mitochondria)"
+  ],
+  [
+   "tRNA",
+   "Cloverleaf RNA; amino acid on the 3′ end, anticodon in the middle"
+  ],
+  [
+   "Ribosome composition",
+   "Two subunits made of proteins and rRNA; rRNA catalyzes the reaction"
+  ],
+  [
+   "Initiation of translation",
+   "Small subunit binds mRNA near AUG, then the large subunit joins"
+  ],
+  [
+   "Translocation",
+   "Movement of the ribosome along the mRNA"
+  ],
+  [
+   "Termination of translation",
+   "At a stop codon: mRNA and polypeptide released, subunits separate"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "According to the central dogma, genetic information flows:",
+   "o": [
+    "RNA → DNA → protein",
+    "Protein → RNA → DNA",
+    "DNA → RNA → protein",
+    "DNA → protein → RNA"
+   ],
+   "a": 2,
+   "e": "DNA ← RNA ← חלבון: שעתוק ואז תרגום.",
+   "eEn": "DNA → RNA → protein: transcription, then translation."
+  },
+  {
+   "q": "In eukaryotic cells, transcription takes place in the ___ and translation in the ___.",
+   "o": [
+    "Nucleus; cytoplasm",
+    "Cytoplasm; nucleus",
+    "Ribosome; nucleus",
+    "Nucleolus; Golgi"
+   ],
+   "a": 0,
+   "e": "שעתוק בגרעין, תרגום בציטופלזמה.",
+   "eEn": "Transcription in the nucleus, translation in the cytoplasm."
+  },
+  {
+   "q": "RNA polymerase begins transcription by binding to the:",
+   "o": [
+    "Anticodon",
+    "Terminator",
+    "Promoter",
+    "Start codon"
+   ],
+   "a": 2,
+   "e": "ה-promoter מסמן את תחילת הגן.",
+   "eEn": "The promoter marks the beginning of the gene."
+  },
+  {
+   "q": "mRNA is synthesized in the direction:",
+   "o": [
+    "It depends on the gene",
+    "Both directions at once",
+    "3′ → 5′",
+    "5′ → 3′"
+   ],
+   "a": 3,
+   "e": "סינתזת mRNA תמיד בכיוון 5′ ← 3′.",
+   "eEn": "mRNA synthesis is always 5′ → 3′."
+  },
+  {
+   "q": "Which modification is added to the 5′ end of pre-mRNA?",
+   "o": [
+    "A poly-A tail",
+    "An intron",
+    "A cap made of an altered guanine nucleotide",
+    "A stop codon"
+   ],
+   "a": 2,
+   "e": "Cap של guanine בקצה 5′; poly-A בקצה 3′.",
+   "eEn": "A guanine cap on the 5′ end; poly-A on the 3′ end."
+  },
+  {
+   "q": "During splicing:",
+   "o": [
+    "The cap is removed",
+    "Introns are removed and exons are joined",
+    "Exons are removed and introns are joined",
+    "A poly-A tail is removed"
+   ],
+   "a": 1,
+   "e": "Exons נשארים ב-mRNA הבוגר, introns נחתכים החוצה.",
+   "eEn": "Exons stay in the mature mRNA, introns are cut out."
+  },
+  {
+   "q": "Splicing is carried out by:",
+   "o": [
+    "RNA polymerase",
+    "tRNA",
+    "Ribosomes",
+    "The spliceosome, using snRNA"
+   ],
+   "a": 3,
+   "e": "Spliceosome – קומפלקס של חלבונים ו-RNA שמשתמש ב-snRNA.",
+   "eEn": "The spliceosome – a protein–RNA complex that uses snRNA."
+  },
+  {
+   "q": "Alternative splicing allows:",
+   "o": [
+    "One gene to code for several different proteins",
+    "Translation without ribosomes",
+    "Introns to be translated",
+    "DNA to be copied faster"
+   ],
+   "a": 0,
+   "e": "צירופים שונים של exons ← חלבונים שונים מאותו גן.",
+   "eEn": "Different combinations of exons → different proteins from the same gene."
+  },
+  {
+   "q": "Why does the genetic code use triplets?",
+   "o": [
+    "Two-letter words give only 16 combinations – not enough for 20 amino acids",
+    "Ribosomes have three subunits",
+    "DNA has three strands",
+    "There are three types of RNA"
+   ],
+   "a": 0,
+   "e": "4² = 16 לא מספיק ל-20 חומצות אמינו; 4³ = 64 מספיק.",
+   "eEn": "4² = 16 is not enough for 20 amino acids; 4³ = 64 is."
+  },
+  {
+   "q": "Of the 64 codons:",
+   "o": [
+    "All code for amino acids",
+    "60 code for amino acids and 4 are start codons",
+    "61 code for amino acids and 3 are stop codons",
+    "20 code for amino acids"
+   ],
+   "a": 2,
+   "e": "61 לחומצות אמינו, 3 stop.",
+   "eEn": "61 for amino acids, 3 stop."
+  },
+  {
+   "q": "The start codon AUG codes for:",
+   "o": [
+    "No amino acid",
+    "Tryptophan",
+    "Methionine",
+    "Glycine"
+   ],
+   "a": 2,
+   "e": "AUG = methionine וגם start codon.",
+   "eEn": "AUG = methionine and also the start codon."
+  },
+  {
+   "q": "Most amino acids are coded by more than one codon. This:",
+   "o": [
+    "Causes more mutations",
+    "Makes the code non-universal",
+    "Offers protection against mutations",
+    "Prevents translation"
+   ],
+   "a": 2,
+   "e": "שינוי בבסיס אחד לעיתים קרובות נותן קודון לאותה חומצת אמינו.",
+   "eEn": "A change in one base often still gives a codon for the same amino acid."
+  },
+  {
+   "q": "The anticodon is found on:",
+   "o": [
+    "tRNA",
+    "DNA",
+    "mRNA",
+    "rRNA"
+   ],
+   "a": 0,
+   "e": "ה-anticodon באמצע ה-tRNA, משלים לקודון שעל ה-mRNA.",
+   "eEn": "The anticodon is in the middle of the tRNA, complementary to the codon on the mRNA."
+  },
+  {
+   "q": "The amino acid attaches to which part of the tRNA?",
+   "o": [
+    "The 3′ end",
+    "The middle loop",
+    "The anticodon",
+    "The 5′ end"
+   ],
+   "a": 0,
+   "e": "חומצת האמינו נקשרת לקצה 3′ של ה-tRNA.",
+   "eEn": "The amino acid binds the 3′ end of the tRNA."
+  },
+  {
+   "q": "Which molecule performs the main catalytic work inside the ribosome?",
+   "o": [
+    "rRNA",
+    "mRNA",
+    "tRNA",
+    "Ribosomal proteins"
+   ],
+   "a": 0,
+   "e": "rRNA – דוגמה נדירה לזרז שהוא RNA ולא חלבון.",
+   "eEn": "rRNA – a rare example of a catalyst that is RNA, not protein."
+  },
+  {
+   "q": "Translation begins when:",
+   "o": [
+    "tRNA binds DNA",
+    "RNA polymerase binds the promoter",
+    "The small ribosomal subunit binds the mRNA near the start codon",
+    "The large ribosomal subunit binds the stop codon"
+   ],
+   "a": 2,
+   "e": "תת-היחידה הקטנה נקשרת ליד AUG, ואז מצטרפת הגדולה.",
+   "eEn": "The small subunit binds near AUG, then the large one joins."
+  },
+  {
+   "q": "The movement of the ribosome along the mRNA is called:",
+   "o": [
+    "Translocation",
+    "Termination",
+    "Splicing",
+    "Transcription"
+   ],
+   "a": 0,
+   "e": "Translocation = תנועת הריבוזום על ה-mRNA.",
+   "eEn": "Translocation = movement of the ribosome along the mRNA."
+  },
+  {
+   "q": "A difference between prokaryotes and eukaryotes is that in prokaryotes:",
+   "o": [
+    "Transcription and translation can occur at the same time",
+    "Translation occurs in the nucleus",
+    "There are no ribosomes",
+    "mRNA undergoes splicing"
+   ],
+   "a": 0,
+   "e": "לפרוקריוטים אין גרעין, אז התרגום יכול להתחיל בזמן השעתוק.",
+   "eEn": "Prokaryotes have no nucleus, so translation can start during transcription."
+  }
+ ],
+ "lab": {
+  "order": [
+   {
+    "t": "שלבי הביטוי של גן באיקריוטים",
+    "steps": [
+     "RNA polymerase binds the promoter",
+     "Elongation along the template strand (5′ → 3′)",
+     "Termination at the terminator",
+     "Capping, poly-A tail and splicing",
+     "Mature mRNA leaves the nucleus",
+     "Small ribosomal subunit binds near AUG",
+     "Elongation and translocation",
+     "Release at a stop codon"
+    ],
+    "note": "השעתוק והעיבוד בגרעין; התרגום בציטופלזמה."
+   },
+   {
+    "t": "שלבי התרגום",
+    "steps": [
+     "Small subunit attaches near the start codon",
+     "Large subunit joins",
+     "tRNA anticodon pairs with the codon",
+     "Amino acid added to the growing chain",
+     "Ribosome moves to the next codon",
+     "Stop codon reached – subunits separate"
+    ]
+   }
+  ],
+  "sort": [
+   {
+    "t": "שעתוק, עיבוד או תרגום?",
+    "bins": {
+     "tc": "Transcription",
+     "pr": "mRNA processing",
+     "tl": "Translation"
+    },
+    "items": [
+     [
+      "RNA polymerase",
+      "tc"
+     ],
+     [
+      "Promoter",
+      "tc"
+     ],
+     [
+      "Terminator",
+      "tc"
+     ],
+     [
+      "Template strand",
+      "tc"
+     ],
+     [
+      "5′ cap",
+      "pr"
+     ],
+     [
+      "Poly-A tail",
+      "pr"
+     ],
+     [
+      "Spliceosome and snRNA",
+      "pr"
+     ],
+     [
+      "Introns removed",
+      "pr"
+     ],
+     [
+      "Anticodon",
+      "tl"
+     ],
+     [
+      "Ribosome",
+      "tl"
+     ],
+     [
+      "Start codon AUG",
+      "tl"
+     ],
+     [
+      "Translocation",
+      "tl"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג RNA?",
+    "bins": {
+     "m": "mRNA",
+     "t": "tRNA",
+     "r": "rRNA",
+     "sn": "snRNA"
+    },
+    "items": [
+     [
+      "Carries codons",
+      "m"
+     ],
+     [
+      "Gets a cap and a poly-A tail",
+      "m"
+     ],
+     [
+      "Cloverleaf shape",
+      "t"
+     ],
+     [
+      "Has an anticodon",
+      "t"
+     ],
+     [
+      "Catalyzes peptide bonds in the ribosome",
+      "r",
+      "זרז שהוא RNA ולא חלבון."
+     ],
+     [
+      "Made in the nucleolus",
+      "r"
+     ],
+     [
+      "Used by the spliceosome",
+      "sn"
+     ]
+    ]
+   }
+  ]
+ }
+}

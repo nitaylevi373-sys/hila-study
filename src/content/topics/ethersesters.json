@@ -1,0 +1,399 @@
+{
+ "id": "ethersesters",
+ "subject": "chem",
+ "group": "org",
+ "title": "אתרים ואסטרים",
+ "en": "8.7 Ethers and Esters",
+ "summary": "\n<h3>אתרים – Ethers</h3>\n<ul>\n<li>שתי קבוצות אורגניות קשורות לאותו אטום חמצן: <b>R–O–R′</b>.</li>\n<li><b>Cyclic ethers</b> – אטום ה-O בתוך טבעת. נקראים בדרך כלל בשמות המקובלים שלהם.</li>\n</ul>\n\n<h3>מתן שם לאתר</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>שיטה</th><th>איך</th><th>דוגמה</th></tr>\n<tr><td>‎<b>Common name</b></td><td>שתי הקבוצות <b>לפי אלף-בית</b> + המילה <b>ether</b></td><td>‎CH₃CH₂–O–CH₂CH₃ = <b>diethyl ether</b><br>‎C₅H₉–O–CH₂CH₃ = <b>cyclopentyl ethyl ether</b><br>‎CH₃–O–C(CH₃)₃ = <b>methyl tert-butyl ether</b></td></tr>\n<tr><td>‎<b>IUPAC</b></td><td>1. השרשרת <b>הארוכה</b> = שם הבסיס<br>2. הקבוצה הקצרה: <span class=\"iso\" dir=\"ltr\"><b>-yl</b></span> ← <span class=\"iso\" dir=\"ltr\"><b>-oxy</b></span> (קבוצת <b>alkoxy</b>)<br>3. שם ה-alkoxy עם מספר מיקום לפני שם הבסיס</td><td>‎–OCH₃ = <b>methoxy</b> · –OCH₂CH₃ = <b>ethoxy</b><br>‎CH₃–O–CH₂CH₂CH₃ = <b>1-methoxypropane</b><br>‎CH₃–CH(OCH₃)–CH₂CH₃ = <b>2-methoxybutane</b></td></tr></table></div>\n<p>tert-butyl = קבוצת butyl שהפחמן המחובר בה הוא <b>tertiary</b> (קשור לשלושה פחמנים).</p>\n<p>לאתרים <b>עדיפות נמוכה</b> (מתחת ל-thiols ול-amines). עם קבוצה חזקה יותר (alcohol, ‏carboxylic acid) – הקבוצה החזקה קובעת את הבסיס, <b>לא השרשרת הארוכה</b>, והאתר הוא מתמיר alkoxy: ‏<b>3-methoxypropanal</b>, ‏<b>2-ethoxyethanethiol</b>.</p>\n\n<h3>תכונות של אתרים</h3>\n<ul>\n<li><b>יחסית לא ריאקטיביים</b> – חוץ מדליקות. אתרים קטנים <b>דליקים</b> ו<b>מתאדים בקלות</b>.</li>\n<li><b>קוטביים</b> (קשרי C–O) ← כוחות dipole–dipole. אבל <b>אין OH</b> ← <b>אין קשרי מימן ביניהם</b>.</li>\n<li>נקודת רתיחה: <b>alkane &lt; ether &lt; alcohol</b> (במסה מולקולרית דומה).</li>\n<li>מסיסות: ה-O יכול <b>לקבל</b> קשר מימן מהמים. ‏dimethyl ether – מסיס; ‏diethyl ether – מסיס חלקית; אתרים גדולים – לא מסיסים.</li>\n<li><b>ממסים מצוינים</b> לתגובות אורגניות שצריכות ממס קוטבי <b>בלי קבוצות OH</b>.</li>\n</ul>\n\n<h3>אסטרים – Esters</h3>\n<ul>\n<li>נגזרת של חומצה שבה <b>OH</b> הוחלף ב-<b>OR</b> (alkoxy). בכימיה אורגנית – נגזרות של חומצות קרבוקסיליות.</li>\n<li><b>Esterification</b>: חומצה קרבוקסילית + כוהל ← אסטר + <b>H₂O</b> (בזרז חומצה חזקה).</li>\n<li>אסטרים נותנים את <b>הריח והטעם הנעים של פירות</b> רבים.</li>\n</ul>\n<div class=\"formula\">R–COOH + HO–R′ ⇌ R–COO–R′ + H₂O</div>\n<div class=\"formula\">CH₃CH₂COOH + HOCH₃ → CH₃CH₂COOCH₃ (methyl propanoate) + H₂O</div>\n\n<h3>מתן שם לאסטר</h3>\n<ol>\n<li>השם בנוי משתי מילים: <b>המילה הראשונה</b> = קבוצת ה-alkyl <b>מהכוהל</b>.</li>\n<li><b>המילה השנייה</b> = שם החומצה עם הסיומת <span class=\"iso\" dir=\"ltr\"><b>-ate</b></span> (<span class=\"iso\" dir=\"ltr\">-oic acid</span> ← <span class=\"iso\" dir=\"ltr\">-oate</span>).</li>\n<li>בנוסחה R–CO–O–R′: הצד שמחובר ל-<b>C=O</b> בא מהחומצה; הצד שמחובר ל-<b>O היחיד</b> בא מהכוהל.</li>\n</ol>\n<div class=\"tw\"><table class=\"t\"><tr><th>אסטר</th><th>מחומצה</th><th>ומכוהל</th><th>שם</th></tr>\n<tr><td>‎CH₃COOCH₂CH₂CH₃</td><td>‎ethanoic (acetic)</td><td>‎1-propanol</td><td>‎<b>propyl ethanoate</b> = propyl acetate</td></tr>\n<tr><td>‎CH₃CH₂COOCH₃</td><td>‎propanoic</td><td>‎methanol</td><td>‎<b>methyl propanoate</b></td></tr>\n<tr><td>‎CH₃CH₂CH₂COOCH₂CH₃</td><td>‎butanoic</td><td>‎ethanol</td><td>‎<b>ethyl butanoate</b></td></tr>\n<tr><td>‎HCOOCH₂CH₃</td><td>‎methanoic (formic)</td><td>‎ethanol</td><td>‎<b>ethyl methanoate</b></td></tr></table></div>\n<p>לאסטרים <b>עדיפות גבוהה מאוד</b> – מיד אחרי חומצות קרבוקסיליות. קבוצות חלשות יותר נכתבות כמתמירים: ‏<b>methyl 3-chloropropanoate</b>.</p>\n\n<h3>הידרוליזה של אסטרים</h3>\n<p>ההפך מ-esterification: האסטר מתפרק עם מים.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>תנאים</th><th>מוצרים</th></tr>\n<tr><td>‎<b>Acid hydrolysis</b></td><td>מים + חומצה חזקה (H₂SO₄ או HCl)</td><td>‎<b>carboxylic acid + alcohol</b></td></tr>\n<tr><td>‎<b>Base hydrolysis</b> = <b>Saponification</b></td><td>בסיס חזק (NaOH או KOH)</td><td>‎<b>carboxylate salt + alcohol</b></td></tr></table></div>\n<div class=\"formula\">ethyl butanoate + H₂O (H⁺) → butanoic acid + ethanol</div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>בשם האסטר הכוהל בא <b>ראשון</b>, החומצה <b>שנייה</b> (עם <span class=\"iso\" dir=\"ltr\">-ate</span>): ‏CH₃COOCH₂CH₂CH₃ = propyl acetate, לא ethyl propanoate.</li>\n<li>אתרים <b>לא</b> יוצרים קשרי מימן בינם לבין עצמם, אבל <b>כן</b> מקבלים קשר מימן מהמים.</li>\n<li>Saponification נותנת <b>מלח</b> של החומצה (carboxylate), לא את החומצה עצמה.</li>\n<li>אסטר נוצר מחומצה קרבוקסילית + כוהל – לא מאלדהיד + כוהל.</li>\n<li>באתר עם קבוצה חזקה יותר – הקבוצה החזקה קובעת את הבסיס, גם אם השרשרת השנייה ארוכה יותר.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Ethers</h3>\n<ul>\n<li>Two organic groups bonded to the same oxygen atom: <b>R–O–R′</b>.</li>\n<li><b>Cyclic ethers</b> – the O atom is inside a ring. They are usually called by their common names.</li>\n</ul>\n\n<h3>Naming ethers</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>System</th><th>How</th><th>Example</th></tr>\n<tr><td><b>Common name</b></td><td>The two groups <b>in alphabetical order</b> + the word <b>ether</b></td><td>CH₃CH₂–O–CH₂CH₃ = <b>diethyl ether</b><br>5-carbon ring + ethyl = <b>cyclopentyl ethyl ether</b> (c before e)<br>CH₃–O–C(CH₃)₃ = <b>methyl tert-butyl ether</b></td></tr>\n<tr><td><b>IUPAC</b></td><td>1. The <b>longer</b> chain = base name<br>2. The shorter group: <b>-yl → -oxy</b> (an <b>alkoxy</b> group)<br>3. The alkoxy name with a locator number before the base name</td><td>–OCH₃ = <b>methoxy</b> · –OCH₂CH₃ = <b>ethoxy</b><br>CH₃–O–CH₂CH₂CH₃ = <b>1-methoxypropane</b><br>CH₃–CH(OCH₃)–CH₂CH₃ = <b>2-methoxybutane</b></td></tr></table></div>\n<p>tert-butyl = a butyl group whose attached carbon is <b>tertiary</b> (bonded to three carbons).</p>\n<p>Ethers have <b>low priority</b> (below thiols and amines). With a stronger group (alcohol, carboxylic acid) the stronger group sets the base name, <b>not the longer chain</b>, and the ether is an alkoxy substituent: <b>3-methoxypropanal</b>, <b>2-ethoxyethanethiol</b>.</p>\n\n<h3>Properties of ethers</h3>\n<ul>\n<li><b>Fairly unreactive</b> – except that they burn. Small ethers are <b>flammable</b> and <b>evaporate easily</b>.</li>\n<li><b>Polar</b> (C–O bonds) → dipole–dipole forces. But <b>no OH</b> → <b>no hydrogen bonds between ether molecules</b>.</li>\n<li>Boiling point: <b>alkane &lt; ether &lt; alcohol</b> (at similar molecular mass).</li>\n<li>Solubility: the O can <b>accept</b> a hydrogen bond from water. Dimethyl ether – soluble; diethyl ether – partly soluble; large ethers – insoluble.</li>\n<li><b>Excellent solvents</b> for organic reactions that need a polar solvent <b>with no OH groups</b>.</li>\n</ul>\n\n<h3>Esters</h3>\n<ul>\n<li>A derivative of an acid in which an <b>OH</b> is replaced by an <b>OR</b> (alkoxy). In organic chemistry – derivatives of carboxylic acids.</li>\n<li><b>Esterification</b>: carboxylic acid + alcohol → ester + <b>H₂O</b> (strong acid catalyst).</li>\n<li>Esters give many <b>fruits their pleasant smell and taste</b>.</li>\n</ul>\n<div class=\"formula\">R–COOH + HO–R′ ⇌ R–COO–R′ + H₂O</div>\n<div class=\"formula\">CH₃CH₂COOH + HOCH₃ → CH₃CH₂COOCH₃ (methyl propanoate) + H₂O</div>\n\n<h3>Naming esters</h3>\n<ol>\n<li>The name has two words: the <b>first word</b> = the alkyl group <b>from the alcohol</b>.</li>\n<li>The <b>second word</b> = the acid name with the suffix <b>-ate</b> (-oic acid → -oate).</li>\n<li>In R–CO–O–R′: the side attached to the <b>C=O</b> comes from the acid; the side on the <b>single-bonded O</b> comes from the alcohol.</li>\n</ol>\n<div class=\"tw\"><table class=\"t\"><tr><th>Ester</th><th>From acid</th><th>And alcohol</th><th>Name</th></tr>\n<tr><td>CH₃COOCH₂CH₂CH₃</td><td>ethanoic (acetic)</td><td>1-propanol</td><td><b>propyl ethanoate</b> = propyl acetate</td></tr>\n<tr><td>CH₃CH₂COOCH₃</td><td>propanoic</td><td>methanol</td><td><b>methyl propanoate</b></td></tr>\n<tr><td>CH₃CH₂CH₂COOCH₂CH₃</td><td>butanoic</td><td>ethanol</td><td><b>ethyl butanoate</b></td></tr>\n<tr><td>HCOOCH₂CH₃</td><td>methanoic (formic)</td><td>ethanol</td><td><b>ethyl methanoate</b></td></tr></table></div>\n<p>Esters have <b>very high priority</b> – right after carboxylic acids. Weaker groups are written as substituents: <b>methyl 3-chloropropanoate</b>.</p>\n\n<h3>Hydrolysis of esters</h3>\n<p>The reverse of esterification: the ester breaks down with water.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Conditions</th><th>Products</th></tr>\n<tr><td><b>Acid hydrolysis</b></td><td>Water + a strong acid (H₂SO₄ or HCl)</td><td><b>carboxylic acid + alcohol</b></td></tr>\n<tr><td><b>Base hydrolysis</b> = <b>Saponification</b></td><td>A strong base (NaOH or KOH)</td><td><b>carboxylate salt + alcohol</b></td></tr></table></div>\n<div class=\"formula\">ethyl butanoate + H₂O (H⁺) → butanoic acid + ethanol</div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>In an ester name the alcohol comes <b>first</b>, the acid <b>second</b> (with -ate): CH₃COOCH₂CH₂CH₃ = propyl acetate, not ethyl propanoate.</li>\n<li>Ethers do <b>not</b> hydrogen-bond with each other, but they <b>do</b> accept hydrogen bonds from water.</li>\n<li>Saponification gives the <b>salt</b> of the acid (carboxylate), not the acid itself.</li>\n<li>An ester forms from a carboxylic acid + an alcohol – not from an aldehyde + an alcohol.</li>\n<li>In an ether with a stronger group – the stronger group sets the base name, even if the other chain is longer.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Ether – general structure",
+   "R–O–R′: two organic groups bonded to the same oxygen"
+  ],
+  [
+   "Common name of an ether",
+   "The two groups in alphabetical order + \"ether\" (e.g. cyclopentyl ethyl ether)"
+  ],
+  [
+   "IUPAC naming of an ether",
+   "Longer chain = base name; shorter group -yl → -oxy (alkoxy) with a locator number"
+  ],
+  [
+   "Alkoxy group",
+   "–OR as a substituent: –OCH₃ methoxy, –OCH₂CH₃ ethoxy"
+  ],
+  [
+   "IUPAC name of CH₃–O–CH₂CH₂CH₃",
+   "1-methoxypropane"
+  ],
+  [
+   "Cyclic ether",
+   "An ether whose O atom is part of a ring; usually called by its common name"
+  ],
+  [
+   "Methyl tert-butyl ether",
+   "CH₃–O–C(CH₃)₃: O bonded to a methyl and a tertiary butyl group"
+  ],
+  [
+   "Priority of ethers",
+   "Low – below thiols and amines; a stronger group sets the base name"
+  ],
+  [
+   "Reactivity of ethers",
+   "Fairly unreactive, but small ethers are flammable and evaporate easily"
+  ],
+  [
+   "Boiling point of ethers",
+   "Higher than alkanes (polar C–O, dipole–dipole) but lower than alcohols (no H-bonds between them)"
+  ],
+  [
+   "Water solubility of ethers",
+   "The O accepts H-bonds from water: dimethyl ether soluble, diethyl ether partly, large ethers insoluble"
+  ],
+  [
+   "Why ethers are good solvents",
+   "Polar, but with no OH groups"
+  ],
+  [
+   "Ester",
+   "A carboxylic acid derivative in which the –OH is replaced by an –OR"
+  ],
+  [
+   "Esterification",
+   "Carboxylic acid + alcohol → ester + water (strong acid catalyst)"
+  ],
+  [
+   "Esters in nature",
+   "Give many fruits their pleasant aromas and flavors"
+  ],
+  [
+   "Naming an ester",
+   "Alkyl from the alcohol first + the acid name with -ate (-oic acid → -oate)"
+  ],
+  [
+   "Ester from CH₃COOH + CH₃CH₂CH₂OH",
+   "Propyl ethanoate (propyl acetate)"
+  ],
+  [
+   "Name of CH₃CH₂COOCH₃",
+   "Methyl propanoate (from propanoic acid + methanol)"
+  ],
+  [
+   "Priority of esters",
+   "Very high – right after carboxylic acids"
+  ],
+  [
+   "Acid hydrolysis of an ester",
+   "Ester + water (H₂SO₄ or HCl) → carboxylic acid + alcohol"
+  ],
+  [
+   "Saponification",
+   "Base hydrolysis of an ester (NaOH / KOH) → carboxylate salt + alcohol"
+  ],
+  [
+   "Acid hydrolysis of ethyl butanoate",
+   "Butanoic acid + ethanol"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What is the common name of an ether in which the oxygen is bonded to a cyclopentyl group and an ethyl group?",
+   "o": [
+    "Cyclopentyl ethyl ether",
+    "3-cyclopentylethanol",
+    "Cyclopentyl ethyl ketone",
+    "Ethylcyclopentanol"
+   ],
+   "a": 0,
+   "e": "O בין שתי קבוצות = אתר. שתי הקבוצות לפי אלף-בית (c לפני e) + ether.",
+   "eEn": "O between two groups = an ether. The two groups in alphabetical order (c before e) + ether."
+  },
+  {
+   "q": "In the IUPAC system, the –OCH₂CH₃ group is called:",
+   "o": [
+    "Ethanol",
+    "Ethoxy",
+    "Ethyl",
+    "Ethanoate"
+   ],
+   "a": 1,
+   "e": "הקבוצה הקצרה: ‏-yl ← -oxy. ‏methoxy, ethoxy, propoxy…",
+   "eEn": "The shorter group: -yl → -oxy. Methoxy, ethoxy, propoxy…"
+  },
+  {
+   "q": "What is the IUPAC name of CH₃–O–CH₂CH₂CH₃?",
+   "o": [
+    "Methyl propyl ether",
+    "1-propoxymethane",
+    "1-methoxypropane",
+    "Propoxymethane"
+   ],
+   "a": 2,
+   "e": "השרשרת הארוכה (propane) היא הבסיס; הקצרה (methyl) ← methoxy על פחמן 1. ‏Methyl propyl ether הוא השם המקובל.",
+   "eEn": "The longer chain (propane) is the base; the shorter one (methyl) → methoxy on carbon 1. Methyl propyl ether is the common name."
+  },
+  {
+   "q": "Simple ethers boil at higher temperatures than alkanes but lower than alcohols of similar mass because:",
+   "o": [
+    "They are nonpolar",
+    "They are polar but cannot hydrogen-bond with each other",
+    "They are ionic",
+    "They form stronger hydrogen bonds than alcohols"
+   ],
+   "a": 1,
+   "e": "קשרי C–O קוטביים ← dipole–dipole. אין OH ← אין קשרי מימן בין מולקולות האתר.",
+   "eEn": "Polar C–O bonds → dipole–dipole. No OH → no hydrogen bonds between ether molecules."
+  },
+  {
+   "q": "Why is dimethyl ether soluble in water?",
+   "o": [
+    "Its oxygen atom accepts hydrogen bonds from water",
+    "It donates hydrogen bonds to water",
+    "It reacts with water",
+    "It is ionic"
+   ],
+   "a": 0,
+   "e": "ל-O של האתר יש זוגות אלקטרונים חופשיים שמקבלים קשר מימן מה-H של המים.",
+   "eEn": "The ether O has lone pairs that accept a hydrogen bond from the H of water."
+  },
+  {
+   "q": "Ethers are good solvents for organic reactions because they are:",
+   "o": [
+    "Polar but have no OH groups",
+    "Strong acids",
+    "Nonpolar and reactive",
+    "Ionic"
+   ],
+   "a": 0,
+   "e": "כשצריך ממס קוטבי שאין בו OH – אתר מתאים.",
+   "eEn": "When a polar solvent with no OH is needed, an ether is a good choice."
+  },
+  {
+   "q": "Which reaction produces an ester?",
+   "o": [
+    "Aldehyde + alcohol",
+    "Alkene + water",
+    "Carboxylic acid + alcohol",
+    "Carboxylic acid + amine"
+   ],
+   "a": 2,
+   "e": "Esterification: חומצה קרבוקסילית + כוהל ← אסטר + מים. אלדהיד + כוהל נותן hemiacetal.",
+   "eEn": "Esterification: carboxylic acid + alcohol → ester + water. Aldehyde + alcohol gives a hemiacetal."
+  },
+  {
+   "q": "Which ester is formed by the reaction of CH₃COOH and CH₃CH₂CH₂OH?",
+   "o": [
+    "Propyl acetate",
+    "None of these",
+    "Ethyl acetate",
+    "Ethyl propanoate"
+   ],
+   "a": 0,
+   "e": "חומצה: ethanoic (acetic); כוהל: 1-propanol. כוהל ראשון, חומצה שנייה ← propyl ethanoate = propyl acetate.",
+   "eEn": "Acid: ethanoic (acetic); alcohol: 1-propanol. Alcohol first, acid second → propyl ethanoate = propyl acetate."
+  },
+  {
+   "q": "What is the name of CH₃CH₂–CO–O–CH₃?",
+   "o": [
+    "Ethyl methanoate",
+    "Methyl ethanoate",
+    "Ethyl ethanoate",
+    "Methyl propanoate"
+   ],
+   "a": 3,
+   "e": "הצד של ה-C=O (CH₃CH₂CO) בא מ-propanoic acid; ה-CH₃ על ה-O בא מ-methanol ← methyl propanoate.",
+   "eEn": "The C=O side (CH₃CH₂CO) comes from propanoic acid; the CH₃ on the O comes from methanol → methyl propanoate."
+  },
+  {
+   "q": "When CH₃CH₂CH₂–CO–O–CH₂CH₃ undergoes hydrolysis in acid, the products are:",
+   "o": [
+    "Butanoic acid and butanol",
+    "Butanoic acid only",
+    "Butanoic acid and ethanol",
+    "Ethanoic acid and butanol"
+   ],
+   "a": 2,
+   "e": "זה ethyl butanoate. הידרוליזה חומצית מחזירה את החומצה ואת הכוהל המקוריים.",
+   "eEn": "This is ethyl butanoate. Acid hydrolysis gives back the original acid and alcohol."
+  },
+  {
+   "q": "Saponification of an ester with NaOH produces:",
+   "o": [
+    "A carboxylic acid and an alcohol",
+    "A carboxylate salt and an alcohol",
+    "An aldehyde and an alcohol",
+    "An ether and water"
+   ],
+   "a": 1,
+   "e": "הידרוליזה בסיסית: מלח של החומצה (carboxylate) + כוהל.",
+   "eEn": "Base hydrolysis: the salt of the acid (carboxylate) + an alcohol."
+  },
+  {
+   "q": "Hydrolysis of an ester is the reverse of:",
+   "o": [
+    "Oxidation",
+    "Esterification",
+    "Hydrogenation",
+    "Amidation"
+   ],
+   "a": 1,
+   "e": "Esterification יוצרת אסטר ומים; הידרוליזה מפרקת אותו בחזרה.",
+   "eEn": "Esterification makes an ester and water; hydrolysis breaks it back down."
+  },
+  {
+   "q": "In the IUPAC priority list, esters rank:",
+   "o": [
+    "Below alcohols",
+    "Right after carboxylic acids",
+    "Below ethers",
+    "Below alkenes"
+   ],
+   "a": 1,
+   "e": "Carboxylic acids ‏> esters ‏> amides ‏> aldehydes…",
+   "eEn": "Carboxylic acids > esters > amides > aldehydes…"
+  },
+  {
+   "q": "The pleasant aromas and flavors of many fruits come mainly from:",
+   "o": [
+    "Alkanes",
+    "Ethers",
+    "Esters",
+    "Haloalkanes"
+   ],
+   "a": 2,
+   "e": "אסטרים נותנים לפירות רבים את הריח והטעם שלהם.",
+   "eEn": "Esters give many fruits their smell and taste."
+  },
+  {
+   "q": "A molecule contains an ether group and an alcohol group. Its base name is chosen by:",
+   "o": [
+    "The alcohol group",
+    "Alphabetical order",
+    "The ether group",
+    "The longest carbon chain"
+   ],
+   "a": 0,
+   "e": "ל-alcohol עדיפות גבוהה מאתר; האתר נכתב כמתמיר alkoxy.",
+   "eEn": "The alcohol has higher priority than the ether; the ether is written as an alkoxy substituent."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "ester",
+    "t": "האסטר methyl propanoate – מאיפה בא כל חלק?"
+   }
+  ],
+  "sort": [
+   {
+    "t": "אתר, אסטר או משהו אחר?",
+    "bins": {
+     "eth": "Ether",
+     "est": "Ester",
+     "oth": "Neither"
+    },
+    "items": [
+     [
+      "CH₃–O–CH₃",
+      "eth"
+     ],
+     [
+      "CH₃CH₂–O–CH₂CH₃",
+      "eth"
+     ],
+     [
+      "CH₃–O–C(CH₃)₃",
+      "eth"
+     ],
+     [
+      "CH₃COOCH₂CH₃",
+      "est"
+     ],
+     [
+      "HCOOCH₃",
+      "est"
+     ],
+     [
+      "CH₃CH₂COOCH₃",
+      "est"
+     ],
+     [
+      "CH₃CH₂COOH",
+      "oth",
+      "חומצה קרבוקסילית – יש לה OH."
+     ],
+     [
+      "CH₃CH₂CH₂OH",
+      "oth"
+     ],
+     [
+      "CH₃CHO",
+      "oth",
+      "אלדהיד."
+     ],
+     [
+      "CH₃COCH₃",
+      "oth"
+     ]
+    ]
+   },
+   {
+    "t": "מה יוצא מההידרוליזה של האסטר?",
+    "bins": {
+     "acid": "Carboxylic acid + alcohol",
+     "salt": "Carboxylate salt + alcohol"
+    },
+    "items": [
+     [
+      "Ester + H₂O, H₂SO₄",
+      "acid"
+     ],
+     [
+      "Ester + H₂O, HCl",
+      "acid"
+     ],
+     [
+      "Ethyl butanoate + H₂O (H⁺)",
+      "acid"
+     ],
+     [
+      "Ester + NaOH",
+      "salt"
+     ],
+     [
+      "Ester + KOH",
+      "salt"
+     ],
+     [
+      "Saponification",
+      "salt",
+      "הידרוליזה בבסיס ← מלח."
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מתן שם לאסטר",
+    "steps": [
+     "Split the ester at the single-bonded O",
+     "The side with the C=O comes from the acid",
+     "The group on the O comes from the alcohol",
+     "Write the alkyl group of the alcohol first",
+     "Write the acid name with -oate second"
+    ],
+    "note": "CH₃COOCH₂CH₂CH₃ = propyl ethanoate (propyl acetate)"
+   },
+   {
+    "t": "נקודת רתיחה – מהגבוהה לנמוכה (מסה דומה)",
+    "steps": [
+     "Alcohol",
+     "Ether",
+     "Alkane"
+    ],
+    "note": "לאתר אין קשרי מימן בין המולקולות, אבל הוא קוטבי."
+   }
+  ]
+ }
+}

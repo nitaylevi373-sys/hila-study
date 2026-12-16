@@ -1,0 +1,436 @@
+{
+ "id": "transport",
+ "subject": "bio",
+ "group": "cell",
+ "title": "מעבר חומרים דרך הקרום",
+ "en": "2.2 Membrane Transport",
+ "summary": "\n<h3>מפל ריכוזים</h3>\n<ul>\n<li><b>Gradient</b> = \"שיפוע\" בין שני אזורים סמוכים בכל גודל מדיד.</li>\n<li>הכיוון מוגדר <b>מהריכוז הגבוה לנמוך</b>.</li>\n<li>חלבוני הובלה הם <b>חלבונים אינטגרליים</b> – הם חוצים את הקרום.</li>\n</ul>\n\n<h3>שני סוגי הובלה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Passive transport</th><th>Active transport</th></tr>\n<tr><td>אנרגיה</td><td><b>לא דורש</b> השקעת אנרגיה</td><td><b>דורש</b> אנרגיה</td></tr>\n<tr><td>כיוון</td><td><b>עם</b> מפל הריכוזים (גבוה ← נמוך)</td><td><b>נגד</b> מפל הריכוזים (נמוך ← גבוה)</td></tr>\n<tr><td>סוגים</td><td>Simple diffusion · Facilitated diffusion</td><td>Primary · Secondary · Bulk transport</td></tr></table></div>\n\n<h3>Simple diffusion</h3>\n<ul>\n<li>מולקולות <b>קטנות ולא טעונות</b> (O₂, CO₂) עוברות <b>ישירות דרך הקרום</b>, עם מפל הריכוזים.</li>\n<li>קצב הדיפוזיה עולה עם: <b>תלילות המפל</b>, <b>הטמפרטורה</b> ו<b>שטח הפנים</b> של הקרום.</li>\n</ul>\n\n<h3>Facilitated diffusion</h3>\n<p>חלבון הובלה מאפשר מעבר של מומס מסוים (יון או מולקולה קוטבית). הכיוון יכול להיות פנימה או החוצה – אבל <b>תמיד מגבוה לנמוך</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלבון</th><th>איך עובד</th><th>דוגמאות</th></tr>\n<tr><td><b>Channel proteins</b></td><td>יוצרים מנהרה בקרום. רבים מהם <b>gated</b> – נפתחים ונסגרים בתגובה לגירוי חשמלי, כימי או מכני</td><td>תעלות K⁺, ‏<b>aquaporins</b> (תעלות מים)</td></tr>\n<tr><td><b>Carrier proteins</b></td><td>נקשרים למולקולה בצד אחד, <b>משנים צורה</b> ומעבירים אותה. <b>איטיים יותר</b> מתעלות. נקראים <b>uniporters</b> (סוג אחד, כיוון אחד)</td><td><b>GLUT1</b> – מכניס גלוקוז לתאי דם אדומים (בפלזמה יש יותר גלוקוז)</td></tr></table></div>\n\n<h3>Primary active transport</h3>\n<ul>\n<li>משתמש <b>ישירות ב-ATP</b>. החלבונים נקראים <b>pumps</b> (משאבות).</li>\n<li><b>Uniporter</b> – דוגמה: <b>proton pump</b> – משאבת H⁺ החוצה בעזרת ATP.</li>\n<li><b>Antiporter</b> – שני סוגי מולקולות בכיוונים מנוגדים. דוגמה: <b>Na⁺/K⁺ pump</b>.</li>\n</ul>\n<div class=\"formula\">Na⁺/K⁺ pump: 3 Na⁺ out · 2 K⁺ in · 1 ATP</div>\n\n<h3>Secondary active transport (co-transport)</h3>\n<ul>\n<li><b>לא משתמש ב-ATP</b> ישירות. התנועה \"בירידה\" של מומס אחד (עם המפל) מניעה מומס אחר \"בעלייה\" (נגד המפל).</li>\n<li><b>Symporter</b> – שניהם <b>באותו כיוון</b>. דוגמה: <b>glucose symporter</b> – גלוקוז אחד נכנס עם <b>2 Na⁺</b>.</li>\n<li><b>Antiporter</b> – <b>בכיוונים מנוגדים</b>. דוגמה: <b>Na⁺/Ca²⁺ exchanger</b> – ‏3 Na⁺ נכנסים, Ca²⁺ אחד יוצא.</li>\n</ul>\n\n<h3>Bulk transport – מעבר של חומרים גדולים</h3>\n<ul>\n<li>מולקולות גדולות, חלקיקי מזון ואפילו תאים קטנים.</li>\n<li><b>Exocytosis</b> – הוצאה מהתא: הורמונים, נוירוטרנסמיטרים, פסולת, אנזימי עיכול. קרום ה-<b>vesicle</b> מתמזג עם קרום התא – זו הדרך העיקרית שבה <b>קרום התא גדל</b>.</li>\n<li><b>Endocytosis</b> – הכנסה לתא. שלושה סוגים:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מה נכנס</th><th>פרטים</th></tr>\n<tr><td><b>Phagocytosis</b> (\"אכילה\")</td><td>חלקיקים מוצקים גדולים – מזון, חיידקים</td><td>קפלי הקרום עוטפים את החלקיק ← <b>phagosome</b> (שלפוחית גדולה), שמתמזג עם שלפוחיות מפרקות. דוגמה: תאי דם לבנים</td></tr>\n<tr><td><b>Pinocytosis</b> (\"שתייה\")</td><td>חומרים מומסים</td><td>טיפות נוזל נלכדות בקפלי הקרום ← שלפוחיות זעירות</td></tr>\n<tr><td><b>Receptor-mediated</b></td><td>מטבוליטים, הורמונים, חלבונים, לפעמים וירוסים</td><td>חלבוני <b>receptor</b> נקשרים למולקולה. דוגמה: קליטת <b>LDL</b></td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Facilitated diffusion משתמש בחלבון אבל הוא <b>פסיבי</b> – בלי אנרגיה ותמיד עם המפל.</li>\n<li>Secondary active transport לא משתמש ב-ATP ישירות – הוא מנצל מפל של יון אחר (בדרך כלל Na⁺).</li>\n<li>משאבת Na⁺/K⁺: ‏<b>3 Na⁺ החוצה, 2 K⁺ פנימה</b> – ולא להפך.</li>\n<li>Symporter = אותו כיוון; antiporter = כיוונים מנוגדים; uniporter = סוג אחד.</li>\n<li>Carrier איטי יותר מ-channel.</li>\n<li>Exocytosis מגדיל את קרום התא.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Concentration gradients</h3>\n<ul>\n<li>A <b>gradient</b> = a “slope” between two adjacent areas in any measurable quantity.</li>\n<li>Its direction is defined <b>from high to low concentration</b>.</li>\n<li>Transport proteins are <b>integral proteins</b> – they cross the membrane.</li>\n</ul>\n\n<h3>Two types of transport</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Passive transport</th><th>Active transport</th></tr>\n<tr><td>Energy</td><td><b>No</b> energy investment</td><td><b>Requires</b> energy</td></tr>\n<tr><td>Direction</td><td><b>With</b> the gradient (high → low)</td><td><b>Against</b> the gradient (low → high)</td></tr>\n<tr><td>Types</td><td>Simple diffusion · Facilitated diffusion</td><td>Primary · Secondary · Bulk transport</td></tr></table></div>\n\n<h3>Simple diffusion</h3>\n<ul>\n<li><b>Small uncharged</b> molecules (O₂, CO₂) move <b>directly through the membrane</b>, down their gradient.</li>\n<li>The rate rises with <b>gradient steepness</b>, <b>temperature</b> and <b>membrane surface area</b>.</li>\n</ul>\n\n<h3>Facilitated diffusion</h3>\n<p>A transport protein lets a specific solute (an ion or a polar molecule) cross. Direction can be in or out – but <b>always high to low</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Protein</th><th>How it works</th><th>Examples</th></tr>\n<tr><td><b>Channel proteins</b></td><td>Form a tunnel through the membrane. Many are <b>gated</b> – open and close in response to electrical, chemical or mechanical stimuli</td><td>K⁺ channels, <b>aquaporins</b> (water channels)</td></tr>\n<tr><td><b>Carrier proteins</b></td><td>Bind the molecule on one side, <b>change shape</b> and move it across. <b>Slower</b> than channels. Called <b>uniporters</b> (one type, one direction)</td><td><b>GLUT1</b> – brings glucose into red blood cells (plasma has more glucose)</td></tr></table></div>\n\n<h3>Primary active transport</h3>\n<ul>\n<li>Uses <b>ATP directly</b>. The proteins are called <b>pumps</b>.</li>\n<li><b>Uniporter</b> – example: the <b>proton pump</b> – pumps H⁺ out using ATP.</li>\n<li><b>Antiporter</b> – two types of molecules in opposite directions. Example: the <b>Na⁺/K⁺ pump</b>.</li>\n</ul>\n<div class=\"formula\">Na⁺/K⁺ pump: 3 Na⁺ out · 2 K⁺ in · 1 ATP</div>\n\n<h3>Secondary active transport (co-transport)</h3>\n<ul>\n<li><b>No ATP</b> used directly. The “downhill” movement of one solute (with its gradient) drives another solute “uphill” (against its gradient).</li>\n<li><b>Symporter</b> – both in the <b>same direction</b>. Example: the <b>glucose symporter</b> – one glucose enters with <b>2 Na⁺</b>.</li>\n<li><b>Antiporter</b> – <b>opposite directions</b>. Example: the <b>Na⁺/Ca²⁺ exchanger</b> – 3 Na⁺ in, one Ca²⁺ out.</li>\n</ul>\n\n<h3>Bulk transport – moving large materials</h3>\n<ul>\n<li>Large molecules, food particles and even small cells.</li>\n<li><b>Exocytosis</b> – out of the cell: hormones, neurotransmitters, waste, digestive enzymes. The <b>vesicle</b> membrane fuses with the plasma membrane – the main way the <b>plasma membrane grows</b>.</li>\n<li><b>Endocytosis</b> – into the cell. Three types:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>What enters</th><th>Details</th></tr>\n<tr><td><b>Phagocytosis</b> (“eating”)</td><td>Large solid particles – food, bacteria</td><td>Membrane folds enclose the particle → a <b>phagosome</b> (large vesicle), which fuses with degrading vesicles. Example: white blood cells</td></tr>\n<tr><td><b>Pinocytosis</b> (“drinking”)</td><td>Dissolved materials</td><td>Fluid droplets trapped by membrane folds → tiny vesicles</td></tr>\n<tr><td><b>Receptor-mediated</b></td><td>Metabolites, hormones, proteins, sometimes viruses</td><td><b>Receptor</b> proteins bind the molecule. Example: uptake of <b>LDL</b></td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Facilitated diffusion uses a protein but is <b>passive</b> – no energy and always down the gradient.</li>\n<li>Secondary active transport does not use ATP directly – it uses the gradient of another ion (usually Na⁺).</li>\n<li>Na⁺/K⁺ pump: <b>3 Na⁺ out, 2 K⁺ in</b> – not the other way round.</li>\n<li>Symporter = same direction; antiporter = opposite directions; uniporter = one type.</li>\n<li>A carrier is slower than a channel.</li>\n<li>Exocytosis enlarges the plasma membrane.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Concentration gradient direction",
+   "From the high-concentration area to the low-concentration area"
+  ],
+  [
+   "Passive transport",
+   "No energy; molecules move with the gradient (high → low)"
+  ],
+  [
+   "Active transport",
+   "Requires energy; molecules move against the gradient (low → high)"
+  ],
+  [
+   "Simple diffusion",
+   "Small uncharged molecules (O₂, CO₂) cross the membrane directly, down the gradient"
+  ],
+  [
+   "What speeds up simple diffusion?",
+   "A steeper gradient, higher temperature, larger membrane surface area"
+  ],
+  [
+   "Facilitated diffusion",
+   "A transport protein lets a specific solute cross – still passive, always high → low"
+  ],
+  [
+   "Channel proteins",
+   "Form tunnels; many are gated (electrical, chemical or mechanical stimuli)"
+  ],
+  [
+   "Aquaporins",
+   "Gated water channels"
+  ],
+  [
+   "Carrier proteins",
+   "Bind the molecule, change shape and move it across; slower than channels"
+  ],
+  [
+   "Uniporter",
+   "Transports one type of molecule in one direction"
+  ],
+  [
+   "GLUT1",
+   "Carrier that moves glucose into red blood cells by facilitated diffusion"
+  ],
+  [
+   "Primary active transport",
+   "Uses ATP directly; the proteins are called pumps"
+  ],
+  [
+   "Proton pump",
+   "Primary active uniporter: uses ATP to pump H⁺ out of the cell"
+  ],
+  [
+   "Na⁺/K⁺ pump",
+   "Primary active antiporter: 3 Na⁺ out, 2 K⁺ in, per one ATP"
+  ],
+  [
+   "Secondary active transport",
+   "No ATP; downhill movement of one solute drives another uphill (co-transport)"
+  ],
+  [
+   "Symporter",
+   "Two solutes move in the same direction (e.g. glucose + 2 Na⁺ into the cell)"
+  ],
+  [
+   "Antiporter",
+   "Two solutes move in opposite directions (e.g. 3 Na⁺ in, 1 Ca²⁺ out)"
+  ],
+  [
+   "Exocytosis",
+   "Vesicle fuses with the membrane and releases contents outside; main way the membrane grows"
+  ],
+  [
+   "Phagocytosis",
+   "“Cell eating”: large solid particles enclosed in a phagosome"
+  ],
+  [
+   "Pinocytosis",
+   "“Cell drinking”: dissolved materials taken in by tiny vesicles"
+  ],
+  [
+   "Receptor-mediated endocytosis",
+   "Receptors bind specific molecules (e.g. LDL) before uptake"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which statement about passive transport is correct?",
+   "o": [
+    "It only uses pumps",
+    "It moves substances down their gradient without energy investment",
+    "It requires ATP",
+    "It moves substances against their concentration gradient"
+   ],
+   "a": 1,
+   "e": "הובלה פסיבית – בלי אנרגיה, מגבוה לנמוך.",
+   "eEn": "Passive transport – no energy, from high to low."
+  },
+  {
+   "q": "O₂ and CO₂ cross the plasma membrane mainly by:",
+   "o": [
+    "Facilitated diffusion through channels",
+    "Simple diffusion",
+    "Pinocytosis",
+    "Primary active transport"
+   ],
+   "a": 1,
+   "e": "מולקולות קטנות ולא טעונות עוברות ישירות דרך השכבה הכפולה.",
+   "eEn": "Small uncharged molecules cross the bilayer directly."
+  },
+  {
+   "q": "Which factor does NOT increase the rate of simple diffusion?",
+   "o": [
+    "Higher temperature",
+    "Adding ATP",
+    "Larger membrane surface area",
+    "A steeper concentration gradient"
+   ],
+   "a": 1,
+   "e": "דיפוזיה פשוטה פסיבית – ATP לא משפיע. הקצב תלוי במפל, בטמפרטורה ובשטח הפנים.",
+   "eEn": "Simple diffusion is passive – ATP has no effect. The rate depends on the gradient, temperature and surface area."
+  },
+  {
+   "q": "Facilitated diffusion:",
+   "o": [
+    "Uses a transport protein but always moves solutes from high to low concentration",
+    "Only moves gases",
+    "Always uses ATP",
+    "Can move solutes against their gradient"
+   ],
+   "a": 0,
+   "e": "יש חלבון, אבל ההובלה עדיין פסיבית ותמיד עם המפל.",
+   "eEn": "There is a protein, but transport is still passive and always down the gradient."
+  },
+  {
+   "q": "Aquaporins are:",
+   "o": [
+    "Vesicles used in pinocytosis",
+    "Carrier proteins for glucose",
+    "Gated channel proteins for water",
+    "Pumps that use ATP to move water"
+   ],
+   "a": 2,
+   "e": "Aquaporins = תעלות מים עם שער – facilitated diffusion.",
+   "eEn": "Aquaporins = gated water channels – facilitated diffusion."
+  },
+  {
+   "q": "Compared with channel proteins, carrier proteins:",
+   "o": [
+    "Are slower, because they must change shape to move the molecule",
+    "Do not bind the molecule",
+    "Are faster",
+    "Always use ATP"
+   ],
+   "a": 0,
+   "e": "ה-carrier נקשר למולקולה ומשנה צורה – לכן הוא איטי יותר מתעלה.",
+   "eEn": "A carrier binds the molecule and changes shape – so it is slower than a channel."
+  },
+  {
+   "q": "GLUT1 moves glucose into red blood cells by:",
+   "o": [
+    "Primary active transport",
+    "Facilitated diffusion, because glucose is more concentrated in plasma",
+    "Secondary active transport with Na⁺",
+    "Exocytosis"
+   ],
+   "a": 1,
+   "e": "בפלזמה יש יותר גלוקוז ← הגלוקוז זורם עם המפל דרך ה-carrier.",
+   "eEn": "Plasma has more glucose → glucose flows down its gradient through the carrier."
+  },
+  {
+   "q": "The Na⁺/K⁺ pump moves, per molecule of ATP:",
+   "o": [
+    "2 Na⁺ out and 3 K⁺ in",
+    "1 Na⁺ out and 1 K⁺ in",
+    "3 Na⁺ in and 2 K⁺ out",
+    "3 Na⁺ out and 2 K⁺ in"
+   ],
+   "a": 3,
+   "e": "3 נתרן החוצה, 2 אשלגן פנימה, ATP אחד. זו primary active antiporter.",
+   "eEn": "3 sodium out, 2 potassium in, one ATP. It is a primary active antiporter."
+  },
+  {
+   "q": "The proton pump is an example of:",
+   "o": [
+    "A primary active uniporter",
+    "A symporter",
+    "Secondary active transport",
+    "Facilitated diffusion"
+   ],
+   "a": 0,
+   "e": "משתמש ב-ATP ישירות ומעביר סוג אחד (H⁺) לכיוון אחד.",
+   "eEn": "It uses ATP directly and moves one type (H⁺) in one direction."
+  },
+  {
+   "q": "In secondary active transport:",
+   "o": [
+    "The downhill movement of one solute drives another solute against its gradient",
+    "Large particles enter by vesicles",
+    "ATP is hydrolyzed by the transporter itself",
+    "Both solutes move down their gradients"
+   ],
+   "a": 0,
+   "e": "אין ATP ישיר; האנרגיה מגיעה מהמפל של המומס הראשון.",
+   "eEn": "No direct ATP; the energy comes from the gradient of the first solute."
+  },
+  {
+   "q": "The glucose symporter brings one glucose molecule into the cell together with:",
+   "o": [
+    "Three Ca²⁺ ions entering",
+    "One K⁺ ion leaving the cell",
+    "One ATP molecule",
+    "Two Na⁺ ions entering the cell"
+   ],
+   "a": 3,
+   "e": "Symporter – שני המומסים באותו כיוון: 2 Na⁺ וגלוקוז אחד נכנסים.",
+   "eEn": "Symporter – both solutes in the same direction: 2 Na⁺ and one glucose enter."
+  },
+  {
+   "q": "The sodium–calcium exchanger is classified as:",
+   "o": [
+    "A primary active uniporter",
+    "A secondary active antiporter",
+    "A channel protein",
+    "A symporter"
+   ],
+   "a": 1,
+   "e": "3 Na⁺ נכנסים (עם המפל) ומוציאים Ca²⁺ אחד – בכיוונים מנוגדים, בלי ATP ישיר.",
+   "eEn": "3 Na⁺ enter (down their gradient) and push one Ca²⁺ out – opposite directions, no direct ATP."
+  },
+  {
+   "q": "Which process is the primary mechanism by which the plasma membrane grows larger?",
+   "o": [
+    "Pinocytosis",
+    "Simple diffusion",
+    "Endocytosis",
+    "Exocytosis"
+   ],
+   "a": 3,
+   "e": "ב-exocytosis קרום השלפוחית מתמזג עם קרום התא ומוסיף לו שטח.",
+   "eEn": "In exocytosis the vesicle membrane fuses with the plasma membrane and adds area to it."
+  },
+  {
+   "q": "A white blood cell engulfing a bacterium is an example of:",
+   "o": [
+    "Exocytosis",
+    "Facilitated diffusion",
+    "Phagocytosis",
+    "Pinocytosis"
+   ],
+   "a": 2,
+   "e": "Phagocytosis – בליעת חלקיקים מוצקים גדולים לתוך phagosome.",
+   "eEn": "Phagocytosis – engulfing large solid particles into a phagosome."
+  },
+  {
+   "q": "\"Cell drinking\", in which tiny droplets of fluid are taken in, is called:",
+   "o": [
+    "Phagocytosis",
+    "Pinocytosis",
+    "Exocytosis",
+    "Receptor-mediated endocytosis"
+   ],
+   "a": 1,
+   "e": "Pinocytosis – קליטת חומרים מומסים בשלפוחיות זעירות.",
+   "eEn": "Pinocytosis – taking in dissolved materials in tiny vesicles."
+  },
+  {
+   "q": "Uptake of LDL by cells is an example of:",
+   "o": [
+    "Primary active transport",
+    "Receptor-mediated endocytosis",
+    "Simple diffusion",
+    "Exocytosis"
+   ],
+   "a": 1,
+   "e": "חלבוני receptor נקשרים ל-LDL ואז הוא נבלע לתא.",
+   "eEn": "Receptor proteins bind LDL and then it is taken into the cell."
+  },
+  {
+   "q": "Which substance is typically released from cells by exocytosis?",
+   "o": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Neurotransmitters",
+    "Water through aquaporins"
+   ],
+   "a": 2,
+   "e": "Exocytosis מוציא הורמונים, נוירוטרנסמיטרים, פסולת ואנזימי עיכול.",
+   "eEn": "Exocytosis releases hormones, neurotransmitters, waste and digestive enzymes."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג הובלה?",
+    "bins": {
+     "sd": "Simple diffusion",
+     "fd": "Facilitated diffusion",
+     "pa": "Primary active",
+     "sa": "Secondary active"
+    },
+    "items": [
+     [
+      "O₂ entering a cell",
+      "sd"
+     ],
+     [
+      "CO₂ leaving a cell",
+      "sd"
+     ],
+     [
+      "K⁺ through a gated channel",
+      "fd"
+     ],
+     [
+      "Water through aquaporins",
+      "fd"
+     ],
+     [
+      "GLUT1 bringing glucose into red blood cells",
+      "fd",
+      "הגלוקוז זורם עם המפל – פסיבי."
+     ],
+     [
+      "Na⁺/K⁺ pump",
+      "pa"
+     ],
+     [
+      "Proton pump",
+      "pa"
+     ],
+     [
+      "Glucose entering together with 2 Na⁺",
+      "sa",
+      "המפל של Na⁺ מניע את הגלוקוז."
+     ],
+     [
+      "3 Na⁺ in, 1 Ca²⁺ out",
+      "sa"
+     ]
+    ]
+   },
+   {
+    "t": "לאיזה סוג endocytosis / exocytosis?",
+    "bins": {
+     "ph": "Phagocytosis",
+     "pi": "Pinocytosis",
+     "rm": "Receptor-mediated",
+     "ex": "Exocytosis"
+    },
+    "items": [
+     [
+      "White blood cell engulfing bacteria",
+      "ph"
+     ],
+     [
+      "Amoeba ingesting a food particle",
+      "ph"
+     ],
+     [
+      "Forms a phagosome",
+      "ph"
+     ],
+     [
+      "Tiny droplets of fluid taken in",
+      "pi"
+     ],
+     [
+      "“Cell drinking”",
+      "pi"
+     ],
+     [
+      "Uptake of LDL",
+      "rm"
+     ],
+     [
+      "Receptors bind hormones before uptake",
+      "rm"
+     ],
+     [
+      "Release of neurotransmitters",
+      "ex"
+     ],
+     [
+      "Secretion of digestive enzymes",
+      "ex"
+     ],
+     [
+      "Makes the plasma membrane larger",
+      "ex"
+     ]
+    ]
+   },
+   {
+    "t": "איזה חלבון הובלה?",
+    "bins": {
+     "u": "Uniporter",
+     "s": "Symporter",
+     "a": "Antiporter"
+    },
+    "items": [
+     [
+      "Proton pump",
+      "u"
+     ],
+     [
+      "GLUT1",
+      "u"
+     ],
+     [
+      "Na⁺/K⁺ pump",
+      "a",
+      "3 Na⁺ החוצה ו-2 K⁺ פנימה – כיוונים מנוגדים."
+     ],
+     [
+      "Na⁺/Ca²⁺ exchanger",
+      "a"
+     ],
+     [
+      "Glucose + 2 Na⁺ into the cell",
+      "s"
+     ]
+    ]
+   }
+  ]
+ }
+}

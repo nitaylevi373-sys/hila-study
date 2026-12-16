@@ -1,0 +1,601 @@
+{
+ "id": "gen_ions",
+ "subject": "chem",
+ "group": "atom",
+ "title": "יונים ושמות תרכובות",
+ "en": "C1.5 Ions",
+ "summary": "\n<h3>קטיונים ואניונים</h3>\n<ul>\n<li><b>Cation</b> = יון חיובי (איבד אלקטרונים). <b>Anion</b> = יון שלילי (קיבל אלקטרונים).</li>\n<li><b>כלל האוקטט</b>: אטום יציב כשיש לו 8 אלקטרונים בשכבת הערכיות (ל-H ול-He: 2).</li>\n<li>מתכות נוטות לאבד אלקטרונים, אל-מתכות נוטות לקבל. יסודות מייצגים יוצרים יונים עם אותה קונפיגורציה כמו הגז האציל הקרוב.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצה</th><th>מה קורה</th><th>יון</th><th>דוגמה</th></tr>\n<tr><td>1A</td><td>מאבד 1</td><td>+1</td><td>Na⁺</td></tr>\n<tr><td>2A</td><td>מאבד 2</td><td>+2</td><td>Mg²⁺</td></tr>\n<tr><td>3A</td><td>מאבד 3</td><td>+3</td><td>Al³⁺</td></tr>\n<tr><td>4A</td><td>לא נוטה ליצור יונים (קשרים קוולנטיים)</td><td>—</td><td>C</td></tr>\n<tr><td>5A</td><td>מקבל 3</td><td>−3</td><td>P³⁻, N³⁻</td></tr>\n<tr><td>6A</td><td>מקבל 2</td><td>−2</td><td>S²⁻, O²⁻</td></tr>\n<tr><td>7A</td><td>מקבל 1</td><td>−1</td><td>Cl⁻</td></tr>\n<tr><td>8A</td><td>אוקטט מלא, לא יוצר יונים</td><td>—</td><td>Ne</td></tr></table></div>\n<p>קונפיגורציה של Na⁺: <b>1s² 2s² 2p⁶</b> (כמו ניאון).</p>\n\n<h3>שמות אניונים פשוטים</h3>\n<p>שם היסוד עם הסיומת <b>-ide</b>: N³⁻ nitride, P³⁻ phosphide, O²⁻ oxide, S²⁻ sulfide, F⁻ fluoride, Cl⁻ chloride, Br⁻ bromide, I⁻ iodide.</p>\n\n<h3>מתכות עם יותר מיון אחד</h3>\n<p>יסודות מעבר יכולים ליצור כמה יונים, ולכן מציינים מטען בספרה רומית: Fe²⁺ iron(II) (ferrous), Fe³⁺ iron(III) (ferric), Cu⁺ copper(I), Cu²⁺ copper(II), Sn²⁺/Sn⁴⁺, Pb²⁺/Pb⁴⁺, Hg₂²⁺ mercury(I), Hg²⁺ mercury(II).</p>\n\n<h3>יונים רב-אטומיים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>יון</th><th>שם</th><th>יון</th><th>שם</th></tr>\n<tr><td>OH⁻</td><td>hydroxide</td><td>NH₄⁺</td><td>ammonium (היחיד החיובי)</td></tr>\n<tr><td>NO₃⁻ / NO₂⁻</td><td>nitrate / nitrite</td><td>SO₄²⁻ / SO₃²⁻</td><td>sulfate / sulfite</td></tr>\n<tr><td>CO₃²⁻</td><td>carbonate</td><td>HCO₃⁻</td><td>bicarbonate</td></tr>\n<tr><td>PO₄³⁻ / PO₃³⁻</td><td>phosphate / phosphite</td><td>ClO₄⁻, ClO₃⁻, ClO₂⁻, ClO⁻</td><td>perchlorate, chlorate, chlorite, hypochlorite</td></tr></table></div>\n<ul>\n<li>סיומת <b>-ate</b> = יותר חמצן; <b>-ite</b> = חמצן אחד פחות, <b>אותו מטען</b>.</li>\n<li>עם מימן נוסף: מוסיפים <b>hydrogen</b> או <b>bi</b> (HCO₃⁻ = hydrogen carbonate = bicarbonate).</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>קטיון קטן מהאטום שממנו נוצר, אניון גדול ממנו.</li>\n<li>NH₄⁺ הוא היון הרב-אטומי החיובי היחיד שנלמד.</li>\n<li>Sulfite ≠ sulfide ≠ sulfate: SO₃²⁻, S²⁻, SO₄²⁻.</li>\n</ul></div>\n<h3>עוד פרטים מהשיעור</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מתכת</th><th>יונים</th></tr>\n<tr><td>Bismuth</td><td>Bi³⁺ (III), Bi⁵⁺ (V)</td></tr>\n<tr><td>Chromium</td><td>Cr²⁺ (II), Cr³⁺ (III)</td></tr>\n<tr><td>Cobalt</td><td>Co²⁺ (II), Co³⁺ (III)</td></tr>\n<tr><td>Gold</td><td>Au⁺ (I), Au³⁺ (III)</td></tr>\n<tr><td>Manganese</td><td>Mn²⁺ (II), Mn³⁺ (III)</td></tr>\n<tr><td>Nickel</td><td>Ni²⁺ (II), Ni³⁺ (III)</td></tr></table></div>\n<ul>\n<li>ספרות רומיות: I=1, II=2, III=3, IV=4, V=5.</li>\n<li><b>מתכות אף פעם לא יוצרות אניונים</b>, כי הן אף פעם לא מקבלות אלקטרונים.</li>\n<li>יונים רב-אטומיים נוספים: acetate C₂H₃O₂⁻, cyanide CN⁻, hydrogen phosphate HPO₄²⁻, dihydrogen phosphate H₂PO₄⁻, bisulfate HSO₄⁻, bisulfite HSO₃⁻.</li>\n<li>יונים פשוטים של מתכות: Li⁺, Na⁺, K⁺, Mg²⁺, Ca²⁺, Ba²⁺, Al³⁺.</li>\n</ul>",
+ "summaryEn": "\n<h3>Cations and anions</h3>\n<ul>\n<li><b>Cation</b> = positive ion (lost electrons). <b>Anion</b> = negative ion (gained electrons).</li>\n<li><b>Octet rule</b>: an atom is most stable with 8 valence electrons (2 for H and He).</li>\n<li>Metals tend to lose electrons, nonmetals to gain them. Representative elements form ions with the same configuration as the nearest noble gas.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Group</th><th>What happens</th><th>Ion</th><th>Example</th></tr>\n<tr><td>1A</td><td>loses 1</td><td>+1</td><td>Na⁺</td></tr>\n<tr><td>2A</td><td>loses 2</td><td>+2</td><td>Mg²⁺</td></tr>\n<tr><td>3A</td><td>loses 3</td><td>+3</td><td>Al³⁺</td></tr>\n<tr><td>4A</td><td>tends not to form ions (covalent bonds)</td><td>—</td><td>C</td></tr>\n<tr><td>5A</td><td>gains 3</td><td>−3</td><td>P³⁻, N³⁻</td></tr>\n<tr><td>6A</td><td>gains 2</td><td>−2</td><td>S²⁻, O²⁻</td></tr>\n<tr><td>7A</td><td>gains 1</td><td>−1</td><td>Cl⁻</td></tr>\n<tr><td>8A</td><td>full octet, no ions</td><td>—</td><td>Ne</td></tr></table></div>\n<p>Configuration of Na⁺: <b>1s² 2s² 2p⁶</b> (like neon).</p>\n\n<h3>Names of simple anions</h3>\n<p>Element name with the ending <b>-ide</b>: N³⁻ nitride, P³⁻ phosphide, O²⁻ oxide, S²⁻ sulfide, F⁻ fluoride, Cl⁻ chloride, Br⁻ bromide, I⁻ iodide.</p>\n\n<h3>Metals with more than one ion</h3>\n<p>Transition metals can form several ions, so the charge is given in Roman numerals: Fe²⁺ iron(II) (ferrous), Fe³⁺ iron(III) (ferric), Cu⁺ copper(I), Cu²⁺ copper(II), Sn²⁺/Sn⁴⁺, Pb²⁺/Pb⁴⁺, Hg₂²⁺ mercury(I), Hg²⁺ mercury(II).</p>\n\n<h3>Polyatomic ions</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Ion</th><th>Name</th><th>Ion</th><th>Name</th></tr>\n<tr><td>OH⁻</td><td>hydroxide</td><td>NH₄⁺</td><td>ammonium (the only positive one)</td></tr>\n<tr><td>NO₃⁻ / NO₂⁻</td><td>nitrate / nitrite</td><td>SO₄²⁻ / SO₃²⁻</td><td>sulfate / sulfite</td></tr>\n<tr><td>CO₃²⁻</td><td>carbonate</td><td>HCO₃⁻</td><td>bicarbonate</td></tr>\n<tr><td>PO₄³⁻ / PO₃³⁻</td><td>phosphate / phosphite</td><td>ClO₄⁻, ClO₃⁻, ClO₂⁻, ClO⁻</td><td>perchlorate, chlorate, chlorite, hypochlorite</td></tr></table></div>\n<ul>\n<li>The suffix <b>-ate</b> = more oxygen; <b>-ite</b> = one oxygen fewer, with the <b>same charge</b>.</li>\n<li>With an extra hydrogen: add <b>hydrogen</b> or <b>bi</b> (HCO₃⁻ = hydrogen carbonate = bicarbonate).</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>A cation is smaller than its atom, an anion is larger.</li>\n<li>NH₄⁺ is the only positive polyatomic ion in the course.</li>\n<li>Sulfite ≠ sulfide ≠ sulfate: SO₃²⁻, S²⁻, SO₄²⁻.</li>\n</ul></div>\n<h3>More details from the lesson</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Metal</th><th>Ions</th></tr>\n<tr><td>Bismuth</td><td>Bi³⁺ (III), Bi⁵⁺ (V)</td></tr>\n<tr><td>Chromium</td><td>Cr²⁺ (II), Cr³⁺ (III)</td></tr>\n<tr><td>Cobalt</td><td>Co²⁺ (II), Co³⁺ (III)</td></tr>\n<tr><td>Gold</td><td>Au⁺ (I), Au³⁺ (III)</td></tr>\n<tr><td>Manganese</td><td>Mn²⁺ (II), Mn³⁺ (III)</td></tr>\n<tr><td>Nickel</td><td>Ni²⁺ (II), Ni³⁺ (III)</td></tr></table></div>\n<ul>\n<li>Roman numerals: I=1, II=2, III=3, IV=4, V=5.</li>\n<li><b>Metals never form anions</b>, because they never gain electrons.</li>\n<li>More polyatomic ions: acetate C₂H₃O₂⁻, cyanide CN⁻, hydrogen phosphate HPO₄²⁻, dihydrogen phosphate H₂PO₄⁻, bisulfate HSO₄⁻, bisulfite HSO₃⁻.</li>\n<li>Simple metal ions: Li⁺, Na⁺, K⁺, Mg²⁺, Ca²⁺, Ba²⁺, Al³⁺.</li>\n</ul>",
+ "cards": [
+  [
+   "Cation / anion",
+   "Cation: positive, lost electrons\nAnion: negative, gained electrons"
+  ],
+  [
+   "Octet rule",
+   "An atom is most stable with 8 valence electrons (H and He: 2)"
+  ],
+  [
+   "Typical ion charges by group",
+   "1A +1, 2A +2, 3A +3\n5A −3, 6A −2, 7A −1\n4A and 8A: no ions"
+  ],
+  [
+   "Electron configuration of Na⁺",
+   "1s² 2s² 2p⁶ (same as neon)"
+  ],
+  [
+   "Anion naming rule",
+   "Element stem + “-ide” (Cl⁻ chloride, O²⁻ oxide, S²⁻ sulfide)"
+  ],
+  [
+   "Iron ions",
+   "Fe²⁺ iron(II), ferrous\nFe³⁺ iron(III), ferric"
+  ],
+  [
+   "Copper ions",
+   "Cu⁺ copper(I), cuprous\nCu²⁺ copper(II), cupric"
+  ],
+  [
+   "Mercury(I) ion",
+   "Hg₂²⁺ (two mercury atoms bonded)"
+  ],
+  [
+   "Ammonium",
+   "NH₄⁺, the only positive polyatomic ion"
+  ],
+  [
+   "-ate vs. -ite",
+   "-ite has one fewer O; same charge (SO₄²⁻ sulfate, SO₃²⁻ sulfite)"
+  ],
+  [
+   "Chlorine oxyanions",
+   "ClO₄⁻ perchlorate, ClO₃⁻ chlorate, ClO₂⁻ chlorite, ClO⁻ hypochlorite"
+  ],
+  [
+   "HCO₃⁻",
+   "Hydrogen carbonate = bicarbonate"
+  ],
+  [
+   "Metals with more than one ion",
+   "Bi, Cr, Co, Cu, Au, Fe, Pb, Mn, Hg, Ni, Sn"
+  ],
+  [
+   "Cr, Co, Au, Mn, Ni, Bi ions",
+   "Cr²⁺/Cr³⁺ · Co²⁺/Co³⁺ · Au⁺/Au³⁺ · Mn²⁺/Mn³⁺ · Ni²⁺/Ni³⁺ · Bi³⁺/Bi⁵⁺"
+  ],
+  [
+   "Roman numerals",
+   "I = 1, II = 2, III = 3, IV = 4, V = 5. The number is the charge of the cation"
+  ],
+  [
+   "Do metals form anions?",
+   "Never. Metals never gain electrons"
+  ],
+  [
+   "More polyatomic ions",
+   "Acetate C₂H₃O₂⁻ · cyanide CN⁻ · hydrogen phosphate HPO₄²⁻ · dihydrogen phosphate H₂PO₄⁻"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which element forms a stable 2+ cation?",
+   "o": [
+    "Ba",
+    "I",
+    "Se",
+    "Kr"
+   ],
+   "a": 0,
+   "e": "בריום בקבוצה 2A מאבד 2 אלקטרונים ויוצר Ba²⁺.",
+   "eEn": "Barium in group 2A loses 2 electrons and forms Ba²⁺."
+  },
+  {
+   "q": "Potassium forms an ion with a charge of:",
+   "o": [
+    "−1",
+    "+1",
+    "+2",
+    "−2"
+   ],
+   "a": 1,
+   "e": "אשלגן הוא מתכת אלקלית (1A): ‏K⁺.",
+   "eEn": "Potassium is an alkali metal (1A): K⁺."
+  },
+  {
+   "q": "What is the electron configuration of the Na⁺ ion?",
+   "o": [
+    "1s² 2s² 2p⁶ 3s¹",
+    "1s² 2s² 2p⁵",
+    "1s² 2s² 2p⁴",
+    "1s² 2s² 2p⁶"
+   ],
+   "a": 3,
+   "e": "Na מאבד את אלקטרון 3s ונשאר עם הקונפיגורציה של ניאון.",
+   "eEn": "Na loses its 3s electron and keeps the neon configuration."
+  },
+  {
+   "q": "Which element is most likely to gain electrons when forming an ion?",
+   "o": [
+    "Li",
+    "Zn",
+    "Mn",
+    "F"
+   ],
+   "a": 3,
+   "e": "פלואור (7A) מקבל אלקטרון אחד ל-F⁻. האחרים מתכות.",
+   "eEn": "Fluorine (7A) gains one electron to form F⁻. The others are metals."
+  },
+  {
+   "q": "What is the name of the ion S²⁻?",
+   "o": [
+    "Sulfide",
+    "Sulfate",
+    "Sulfur ion",
+    "Sulfite"
+   ],
+   "a": 0,
+   "e": "אניון פשוט מסתיים ב-ide: sulfide.",
+   "eEn": "A simple anion ends in -ide: sulfide."
+  },
+  {
+   "q": "What is the charge of Fe in “iron(III) oxide”?",
+   "o": [
+    "+6",
+    "+1",
+    "+3",
+    "+2"
+   ],
+   "a": 2,
+   "e": "המספר הרומי III מציין מטען 3+.",
+   "eEn": "The Roman numeral III indicates a 3+ charge."
+  },
+  {
+   "q": "Which ion is the sulfite ion?",
+   "o": [
+    "S²⁻",
+    "SO₄²⁻",
+    "SO₃²⁻",
+    "HSO₄⁻"
+   ],
+   "a": 2,
+   "e": "סולפיט SO₃²⁻ (עם חמצן אחד פחות מסולפט).",
+   "eEn": "Sulfite is SO₃²⁻ (one oxygen fewer than sulfate)."
+  },
+  {
+   "q": "Bicarbonate has the formula:",
+   "o": [
+    "H₂CO₃²⁻",
+    "CO₃²⁻",
+    "HCO₃⁻",
+    "CO₂⁻"
+   ],
+   "a": 2,
+   "e": "ביקרבונט = hydrogen carbonate = HCO₃⁻.",
+   "eEn": "Bicarbonate = hydrogen carbonate = HCO₃⁻."
+  },
+  {
+   "q": "Which group of elements tends NOT to form ions?",
+   "o": [
+    "7A",
+    "6A",
+    "4A and 8A",
+    "2A"
+   ],
+   "a": 2,
+   "e": "קבוצה 4A יוצרת קשרים קוולנטיים וקבוצה 8A בעלת אוקטט מלא.",
+   "eEn": "Group 4A forms covalent bonds and group 8A already has a full octet."
+  },
+  {
+   "q": "Which of these metals can form more than one positive ion?",
+   "o": [
+    "Aluminum",
+    "Sodium",
+    "Iron",
+    "Calcium"
+   ],
+   "a": 2,
+   "e": "לברזל שני יונים נפוצים: Fe²⁺ ו-Fe³⁺. נתרן, סידן ואלומיניום יוצרים בדרך כלל יון אחד.",
+   "eEn": "Iron has two common ions: Fe²⁺ and Fe³⁺. Sodium, calcium and aluminum usually form just one."
+  },
+  {
+   "q": "What is the name of the NO₃⁻ ion?",
+   "o": [
+    "Nitrogen ion",
+    "Nitrite",
+    "Nitrate",
+    "Nitride"
+   ],
+   "a": 2,
+   "e": "NO₃⁻ = nitrate. עם חמצן אחד פחות (NO₂⁻) זה nitrite, וה-N³⁻ הוא nitride.",
+   "eEn": "NO₃⁻ is nitrate. With one less oxygen (NO₂⁻) it is nitrite, and N³⁻ is nitride."
+  },
+  {
+   "q": "Which is the only positive polyatomic ion in the lesson?",
+   "o": [
+    "NO₃⁻",
+    "OH⁻",
+    "NH₄⁺",
+    "CN⁻"
+   ],
+   "a": 2,
+   "e": "אמוניום, NH₄⁺, הוא היון הרב-אטומי החיובי היחיד בשיעור. כל השאר אניונים.",
+   "eEn": "Ammonium, NH₄⁺, is the only positive polyatomic ion in the lesson. All the others are anions."
+  },
+  {
+   "q": "What is the name of the Cu⁺ ion?",
+   "o": [
+    "Copper(III)",
+    "Copper(II) (cupric)",
+    "Cuprate",
+    "Copper(I) (cuprous)"
+   ],
+   "a": 3,
+   "e": "Cu⁺ = copper(I), בשם הישן cuprous. Cu²⁺ הוא copper(II) או cupric.",
+   "eEn": "Cu⁺ is copper(I), also called cuprous. Cu²⁺ is copper(II), or cupric."
+  }
+ ],
+ "exam": [
+  {
+   "q": "Which element forms a 3+ cation?",
+   "o": [
+    "Silicon",
+    "Aluminum",
+    "Magnesium",
+    "Phosphorus"
+   ],
+   "a": 1,
+   "e": "אלומיניום (3A) מאבד 3 אלקטרונים ויוצר Al³⁺. מגנזיום יוצר 2+, וסיליקון וזרחן לא יוצרים קטיון כזה.",
+   "eEn": "Aluminum (3A) loses 3 electrons to form Al³⁺. Magnesium forms 2+, and silicon and phosphorus do not form such a cation."
+  },
+  {
+   "q": "What charge does an oxide ion carry?",
+   "o": [
+    "2−",
+    "1−",
+    "3−",
+    "2+"
+   ],
+   "a": 0,
+   "e": "חמצן (6A) מקבל 2 אלקטרונים ויוצר O²⁻.",
+   "eEn": "Oxygen (6A) gains 2 electrons to form O²⁻."
+  },
+  {
+   "q": "Which ion has the same electron configuration as argon?",
+   "o": [
+    "Mg²⁺",
+    "Na⁺",
+    "Cl⁻",
+    "F⁻"
+   ],
+   "a": 2,
+   "e": "Cl⁻ הוא 1s² 2s² 2p⁶ 3s² 3p⁶, כמו ארגון. ל-Na⁺, F⁻ ו-Mg²⁺ יש קונפיגורציה של ניאון.",
+   "eEn": "Cl⁻ is 1s² 2s² 2p⁶ 3s² 3p⁶, like argon. Na⁺, F⁻ and Mg²⁺ all have the neon configuration."
+  },
+  {
+   "q": "What is the formula of the sulfate ion?",
+   "o": [
+    "S²⁻",
+    "SO₄²⁻",
+    "HSO₄⁻",
+    "SO₃²⁻"
+   ],
+   "a": 1,
+   "e": "Sulfate = SO₄²⁻. Sulfite = SO₃²⁻, sulfide = S²⁻, ו-HSO₄⁻ הוא bisulfate.",
+   "eEn": "Sulfate is SO₄²⁻. Sulfite is SO₃²⁻, sulfide is S²⁻, and HSO₄⁻ is bisulfate."
+  },
+  {
+   "q": "The name “tin(IV)” refers to which ion?",
+   "o": [
+    "Sn²⁺",
+    "Sn⁺",
+    "Sn⁴⁺",
+    "Pb⁴⁺"
+   ],
+   "a": 2,
+   "e": "הספרה הרומית מציינת את המטען. tin(IV) הוא Sn⁴⁺ (stannic).",
+   "eEn": "The Roman numeral gives the charge. Tin(IV) is Sn⁴⁺ (stannic)."
+  },
+  {
+   "q": "Which ion is called hypochlorite?",
+   "o": [
+    "ClO₃⁻",
+    "ClO⁻",
+    "ClO₂⁻",
+    "ClO₄⁻"
+   ],
+   "a": 1,
+   "e": "ClO⁻ הוא hypochlorite, ClO₂⁻ הוא chlorite, ClO₃⁻ הוא chlorate ו-ClO₄⁻ הוא perchlorate.",
+   "eEn": "ClO⁻ is hypochlorite, ClO₂⁻ is chlorite, ClO₃⁻ is chlorate and ClO₄⁻ is perchlorate."
+  },
+  {
+   "q": "Which of these elements is most likely to form an anion?",
+   "o": [
+    "Nickel",
+    "Rubidium",
+    "Selenium",
+    "Calcium"
+   ],
+   "a": 2,
+   "e": "סלניום הוא אל-מתכת בקבוצה 6A, ומקבל 2 אלקטרונים ל-Se²⁻. מתכות לעולם לא יוצרות אניונים.",
+   "eEn": "Selenium is a group 6A nonmetal and gains 2 electrons to give Se²⁻. Metals never form anions."
+  },
+  {
+   "q": "What is the name of the P³⁻ ion?",
+   "o": [
+    "Phosphide",
+    "Phosphate",
+    "Phosphite",
+    "Phosphorus ion"
+   ],
+   "a": 0,
+   "e": "אניון פשוט מקבל סיומת -ide: P³⁻ = phosphide. Phosphate הוא PO₄³⁻ ו-phosphite הוא PO₃³⁻.",
+   "eEn": "A simple anion takes the ending -ide: P³⁻ is phosphide. Phosphate is PO₄³⁻ and phosphite is PO₃³⁻."
+  },
+  {
+   "q": "Which statement about group 4A elements is correct?",
+   "o": [
+    "They always form 4+ cations",
+    "They form 2+ cations like group 2A",
+    "They always form 4− anions",
+    "They tend to form covalent bonds rather than ions"
+   ],
+   "a": 3,
+   "e": "יסודות קבוצה 4A בדרך כלל לא יוצרים יונים אלא קשרים קוולנטיים.",
+   "eEn": "Group 4A elements usually do not form ions. They form covalent bonds."
+  },
+  {
+   "q": "The ion Hg₂²⁺ is named:",
+   "o": [
+    "Mercury(II)",
+    "Mercury(IV)",
+    "Dimercury",
+    "Mercury(I)"
+   ],
+   "a": 3,
+   "e": "Hg₂²⁺ הוא mercury(I), כי כל אטום כספית נושא מטען 1+. Hg²⁺ הוא mercury(II).",
+   "eEn": "Hg₂²⁺ is mercury(I), since each mercury atom carries a 1+ charge. Hg²⁺ is mercury(II)."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה המטען האופייני של היון?",
+    "bins": {
+     "1p": "1+",
+     "2p": "2+",
+     "3p": "3+",
+     "1m": "1−",
+     "2m": "2−",
+     "3m": "3−"
+    },
+    "items": [
+     [
+      "Sodium (1A)",
+      "1p"
+     ],
+     [
+      "Potassium (1A)",
+      "1p"
+     ],
+     [
+      "Magnesium (2A)",
+      "2p"
+     ],
+     [
+      "Calcium (2A)",
+      "2p"
+     ],
+     [
+      "Aluminum (3A)",
+      "3p"
+     ],
+     [
+      "Chlorine (7A)",
+      "1m"
+     ],
+     [
+      "Fluorine (7A)",
+      "1m"
+     ],
+     [
+      "Oxygen (6A)",
+      "2m"
+     ],
+     [
+      "Sulfur (6A)",
+      "2m"
+     ],
+     [
+      "Nitrogen (5A)",
+      "3m"
+     ],
+     [
+      "Phosphorus (5A)",
+      "3m",
+      "קבוצה 5A מקבלת 3 אלקטרונים."
+     ]
+    ]
+   },
+   {
+    "t": "באיזו סיומת מסתיים שם היון?",
+    "bins": {
+     "ide": "-ide",
+     "ate": "-ate",
+     "ite": "-ite"
+    },
+    "items": [
+     [
+      "Cl⁻",
+      "ide"
+     ],
+     [
+      "O²⁻",
+      "ide"
+     ],
+     [
+      "S²⁻",
+      "ide"
+     ],
+     [
+      "N³⁻",
+      "ide",
+      "אניון פשוט (אטום אחד) מקבל -ide."
+     ],
+     [
+      "NO₃⁻",
+      "ate"
+     ],
+     [
+      "SO₄²⁻",
+      "ate"
+     ],
+     [
+      "PO₄³⁻",
+      "ate"
+     ],
+     [
+      "CO₃²⁻",
+      "ate"
+     ],
+     [
+      "ClO₃⁻",
+      "ate"
+     ],
+     [
+      "NO₂⁻",
+      "ite",
+      "חמצן אחד פחות מ-nitrate, אותו מטען."
+     ],
+     [
+      "SO₃²⁻",
+      "ite"
+     ],
+     [
+      "ClO₂⁻",
+      "ite"
+     ]
+    ]
+   },
+   {
+    "t": "מטען קבוע או משתנה?",
+    "bins": {
+     "fix": "One common charge (no Roman numeral)",
+     "var": "Several charges (needs a Roman numeral)"
+    },
+    "items": [
+     [
+      "Sodium",
+      "fix"
+     ],
+     [
+      "Magnesium",
+      "fix"
+     ],
+     [
+      "Aluminum",
+      "fix"
+     ],
+     [
+      "Zinc",
+      "fix"
+     ],
+     [
+      "Silver",
+      "fix"
+     ],
+     [
+      "Calcium",
+      "fix"
+     ],
+     [
+      "Iron",
+      "var",
+      "Fe²⁺ ו-Fe³⁺."
+     ],
+     [
+      "Copper",
+      "var"
+     ],
+     [
+      "Tin",
+      "var"
+     ],
+     [
+      "Lead",
+      "var"
+     ],
+     [
+      "Manganese",
+      "var"
+     ],
+     [
+      "Mercury",
+      "var"
+     ],
+     [
+      "Chromium",
+      "var"
+     ]
+    ]
+   },
+   {
+    "t": "קטיון או אניון?",
+    "bins": {
+     "cat": "Cation",
+     "an": "Anion"
+    },
+    "items": [
+     [
+      "Iron(III)",
+      "cat"
+     ],
+     [
+      "Ammonium",
+      "cat",
+      "ה-NH₄⁺ הוא היון הרב-אטומי החיובי היחיד שלמדנו."
+     ],
+     [
+      "Copper(I)",
+      "cat"
+     ],
+     [
+      "Barium",
+      "cat"
+     ],
+     [
+      "Magnesium",
+      "cat"
+     ],
+     [
+      "Mercury(II)",
+      "cat"
+     ],
+     [
+      "Hydroxide",
+      "an"
+     ],
+     [
+      "Nitrate",
+      "an"
+     ],
+     [
+      "Sulfide",
+      "an"
+     ],
+     [
+      "Phosphate",
+      "an"
+     ],
+     [
+      "Bicarbonate",
+      "an"
+     ],
+     [
+      "Acetate",
+      "an"
+     ]
+    ]
+   }
+  ]
+ }
+}

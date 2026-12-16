@@ -1,0 +1,375 @@
+{
+ "id": "cellcomm",
+ "subject": "bio",
+ "group": "endo",
+ "title": "תקשורת בין תאים (רשות)",
+ "en": "4.x Cell Communication (optional)",
+ "summary": "\n<h3>3 שלבים</h3>\n<div class=\"formula\">Reception → Transduction → Response</div>\n<ul>\n<li><b>Reception</b> – מולקולת האות נקשרת ל<b>חלבון קולטן</b> בתא המטרה (לרוב בממברנה) ומתחילה תהליך פנימי.</li>\n<li><b>Transduction</b> – הפעלת מולקולות \"ממסר\" בתוך התא ש<b>מגבירות</b> את האות. יחד = <b>signal transduction pathway</b>.</li>\n<li><b>Response</b> – האות שעבר גורם לתגובה תאית סופית ספציפית.</li>\n</ul>\n\n<h3>Reception</h3>\n<ul>\n<li>לא כל תא \"שומע\" כל אות: זה תלוי ב<b>קולטן</b> של התא המקבל.</li>\n<li><b>Ligand</b> – מולקולה בצורה משלימה לאתר בקולטן; כשהיא נקשרת היא <b>מפעילה</b> אותו.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>קולטנים בממברנה</th><th>קולטנים תוך-תאיים</th></tr>\n<tr><td>GPCR · RTK · Ligand-gated ion channels</td><td>בציטופלזמה או בגרעין</td></tr></table></div>\n\n<h3>G Protein-Coupled Receptor (GPCR)</h3>\n<ul>\n<li>משמש הרבה הורמונים ונוירוטרנסמיטורים.</li>\n<li>פוליפפטיד אחד שחוצה את הממברנה <b>7 פעמים</b> (7 α-helices).</li>\n<li>עובד עם <b>G protein</b> בצד הציטופלזמטי, שזז חופשי לאורך הממברנה. זה <b>מתג on/off</b>: <b>GDP = כבוי</b>, <b>GTP = דלוק</b>.</li>\n<li>Ligand נקשר ← הקולטן משנה צורה ← מפעיל G protein ← <b>GTP מחליף GDP</b>.</li>\n<li>ה-G protein המופעל <b>מתנתק</b> מהקולטן ונע לאורך הממברנה כדי להפעיל חלבונים אחרים.</li>\n<li>בסוף ה-GTP עובר <b>dephosphorylation</b> ל-GDP ← G protein כבוי.</li>\n</ul>\n\n<h3>Receptor Tyrosine Kinase (RTK)</h3>\n<ul>\n<li>קולטן עם <b>פעילות אנזימטית</b>: <b>protein kinase</b> – מעביר פוספט מ-ATP לחלבון. כאן לחומצת האמינו <b>tyrosine</b>.</li>\n<li>מבנה: אתר קישור חיצוני, α-helix אחד דרך הממברנה, \"זנב\" פנימי עם הרבה tyrosines.</li>\n<li>Ligand נקשר ← שני מונומרים מתחברים ל-<b>dimer</b> (<b>dimerization</b>) ← הפעלה ← פוספטים מ-ATP מתווספים לכל tyrosine.</li>\n<li>ה-tyrosines המזורחנים מפעילים <b>relay proteins</b> ← מסלולי transduction שונים.</li>\n</ul>\n\n<h3>Ligand-Gated Ion Channels</h3>\n<ul>\n<li>תעלה בממברנה שמשמשת \"שער\": נפתחת/נסגרת כשה-ligand נקשר.</li>\n<li>שולטת במעבר יונים כמו <b>Na⁺</b> או <b>Ca²⁺</b>. תפקיד מרכזי ב<b>סינפסות</b> במערכת העצבים.</li>\n</ul>\n\n<h3>קולטנים תוך-תאיים</h3>\n<ul>\n<li>בציטופלזמה או בגרעין. כדי להגיע אליהם, האות חייב לעבור את הממברנה: <b>הידרופובי</b> (כמו <b>הורמונים סטרואידים</b>) או <b>קטן מאוד</b> (כמו <b>NO</b>).</li>\n<li>נוצר <b>hormone–receptor complex</b> שלרוב <b>מדליק או מכבה שעתוק של גנים</b>.</li>\n<li><b>אין צורך ב-transduction</b>!</li>\n</ul>\n\n<h3>Transduction</h3>\n<ul>\n<li>מסלול רב-שלבי. שני מנגנונים עיקריים: <b>הוספה/הסרה של פוספט</b> לחלבונים, ו-<b>second messengers</b>.</li>\n<li>מפל של שלבים מאפשר <b>הגברת אות</b>: כל מולקולה מפעילה כמה מולקולות בשלב הבא.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מונח</th><th>מה זה</th></tr>\n<tr><td><b>Phosphorylation</b></td><td>הוספת פוספט לחלבון; לרוב <b>מפעיל</b> אותו. בשרשרת = <b>phosphorylation cascade</b></td></tr>\n<tr><td><b>Protein kinase</b></td><td>אנזים שמעביר פוספט מ-<b>ATP</b> לחלבון</td></tr>\n<tr><td>RTK</td><td>kinase שמזרחן <b>tyrosine</b> בדימר</td></tr>\n<tr><td><b>Cytoplasmic protein kinases</b></td><td>מזרחנים <b>serine</b> או <b>threonine</b></td></tr>\n<tr><td><b>Protein phosphatase</b></td><td><b>מסיר</b> פוספט ← מכבה את המסלול</td></tr></table></div>\n\n<h3>Second messengers</h3>\n<p>מולקולות קטנות, <b>לא חלבון</b>, <b>מסיסות במים</b> – מתפשטות מהר בדיפוזיה. משמשות גם במסלולי GPCR וגם RTK. הנפוצים: <b>cAMP</b> ו-<b>Ca²⁺</b>.</p>\n<div class=\"formula\">ligand (epinephrine) → GPCR → G protein → adenylyl cyclase: ATP → cAMP → protein kinase A → response</div>\n<ul>\n<li><b>Phosphodiesterase</b> מפרק cAMP ל-<b>AMP</b> ← עוצר את האות.</li>\n<li><b>Ca²⁺</b> – נפוץ אפילו יותר מ-cAMP. בציטוזול ריכוזו <b>נמוך מאוד</b>, ובנוזל החוץ-תאי וב-<b>ER</b> גבוה.</li>\n</ul>\n<div class=\"formula\">G protein → phospholipase C → PIP₂ → DAG + IP₃ → IP₃-gated channels in ER → Ca²⁺ out to cytosol</div>\n\n<h3>Response</h3>\n<p>בסוף משתנה <b>פעילות של חלבונים</b>: ישירות (ויסות חלבון קיים) או בעקיפין (ויסות <b>סינתזה</b> של חלבונים).</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>GDP = כבוי, GTP = דלוק.</li>\n<li>GPCR חוצה 7 פעמים; RTK פעם אחת ועובד כ-dimer.</li>\n<li>Kinase מוסיף פוספט; Phosphatase מסיר.</li>\n<li>קולטן תוך-תאי לא צריך transduction.</li>\n<li>Adenylyl cyclase יוצר cAMP; Phosphodiesterase מפרק אותו.</li>\n<li>IP₃ פותח תעלות Ca²⁺ ב-ER.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>3 stages</h3>\n<div class=\"formula\">Reception → Transduction → Response</div>\n<ul>\n<li><b>Reception</b> – the signal molecule binds a <b>receptor protein</b> in the target cell (usually in the membrane) and starts an internal process.</li>\n<li><b>Transduction</b> – activation of “relay” molecules inside the cell that <b>amplify</b> the signal. Together = the <b>signal transduction pathway</b>.</li>\n<li><b>Response</b> – the transduced signal triggers a specific final cellular response.</li>\n</ul>\n\n<h3>Reception</h3>\n<ul>\n<li>Not every cell “hears” every signal: it depends on the receiving cell’s <b>receptor</b>.</li>\n<li><b>Ligand</b> – a molecule complementary in shape to a site on the receptor; when it binds it <b>activates</b> the receptor.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Membrane receptors</th><th>Intracellular receptors</th></tr>\n<tr><td>GPCR · RTK · Ligand-gated ion channels</td><td>In the cytoplasm or nucleus</td></tr></table></div>\n\n<h3>G protein-coupled receptor (GPCR)</h3>\n<ul>\n<li>Used by many hormones and neurotransmitters.</li>\n<li>A single polypeptide that crosses the membrane <b>7 times</b> (7 α-helices).</li>\n<li>Works with a <b>G protein</b> on the cytoplasmic side that moves freely along the membrane. It is an <b>on/off switch</b>: <b>GDP = off</b>, <b>GTP = on</b>.</li>\n<li>Ligand binds → the receptor changes shape → activates a G protein → <b>GTP replaces GDP</b>.</li>\n<li>The activated G protein <b>dissociates</b> from the receptor and moves along the membrane to activate other proteins.</li>\n<li>Eventually GTP is <b>dephosphorylated</b> to GDP → the G protein is off.</li>\n</ul>\n\n<h3>Receptor tyrosine kinase (RTK)</h3>\n<ul>\n<li>A receptor with <b>enzymatic activity</b>: a <b>protein kinase</b> – transfers phosphate from ATP to a protein. Here to the amino acid <b>tyrosine</b>.</li>\n<li>Structure: an external binding site, a single α-helix through the membrane, an internal “tail” with many tyrosines.</li>\n<li>Ligand binds → two monomers join into a <b>dimer</b> (<b>dimerization</b>) → activation → phosphates from ATP are added to each tyrosine.</li>\n<li>The phosphorylated tyrosines activate <b>relay proteins</b> → various transduction pathways.</li>\n</ul>\n\n<h3>Ligand-gated ion channels</h3>\n<ul>\n<li>A membrane channel that acts as a “gate”: opens/closes when the ligand binds.</li>\n<li>Controls the flow of ions such as <b>Na⁺</b> or <b>Ca²⁺</b>. A central role in <b>synapses</b> of the nervous system.</li>\n</ul>\n\n<h3>Intracellular receptors</h3>\n<ul>\n<li>In the cytoplasm or nucleus. To reach them, the signal must cross the membrane: <b>hydrophobic</b> (like <b>steroid hormones</b>) or <b>very small</b> (like <b>NO</b>).</li>\n<li>A <b>hormone–receptor complex</b> forms, which usually <b>turns gene transcription on or off</b>.</li>\n<li><b>No transduction needed</b>!</li>\n</ul>\n\n<h3>Transduction</h3>\n<ul>\n<li>A multistep pathway. Two main mechanisms: <b>adding/removing phosphate</b> on proteins, and <b>second messengers</b>.</li>\n<li>A cascade of steps allows <b>signal amplification</b>: each molecule activates several molecules in the next step.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>What it is</th></tr>\n<tr><td><b>Phosphorylation</b></td><td>Adding phosphate to a protein; usually <b>activates</b> it. In series = a <b>phosphorylation cascade</b></td></tr>\n<tr><td><b>Protein kinase</b></td><td>An enzyme that transfers phosphate from <b>ATP</b> to a protein</td></tr>\n<tr><td>RTK</td><td>A kinase that phosphorylates <b>tyrosine</b> in the dimer</td></tr>\n<tr><td><b>Cytoplasmic protein kinases</b></td><td>Phosphorylate <b>serine</b> or <b>threonine</b></td></tr>\n<tr><td><b>Protein phosphatase</b></td><td><b>Removes</b> phosphate → turns the pathway off</td></tr></table></div>\n\n<h3>Second messengers</h3>\n<p>Small, <b>non-protein</b>, <b>water-soluble</b> molecules – they spread quickly by diffusion. Used in both GPCR and RTK pathways. The most common: <b>cAMP</b> and <b>Ca²⁺</b>.</p>\n<div class=\"formula\">ligand (epinephrine) → GPCR → G protein → adenylyl cyclase: ATP → cAMP → protein kinase A → response</div>\n<ul>\n<li><b>Phosphodiesterase</b> breaks cAMP down to <b>AMP</b> → stops the signal.</li>\n<li><b>Ca²⁺</b> – used even more than cAMP. Its cytosolic concentration is <b>very low</b>, while in the extracellular fluid and the <b>ER</b> it is high.</li>\n</ul>\n<div class=\"formula\">G protein → phospholipase C → PIP₂ → DAG + IP₃ → IP₃-gated channels in ER → Ca²⁺ out to cytosol</div>\n\n<h3>Response</h3>\n<p>In the end <b>protein activity</b> changes: directly (regulating an existing protein) or indirectly (regulating protein <b>synthesis</b>).</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>GDP = off, GTP = on.</li>\n<li>GPCR crosses 7 times; RTK once and works as a dimer.</li>\n<li>Kinase adds phosphate; phosphatase removes it.</li>\n<li>Intracellular receptors don’t need transduction.</li>\n<li>Adenylyl cyclase makes cAMP; phosphodiesterase breaks it down.</li>\n<li>IP₃ opens Ca²⁺ channels in the ER.</li>\n</ul></div>",
+ "cards": [
+  [
+   "3 stages of cell communication",
+   "Reception → Transduction → Response"
+  ],
+  [
+   "Reception",
+   "Signal molecule binds a receptor protein in the target cell and starts an internal process"
+  ],
+  [
+   "Transduction",
+   "Relay molecules inside the cell amplify the signal (signal transduction pathway)"
+  ],
+  [
+   "Ligand",
+   "Molecule complementary in shape to a receptor site; binding activates the receptor"
+  ],
+  [
+   "3 types of cell-surface receptors",
+   "GPCR, Receptor Tyrosine Kinase (RTK), Ligand-gated ion channels"
+  ],
+  [
+   "GPCR structure",
+   "Single polypeptide that crosses the membrane 7 times (7 α-helices)"
+  ],
+  [
+   "G protein – on/off",
+   "GDP bound = inactive; GTP bound = active"
+  ],
+  [
+   "GPCR activation",
+   "Ligand binds → receptor changes shape → activates G protein → GTP replaces GDP"
+  ],
+  [
+   "How is a G protein turned off?",
+   "GTP is dephosphorylated to GDP"
+  ],
+  [
+   "Protein kinase",
+   "Enzyme that transfers phosphate groups from ATP to a protein"
+  ],
+  [
+   "RTK activation",
+   "Ligand binding → two RTK monomers pair (dimerization) → tyrosines are phosphorylated"
+  ],
+  [
+   "Ligand-gated ion channel",
+   "Receptor that opens/closes a channel for ions (Na⁺, Ca²⁺) when a ligand binds; key in synapses"
+  ],
+  [
+   "Intracellular receptors – location",
+   "Cytoplasm or nucleus"
+  ],
+  [
+   "Which signals reach intracellular receptors?",
+   "Hydrophobic (e.g., steroid hormones) or very small (e.g., NO)"
+  ],
+  [
+   "Hormone–receptor complex",
+   "Often turns gene transcription on or off"
+  ],
+  [
+   "Is transduction required for intracellular receptors?",
+   "No"
+  ],
+  [
+   "Signal amplification",
+   "Each molecule in a cascade activates several molecules in the next step"
+  ],
+  [
+   "Phosphorylation",
+   "Adding a phosphate group to a protein – often activates it"
+  ],
+  [
+   "Cytoplasmic protein kinases phosphorylate…",
+   "Serine or threonine (not tyrosine)"
+  ],
+  [
+   "Protein phosphatase",
+   "Removes phosphate groups → inactivates proteins, turns the pathway off"
+  ],
+  [
+   "Second messengers",
+   "Small, non-protein, water-soluble molecules or ions that spread by diffusion"
+  ],
+  [
+   "Two most common second messengers",
+   "cAMP and Ca²⁺"
+  ],
+  [
+   "Adenylyl cyclase",
+   "Converts ATP to cAMP (activated via GPCR, e.g., by epinephrine)"
+  ],
+  [
+   "cAMP activates…",
+   "Protein kinase A"
+  ],
+  [
+   "Phosphodiesterase",
+   "Breaks down cAMP to AMP – stops the signal"
+  ],
+  [
+   "Ca²⁺ concentration",
+   "Very low in the cytosol; high in extracellular fluid and in the ER"
+  ],
+  [
+   "Phospholipase C",
+   "Activated by a G protein; cleaves PIP₂ into DAG and IP₃"
+  ],
+  [
+   "IP₃",
+   "Opens IP₃-gated Ca²⁺ channels in the ER membrane → cytosolic Ca²⁺ rises"
+  ],
+  [
+   "Cellular response – 2 ways",
+   "Regulating activity of an existing protein, or regulating synthesis of proteins"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What is the correct order of the stages of cell communication?",
+   "o": [
+    "Transduction → Reception → Response",
+    "Reception → Response → Transduction",
+    "Reception → Transduction → Response",
+    "Response → Reception → Transduction"
+   ],
+   "a": 2,
+   "e": "קליטה, העברה והגברה, ותגובה.",
+   "eEn": "Reception, transduction and amplification, then response."
+  },
+  {
+   "q": "A G protein is active when it is bound to:",
+   "o": [
+    "cAMP",
+    "GTP",
+    "GDP",
+    "ATP"
+   ],
+   "a": 1,
+   "e": "GDP = כבוי, GTP = דלוק.",
+   "eEn": "GDP = off, GTP = on."
+  },
+  {
+   "q": "How many times does a GPCR cross the plasma membrane?",
+   "o": [
+    "Seven times",
+    "Five times",
+    "Once",
+    "Twice"
+   ],
+   "a": 0,
+   "e": "פוליפפטיד אחד עם 7 α-helices.",
+   "eEn": "A single polypeptide with 7 α-helices."
+  },
+  {
+   "q": "Binding of signal molecules to receptor tyrosine kinases causes:",
+   "o": [
+    "Opening of an ion channel",
+    "Dimerization of two RTK monomers",
+    "Entry of the ligand into the nucleus",
+    "Release of GDP from a G protein"
+   ],
+   "a": 1,
+   "e": "Dimerization מפעיל את ה-RTK ומוביל לזרחון ה-tyrosines.",
+   "eEn": "Dimerization activates the RTK and leads to phosphorylation of the tyrosines."
+  },
+  {
+   "q": "A protein kinase is an enzyme that:",
+   "o": [
+    "Converts ATP to cAMP",
+    "Removes phosphate groups from proteins",
+    "Breaks down cAMP",
+    "Transfers phosphate groups from ATP to a protein"
+   ],
+   "a": 3,
+   "e": "Kinase מוסיף פוספט; phosphatase מסיר.",
+   "eEn": "A kinase adds phosphate; a phosphatase removes it."
+  },
+  {
+   "q": "Which signaling molecule is most likely to bind an intracellular receptor?",
+   "o": [
+    "Glucagon",
+    "Insulin",
+    "Epinephrine",
+    "A steroid hormone"
+   ],
+   "a": 3,
+   "e": "סטרואידים הם הידרופוביים ועוברים את הממברנה. גם NO, כי הוא קטן מאוד.",
+   "eEn": "Steroids are hydrophobic and cross the membrane. So does NO, because it is very small."
+  },
+  {
+   "q": "Which statement about intracellular receptors is correct?",
+   "o": [
+    "They require a G protein",
+    "The hormone–receptor complex often regulates gene transcription",
+    "They require a long transduction pathway",
+    "They are found only in the plasma membrane"
+   ],
+   "a": 1,
+   "e": "אין צורך ב-transduction; הקומפלקס לרוב מדליק או מכבה גנים.",
+   "eEn": "No transduction is needed; the complex usually turns genes on or off."
+  },
+  {
+   "q": "Ligand-gated ion channels play a major role in:",
+   "o": [
+    "Synaptic signaling in the nervous system",
+    "DNA replication",
+    "cAMP breakdown",
+    "Steroid hormone action"
+   ],
+   "a": 0,
+   "e": "הן שולטות במעבר Na⁺ או Ca²⁺ בסינפסות.",
+   "eEn": "They control the flow of Na⁺ or Ca²⁺ at synapses."
+  },
+  {
+   "q": "Cytoplasmic protein kinases usually phosphorylate:",
+   "o": [
+    "Cholesterol",
+    "Serine or threonine",
+    "Glycine",
+    "Tyrosine"
+   ],
+   "a": 1,
+   "e": "RTK מזרחן tyrosine; הקינאזות הציטופלזמטיות מזרחנות serine או threonine.",
+   "eEn": "RTK phosphorylates tyrosine; cytoplasmic kinases phosphorylate serine or threonine."
+  },
+  {
+   "q": "Enzymes that remove phosphate groups and turn off a signaling pathway are:",
+   "o": [
+    "Adenylyl cyclases",
+    "Phospholipases",
+    "Protein kinases",
+    "Protein phosphatases"
+   ],
+   "a": 3,
+   "e": "Phosphatase = הסרת פוספט.",
+   "eEn": "Phosphatase = phosphate removal."
+  },
+  {
+   "q": "cAMP is produced from ATP by:",
+   "o": [
+    "Protein kinase A",
+    "Phosphodiesterase",
+    "Phospholipase C",
+    "Adenylyl cyclase"
+   ],
+   "a": 3,
+   "e": "Adenylyl cyclase מופעל דרך GPCR.",
+   "eEn": "Adenylyl cyclase is activated via a GPCR."
+  },
+  {
+   "q": "The signal carried by cAMP is stopped when phosphodiesterase converts cAMP into:",
+   "o": [
+    "GTP",
+    "ADP",
+    "AMP",
+    "ATP"
+   ],
+   "a": 2,
+   "e": "Phosphodiesterase מפרק cAMP ל-AMP.",
+   "eEn": "Phosphodiesterase breaks cAMP down to AMP."
+  },
+  {
+   "q": "Phospholipase C cleaves PIP₂ into:",
+   "o": [
+    "DAG and IP₃",
+    "ATP and ADP",
+    "cAMP and AMP",
+    "GDP and GTP"
+   ],
+   "a": 0,
+   "e": "IP₃ ממשיך לפתוח תעלות Ca²⁺ ב-ER.",
+   "eEn": "IP₃ goes on to open Ca²⁺ channels in the ER."
+  },
+  {
+   "q": "IP₃ raises cytosolic Ca²⁺ by:",
+   "o": [
+    "Binding to DNA",
+    "Activating phosphodiesterase",
+    "Opening Ca²⁺ channels in the ER membrane",
+    "Pumping Ca²⁺ out of the cell"
+   ],
+   "a": 2,
+   "e": "ה-ER הוא מאגר של Ca²⁺; הריכוז בציטוזול נמוך מאוד במנוחה.",
+   "eEn": "The ER is a Ca²⁺ store; cytosolic concentration is very low at rest."
+  },
+  {
+   "q": "Signal amplification in transduction occurs because:",
+   "o": [
+    "Phosphatases are inhibited",
+    "The ligand enters the nucleus",
+    "Receptors are very large",
+    "Each molecule in the cascade activates several molecules in the next step"
+   ],
+   "a": 3,
+   "e": "מפל רב-שלבי שבו כל שלב מפעיל כמה מולקולות.",
+   "eEn": "A multistep cascade in which each step activates several molecules."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה מפעיל ומה מכבה?",
+    "bins": {
+     "on": "מדליק / מגביר את האות",
+     "off": "מכבה את האות"
+    },
+    "items": [
+     [
+      "Protein kinase",
+      "on"
+     ],
+     [
+      "Protein phosphatase",
+      "off"
+     ],
+     [
+      "Adenylyl cyclase",
+      "on"
+     ],
+     [
+      "Phosphodiesterase",
+      "off"
+     ],
+     [
+      "GTP replaces GDP on the G protein",
+      "on"
+     ],
+     [
+      "GTP dephosphorylated to GDP",
+      "off"
+     ],
+     [
+      "IP₃ opens ER Ca²⁺ channels",
+      "on"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול cAMP",
+    "steps": [
+     "Epinephrine binds GPCR",
+     "G protein: GDP → GTP",
+     "Adenylyl cyclase activated",
+     "ATP → cAMP",
+     "Protein kinase A activated",
+     "Cellular response"
+    ],
+    "note": "Phosphodiesterase מפרק cAMP ל-AMP ועוצר את האות."
+   },
+   {
+    "t": "מסלול שחרור Ca²⁺",
+    "steps": [
+     "G protein activated",
+     "Phospholipase C activated",
+     "PIP₂ → DAG + IP₃",
+     "IP₃ opens channels in the ER",
+     "Cytosolic Ca²⁺ rises"
+    ],
+    "note": "ריכוז ה-Ca²⁺ בציטוזול נמוך מאוד במנוחה, וגבוה ב-ER ומחוץ לתא."
+   }
+  ]
+ }
+}

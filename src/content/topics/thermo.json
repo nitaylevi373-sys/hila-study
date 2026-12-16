@@ -1,0 +1,373 @@
+{
+ "id": "thermo",
+ "subject": "chem",
+ "group": "chem",
+ "title": "תרמודינמיקה",
+ "en": "5.4 Thermodynamics",
+ "summary": "\n<h3>ספונטניות</h3>\n<ul>\n<li><b>Spontaneous process</b>: תהליך שקורה בלי התערבות חיצונית מתמשכת.</li>\n<li><b>ספונטניות ≠ מהירות.</b> קינטיקה עוסקת במהירות; תרמודינמיקה עוסקת בכיוון ובהיקף התגובה.</li>\n<li>דוגמה: יהלום שהופך לגרפיט. התהליך ספונטני, אבל איטי מאוד.</li>\n<li><b>זרז לא משפיע על ספונטניות</b>, רק על המהירות.</li>\n</ul>\n\n<h3>אנטרופיה (S)</h3>\n<p>מדד לאי-סדר ולאקראיות, ביחידות <b>J/K</b>. בתהליכים ספונטניים כמו המסת קרח, אידוי והמסת מלח, האי-סדר גדל.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>גורם</th><th>S גדל כש...</th></tr>\n<tr><td>מצב צבירה</td><td><b>S(gas) &gt; S(liquid) &gt; S(solid)</b></td></tr>\n<tr><td>מספר מולים של גז</td><td>יותר מולים</td></tr>\n<tr><td>נפח (בגזים)</td><td>נפח גדול יותר</td></tr>\n<tr><td>טמפרטורה</td><td>טמפרטורה גבוהה יותר</td></tr>\n<tr><td>מורכבות מולקולרית</td><td>מולקולה גדולה או מורכבת יותר</td></tr></table></div>\n<ul>\n<li><b>Third law</b>: לגביש <b>מושלם</b> ב-<b>0 K</b> יש S = 0. שני התנאים נדרשים!</li>\n<li><b>S°</b>: מול אחד של חומר טהור ב-1 atm וב-25 °C (298 K), ביחידות J/(mol·K).</li>\n</ul>\n<div class=\"formula\">ΔS = S(final) − S(initial)     ΔS(rxn) = S(products) − S(reactants)</div>\n<div class=\"tip\">איך יודעים אם ΔS חיובי? בודקים אם (1) <b>נוצר גז</b> או (2) <b>גדל מספר המולקולות</b> (בעיקר מולי גז), או אם (3) מוצק מתמוסס ליונים. אם כן, ΔS &gt; 0.</div>\n\n<h3>החוק השני</h3>\n<div class=\"formula\">ΔS(univ) = ΔS(sys) + ΔS(surr)      spontaneous ⇔ ΔS(univ) &gt; 0</div>\n<ul>\n<li>ΔS(surr) = −ΔH(sys) / T. תהליך אקסותרמי <b>מעלה</b> את האנטרופיה של הסביבה.</li>\n<li>ΔS(univ) = −ΔG / T, ולכן ל-ΔG ול-ΔS(univ) תמיד יש סימנים <b>הפוכים</b>.</li>\n</ul>\n\n<h3>אנרגיה חופשית של גיבס – זה מה שצריך לדעת!</h3>\n<div class=\"formula\" style=\"font-size:1.15rem\">ΔG = ΔH − TΔS        (T in Kelvin!)</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>ΔG</th><th>משמעות</th><th>שם</th></tr>\n<tr><td>&lt; 0</td><td><b>ספונטני</b></td><td>exergonic</td></tr>\n<tr><td>&gt; 0</td><td>לא ספונטני</td><td>endergonic</td></tr>\n<tr><td>= 0</td><td>שיווי משקל</td><td>—</td></tr></table></div>\n<p>לא לבלבל: exergonic/endergonic מתייחסים ל-ΔG, ו-exothermic/endothermic מתייחסים ל-ΔH.</p>\n\n<h3>השפעת הטמפרטורה – 4 המקרים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>ΔS &gt; 0</th><th>ΔS &lt; 0</th></tr>\n<tr><td><b>ΔH &lt; 0</b></td><td><b>ספונטני תמיד</b></td><td>ספונטני בטמפרטורה <b>נמוכה</b></td></tr>\n<tr><td><b>ΔH &gt; 0</b></td><td>ספונטני בטמפרטורה <b>גבוהה</b></td><td><b>אף פעם לא ספונטני</b></td></tr></table></div>\n<div class=\"tip\">דרך לזכור בלי לשנן: ב-T = 0 מתקיים ΔG = ΔH. אם ΔS &gt; 0, ‏ΔG <b>יורד</b> כשהטמפרטורה עולה; אם ΔS &lt; 0, ‏ΔG <b>עולה</b>. אפשר לצייר את הקו!</div>\n\n<h3>טמפרטורת המעבר</h3>\n<div class=\"formula\">ΔG = 0  ⇒  T = ΔH / ΔS</div>\n<div class=\"tip\">דוגמה: ΔH = 133.3 kJ, ‏ΔS = 121.6 J/K.<br>ממירים ל-J: ‏T = 133,300 / 121.6 = 1096 K, ובצלזיוס: <b>823 °C</b>.<br>שימי לב לשתי המלכודות: kJ מול J, וקלווין מול צלזיוס.</div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>S = 0 רק לגביש מושלם ב-0 K. גביש אמורפי ב-0 K או גביש מושלם ב-25 K לא מקיימים את זה.</li>\n<li>ΔH בדרך כלל ב-kJ ו-ΔS ב-J/K. צריך להמיר!</li>\n<li>T תמיד בקלווין: ‎K = °C + 273.</li>\n<li>\"When ΔH &lt; 0 the reaction is never spontaneous\" – שגוי. בטמפרטורה נמוכה ΔG ≈ ΔH &lt; 0.</li>\n<li>תגובה אנדותרמית ספונטנית מחייבת ΔS &gt; 0.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Spontaneity</h3>\n<ul>\n<li><b>Spontaneous process</b>: a process that happens without continuous outside intervention.</li>\n<li><b>Spontaneity ≠ speed.</b> Kinetics deals with speed; thermodynamics deals with the direction and extent of the reaction.</li>\n<li>Example: diamond turning into graphite. The process is spontaneous, but very slow.</li>\n<li><b>A catalyst does not affect spontaneity</b>, only speed.</li>\n</ul>\n\n<h3>Entropy (S)</h3>\n<p>A measure of disorder and randomness, in <b>J/K</b>. In spontaneous processes like melting ice, evaporation and dissolving salt, disorder increases.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Factor</th><th>S increases when…</th></tr>\n<tr><td>State</td><td><b>S(gas) &gt; S(liquid) &gt; S(solid)</b></td></tr>\n<tr><td>Moles of gas</td><td>More moles</td></tr>\n<tr><td>Volume (gases)</td><td>Larger volume</td></tr>\n<tr><td>Temperature</td><td>Higher temperature</td></tr>\n<tr><td>Molecular complexity</td><td>Larger or more complex molecule</td></tr></table></div>\n<ul>\n<li><b>Third law</b>: a <b>perfect</b> crystal at <b>0 K</b> has S = 0. Both conditions are required!</li>\n<li><b>S°</b>: one mole of pure substance at 1 atm and 25 °C (298 K), in J/(mol·K).</li>\n</ul>\n<div class=\"formula\">ΔS = S(final) − S(initial)     ΔS(rxn) = S(products) − S(reactants)</div>\n<div class=\"tip\">How do you know if ΔS is positive? Check whether (1) <b>a gas forms</b>, (2) <b>the number of molecules increases</b> (especially moles of gas), or (3) a solid dissolves into ions. If so, ΔS &gt; 0.</div>\n\n<h3>The second law</h3>\n<div class=\"formula\">ΔS(univ) = ΔS(sys) + ΔS(surr)      spontaneous ⇔ ΔS(univ) &gt; 0</div>\n<ul>\n<li>ΔS(surr) = −ΔH(sys) / T. An exothermic process <b>increases</b> the entropy of the surroundings.</li>\n<li>ΔS(univ) = −ΔG / T, so ΔG and ΔS(univ) always have <b>opposite</b> signs.</li>\n</ul>\n\n<h3>Gibbs free energy – this is what you need to know!</h3>\n<div class=\"formula\" style=\"font-size:1.15rem\">ΔG = ΔH − TΔS        (T in Kelvin!)</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>ΔG</th><th>Meaning</th><th>Name</th></tr>\n<tr><td>&lt; 0</td><td><b>Spontaneous</b></td><td>exergonic</td></tr>\n<tr><td>&gt; 0</td><td>Non-spontaneous</td><td>endergonic</td></tr>\n<tr><td>= 0</td><td>Equilibrium</td><td>—</td></tr></table></div>\n<p>Don’t mix up: exergonic/endergonic refer to ΔG, and exothermic/endothermic refer to ΔH.</p>\n\n<h3>Effect of temperature – the 4 cases</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>ΔS &gt; 0</th><th>ΔS &lt; 0</th></tr>\n<tr><td><b>ΔH &lt; 0</b></td><td><b>Always spontaneous</b></td><td>Spontaneous at <b>low</b> temperature</td></tr>\n<tr><td><b>ΔH &gt; 0</b></td><td>Spontaneous at <b>high</b> temperature</td><td><b>Never spontaneous</b></td></tr></table></div>\n<div class=\"tip\">How to remember without memorizing: at T = 0, ΔG = ΔH. If ΔS &gt; 0, ΔG <b>decreases</b> as temperature rises; if ΔS &lt; 0, ΔG <b>increases</b>. You can sketch the line!</div>\n\n<h3>Crossover temperature</h3>\n<div class=\"formula\">ΔG = 0  ⇒  T = ΔH / ΔS</div>\n<div class=\"tip\">Example: ΔH = 133.3 kJ, ΔS = 121.6 J/K.<br>Convert to J: T = 133,300 / 121.6 = 1096 K, and in Celsius: <b>823 °C</b>.<br>Watch both traps: kJ vs J, and Kelvin vs Celsius.</div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>S = 0 only for a perfect crystal at 0 K. An amorphous crystal at 0 K or a perfect crystal at 25 K doesn’t qualify.</li>\n<li>ΔH is usually in kJ and ΔS in J/K. Convert!</li>\n<li>T is always in Kelvin: K = °C + 273.</li>\n<li>“When ΔH &lt; 0 the reaction is never spontaneous” – false. At low temperature ΔG ≈ ΔH &lt; 0.</li>\n<li>A spontaneous endothermic reaction requires ΔS &gt; 0.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Spontaneous process",
+   "Occurs without ongoing outside intervention"
+  ],
+  [
+   "Spontaneity vs. speed",
+   "Thermodynamics = direction/extent; kinetics = speed\n(diamond → graphite: spontaneous but very slow)"
+  ],
+  [
+   "Entropy (S)",
+   "Disorder / randomness; units J/K"
+  ],
+  [
+   "Factors that increase S",
+   "Gas > liquid > solid; more moles of gas; larger volume; higher T; more complex molecules"
+  ],
+  [
+   "Third law of thermodynamics",
+   "A PERFECT crystal at 0 K has S = 0"
+  ],
+  [
+   "Standard entropy S°",
+   "1 mol pure substance at 1 atm, 25 °C; J/(mol·K)"
+  ],
+  [
+   "ΔS of a reaction",
+   "S(products) − S(reactants)"
+  ],
+  [
+   "Second law of thermodynamics",
+   "In a spontaneous process ΔS(univ) > 0"
+  ],
+  [
+   "Gibbs free energy",
+   "ΔG = ΔH − TΔS (T in Kelvin!)"
+  ],
+  [
+   "ΔG < 0 / ΔG > 0 / ΔG = 0",
+   "Spontaneous (exergonic) / non-spontaneous (endergonic) / equilibrium"
+  ],
+  [
+   "ΔS(surr)",
+   "= −ΔH(sys) / T → exothermic increases the entropy of the surroundings"
+  ],
+  [
+   "ΔS(univ) and ΔG",
+   "ΔS(univ) = −ΔG / T → always opposite signs"
+  ],
+  [
+   "ΔH < 0, ΔS > 0",
+   "Spontaneous at ALL temperatures"
+  ],
+  [
+   "ΔH > 0, ΔS < 0",
+   "NEVER spontaneous"
+  ],
+  [
+   "ΔH < 0, ΔS < 0",
+   "Spontaneous at LOW temperatures"
+  ],
+  [
+   "ΔH > 0, ΔS > 0",
+   "Spontaneous at HIGH temperatures"
+  ],
+  [
+   "Crossover temperature",
+   "T = ΔH / ΔS\n(convert kJ → J; °C = K − 273)"
+  ],
+  [
+   "Catalyst & spontaneity",
+   "No effect on ΔG – only on the rate"
+  ],
+  [
+   "Exergonic vs. exothermic",
+   "Exergonic: ΔG < 0\nExothermic: ΔH < 0"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is expected to have zero entropy?\nI. N₂(g) at 273 K\nII. SiO₂(s, amorphous) at 0 K\nIII. NaCl(s), perfectly ordered crystal at 25 K\nIV. Na(s), perfectly ordered crystal at 0 K",
+   "o": [
+    "I and IV",
+    "III and IV",
+    "II and IV",
+    "IV only"
+   ],
+   "a": 3,
+   "e": "אנטרופיה אפס יש רק לגביש מושלם ב-0 K. ‏II אמורפי ולכן לא מסודר, ו-III לא ב-0 K.",
+   "eEn": "Zero entropy exists only for a perfect crystal at 0 K. II is amorphous and so not ordered, and III is not at 0 K."
+  },
+  {
+   "q": "Which of these species has the highest entropy at 25 °C?",
+   "o": [
+    "CH₃OH(l)",
+    "CO(g)",
+    "MgCO₃(s)",
+    "Ni(s)"
+   ],
+   "a": 1,
+   "e": "S(gas) > S(liquid) > S(solid), ו-CO הוא הגז היחיד.",
+   "eEn": "S(gas) > S(liquid) > S(solid), and CO is the only gas."
+  },
+  {
+   "q": "Which of these species would you expect to have the highest standard entropy?",
+   "o": [
+    "CH₄(g)",
+    "C₂H₂(g)",
+    "C₂H₆(g)",
+    "C₃H₈(g)"
+   ],
+   "a": 3,
+   "e": "כולם גזים, אז מה שמכריע הוא הגודל: המולקולה הגדולה ביותר היא C₃H₈.",
+   "eEn": "All are gases, so size decides: the largest molecule is C₃H₈."
+  },
+  {
+   "q": "When sugar dissolves in water, entropy increases. This means ΔS is ___ and the randomness of the system ___.",
+   "o": [
+    "positive; decreases",
+    "positive; increases",
+    "negative; increases",
+    "negative; decreases"
+   ],
+   "a": 1,
+   "e": "עלייה באנטרופיה פירושה ΔS חיובי ויותר אקראיות.",
+   "eEn": "An increase in entropy means positive ΔS and more randomness."
+  },
+  {
+   "q": "ΔS is positive for the reaction:",
+   "o": [
+    "2H₂(g) + O₂(g) → 2H₂O(g)",
+    "2NO₂(g) → N₂O₄(g)",
+    "CO₂(g) → CO₂(s)",
+    "BaF₂(s) → Ba²⁺(aq) + 2F⁻(aq)"
+   ],
+   "a": 3,
+   "e": "גביש מסודר הופך ליונים חופשיים בתמיסה. בשאר התגובות יש פחות מולי גז או מעבר לפאזה מסודרת יותר.",
+   "eEn": "An ordered crystal becomes free ions in solution. The other reactions have fewer moles of gas or move to a more ordered phase."
+  },
+  {
+   "q": "Arrange these reactions by increasing ΔS:\n1) H₂O(g) → H₂O(l)\n2) 2NO(g) → N₂(g) + O₂(g)\n3) MgCO₃(s) → MgO(s) + CO₂(g)",
+   "o": [
+    "1 < 2 < 3",
+    "2 < 3 < 1",
+    "3 < 2 < 1",
+    "2 < 1 < 3"
+   ],
+   "a": 0,
+   "e": "בתגובה 1 גז הופך לנוזל, ‏ΔS < 0. בתגובה 2 מספר מולי הגז זהה, ‏ΔS ≈ 0. בתגובה 3 נוצר גז, ‏ΔS > 0.",
+   "eEn": "In reaction 1 gas becomes liquid, ΔS < 0. In reaction 2 the moles of gas are equal, ΔS ≈ 0. In reaction 3 gas forms, ΔS > 0."
+  },
+  {
+   "q": "Which one of the following statements is NOT correct?",
+   "o": [
+    "When ΔG for a reaction is negative, the reaction is spontaneous",
+    "When ΔG for a reaction is zero, the system is at equilibrium",
+    "When ΔH for a reaction is negative, the reaction is never spontaneous",
+    "When ΔH is very positive, the reaction is not expected to be spontaneous"
+   ],
+   "a": 2,
+   "e": "אם ΔH < 0, אז בטמפרטורה נמוכה ΔG ≈ ΔH < 0, כלומר יש תנאים שבהם התגובה ספונטנית.",
+   "eEn": "If ΔH < 0, then at low temperature ΔG ≈ ΔH < 0, so there are conditions where the reaction is spontaneous."
+  },
+  {
+   "q": "Which is consistent with a spontaneous ENDOTHERMIC reaction?",
+   "o": [
+    "ΔH > 0, ΔS < 0, ΔG < 0",
+    "ΔH > 0, ΔS > 0, ΔG < 0",
+    "ΔH < 0, ΔS < 0, ΔG < 0",
+    "ΔH > 0, ΔS < 0, ΔG > 0"
+   ],
+   "a": 1,
+   "e": "ספונטנית פירושו ΔG < 0, ואנדותרמית פירושו ΔH > 0. לכן ΔS = (ΔH − ΔG)/T > 0.",
+   "eEn": "Spontaneous means ΔG < 0, and endothermic means ΔH > 0. So ΔS = (ΔH − ΔG)/T > 0."
+  },
+  {
+   "q": "A reaction with ΔH > 0 and ΔS < 0 is predicted to be:",
+   "o": [
+    "Spontaneous at all temperatures",
+    "Spontaneous at high temperatures only",
+    "Spontaneous at low temperatures only",
+    "Non-spontaneous at all temperatures"
+   ],
+   "a": 3,
+   "e": "מחשבים ΔG = ΔH − TΔS: חיובי פחות שלילי, אז ΔG תמיד חיובי.",
+   "eEn": "ΔG = ΔH − TΔS: positive minus negative, so ΔG is always positive."
+  },
+  {
+   "q": "A reaction with ΔH < 0 and ΔS < 0 is:",
+   "o": [
+    "Spontaneous at all temperatures",
+    "Spontaneous only at low temperatures",
+    "Spontaneous only at high temperatures",
+    "Never spontaneous"
+   ],
+   "a": 1,
+   "e": "בטמפרטורה נמוכה ΔG ≈ ΔH < 0. כשהטמפרטורה עולה, האיבר −TΔS (חיובי) גדל, ובסוף ΔG > 0.",
+   "eEn": "At low temperature ΔG ≈ ΔH < 0. As temperature rises, the −TΔS term (positive) grows, and eventually ΔG > 0."
+  },
+  {
+   "q": "C(s) + H₂O(g) → CO(g) + H₂(g)\nΔH° = 133.3 kJ/mol, ΔS° = 121.6 J/(K·mol).\nAbove what temperature (°C) is the reaction spontaneous?",
+   "o": [
+    "273 °C",
+    "552 °C",
+    "823 °C",
+    "1096 °C"
+   ],
+   "a": 2,
+   "e": "T = 133,300 / 121.6 = 1096 K, ובצלזיוס 1096 − 273 = 823 °C. מלכודות: להמיר kJ ל-J, והתשובה מבוקשת ב-°C.",
+   "eEn": "T = 133,300 / 121.6 = 1096 K, and in Celsius 1096 − 273 = 823 °C. Traps: convert kJ to J, and the answer is asked in °C."
+  },
+  {
+   "q": "ΔH = −100 kJ, ΔS = −200 J/K, T = 300 K. ΔG equals:",
+   "o": [
+    "−40 kJ (spontaneous)",
+    "+40 kJ (non-spontaneous)",
+    "−160 kJ (spontaneous)",
+    "+59,900 kJ"
+   ],
+   "a": 0,
+   "e": "מחשבים: ΔG = −100 − 300 × (−0.200) = −100 + 60 = −40 kJ, ולכן ספונטנית. אם יצא 59,900, שכחת להמיר J ל-kJ.",
+   "eEn": "ΔG = −100 − 300 × (−0.200) = −100 + 60 = −40 kJ, so it is spontaneous. If you got 59,900, you forgot to convert J to kJ."
+  },
+  {
+   "q": "A spontaneous reaction (ΔG < 0) is also called:",
+   "o": [
+    "Endergonic",
+    "Exergonic",
+    "Endothermic",
+    "Exothermic"
+   ],
+   "a": 1,
+   "e": "Exo/endothermic מתייחסים ל-ΔH. לא להתבלבל!",
+   "eEn": "Exo/endothermic refer to ΔH. Don’t mix them up!"
+  },
+  {
+   "q": "Adding a catalyst to a reaction:",
+   "o": [
+    "Makes a non-spontaneous reaction spontaneous",
+    "Changes ΔG",
+    "Changes only the rate, not the spontaneity",
+    "Increases ΔS"
+   ],
+   "a": 2,
+   "e": "הספונטניות נקבעת לפי ΔG, וזרז לא משנה אותו.",
+   "eEn": "Spontaneity is determined by ΔG, and a catalyst does not change it."
+  },
+  {
+   "q": "An exothermic process ___ the entropy of the surroundings.",
+   "o": [
+    "increases",
+    "decreases",
+    "does not change",
+    "sets to zero"
+   ],
+   "a": 0,
+   "e": "כי ΔS(surr) = −ΔH(sys) / T, וכש-ΔH < 0, ‏ΔS(surr) > 0.",
+   "eEn": "Because ΔS(surr) = −ΔH(sys) / T, and when ΔH < 0, ΔS(surr) > 0."
+  },
+  {
+   "q": "The conversion of diamond to graphite is thermodynamically spontaneous but extremely slow. This shows that:",
+   "o": [
+    "Graphite has lower entropy than diamond",
+    "Spontaneity is not the same as speed",
+    "ΔG for the process is positive",
+    "A catalyst would change ΔG"
+   ],
+   "a": 1,
+   "e": "תרמודינמיקה קובעת כיוון, וקינטיקה קובעת מהירות.",
+   "eEn": "Thermodynamics determines direction, and kinetics determines speed."
+  },
+  {
+   "q": "According to the second law of thermodynamics, in a spontaneous process:",
+   "o": [
+    "ΔS(sys) > 0",
+    "ΔS(univ) > 0",
+    "ΔH < 0",
+    "ΔS(surr) > 0"
+   ],
+   "a": 1,
+   "e": "האנטרופיה של היקום עולה. ΔS של המערכת לבדה יכול להיות שלילי.",
+   "eEn": "The entropy of the universe increases. ΔS of the system alone can be negative."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "ΔS חיובי או שלילי?",
+    "bins": {
+     "p": "ΔS > 0",
+     "n": "ΔS < 0"
+    },
+    "items": [
+     [
+      "Ice melting",
+      "p"
+     ],
+     [
+      "Water vapor condensing",
+      "n"
+     ],
+     [
+      "Dissolving NaCl in water",
+      "p"
+     ],
+     [
+      "2H₂(g) + O₂(g) → 2H₂O(g)",
+      "n"
+     ],
+     [
+      "CaCO₃(s) → CaO(s) + CO₂(g)",
+      "p"
+     ],
+     [
+      "N₂(g) + 3H₂(g) → 2NH₃(g)",
+      "n"
+     ],
+     [
+      "A gas expanding into a larger volume",
+      "p"
+     ],
+     [
+      "CO₂(g) → CO₂(s)",
+      "n"
+     ]
+    ]
+   },
+   {
+    "t": "מתי התגובה ספונטנית?",
+    "bins": {
+     "al": "תמיד",
+     "ne": "אף פעם",
+     "lo": "בטמפרטורה נמוכה",
+     "hi": "בטמפרטורה גבוהה"
+    },
+    "items": [
+     [
+      "ΔH < 0, ΔS > 0",
+      "al"
+     ],
+     [
+      "ΔH > 0, ΔS < 0",
+      "ne"
+     ],
+     [
+      "ΔH < 0, ΔS < 0",
+      "lo"
+     ],
+     [
+      "ΔH > 0, ΔS > 0",
+      "hi"
+     ],
+     [
+      "Ice melting (endothermic, ΔS > 0)",
+      "hi"
+     ],
+     [
+      "Water freezing (exothermic, ΔS < 0)",
+      "lo"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,626 @@
+{
+ "id": "gen_atom",
+ "subject": "chem",
+ "group": "atom",
+ "title": "האטום",
+ "en": "C1.1 The Atom",
+ "summary": "\n<h3>שני חלקי האטום</h3>\n<ul>\n<li><b>גרעין (Nucleus)</b> במרכז: מכיל <b>פרוטונים</b> ו<b>נייטרונים</b>.</li>\n<li><b>אורביטלים (ענן האלקטרונים)</b> סביב הגרעין: כאן נמצאים <b>האלקטרונים</b>.</li>\n<li>פרוטונים, נייטרונים ואלקטרונים נקראים יחד <b>חלקיקים תת-אטומיים (sub-atomic particles)</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלקיק</th><th>מיקום</th><th>מטען</th><th>מסה</th></tr>\n<tr><td><b>פרוטון</b></td><td>גרעין</td><td>חיובי (+)</td><td>משמעותית</td></tr>\n<tr><td><b>נייטרון</b></td><td>גרעין</td><td>ניטרלי (0)</td><td>משמעותית</td></tr>\n<tr><td><b>אלקטרון</b></td><td>אורביטלים</td><td>שלילי (−)</td><td>זניחה</td></tr></table></div>\n\n<h3>פרוטונים: זהות היסוד</h3>\n<ul>\n<li>מספר הפרוטונים באטום קובע את <b>סוג היסוד</b>. כל אטומי המימן ביקום: <b>פרוטון 1</b>. כל אטומי הפחמן: <b>6</b>. כל אטומי היוד: <b>53</b>.</li>\n<li><b>מספר אטומי (Atomic number)</b> = <b>מטען גרעיני (Nuclear charge)</b> = מספר הפרוטונים. מוצאים אותו בטבלה המחזורית.</li>\n</ul>\n\n<h3>נייטרונים ואיזוטופים</h3>\n<ul>\n<li><b>מספר מסה (Mass number)</b> = מספר הפרוטונים + מספר הנייטרונים.</li>\n<li>מספר הנייטרונים יכול להשתנות בין אטומים של <b>אותו יסוד</b>.</li>\n<li><b>איזוטופים (Isotopes)</b> = אטומים של אותו יסוד (אותו מספר אטומי) עם מספר מסה שונה: <b>אותו מספר פרוטונים, מספר נייטרונים שונה</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>יסוד</th><th>איזוטופ</th><th>פרוטונים</th><th>נייטרונים</th><th>מספר מסה</th></tr>\n<tr><td rowspan=\"3\"><b>מימן</b></td><td>Protium ¹₁H</td><td>1</td><td>0</td><td>1</td></tr>\n<tr><td>Deuterium ²₁H</td><td>1</td><td>1</td><td>2</td></tr>\n<tr><td>Tritium ³₁H</td><td>1</td><td>2</td><td>3</td></tr>\n<tr><td rowspan=\"3\"><b>חנקן</b></td><td>Nitrogen-14</td><td>7</td><td>7</td><td>14</td></tr>\n<tr><td>Nitrogen-15</td><td>7</td><td>8</td><td>15</td></tr>\n<tr><td>Nitrogen-16</td><td>7</td><td>9</td><td>16</td></tr></table></div>\n\n<h3>אלקטרונים ויונים</h3>\n<ul>\n<li>אלקטרונים מסודרים באורביטלים, בחלל סביב הגרעין (ענן האלקטרונים).</li>\n<li>כשמספר האלקטרונים <b>שווה</b> למספר הפרוטונים, האטום <b>ניטרלי</b>.</li>\n<li><b>יון (Ion)</b> = אטום שמספר האלקטרונים בו שונה ממספר הפרוטונים בגרעין. אטומים נוטים לקבל או לאבד אלקטרונים וכך נוצרים יונים.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>יון</th><th>מטען</th><th>אלקטרונים לעומת פרוטונים</th><th>מה קרה</th></tr>\n<tr><td><b>Anion</b> (אניון)</td><td>שלילי</td><td>אלקטרונים &gt; פרוטונים</td><td>קיבל אלקטרון אחד או יותר</td></tr>\n<tr><td><b>Cation</b> (קטיון)</td><td>חיובי</td><td>אלקטרונים &lt; פרוטונים</td><td>איבד אלקטרון אחד או יותר</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">חשוב מאוד</b><ul>\n<li>יונים <b>לעולם לא</b> נוצרים על ידי קבלה או איבוד של פרוטונים.</li>\n<li>הוספה או הסרה של פרוטונים משנה את <b>סוג היסוד</b>.</li>\n</ul></div>\n\n<h3>סימון כימי</h3>\n<ul>\n<li>לכל יסוד סמל ייחודי: אות גדולה אחת, או שתי אותיות (גדולה ואז קטנה). לדוגמה: פחמן <b>C</b>, נתרן <b>Na</b>, מגנזיום <b>Mg</b>, כלור <b>Cl</b>.</li>\n</ul>\n<div class=\"formula\">ᵃ<sub>b</sub>Xᶜ &nbsp;→&nbsp; a = מספר מסה (למעלה משמאל) · b = מספר אטומי (למטה משמאל) · c = מטען (למעלה מימין)</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>סימון</th><th>פרוטונים</th><th>נייטרונים</th><th>אלקטרונים</th></tr>\n<tr><td>¹²₆X</td><td>6</td><td>12 − 6 = 6</td><td>6</td></tr>\n<tr><td>³⁵₁₇X⁻¹</td><td>17</td><td>35 − 17 = 18</td><td>17 + 1 = 18</td></tr>\n<tr><td>²⁴₁₂X²⁺</td><td>12</td><td>24 − 12 = 12</td><td>12 − 2 = 10</td></tr></table></div>\n<p>לפעמים המספר האטומי מושמט (אבל לא מספר המסה), כי תמיד אפשר למצוא אותו בטבלה המחזורית לפי הסמל. לדוגמה: <b>²⁴Mg²⁺</b>.</p>\n\n<h3>שלוש נוסחאות לזכור</h3>\n<div class=\"formula\">פרוטונים = Z (המספר האטומי)<br>נייטרונים = A − Z (מספר מסה פחות מספר אטומי)<br>אלקטרונים = Z − המטען</div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>האלקטרונים <b>לא</b> נספרים במספר המסה (המסה שלהם זניחה).</li>\n<li>המטען הוא <b>תוצאה</b>: מטען 3− = קיבל 3 אלקטרונים (לאלקטרון מטען שלילי), מטען 2+ = איבד 2 אלקטרונים. כשמחפשים \"הכי הרבה אלקטרונים\" בוחרים את המטען הכי שלילי.</li>\n<li>אטומים עם אותו מספר מסה אבל מטען שונה (למשל ³²S ו-³²S²⁻) <b>אינם איזוטופים</b>, כי הם אותו אטום ואחד מהם יון.</li>\n<li>איזוטופים הם אותו סמל ואותו מספר אטומי. ¹⁴C ו-¹⁴N הם יסודות שונים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>The two parts of the atom</h3>\n<ul>\n<li><b>Nucleus</b> in the center: contains <b>protons</b> and <b>neutrons</b>.</li>\n<li><b>Orbitals (the electron cloud)</b> around the nucleus: this is where the <b>electrons</b> are.</li>\n<li>Protons, neutrons and electrons are called <b>sub-atomic particles</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Particle</th><th>Location</th><th>Charge</th><th>Mass</th></tr>\n<tr><td><b>Proton</b></td><td>Nucleus</td><td>Positive (+)</td><td>Significant</td></tr>\n<tr><td><b>Neutron</b></td><td>Nucleus</td><td>Neutral (0)</td><td>Significant</td></tr>\n<tr><td><b>Electron</b></td><td>Orbitals</td><td>Negative (−)</td><td>Negligible</td></tr></table></div>\n\n<h3>Protons: the identity of the element</h3>\n<ul>\n<li>The number of protons determines the <b>element type</b>. All hydrogen atoms in the universe have <b>1 proton</b>, all carbon atoms <b>6</b>, all iodine atoms <b>53</b>.</li>\n<li><b>Atomic number</b> = <b>nuclear charge</b> = number of protons. It is found in the periodic table.</li>\n</ul>\n\n<h3>Neutrons and isotopes</h3>\n<ul>\n<li><b>Mass number</b> = number of protons + number of neutrons.</li>\n<li>The number of neutrons may vary between atoms of the <b>same element</b>.</li>\n<li><b>Isotopes</b> = atoms of the same element (same atomic number) with a different mass number: <b>same number of protons, different number of neutrons</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Element</th><th>Isotope</th><th>Protons</th><th>Neutrons</th><th>Mass number</th></tr>\n<tr><td rowspan=\"3\"><b>Hydrogen</b></td><td>Protium ¹₁H</td><td>1</td><td>0</td><td>1</td></tr>\n<tr><td>Deuterium ²₁H</td><td>1</td><td>1</td><td>2</td></tr>\n<tr><td>Tritium ³₁H</td><td>1</td><td>2</td><td>3</td></tr>\n<tr><td rowspan=\"3\"><b>Nitrogen</b></td><td>Nitrogen-14</td><td>7</td><td>7</td><td>14</td></tr>\n<tr><td>Nitrogen-15</td><td>7</td><td>8</td><td>15</td></tr>\n<tr><td>Nitrogen-16</td><td>7</td><td>9</td><td>16</td></tr></table></div>\n\n<h3>Electrons and ions</h3>\n<ul>\n<li>Electrons are grouped in orbitals, in the space around the nucleus (the electron cloud).</li>\n<li>When the number of electrons <b>equals</b> the number of protons, the atom is <b>neutral</b>.</li>\n<li><b>Ion</b> = an atom in which the number of electrons is different from the number of protons in the nucleus. Atoms tend to gain or lose electrons, creating ions.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Ion</th><th>Charge</th><th>Electrons vs. protons</th><th>What happened</th></tr>\n<tr><td><b>Anion</b></td><td>Negative</td><td>electrons &gt; protons</td><td>Gained one or more electrons</td></tr>\n<tr><td><b>Cation</b></td><td>Positive</td><td>electrons &lt; protons</td><td>Lost one or more electrons</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Very important</b><ul>\n<li>Ions are <b>NEVER</b> created by gaining or losing protons.</li>\n<li>Adding or removing protons changes the <b>element type</b>.</li>\n</ul></div>\n\n<h3>Chemical symbol</h3>\n<ul>\n<li>Every element has a unique symbol: one capital letter, or two letters (one capital, one lowercase). For example: carbon <b>C</b>, sodium <b>Na</b>, magnesium <b>Mg</b>, chlorine <b>Cl</b>.</li>\n</ul>\n<div class=\"formula\">ᵃ<sub>b</sub>Xᶜ &nbsp;→&nbsp; a = mass number (top left) · b = atomic number (bottom left) · c = charge (top right)</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Symbol</th><th>Protons</th><th>Neutrons</th><th>Electrons</th></tr>\n<tr><td>¹²₆X</td><td>6</td><td>12 − 6 = 6</td><td>6</td></tr>\n<tr><td>³⁵₁₇X⁻¹</td><td>17</td><td>35 − 17 = 18</td><td>17 + 1 = 18</td></tr>\n<tr><td>²⁴₁₂X²⁺</td><td>12</td><td>24 − 12 = 12</td><td>12 − 2 = 10</td></tr></table></div>\n<p>Sometimes the atomic number is omitted (but not the mass number), because it can always be found in the periodic table from the symbol. For example: <b>²⁴Mg²⁺</b>.</p>\n\n<h3>Three formulas to remember</h3>\n<div class=\"formula\">protons = Z (the atomic number)<br>neutrons = A − Z (mass number minus atomic number)<br>electrons = Z − charge</div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Electrons are <b>not</b> counted in the mass number (their mass is negligible).</li>\n<li>The charge is a <b>result</b>: a 3− charge = gained 3 electrons (electrons are negative), a 2+ charge = lost 2 electrons. When asked for \"the most electrons\", choose the most negative charge.</li>\n<li>Atoms with the same mass number but a different charge (for example ³²S and ³²S²⁻) are <b>not isotopes</b>: it is the same atom and one of them is an ion.</li>\n<li>Isotopes have the same symbol and the same atomic number. ¹⁴C and ¹⁴N are different elements.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Two parts of the atom",
+   "Nucleus (protons + neutrons)\nOrbitals / electron cloud (electrons)"
+  ],
+  [
+   "Proton",
+   "In the nucleus. Positive charge, significant mass"
+  ],
+  [
+   "Neutron",
+   "In the nucleus. Neutral (no charge), significant mass"
+  ],
+  [
+   "Electron",
+   "In the orbitals (electron cloud). Negative charge, negligible mass"
+  ],
+  [
+   "Sub-atomic particles",
+   "Protons, neutrons and electrons"
+  ],
+  [
+   "What determines the element type?",
+   "The number of protons (all H atoms: 1, all C atoms: 6, all I atoms: 53)"
+  ],
+  [
+   "Atomic number = nuclear charge = ?",
+   "The number of protons in the atom"
+  ],
+  [
+   "Mass number",
+   "Number of protons + number of neutrons (electrons are not counted)"
+  ],
+  [
+   "Number of neutrons",
+   "Mass number − atomic number (A − Z)"
+  ],
+  [
+   "Isotopes",
+   "Same element (same atomic number, same protons) but different mass number (different neutrons)\nExample: protium, deuterium, tritium (0, 1, 2 neutrons)"
+  ],
+  [
+   "Neutral atom",
+   "Number of electrons = number of protons"
+  ],
+  [
+   "Ion",
+   "An atom whose number of electrons differs from its number of protons"
+  ],
+  [
+   "Anion vs. cation",
+   "Anion: negative, more electrons than protons (gained e⁻)\nCation: positive, fewer electrons than protons (lost e⁻)"
+  ],
+  [
+   "Can protons be gained or lost to form an ion?",
+   "Never. Changing the number of protons changes the element"
+  ],
+  [
+   "Chemical symbol rules",
+   "One capital letter, or a capital plus a lowercase letter (C, Na, Mg, Cl)"
+  ],
+  [
+   "Reading ᵃ_bXᶜ",
+   "a (top left) = mass number\nb (bottom left) = atomic number\nc (top right) = charge"
+  ],
+  [
+   "Electrons from the symbol",
+   "Electrons = atomic number − charge\n(Cl⁻: 17 + 1 = 18; Mg²⁺: 12 − 2 = 10)"
+  ],
+  [
+   "Why is the atomic number sometimes omitted (e.g. ²⁴Mg²⁺)?",
+   "It can always be found in the periodic table from the chemical symbol"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "How many protons are there in one atom of nickel?",
+   "o": [
+    "59",
+    "31",
+    "42",
+    "28"
+   ],
+   "a": 3,
+   "e": "ניקל (Ni) הוא יסוד מספר 28 בטבלה המחזורית. המספר האטומי שווה למספר הפרוטונים, ולכן באטום ניקל יש 28 פרוטונים.",
+   "eEn": "Nickel (Ni) is element number 28 in the periodic table. The atomic number equals the number of protons, so a nickel atom has 28 protons."
+  },
+  {
+   "q": "An atom containing 47 protons, 47 electrons, and 60 neutrons has a mass number of:",
+   "o": [
+    "107",
+    "13",
+    "47",
+    "60",
+    "154"
+   ],
+   "a": 0,
+   "e": "מספר מסה = פרוטונים + נייטרונים = 47 + 60 = 107. מספר האלקטרונים אינו משפיע על מספר המסה.",
+   "eEn": "Mass number = protons + neutrons = 47 + 60 = 107. The number of electrons does not affect the mass number."
+  },
+  {
+   "q": "Which atom has the smallest number of neutrons?",
+   "o": [
+    "fluorine-19",
+    "nitrogen-14",
+    "oxygen-16",
+    "carbon-14",
+    "neon-20"
+   ],
+   "a": 1,
+   "e": "נייטרונים = מספר מסה פחות מספר אטומי. פחמן-14: 14−6 = 8. חנקן-14: 14−7 = 7. חמצן-16: 16−8 = 8. פלואור-19: 19−9 = 10. ניאון-20: 20−10 = 10. לחנקן-14 הכי מעט נייטרונים (7).",
+   "eEn": "Neutrons = mass number − atomic number. Carbon-14: 14−6 = 8. Nitrogen-14: 14−7 = 7. Oxygen-16: 16−8 = 8. Fluorine-19: 19−9 = 10. Neon-20: 20−10 = 10. Nitrogen-14 has the fewest neutrons (7)."
+  },
+  {
+   "q": "An isotope with 15 protons and 17 neutrons will have which symbol?",
+   "o": [
+    "¹⁷₁₅P",
+    "³²₁₇P",
+    "¹⁷₁₅Cl",
+    "³²₁₇Cl",
+    "³²₁₅P"
+   ],
+   "a": 4,
+   "e": "15 פרוטונים פירושו יסוד מספר 15, זרחן (P). מספר מסה = 15 + 17 = 32. לכן הסמל הוא ³²₁₅P.",
+   "eEn": "15 protons means element number 15, phosphorus (P). Mass number = 15 + 17 = 32. So the symbol is ³²₁₅P."
+  },
+  {
+   "q": "Which of the following represents a pair of isotopes?",
+   "o": [
+    "¹₁H, ²₁H",
+    "³²₁₆S, ³²₁₆S²⁻",
+    "¹⁴₆C, ¹⁴₇N",
+    "O₂, O₃"
+   ],
+   "a": 0,
+   "e": "איזוטופים הם אטומים של אותו יסוד עם מספר מסה שונה. ¹₁H ו-²₁H הם איזוטופים של מימן. ב-(א) אלה שני יסודות שונים. ב-(ג) לשני האטומים אותו מספר מסה (אחד ניטרלי ואחד יון), ולכן הם אינם איזוטופים. ב-(ד) אלה מולקולות ולא אטומים.",
+   "eEn": "Isotopes are atoms of the same element with different mass numbers. ¹₁H and ²₁H are isotopes of hydrogen. In the first pair the atoms are different elements. In the third pair both atoms have the same mass number (one is neutral, one is an ion), so they are not isotopes. The last pair are molecules, not atoms."
+  },
+  {
+   "q": "Of the following, ________ contains the greatest number of electrons.",
+   "o": [
+    "P²⁺",
+    "P²⁻",
+    "P³⁺",
+    "P³⁻"
+   ],
+   "a": 3,
+   "e": "כולם יונים של זרחן, והמספר בפינה הימנית-עליונה הוא המטען. לאלקטרון מטען שלילי: מטען 3+ פירושו איבוד 3 אלקטרונים, 2− פירושו קבלת 2, 3− פירושו קבלת 3, ו-2+ פירושו איבוד 2. ב-P³⁻ יש הכי הרבה אלקטרונים.",
+   "eEn": "All are ions of phosphorus, and the number at the top right is the charge. Electrons are negative: 3+ means 3 electrons lost, 2− means 2 gained, 3− means 3 gained, and 2+ means 2 lost. P³⁻ has the greatest number of electrons."
+  },
+  {
+   "q": "How many total electrons are in the Li⁺ ion?",
+   "o": [
+    "7",
+    "2",
+    "4",
+    "3",
+    "8"
+   ],
+   "a": 1,
+   "e": "ליתיום הוא יסוד מספר 3, ולכן יש לו 3 פרוטונים, ובאטום ניטרלי גם 3 אלקטרונים. ל-Li⁺ מטען 1+, כלומר איבד אלקטרון אחד, ולכן יש בו 2 אלקטרונים.",
+   "eEn": "Lithium is element number 3, so it has 3 protons, and a neutral atom also has 3 electrons. Li⁺ has a +1 charge, meaning it lost one electron, so it has 2 electrons."
+  },
+  {
+   "q": "Which of the following atoms, isotopes or ions contains 23 protons, 18 electrons and 27 neutrons?",
+   "o": [
+    "⁴⁵Co⁵⁺",
+    "⁵⁰V⁵⁻",
+    "⁴¹Kr⁵⁻",
+    "⁵⁰V⁵⁺",
+    "⁵⁰Kr"
+   ],
+   "a": 3,
+   "e": "23 פרוטונים חייב להיות יסוד מספר 23, ונדיום (V). עם 27 נייטרונים מספר המסה הוא 50 (23 + 27). יש רק 18 אלקטרונים, כלומר איבד 5 אלקטרונים והמטען הוא 5+ (ולא 5−). זהו היון ⁵⁰V⁵⁺.",
+   "eEn": "23 protons must be element number 23, vanadium (V). With 27 neutrons the mass number is 50 (23 + 27). It has only 18 electrons, so it lost 5 electrons and the charge is 5+ (NOT 5−). This is the ⁵⁰V⁵⁺ ion."
+  },
+  {
+   "q": "The total sum of protons, neutrons and electrons in the ⁵²₂₄Cr atom is:",
+   "o": [
+    "100",
+    "55",
+    "76",
+    "74"
+   ],
+   "a": 2,
+   "e": "52 הוא מספר המסה, כלומר פרוטונים + נייטרונים. בנוסף יש 24 אלקטרונים (אטום ניטרלי, אלקטרונים = פרוטונים). בסך הכל 52 + 24 = 76.",
+   "eEn": "52 is the mass number = protons + neutrons. In addition there are 24 electrons (the atom is neutral, so electrons = protons). Altogether: 52 + 24 = 76."
+  },
+  {
+   "q": "Which particle determines the identity (element type) of an atom?",
+   "o": [
+    "The electron",
+    "The neutron",
+    "The proton",
+    "The neutron and the electron together"
+   ],
+   "a": 2,
+   "e": "מספר הפרוטונים (המספר האטומי) קובע איזה יסוד האטום. שינוי במספר הנייטרונים יוצר איזוטופ, ושינוי במספר האלקטרונים יוצר יון, ושניהם נשארים אותו יסוד.",
+   "eEn": "The number of protons (the atomic number) determines which element the atom is. Changing the number of neutrons creates an isotope and changing the number of electrons creates an ion; both remain the same element."
+  },
+  {
+   "q": "Which statement about an anion is correct?",
+   "o": [
+    "It has more protons than electrons",
+    "It has more electrons than protons",
+    "It was formed by gaining protons",
+    "It was formed by losing electrons"
+   ],
+   "a": 1,
+   "e": "אניון הוא יון שלילי: האטום קיבל אלקטרונים, ולכן יש בו יותר אלקטרונים מפרוטונים. מספר הפרוטונים לא משתנה כשנוצר יון.",
+   "eEn": "An anion is a negative ion: the atom gained electrons, so it has more electrons than protons. The number of protons does not change when an ion forms."
+  },
+  {
+   "q": "Two atoms have the same atomic number but different mass numbers. They are:",
+   "o": [
+    "Isotopes of the same element",
+    "Atoms with the same number of neutrons",
+    "Atoms of different elements",
+    "Ions of the same element"
+   ],
+   "a": 0,
+   "e": "אותו מספר אטומי (אותו יסוד) עם מספר מסה שונה הוא בדיוק ההגדרה של איזוטופים: אותו מספר פרוטונים ומספר נייטרונים שונה.",
+   "eEn": "The same atomic number (same element) with a different mass number is exactly the definition of isotopes: the same number of protons and a different number of neutrons."
+  },
+  {
+   "q": "The number of protons, neutrons and electrons in ²⁴₁₂Mg²⁺ is, respectively:",
+   "o": [
+    "24, 12, 10",
+    "12, 10, 12",
+    "12, 12, 14",
+    "12, 12, 10"
+   ],
+   "a": 3,
+   "e": "פרוטונים = המספר האטומי = 12. נייטרונים = 24 − 12 = 12. אלקטרונים = 12 − 2 = 10, כי המטען 2+ פירושו איבוד שני אלקטרונים.",
+   "eEn": "Protons = the atomic number = 12. Neutrons = 24 − 12 = 12. Electrons = 12 − 2 = 10, because a 2+ charge means two electrons were lost."
+  }
+ ],
+ "exam": [
+  {
+   "q": "How many protons are there in one atom of strontium?",
+   "o": [
+    "88",
+    "36",
+    "38",
+    "50"
+   ],
+   "a": 2,
+   "e": "סטרונציום (Sr) הוא יסוד מספר 38 בטבלה המחזורית, והמספר האטומי הוא מספר הפרוטונים. המספר 88 הוא מספר מסה אפשרי, ו-36 הוא קריפטון.",
+   "eEn": "Strontium (Sr) is element number 38 in the periodic table, and the atomic number is the number of protons. 88 is a possible mass number, and 36 is krypton."
+  },
+  {
+   "q": "An atom has 29 protons, 29 electrons and 34 neutrons. Its mass number is:",
+   "o": [
+    "58",
+    "63",
+    "92",
+    "29"
+   ],
+   "a": 1,
+   "e": "מספר מסה = פרוטונים + נייטרונים = 29 + 34 = 63. האלקטרונים לא נספרים (92 הוא הסכום של כל שלושת החלקיקים).",
+   "eEn": "Mass number = protons + neutrons = 29 + 34 = 63. Electrons are not counted (92 is the sum of all three particles)."
+  },
+  {
+   "q": "Which atom has the largest number of neutrons?",
+   "o": [
+    "boron-11",
+    "carbon-14",
+    "fluorine-19",
+    "oxygen-17",
+    "neon-22"
+   ],
+   "a": 4,
+   "e": "נייטרונים = מספר מסה פחות מספר אטומי. בור-11: 11−5 = 6. פחמן-14: 14−6 = 8. חמצן-17: 17−8 = 9. פלואור-19: 19−9 = 10. ניאון-22: 22−10 = 12. לניאון-22 הכי הרבה נייטרונים.",
+   "eEn": "Neutrons = mass number − atomic number. Boron-11: 11−5 = 6. Carbon-14: 14−6 = 8. Oxygen-17: 17−8 = 9. Fluorine-19: 19−9 = 10. Neon-22: 22−10 = 12. Neon-22 has the most neutrons."
+  },
+  {
+   "q": "An isotope with 20 protons and 22 neutrons will have which symbol?",
+   "o": [
+    "⁴²₂₀Ca",
+    "²²₂₀Ca",
+    "⁴²₂₂Ti",
+    "⁴⁰₂₀Ca"
+   ],
+   "a": 0,
+   "e": "20 פרוטונים פירושו יסוד מספר 20, סידן (Ca). מספר מסה = 20 + 22 = 42. הסמל הוא ⁴²₂₀Ca. בתשובה ⁴²₂₂Ti המספר האטומי 22 הוא של טיטניום, ובתשובה ⁴⁰₂₀Ca יש 20 נייטרונים.",
+   "eEn": "20 protons means element number 20, calcium (Ca). Mass number = 20 + 22 = 42. The symbol is ⁴²₂₀Ca. In ⁴²₂₂Ti the atomic number 22 belongs to titanium, and ⁴⁰₂₀Ca has 20 neutrons."
+  },
+  {
+   "q": "Which of the following is a pair of isotopes?",
+   "o": [
+    "¹²₆C, ¹³₆C",
+    "H₂, H₂O",
+    "²³₁₁Na, ²⁴₁₂Mg",
+    "¹⁶₈O, ¹⁶₈O²⁻"
+   ],
+   "a": 0,
+   "e": "פחמן-12 ופחמן-13 הם אותו יסוד (6 פרוטונים) עם מספר מסה שונה. ב-(ב) האטומים הם אותו אטום, אחד ניטרלי ואחד יון. ב-(ג) אלה שני יסודות שונים. ב-(ד) אלה מולקולות.",
+   "eEn": "Carbon-12 and carbon-13 are the same element (6 protons) with different mass numbers. In the second pair both are the same atom, one neutral and one an ion. The third pair are two different elements. The last pair are molecules."
+  },
+  {
+   "q": "Of the following, ________ contains the smallest number of electrons.",
+   "o": [
+    "S²⁺",
+    "S²⁻",
+    "S⁴⁺",
+    "S"
+   ],
+   "a": 2,
+   "e": "לגופרית 16 פרוטונים. מטען שלילי אומר קבלת אלקטרונים ומטען חיובי איבוד אלקטרונים: S²⁻ יש 18, S יש 16, S²⁺ יש 14 ו-S⁴⁺ יש 12. ב-S⁴⁺ הכי מעט אלקטרונים.",
+   "eEn": "Sulfur has 16 protons. A negative charge means electrons gained and a positive charge means electrons lost: S²⁻ has 18, S has 16, S²⁺ has 14 and S⁴⁺ has 12. S⁴⁺ has the fewest electrons."
+  },
+  {
+   "q": "How many electrons are in the Mg²⁺ ion?",
+   "o": [
+    "2",
+    "14",
+    "12",
+    "10"
+   ],
+   "a": 3,
+   "e": "מגנזיום הוא יסוד מספר 12, ולכן 12 פרוטונים ובאטום ניטרלי 12 אלקטרונים. המטען 2+ פירושו איבוד שני אלקטרונים, ולכן ב-Mg²⁺ יש 10 אלקטרונים.",
+   "eEn": "Magnesium is element number 12, so it has 12 protons and, as a neutral atom, 12 electrons. A 2+ charge means two electrons were lost, so Mg²⁺ has 10 electrons."
+  },
+  {
+   "q": "Which of the following contains 16 protons, 18 electrons and 16 neutrons?",
+   "o": [
+    "³²₁₆S²⁻",
+    "³²₁₆S²⁺",
+    "³²₁₈Ar",
+    "³⁴₁₆S²⁻"
+   ],
+   "a": 0,
+   "e": "16 פרוטונים הם גופרית (S). עם 16 נייטרונים מספר המסה הוא 32. יש 18 אלקטרונים, שניים יותר מהפרוטונים, ולכן המטען 2−. זה ³²₁₆S²⁻. ב-³⁴S יש 18 נייטרונים, וארגון הוא יסוד אחר.",
+   "eEn": "16 protons is sulfur (S). With 16 neutrons the mass number is 32. There are 18 electrons, two more than the protons, so the charge is 2−. This is ³²₁₆S²⁻. ³⁴S has 18 neutrons, and argon is a different element."
+  },
+  {
+   "q": "Which statement is correct?",
+   "o": [
+    "Changing the number of protons changes the element, while changing the number of electrons forms an ion",
+    "Isotopes of an element differ in their number of electrons",
+    "Gaining neutrons turns an atom into an anion",
+    "Losing protons turns an atom into a cation"
+   ],
+   "a": 0,
+   "e": "שינוי במספר הפרוטונים הופך לאטום של יסוד אחר, ושינוי במספר האלקטרונים יוצר יון. נייטרונים לא משפיעים על המטען, פרוטונים אף פעם לא נוספים או מוסרים כדי ליצור יון, ואיזוטופים נבדלים במספר הנייטרונים.",
+   "eEn": "Changing the number of protons gives an atom of a different element, and changing the number of electrons forms an ion. Neutrons do not affect the charge, protons are never added or removed to make an ion, and isotopes differ in their number of neutrons."
+  },
+  {
+   "q": "What is the total number of protons, neutrons and electrons in the ⁴⁰₂₀Ca²⁺ ion?",
+   "o": [
+    "62",
+    "40",
+    "58",
+    "60"
+   ],
+   "a": 2,
+   "e": "פרוטונים = 20. נייטרונים = 40 − 20 = 20. אלקטרונים = 20 − 2 = 18. סך הכל 20 + 20 + 18 = 58. התשובה 60 מתאימה לאטום ניטרלי.",
+   "eEn": "Protons = 20. Neutrons = 40 − 20 = 20. Electrons = 20 − 2 = 18. Total 20 + 20 + 18 = 58. The answer 60 would be a neutral atom."
+  },
+  {
+   "q": "In the symbol ³⁵₁₇Cl⁻, the number 35 represents the:",
+   "o": [
+    "Number of electrons",
+    "Charge of the ion",
+    "Mass number (protons + neutrons)",
+    "Atomic number"
+   ],
+   "a": 2,
+   "e": "המספר למעלה משמאל הוא מספר המסה, פרוטונים ועוד נייטרונים. המספר האטומי (17) כתוב למטה משמאל, והמטען כתוב למעלה מימין.",
+   "eEn": "The number at the top left is the mass number, protons plus neutrons. The atomic number (17) is written at the bottom left, and the charge is written at the top right."
+  },
+  {
+   "q": "Which two particles account for nearly all of the mass of an atom?",
+   "o": [
+    "Neutrons and electrons",
+    "Protons and electrons",
+    "Protons and neutrons",
+    "Electrons only"
+   ],
+   "a": 2,
+   "e": "לפרוטונים ולנייטרונים מסה משמעותית, ולאלקטרונים מסה זניחה. לכן כמעט כל מסת האטום נמצאת בגרעין.",
+   "eEn": "Protons and neutrons have significant mass, while electrons have negligible mass. So nearly all of the atom’s mass is in the nucleus."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה חלקיק תת-אטומי?",
+    "bins": {
+     "p": "Proton",
+     "n": "Neutron",
+     "e": "Electron"
+    },
+    "items": [
+     [
+      "Positive charge",
+      "p"
+     ],
+     [
+      "No charge",
+      "n"
+     ],
+     [
+      "Negative charge",
+      "e"
+     ],
+     [
+      "Found in the electron cloud",
+      "e",
+      "האלקטרונים נמצאים באורביטלים סביב הגרעין."
+     ],
+     [
+      "Its number is the atomic number",
+      "p",
+      "מספר הפרוטונים קובע את סוג היסוד."
+     ],
+     [
+      "Number differs between isotopes",
+      "n",
+      "איזוטופים נבדלים במספר הנייטרונים."
+     ],
+     [
+      "Negligible mass",
+      "e"
+     ],
+     [
+      "Gained or lost when an ion forms",
+      "e",
+      "יון נוצר מקבלה או איבוד של אלקטרונים, אף פעם לא של פרוטונים."
+     ],
+     [
+      "Neutral particle in the nucleus",
+      "n"
+     ],
+     [
+      "Equals the nuclear charge",
+      "p"
+     ],
+     [
+      "Number equals the protons in a neutral atom",
+      "e"
+     ]
+    ]
+   },
+   {
+    "t": "קטיון, אניון או אטום ניטרלי?",
+    "bins": {
+     "cat": "Cation",
+     "an": "Anion",
+     "neu": "Neutral atom"
+    },
+    "items": [
+     [
+      "11 protons, 10 electrons",
+      "cat",
+      "פחות אלקטרונים מפרוטונים: מטען חיובי."
+     ],
+     [
+      "8 protons, 10 electrons",
+      "an",
+      "יותר אלקטרונים מפרוטונים: מטען שלילי."
+     ],
+     [
+      "6 protons, 6 electrons",
+      "neu"
+     ],
+     [
+      "26 protons, 23 electrons",
+      "cat",
+      "מטען 3+."
+     ],
+     [
+      "17 protons, 18 electrons",
+      "an"
+     ],
+     [
+      "7 protons, 10 electrons",
+      "an",
+      "מטען 3−."
+     ],
+     [
+      "20 protons, 18 electrons",
+      "cat"
+     ],
+     [
+      "10 protons, 10 electrons",
+      "neu"
+     ],
+     [
+      "13 protons, 10 electrons",
+      "cat"
+     ],
+     [
+      "35 protons, 36 electrons",
+      "an"
+     ]
+    ]
+   },
+   {
+    "t": "מה המספר מייצג בסמל ᵃ_bXᶜ?",
+    "bins": {
+     "a": "Mass number (top left)",
+     "b": "Atomic number (bottom left)",
+     "c": "Charge (top right)"
+    },
+    "items": [
+     [
+      "35 in ³⁵₁₇Cl⁻",
+      "a"
+     ],
+     [
+      "17 in ³⁵₁₇Cl⁻",
+      "b"
+     ],
+     [
+      "1− in ³⁵₁₇Cl⁻",
+      "c"
+     ],
+     [
+      "24 in ²⁴₁₂Mg²⁺",
+      "a",
+      "מספר מסה = פרוטונים + נייטרונים."
+     ],
+     [
+      "12 in ²⁴₁₂Mg²⁺",
+      "b",
+      "המספר האטומי הוא מספר הפרוטונים."
+     ],
+     [
+      "2+ in ²⁴₁₂Mg²⁺",
+      "c",
+      "המטען מראה שהאטום איבד שני אלקטרונים."
+     ],
+     [
+      "6 in ¹²₆C",
+      "b"
+     ],
+     [
+      "12 in ¹²₆C",
+      "a"
+     ],
+     [
+      "3− in ³¹₁₅P³⁻",
+      "c"
+     ],
+     [
+      "31 in ³¹₁₅P³⁻",
+      "a"
+     ],
+     [
+      "15 in ³¹₁₅P³⁻",
+      "b"
+     ]
+    ]
+   },
+   {
+    "t": "האם זה זוג איזוטופים?",
+    "bins": {
+     "iso": "Isotopes of the same element",
+     "no": "Not isotopes"
+    },
+    "items": [
+     [
+      "¹H and ²H",
+      "iso"
+     ],
+     [
+      "¹²C and ¹⁴C",
+      "iso"
+     ],
+     [
+      "³⁵Cl and ³⁷Cl",
+      "iso"
+     ],
+     [
+      "¹⁴C and ¹⁴N",
+      "no",
+      "אותו מספר מסה אבל יסודות שונים (6 ו-7 פרוטונים)."
+     ],
+     [
+      "³²S and ³²S²⁻",
+      "no",
+      "אותו אטום, אחד ניטרלי ואחד יון. מספר הנייטרונים זהה."
+     ],
+     [
+      "¹⁶O and ¹⁸O",
+      "iso"
+     ],
+     [
+      "²³Na and ²⁴Mg",
+      "no"
+     ],
+     [
+      "⁴⁰Ar and ⁴⁰Ca",
+      "no"
+     ],
+     [
+      "²³⁵U and ²³⁸U",
+      "iso"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "לקרוא סמל כימי ולמצוא את החלקיקים",
+    "steps": [
+     "Identify the element from the symbol",
+     "Protons = atomic number (Z)",
+     "Neutrons = mass number (A) − Z",
+     "Electrons = Z − charge",
+     "Check: a neutral atom has electrons = protons"
+    ],
+    "note": "לפי הסדר הזה אפשר לפתור כל שאלה על חלקיקים תת-אטומיים."
+   }
+  ]
+ }
+}

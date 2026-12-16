@@ -1,0 +1,398 @@
+{
+ "id": "plantcell",
+ "subject": "bio",
+ "group": "cell",
+ "title": "תא הצמח",
+ "en": "2.4 The Plant Cell",
+ "summary": "\n<h3>מה מיוחד בתא הצמח?</h3>\n<p>תא איקריוטי עם שלושה אברונים מיוחדים: <b>Cell wall</b> (דופן), <b>Central vacuole</b> (חלולית מרכזית) ו-<b>Plastids</b> (פלסטידים, למשל כלורופלסטים).</p>\n\n<h3>דופן התא</h3>\n<ul>\n<li>לכל תאי הצמח יש דופן, <b>מחוץ לקרום התא</b>.</li>\n<li>נותנת תמיכה מבנית, מגינה מלחץ מכני ו<b>מונעת התפוצצות</b> כשהלחץ ההידרוסטטי עולה.</li>\n<li><b>Primary cell wall</b> – בכל תאי הצמח. מכילה סיבי <b>cellulose</b> (פולימר של גלוקוז), שה-microfibrils שלהם מוחזקים יחד בחומרים שאינם צלולוזה.</li>\n<li><b>Secondary cell wall</b> – רק בחלק מתאי העצה, <b>בתוך</b> הדופן הראשונית, עם עוד יותר צלולוזה.</li>\n<li><b>Middle lamella</b> – שכבה של חומרים דביקים <b>בין תאים סמוכים</b>.</li>\n<li><b>Plasmodesmata</b> – תעלות שעוברות דרך הדופן ומחברות את הציטופלזמה של תאים סמוכים; מאפשרות מעבר ישיר של מים ומומסים קטנים.</li>\n</ul>\n\n<h3>החלולית המרכזית</h3>\n<ul>\n<li>בתא צמח בוגר יש חלולית מרכזית <b>אחת גדולה</b> – עד <b>80%</b> מנפח התא.</li>\n<li>מוקפת בקרום מיוחד בשם <b>tonoplast</b>.</li>\n<li>מים נכנסים אליה באוסמוזה ויוצרים <b>turgor pressure</b> (לחץ טורגור).</li>\n<li>תפקידים: חוזק מכני ושמירה על צורת התא · ויסות <b>pH</b> · אחסון מלחים, מינרלים ופיגמנטים (בזרעים ופירות – גם חלבונים) · אחסון ופירוק פסולת ואברונים פגועים.</li>\n</ul>\n\n<h3>פלסמוליזה</h3>\n<ul>\n<li>תאי צמח <b>מעדיפים סביבה היפוטונית</b>: המים נכנסים ← לחץ טורגור ← מצב <b>turgid</b>.</li>\n<li><b>Plasmolysis</b> – הצמח מאבד מים באוסמוזה בסביבה <b>היפרטונית</b> (לרוב מחוסר השקיה). החלולית מתכווצת והקרום עלול להתנתק מהדופן.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Concave plasmolysis</th><th>Convex plasmolysis</th></tr>\n<tr><td>חומרה</td><td><b>חלקית</b> – נוצרים כיסים קעורים בקרום</td><td><b>חמורה</b> – הקרום מתכווץ לצורה קמורה ומתנתק לגמרי מהדופן</td></tr>\n<tr><td>הפיכות</td><td><b>הפיכה</b></td><td><b>לא הפיכה</b>, ובדרך כלל קטלנית</td></tr></table></div>\n\n<h3>פלסטידים</h3>\n<ul>\n<li>אברונים עם <b>קרום כפול</b> בתאי צמחים ואצות, אחראים על <b>ייצור ואחסון מזון</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>פלסטיד</th><th>מה הוא עושה</th></tr>\n<tr><td><b>Chloroplasts</b></td><td><b>צבעוניים</b>; שם מתרחשת הפוטוסינתזה</td></tr>\n<tr><td><b>Leucoplasts</b></td><td><b>חסרי צבע</b>; אחסון עמילן, שומנים וחלבונים. בעיקר בחלקים שאינם מבצעים פוטוסינתזה (שורשים)</td></tr>\n<tr><td>· <b>Amyloplasts</b></td><td>מייצרים ומאחסנים <b>עמילן</b></td></tr>\n<tr><td>· <b>Proteinoplasts</b></td><td>מאחסנים <b>חלבונים</b> (בדרך כלל בזרעים)</td></tr>\n<tr><td>· <b>Elaioplasts</b></td><td>מייצרים ומאחסנים <b>חומצות שומן, שמנים</b> וליפידים</td></tr></table></div>\n<div class=\"tip\">טריק: <b>Amylo</b> = עמילן (amylase מפרק עמילן) · <b>Protein</b>o = חלבון · <b>Elaio</b> = שמן (elaion ביוונית = שמן זית).</div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>הדופן נמצאת <b>מחוץ</b> לקרום, לא במקומו – לתא צמח יש גם קרום וגם דופן.</li>\n<li>Secondary wall נמצאת <b>בתוך</b> הדופן הראשונית, ורק בחלק מהתאים.</li>\n<li>Middle lamella = דבק בין תאים; plasmodesmata = תעלות בין תאים.</li>\n<li>Tonoplast הוא קרום החלולית, לא קרום התא.</li>\n<li>תאי צמח מעדיפים סביבה <b>היפוטונית</b> (בניגוד לתאי בעלי חיים, שעלולים להתפוצץ בה).</li>\n<li>Concave = הפיכה; convex = לא הפיכה.</li>\n<li>Leucoplasts חסרי צבע; chloroplasts צבעוניים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is special about a plant cell?</h3>\n<p>A eukaryotic cell with three special organelles: the <b>cell wall</b>, the <b>central vacuole</b> and <b>plastids</b> (e.g. chloroplasts).</p>\n\n<h3>The cell wall</h3>\n<ul>\n<li>All plant cells have a cell wall, <b>outside the cell membrane</b>.</li>\n<li>It gives structural support, protects against mechanical stress and <b>prevents bursting</b> when hydrostatic pressure rises.</li>\n<li><b>Primary cell wall</b> – in all plant cells. Contains <b>cellulose</b> fibers (a glucose polymer), whose microfibrils are held together by non-cellulose substances.</li>\n<li><b>Secondary cell wall</b> – only in some woody cells, <b>inside</b> the primary wall, with even more cellulose.</li>\n<li><b>Middle lamella</b> – a layer of adhesive substances <b>between adjacent cells</b>.</li>\n<li><b>Plasmodesmata</b> – channels through the wall connecting the cytoplasm of adjacent cells; allow direct exchange of water and small solutes.</li>\n</ul>\n\n<h3>The central vacuole</h3>\n<ul>\n<li>A mature plant cell has <b>one large</b> central vacuole – up to <b>80%</b> of the cell volume.</li>\n<li>It is surrounded by a special membrane, the <b>tonoplast</b>.</li>\n<li>Water enters by osmosis and creates <b>turgor pressure</b>.</li>\n<li>Roles: mechanical strength and cell shape · regulating <b>pH</b> · storing salts, minerals and pigments (in seeds and fruit – also proteins) · storing and breaking down waste and damaged organelles.</li>\n</ul>\n\n<h3>Plasmolysis</h3>\n<ul>\n<li>Plant cells <b>prefer a hypotonic environment</b>: water enters → turgor pressure → a <b>turgid</b> state.</li>\n<li><b>Plasmolysis</b> – the plant loses water by osmosis in a <b>hypertonic</b> environment (often from lack of watering). The vacuole shrinks and the membrane may detach from the wall.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Concave plasmolysis</th><th>Convex plasmolysis</th></tr>\n<tr><td>Severity</td><td><b>Partial</b> – concave pockets form in the membrane</td><td><b>Severe</b> – the membrane shrinks to a convex shape and fully detaches from the wall</td></tr>\n<tr><td>Reversible?</td><td><b>Reversible</b></td><td><b>Not reversible</b>, typically fatal</td></tr></table></div>\n\n<h3>Plastids</h3>\n<ul>\n<li><b>Double-membrane</b> organelles in plant and algal cells, responsible for <b>producing and storing food</b>.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Plastid</th><th>What it does</th></tr>\n<tr><td><b>Chloroplasts</b></td><td><b>Pigmented</b>; site of photosynthesis</td></tr>\n<tr><td><b>Leucoplasts</b></td><td><b>Colorless</b>; store starch, lipids and proteins. Mainly in non-photosynthetic parts (roots)</td></tr>\n<tr><td>· <b>Amyloplasts</b></td><td>Synthesize and store <b>starch</b></td></tr>\n<tr><td>· <b>Proteinoplasts</b></td><td>Store <b>proteins</b> (usually in seeds)</td></tr>\n<tr><td>· <b>Elaioplasts</b></td><td>Synthesize and store <b>fatty acids, oils</b> and lipids</td></tr></table></div>\n<div class=\"tip\">Trick: <b>Amylo</b> = starch (amylase digests starch) · <b>Protein</b>o = protein · <b>Elaio</b> = oil (Greek elaion = olive oil).</div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>The wall is <b>outside</b> the membrane, not instead of it – a plant cell has both.</li>\n<li>The secondary wall is <b>inside</b> the primary wall, and only in some cells.</li>\n<li>Middle lamella = glue between cells; plasmodesmata = channels between cells.</li>\n<li>The tonoplast is the vacuole membrane, not the cell membrane.</li>\n<li>Plant cells prefer a <b>hypotonic</b> environment (unlike animal cells, which may burst in it).</li>\n<li>Concave = reversible; convex = not reversible.</li>\n<li>Leucoplasts are colorless; chloroplasts are pigmented.</li>\n</ul></div>",
+ "cards": [
+  [
+   "3 special organelles of plant cells",
+   "Cell wall, central vacuole, plastids"
+  ],
+  [
+   "Functions of the cell wall",
+   "Structural support, protection from mechanical stress, prevents bursting"
+  ],
+  [
+   "Primary cell wall",
+   "In all plant cells; cellulose microfibrils held together by non-cellulose substances"
+  ],
+  [
+   "Secondary cell wall",
+   "In some woody cells, inside the primary wall, with even more cellulose"
+  ],
+  [
+   "Middle lamella",
+   "Adhesive layer between adjacent plant cells"
+  ],
+  [
+   "Plasmodesmata",
+   "Channels through the cell wall connecting the cytoplasm of adjacent cells"
+  ],
+  [
+   "Central vacuole size",
+   "A single large vacuole, up to 80% of the cell volume"
+  ],
+  [
+   "Tonoplast",
+   "The membrane surrounding the central vacuole"
+  ],
+  [
+   "Turgor pressure",
+   "Internal pressure created when water enters the vacuole by osmosis"
+  ],
+  [
+   "Functions of the central vacuole",
+   "Shape and strength, pH regulation, storage (salts, pigments, proteins), breakdown of waste"
+  ],
+  [
+   "Preferred environment of plant cells",
+   "Hypotonic – water flows in and the cell is turgid"
+  ],
+  [
+   "Plasmolysis",
+   "Water loss in a hypertonic environment; the vacuole shrinks and the membrane may detach from the wall"
+  ],
+  [
+   "Concave vs. convex plasmolysis",
+   "Concave: partial, reversible\nConvex: membrane fully detaches, irreversible, usually fatal"
+  ],
+  [
+   "Plastids",
+   "Double-membrane organelles of plants and algae that produce and store food"
+  ],
+  [
+   "Chloroplasts",
+   "Pigmented plastids where photosynthesis takes place"
+  ],
+  [
+   "Leucoplasts",
+   "Colorless plastids for storage, mainly in non-photosynthetic parts such as roots"
+  ],
+  [
+   "Amyloplasts / Proteinoplasts / Elaioplasts",
+   "Store starch / proteins (seeds) / oils and lipids"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of the following is NOT one of the special organelles of plant cells?",
+   "o": [
+    "Centrioles",
+    "Plastids",
+    "Central vacuole",
+    "Cell wall"
+   ],
+   "a": 0,
+   "e": "שלושת האברונים המיוחדים: דופן, חלולית מרכזית ופלסטידים.",
+   "eEn": "The three special organelles: cell wall, central vacuole and plastids."
+  },
+  {
+   "q": "The plant cell wall is located:",
+   "o": [
+    "Between the two membranes of the chloroplast",
+    "Outside the plasma membrane",
+    "Inside the nucleus",
+    "Instead of the plasma membrane"
+   ],
+   "a": 1,
+   "e": "לתא צמח יש גם קרום וגם דופן; הדופן מחוץ לקרום.",
+   "eEn": "A plant cell has both a membrane and a wall; the wall is outside the membrane."
+  },
+  {
+   "q": "The main fibers of the primary cell wall are made of:",
+   "o": [
+    "Chitin",
+    "Keratin",
+    "Cellulose",
+    "Starch"
+   ],
+   "a": 2,
+   "e": "סיבי צלולוזה – פולימר של גלוקוז.",
+   "eEn": "Cellulose fibers – a polymer of glucose."
+  },
+  {
+   "q": "A secondary cell wall:",
+   "o": [
+    "Is found in some woody cells, inside the primary wall",
+    "Lies outside the primary wall",
+    "Is made of lipids",
+    "Is found in all plant cells"
+   ],
+   "a": 0,
+   "e": "רק בחלק מתאי העצה, בתוך הדופן הראשונית, עם יותר צלולוזה.",
+   "eEn": "Only in some woody cells, inside the primary wall, with more cellulose."
+  },
+  {
+   "q": "The layer of adhesive substances between adjacent plant cells is the:",
+   "o": [
+    "Tonoplast",
+    "Middle lamella",
+    "Plasmodesma",
+    "Secondary wall"
+   ],
+   "a": 1,
+   "e": "Middle lamella = שכבת \"דבק\" בין תאים סמוכים.",
+   "eEn": "Middle lamella = a “glue” layer between adjacent cells."
+  },
+  {
+   "q": "Plasmodesmata allow:",
+   "o": [
+    "Direct exchange of water and small solutes between adjacent plant cells",
+    "Photosynthesis",
+    "Cell wall synthesis",
+    "Storage of starch"
+   ],
+   "a": 0,
+   "e": "תעלות דרך הדופן שמחברות את הציטופלזמה של תאים שכנים.",
+   "eEn": "Channels through the wall that connect the cytoplasm of neighboring cells."
+  },
+  {
+   "q": "The membrane surrounding the central vacuole is called the:",
+   "o": [
+    "Plasma membrane",
+    "Tonoplast",
+    "Middle lamella",
+    "Nuclear envelope"
+   ],
+   "a": 1,
+   "e": "Tonoplast – קרום החלולית.",
+   "eEn": "Tonoplast – the vacuole membrane."
+  },
+  {
+   "q": "In a mature plant cell, the central vacuole may take up to:",
+   "o": [
+    "10% of the cell volume",
+    "50% of the cell volume",
+    "30% of the cell volume",
+    "80% of the cell volume"
+   ],
+   "a": 3,
+   "e": "חלולית אחת גדולה – עד 80% מנפח התא.",
+   "eEn": "One large vacuole – up to 80% of the cell volume."
+  },
+  {
+   "q": "Which is NOT a function of the central vacuole?",
+   "o": [
+    "Maintaining cell shape through turgor pressure",
+    "Storing pigments and salts",
+    "Regulating intracellular pH",
+    "Photosynthesis"
+   ],
+   "a": 3,
+   "e": "פוטוסינתזה מתרחשת בכלורופלסטים, לא בחלולית.",
+   "eEn": "Photosynthesis takes place in chloroplasts, not in the vacuole."
+  },
+  {
+   "q": "A plant cell is turgid when placed in:",
+   "o": [
+    "A hypotonic solution",
+    "An isotonic solution only",
+    "Pure salt",
+    "A hypertonic solution"
+   ],
+   "a": 0,
+   "e": "בסביבה היפוטונית מים נכנסים לחלולית ← לחץ טורגור. הדופן מונעת התפוצצות.",
+   "eEn": "In a hypotonic environment water enters the vacuole → turgor pressure. The wall prevents bursting."
+  },
+  {
+   "q": "Plasmolysis occurs when a plant cell:",
+   "o": [
+    "Divides",
+    "Is placed in a hypotonic environment",
+    "Loses water in a hypertonic environment",
+    "Performs photosynthesis"
+   ],
+   "a": 2,
+   "e": "בסביבה היפרטונית המים יוצאים, החלולית מתכווצת והקרום עלול להתנתק מהדופן.",
+   "eEn": "In a hypertonic environment water leaves, the vacuole shrinks and the membrane may detach from the wall."
+  },
+  {
+   "q": "Which statement about convex plasmolysis is correct?",
+   "o": [
+    "It is partial and reversible",
+    "It happens in hypotonic solutions",
+    "The cell wall bursts",
+    "The membrane fully detaches from the wall; it is irreversible and usually fatal"
+   ],
+   "a": 3,
+   "e": "Concave – חלקית והפיכה. Convex – חמורה, לא הפיכה ובדרך כלל קטלנית.",
+   "eEn": "Concave – partial and reversible. Convex – severe, irreversible and usually fatal."
+  },
+  {
+   "q": "Colorless plastids found mainly in roots, used for storage, are:",
+   "o": [
+    "Chloroplasts",
+    "Mitochondria",
+    "Chromoplasts",
+    "Leucoplasts"
+   ],
+   "a": 3,
+   "e": "Leucoplasts – חסרי צבע, לאחסון; בחלקים שלא עושים פוטוסינתזה.",
+   "eEn": "Leucoplasts – colorless, for storage; in parts that do not photosynthesize."
+  },
+  {
+   "q": "Elaioplasts synthesize and store:",
+   "o": [
+    "Oils and other lipids",
+    "Pigments for photosynthesis",
+    "Starch",
+    "Proteins"
+   ],
+   "a": 0,
+   "e": "Amyloplasts – עמילן; proteinoplasts – חלבונים; elaioplasts – שמנים וליפידים.",
+   "eEn": "Amyloplasts – starch; proteinoplasts – proteins; elaioplasts – oils and lipids."
+  },
+  {
+   "q": "Plastids are surrounded by:",
+   "o": [
+    "A double membrane",
+    "No membrane",
+    "A cell wall",
+    "A single membrane"
+   ],
+   "a": 0,
+   "e": "פלסטידים הם אברונים עם קרום כפול.",
+   "eEn": "Plastids are double-membrane organelles."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה חלק בתא הצמח?",
+    "bins": {
+     "w": "Cell wall structures",
+     "v": "Central vacuole",
+     "p": "Plastids"
+    },
+    "items": [
+     [
+      "Cellulose microfibrils",
+      "w"
+     ],
+     [
+      "Middle lamella",
+      "w"
+     ],
+     [
+      "Plasmodesmata",
+      "w"
+     ],
+     [
+      "Secondary wall in woody cells",
+      "w"
+     ],
+     [
+      "Tonoplast",
+      "v"
+     ],
+     [
+      "Up to 80% of the cell volume",
+      "v"
+     ],
+     [
+      "Turgor pressure",
+      "v"
+     ],
+     [
+      "Regulates pH",
+      "v",
+      "החלולית מווסתת את החומציות בתא."
+     ],
+     [
+      "Chloroplasts",
+      "p"
+     ],
+     [
+      "Amyloplasts",
+      "p"
+     ],
+     [
+      "Elaioplasts",
+      "p"
+     ],
+     [
+      "Double membrane, produce and store food",
+      "p"
+     ]
+    ]
+   },
+   {
+    "t": "מה מאחסן הפלסטיד?",
+    "bins": {
+     "ph": "Photosynthesis",
+     "st": "Starch",
+     "pr": "Proteins",
+     "oi": "Oils and lipids"
+    },
+    "items": [
+     [
+      "Chloroplast",
+      "ph"
+     ],
+     [
+      "Pigmented plastid",
+      "ph"
+     ],
+     [
+      "Amyloplast",
+      "st"
+     ],
+     [
+      "Proteinoplast",
+      "pr"
+     ],
+     [
+      "Plastid typical of seeds, storing protein",
+      "pr"
+     ],
+     [
+      "Elaioplast",
+      "oi"
+     ],
+     [
+      "Stores fatty acids",
+      "oi"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג פלסמוליזה?",
+    "bins": {
+     "cc": "Concave (partial)",
+     "cv": "Convex (severe)",
+     "no": "No plasmolysis – turgid"
+    },
+    "items": [
+     [
+      "Concave pockets form in the membrane",
+      "cc"
+     ],
+     [
+      "Reversible after watering",
+      "cc"
+     ],
+     [
+      "Membrane fully detaches from the wall",
+      "cv"
+     ],
+     [
+      "Irreversible, usually fatal",
+      "cv"
+     ],
+     [
+      "Cell in a hypotonic solution",
+      "no",
+      "מים נכנסים – לחץ טורגור."
+     ],
+     [
+      "Vacuole full of water",
+      "no"
+     ]
+    ]
+   }
+  ]
+ }
+}

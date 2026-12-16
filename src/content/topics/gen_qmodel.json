@@ -1,0 +1,527 @@
+{
+ "id": "gen_qmodel",
+ "subject": "chem",
+ "group": "atom",
+ "title": "המודל הקוונטי של האטום",
+ "en": "C1.3 The Quantum Mechanical Model of the Atom",
+ "summary": "\n<h3>היררכיה: שכבה ← תת-שכבה ← אורביטל</h3>\n<p>מטפורת המצגת: <b>שכבה = קומה</b> במלון, <b>תת-שכבה = חדר</b> בקומה, <b>אורביטל = מיטת קומותיים</b>. בכל אורביטל מקסימום <b>2 אלקטרונים</b>.</p>\n\n<h3>שכבות (shells)</h3>\n<ul>\n<li>מסומנות ב-<b>n = 1, 2, 3…</b> (<b>principal quantum number</b>). אנרגיה גדלה ככל שהשכבה רחוקה מהגרעין.</li>\n<li>מקסימום אלקטרונים בשכבה: <b>2n²</b>. כלומר 2, 8, 18, 32.</li>\n</ul>\n\n<h3>תת-שכבות ואורביטלים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תת-שכבה</th><th>l</th><th>אורביטלים</th><th>מקס׳ e⁻</th><th>ml</th><th>צורה</th></tr>\n<tr><td><b>s</b></td><td>0</td><td>1</td><td>2</td><td>0</td><td>כדורית</td></tr>\n<tr><td><b>p</b></td><td>1</td><td>3</td><td>6</td><td>−1, 0, 1</td><td>דמבל</td></tr>\n<tr><td><b>d</b></td><td>2</td><td>5</td><td>10</td><td>−2…2</td><td>מורכבת</td></tr>\n<tr><td><b>f</b></td><td>3</td><td>7</td><td>14</td><td>−3…3</td><td>מורכבת</td></tr></table></div>\n<ul>\n<li>בשכבה n, הערך l נע בין <b>0 ל-n−1</b>. לכן: s מופיעה מ-n=1, <b>p מ-n=2, d מ-n=3, f מ-n=4</b>.</li>\n<li>מספר האורביטלים בשכבה n: <b>n²</b> (למשל n=3 → 9 אורביטלים).</li>\n</ul>\n\n<h3>ארבעת מספרי הקוונט</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מספר</th><th>סימן</th><th>מתאר</th><th>ערכים</th></tr>\n<tr><td>ראשי</td><td>n</td><td>השכבה (גודל)</td><td>1, 2, 3…</td></tr>\n<tr><td>זוויתי</td><td>l</td><td>תת-השכבה (צורה)</td><td>0…n−1</td></tr>\n<tr><td>מגנטי</td><td>ml</td><td>כיוון האורביטל</td><td>−l…+l</td></tr>\n<tr><td>ספין</td><td>ms</td><td>סיבוב האלקטרון</td><td>+½ או −½</td></tr></table></div>\n<p>שני אלקטרונים באותו אורביטל תמיד בספינים <b>הפוכים</b>.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>n=1 מכילה רק s. תת-שכבה 1p או 2d <b>לא קיימות</b>.</li>\n<li>l לא יכול להיות שווה ל-n או גדול ממנו. ms יכול להיות רק ±½.</li>\n<li>כמה אלקטרונים עם n=2, l=1? כל תת-שכבה 2p = <b>6</b>. עם ml קבוע (אורביטל אחד) = 2, ועם ms קבוע גם = 1.</li>\n</ul></div>\n<h3>עוד פרטים מהשיעור</h3>\n<ul>\n<li>שלושה מספרי קוונט (n, l, ml) מגדירים <b>אורביטל</b> אחד. ארבעה מספרים (עם ms) מגדירים <b>אלקטרון</b> אחד.</li>\n<li>אם אחד הערכים אינו חוקי, אין אף אלקטרון כזה והתשובה היא <b>0</b>.</li>\n</ul>",
+ "summaryEn": "\n<h3>Hierarchy: shell → subshell → orbital</h3>\n<p>The slides' metaphor: <b>shell = a floor</b> in a hostel, <b>subshell = a room</b> on the floor, <b>orbital = a bunk bed</b>. Each orbital holds at most <b>2 electrons</b>.</p>\n\n<h3>Shells</h3>\n<ul>\n<li>Numbered <b>n = 1, 2, 3…</b> (the <b>principal quantum number</b>). Energy increases with distance from the nucleus.</li>\n<li>Maximum electrons in a shell: <b>2n²</b>. That is 2, 8, 18, 32.</li>\n</ul>\n\n<h3>Subshells and orbitals</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Subshell</th><th>l</th><th>Orbitals</th><th>Max e⁻</th><th>ml</th><th>Shape</th></tr>\n<tr><td><b>s</b></td><td>0</td><td>1</td><td>2</td><td>0</td><td>spherical</td></tr>\n<tr><td><b>p</b></td><td>1</td><td>3</td><td>6</td><td>−1, 0, 1</td><td>dumbbell</td></tr>\n<tr><td><b>d</b></td><td>2</td><td>5</td><td>10</td><td>−2…2</td><td>complex</td></tr>\n<tr><td><b>f</b></td><td>3</td><td>7</td><td>14</td><td>−3…3</td><td>complex</td></tr></table></div>\n<ul>\n<li>In shell n, l ranges from <b>0 to n−1</b>. So s appears from n=1, <b>p from n=2, d from n=3, f from n=4</b>.</li>\n<li>Number of orbitals in shell n: <b>n²</b> (n=3 → 9 orbitals).</li>\n</ul>\n\n<h3>The four quantum numbers</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Number</th><th>Symbol</th><th>Describes</th><th>Values</th></tr>\n<tr><td>Principal</td><td>n</td><td>Shell (size)</td><td>1, 2, 3…</td></tr>\n<tr><td>Angular momentum</td><td>l</td><td>Subshell (shape)</td><td>0…n−1</td></tr>\n<tr><td>Magnetic</td><td>ml</td><td>Orbital orientation</td><td>−l…+l</td></tr>\n<tr><td>Spin</td><td>ms</td><td>Electron spin</td><td>+½ or −½</td></tr></table></div>\n<p>Two electrons in the same orbital always have <b>opposite</b> spins.</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>n=1 contains only s. Subshells 1p or 2d <b>do not exist</b>.</li>\n<li>l can never equal or exceed n. ms can only be ±½.</li>\n<li>How many electrons with n=2, l=1? The whole 2p subshell = <b>6</b>. With a fixed ml (one orbital) = 2, and with fixed ms as well = 1.</li>\n</ul></div>\n<h3>More details from the lesson</h3>\n<ul>\n<li>Three quantum numbers (n, l, ml) define one <b>orbital</b>. Four numbers (with ms) define one <b>electron</b>.</li>\n<li>If any value is not allowed, no such electron exists and the answer is <b>0</b>.</li>\n</ul>",
+ "cards": [
+  [
+   "Principal quantum number (n)",
+   "Shell number 1, 2, 3…; energy rises with n"
+  ],
+  [
+   "Max electrons in shell n",
+   "2n² → 2, 8, 18, 32"
+  ],
+  [
+   "Subshell capacities",
+   "s = 2, p = 6, d = 10, f = 14 electrons"
+  ],
+  [
+   "Orbitals per subshell",
+   "s = 1, p = 3, d = 5, f = 7 (2 electrons each)"
+  ],
+  [
+   "Angular momentum number l",
+   "s = 0, p = 1, d = 2, f = 3; range 0 to n−1"
+  ],
+  [
+   "Magnetic quantum number ml",
+   "Orbital orientation; values from −l to +l"
+  ],
+  [
+   "Spin quantum number ms",
+   "+½ or −½; two electrons in one orbital have opposite spins"
+  ],
+  [
+   "First shell with p / d / f",
+   "p: n=2, d: n=3, f: n=4"
+  ],
+  [
+   "Number of orbitals in shell n",
+   "n² (n = 3 → 9 orbitals)"
+  ],
+  [
+   "Orbital shapes",
+   "s: spherical, p: dumbbell, d and f: complex"
+  ],
+  [
+   "Hostel metaphor",
+   "Shell = floor · subshell = room · orbital = bunk bed (holds 2 electrons with opposite spins)"
+  ],
+  [
+   "Which numbers define an orbital?",
+   "n, l and ml. The spin ms then picks one of the 2 electrons in it"
+  ],
+  [
+   "A full set of 4 quantum numbers",
+   "Defines a single electron, if the set is valid. If it is not valid, the answer is 0 electrons"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which main energy shell can hold a maximum of 8 electrons?",
+   "o": [
+    "All of them",
+    "n = 2",
+    "n = 1",
+    "n = 3"
+   ],
+   "a": 1,
+   "e": "מקסימום 2n²: עבור n=2 מקבלים 8.",
+   "eEn": "Maximum is 2n²: for n = 2 that gives 8."
+  },
+  {
+   "q": "The principal quantum number of the lowest-energy f subshell is:",
+   "o": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "a": 2,
+   "e": "תת-שכבה f מופיעה לראשונה בשכבה n=4.",
+   "eEn": "The f subshell first appears in shell n = 4."
+  },
+  {
+   "q": "The notation for the subshell with n = 5 and l = 3 is:",
+   "o": [
+    "5f",
+    "5s",
+    "5p",
+    "5d"
+   ],
+   "a": 0,
+   "e": "l=3 הוא תת-שכבה f.",
+   "eEn": "l = 3 is the f subshell."
+  },
+  {
+   "q": "If l = 2, how many electrons can all the orbitals of that subshell hold?",
+   "o": [
+    "14",
+    "6",
+    "10",
+    "7"
+   ],
+   "a": 2,
+   "e": "l=2 היא תת-שכבה d: 5 אורביטלים × 2 = 10.",
+   "eEn": "l = 2 is the d subshell: 5 orbitals × 2 = 10."
+  },
+  {
+   "q": "If n = 3, how many orbitals are possible?",
+   "o": [
+    "14",
+    "7",
+    "9",
+    "4"
+   ],
+   "a": 2,
+   "e": "מספר האורביטלים בשכבה הוא n² = 9 (1 + 3 + 5).",
+   "eEn": "Number of orbitals in a shell is n² = 9 (1 + 3 + 5)."
+  },
+  {
+   "q": "How many electrons in an atom can have the quantum numbers n = 4, l = 3?",
+   "o": [
+    "6",
+    "14",
+    "2",
+    "10"
+   ],
+   "a": 1,
+   "e": "n=4, l=3 היא תת-שכבה 4f כולה: 14 אלקטרונים.",
+   "eEn": "n = 4, l = 3 is the entire 4f subshell: 14 electrons."
+  },
+  {
+   "q": "How many electrons can have n = 3, l = 2, ml = 1?",
+   "o": [
+    "5",
+    "2",
+    "10",
+    "1"
+   ],
+   "a": 1,
+   "e": "ml מגדיר אורביטל אחד, ובו עד 2 אלקטרונים.",
+   "eEn": "ml fixes a single orbital, which holds up to 2 electrons."
+  },
+  {
+   "q": "Which is an acceptable set of quantum numbers (n, l, ml, ms)?",
+   "o": [
+    "3, 0, 0, −½",
+    "3, 3, 4, 3",
+    "0, 2, 1, 0",
+    "3, −1, −4, +½"
+   ],
+   "a": 0,
+   "e": "3,0,0,−½ מקיים את כל הכללים. ב-B ‏l שלילי, ב-C ‏l=n, וב-D ‏n=0.",
+   "eEn": "3, 0, 0, −½ satisfies all rules. In B, l is negative; in C, l = n; in D, n = 0."
+  },
+  {
+   "q": "The angular momentum quantum number (l) describes:",
+   "o": [
+    "The shape of the subshell",
+    "The spin of the electron",
+    "The size of the orbital",
+    "The orientation of an orbital in space"
+   ],
+   "a": 0,
+   "e": "l קובע את צורת תת-השכבה. הגודל נקבע על ידי n, והכיוון על ידי ml.",
+   "eEn": "l determines the shape of the subshell. Size is set by n and orientation by ml."
+  },
+  {
+   "q": "An orbital has principal quantum number n = 1. To which subshell must it belong?",
+   "o": [
+    "f",
+    "d",
+    "s",
+    "p"
+   ],
+   "a": 2,
+   "e": "בשכבה הראשונה (n = 1) יש רק תת-שכבה אחת: s.",
+   "eEn": "The first shell (n = 1) contains only one subshell: s."
+  },
+  {
+   "q": "How many electrons can occupy the 1s subshell?",
+   "o": [
+    "6",
+    "2",
+    "8",
+    "1"
+   ],
+   "a": 1,
+   "e": "לכל תת-שכבת s יש אורביטל אחד, ולכן עד 2 אלקטרונים.",
+   "eEn": "Every s subshell has one orbital, so it holds up to 2 electrons."
+  },
+  {
+   "q": "Which values can ml take in a d subshell?",
+   "o": [
+    "−3 to +3",
+    "−2, −1, 0, 1, 2",
+    "−1, 0, 1",
+    "0, 1, 2"
+   ],
+   "a": 1,
+   "e": "בתת-שכבה d, l = 2, ולכן ml נע מ-−2 עד +2: חמישה ערכים, חמישה אורביטלים.",
+   "eEn": "In a d subshell l = 2, so ml runs from −2 to +2: five values, five orbitals."
+  }
+ ],
+ "exam": [
+  {
+   "q": "What is the maximum number of electrons the third shell (n = 3) can hold?",
+   "o": [
+    "8",
+    "9",
+    "32",
+    "18"
+   ],
+   "a": 3,
+   "e": "מקסימום אלקטרונים בשכבה n הוא 2n². עבור n = 3: 2·9 = 18.",
+   "eEn": "The maximum for shell n is 2n². For n = 3: 2·9 = 18."
+  },
+  {
+   "q": "How many orbitals does a 4f subshell contain?",
+   "o": [
+    "5",
+    "3",
+    "7",
+    "14"
+   ],
+   "a": 2,
+   "e": "בתת-שכבת f יש 7 אורביטלים (14 אלקטרונים).",
+   "eEn": "An f subshell has 7 orbitals (14 electrons)."
+  },
+  {
+   "q": "Which subshell cannot exist?",
+   "o": [
+    "4f",
+    "3d",
+    "3p",
+    "2d"
+   ],
+   "a": 3,
+   "e": "תת-שכבת d מופיעה מ-n = 3 ומעלה, ולכן 2d לא קיימת.",
+   "eEn": "The d subshell first appears at n = 3, so 2d does not exist."
+  },
+  {
+   "q": "An electron has l = 1. In which type of subshell is it found?",
+   "o": [
+    "d",
+    "f",
+    "p",
+    "s"
+   ],
+   "a": 2,
+   "e": "l = 0 הוא s, l = 1 הוא p, l = 2 הוא d, l = 3 הוא f.",
+   "eEn": "l = 0 is s, l = 1 is p, l = 2 is d, l = 3 is f."
+  },
+  {
+   "q": "How many electrons in an atom can have n = 4 and l = 2?",
+   "o": [
+    "14",
+    "6",
+    "2",
+    "10"
+   ],
+   "a": 3,
+   "e": "l = 2 היא תת-שכבה d: 5 אורביטלים, כלומר 10 אלקטרונים.",
+   "eEn": "l = 2 is a d subshell: 5 orbitals, so 10 electrons."
+  },
+  {
+   "q": "Which set of quantum numbers (n, l, ml, ms) is NOT allowed?",
+   "o": [
+    "(2, 1, −1, +½)",
+    "(3, 2, 2, −½)",
+    "(4, 3, −3, −½)",
+    "(2, 2, 0, +½)"
+   ],
+   "a": 3,
+   "e": "l חייב להיות קטן מ-n. בסט (2, 2, 0, +½) מתקבל l = n, ולכן הוא אסור.",
+   "eEn": "l must be smaller than n. In (2, 2, 0, +½) l equals n, so the set is not allowed."
+  },
+  {
+   "q": "Two electrons occupy the same orbital. Which statement is true?",
+   "o": [
+    "They have opposite spins",
+    "Their spins do not matter",
+    "One of them has ms = 0",
+    "They have the same spin"
+   ],
+   "a": 0,
+   "e": "שני אלקטרונים באותו אורביטל תמיד בספינים הפוכים, +½ ו-−½.",
+   "eEn": "Two electrons in one orbital always have opposite spins, +½ and −½."
+  },
+  {
+   "q": "The magnetic quantum number ml describes:",
+   "o": [
+    "The size of the shell",
+    "The orientation of an orbital in space",
+    "The shape of the subshell",
+    "The spin of the electron"
+   ],
+   "a": 1,
+   "e": "ml מתאר את הכיוון של האורביטל במרחב. n הוא הגודל, l הוא הצורה ו-ms הוא הספין.",
+   "eEn": "ml describes the orientation of the orbital in space. n is size, l is shape and ms is spin."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "לאיזו תת-שכבה?",
+    "bins": {
+     "s": "s",
+     "p": "p",
+     "d": "d",
+     "f": "f"
+    },
+    "items": [
+     [
+      "l = 0",
+      "s"
+     ],
+     [
+      "l = 1",
+      "p"
+     ],
+     [
+      "l = 2",
+      "d"
+     ],
+     [
+      "l = 3",
+      "f"
+     ],
+     [
+      "1 orbital",
+      "s"
+     ],
+     [
+      "3 orbitals",
+      "p"
+     ],
+     [
+      "5 orbitals",
+      "d"
+     ],
+     [
+      "7 orbitals",
+      "f"
+     ],
+     [
+      "Holds up to 6 electrons",
+      "p"
+     ],
+     [
+      "Holds up to 14 electrons",
+      "f"
+     ],
+     [
+      "Spherical shape",
+      "s"
+     ],
+     [
+      "Dumbbell shape",
+      "p"
+     ],
+     [
+      "First appears at n = 3",
+      "d",
+      "תת-שכבה d מופיעה מ-n = 3, ולכן 2d לא קיימת."
+     ],
+     [
+      "First appears at n = 4",
+      "f"
+     ]
+    ]
+   },
+   {
+    "t": "איזה מספר קוונטי?",
+    "bins": {
+     "n": "n (principal)",
+     "l": "l (angular momentum)",
+     "ml": "ml (magnetic)",
+     "ms": "ms (spin)"
+    },
+    "items": [
+     [
+      "The shell (energy level)",
+      "n"
+     ],
+     [
+      "The shape of the subshell",
+      "l"
+     ],
+     [
+      "The orientation of the orbital",
+      "ml"
+     ],
+     [
+      "The spin of the electron",
+      "ms"
+     ],
+     [
+      "Values 1, 2, 3...",
+      "n"
+     ],
+     [
+      "Values 0 to n − 1",
+      "l"
+     ],
+     [
+      "Values from −l to +l",
+      "ml"
+     ],
+     [
+      "Values +½ or −½",
+      "ms"
+     ],
+     [
+      "Sets the size of the orbital",
+      "n"
+     ],
+     [
+      "Tells apart the two electrons in one orbital",
+      "ms",
+      "לשני האלקטרונים באורביטל אותם n, l ו-ml, ולכן רק הספין שונה."
+     ]
+    ]
+   },
+   {
+    "t": "האם סט מספרי הקוונט חוקי? (n, l, ml, ms)",
+    "bins": {
+     "ok": "Allowed",
+     "no": "Not allowed"
+    },
+    "items": [
+     [
+      "(3, 2, 1, +½)",
+      "ok"
+     ],
+     [
+      "(1, 0, 0, +½)",
+      "ok"
+     ],
+     [
+      "(4, 3, −3, −½)",
+      "ok"
+     ],
+     [
+      "(5, 4, −4, +½)",
+      "ok"
+     ],
+     [
+      "(2, 2, 0, −½)",
+      "no",
+      "l חייב להיות קטן מ-n."
+     ],
+     [
+      "(3, 1, 2, +½)",
+      "no",
+      "ml חייב להיות בין −l ל-+l."
+     ],
+     [
+      "(2, 1, 0, 1)",
+      "no",
+      "ms יכול להיות רק +½ או −½."
+     ],
+     [
+      "(0, 0, 0, +½)",
+      "no",
+      "n מתחיל מ-1."
+     ]
+    ]
+   },
+   {
+    "t": "כמה אלקטרונים?",
+    "bins": {
+     "2": "2",
+     "6": "6",
+     "10": "10",
+     "14": "14"
+    },
+    "items": [
+     [
+      "The 1s subshell",
+      "2"
+     ],
+     [
+      "The 3s subshell",
+      "2"
+     ],
+     [
+      "A single orbital",
+      "2"
+     ],
+     [
+      "The 2p subshell",
+      "6"
+     ],
+     [
+      "The 3p subshell",
+      "6"
+     ],
+     [
+      "n = 2, l = 1",
+      "6"
+     ],
+     [
+      "The 3d subshell",
+      "10"
+     ],
+     [
+      "n = 4, l = 2",
+      "10"
+     ],
+     [
+      "The 4f subshell",
+      "14"
+     ],
+     [
+      "n = 5, l = 3",
+      "14"
+     ]
+    ]
+   }
+  ]
+ }
+}

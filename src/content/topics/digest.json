@@ -1,0 +1,630 @@
+{
+ "id": "digest",
+ "subject": "bio",
+ "group": "sys",
+ "title": "מערכת העיכול",
+ "en": "2.4 The Digestive System",
+ "summary": "\n<h3>מבט כללי</h3>\n<ul>\n<li>צינור עם שני פתחים מהפה עד ה-anus = <b>GI tract</b> (alimentary tract), אורך <b>6.5–9 מטר</b> במבוגר. החומר בתוכו עדיין \"מחוץ לגוף\" – מזון נכנס לגוף רק כשעובר לדם.</li>\n<li>איברים: mouth, pharynx, esophagus, stomach, small ו-large intestine, rectum, anus. <b>Accessory organs</b>: salivary glands, liver, gallbladder, pancreas.</li>\n</ul>\n<h3>הפה</h3>\n<ul>\n<li>32 שיניים במבוגר (20 <b>primary</b> בילדים). <b>Incisors</b> – חותכות; <b>canines</b> – קורעות; <b>premolars ו-molars</b> – טוחנות.</li>\n<li>רוק: <b>salivary amylase</b> (מפרק עמילן), <b>mucins</b> (חלבונים שמגבשים <b>bolus</b>), <b>lingual lipase</b> (triglycerides ← diglycerides + fatty acids).</li>\n<li>ה-<b>hard palate</b> משטח קשיח שהלשון לוחצת עליו; שרירי הלשון דוחפים את ה-bolus ל-pharynx.</li>\n</ul>\n<h3>Esophagus</h3>\n<ul>\n<li>צינור שרירי שמחבר פה וקיבה. <b>Peristalsis</b> – גל התכווצויות של שריר חלק (רפלקס שמתחיל מהבליעה) ← אפשר לבלוע גם כשהפה מתחת לקיבה.</li>\n</ul>\n<h3>Stomach</h3>\n<ul>\n<li>עיכול מכני וכימי. כיס שרירי תחום ב-<b>sphincters</b> משני קצותיו. כשהוא ריק – קפלי <b>rugae</b>. צורת J: <b>lesser curvature</b> (פנימי) ו-<b>greater curvature</b>.</li>\n<li>4 אזורים: <b>cardia</b> (הקטן, ליד החיבור ל-esophagus), <b>fundus</b>, <b>body</b> (הגדול, \"מיכל ערבול\"), <b>pylorus</b> (<b>antrum</b> + <b>pyloric canal</b> שנשפך ל-<b>duodenum</b>).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>תא</th><th>הפרשה</th></tr>\n<tr><td><b>Parietal</b></td><td><b>HCl</b>; pH 1.5–3.5, הורג מיקרובים</td></tr>\n<tr><td><b>Mucous</b></td><td>mucus – <b>gastric-mucosal barrier</b> מפני החומצה</td></tr>\n<tr><td><b>Chief</b></td><td><b>pepsinogen</b> – מבשר של pepsin</td></tr></table></div>\n<ul>\n<li>החומצה <b>מדנטרת</b> חלבונים ומפעילה pepsinogen ← <b>pepsin</b> שחותך קשרים פפטידיים. התוצאה: <b>chyme</b> סמיך.</li>\n<li>הריקון דרך <b>pyloric sphincter</b> במנות קטנות, 2–6 שעות (תלוי בשומן ובחומציות).</li>\n</ul>\n<h3>Small intestine</h3>\n<ul>\n<li>~6 מ' קפולים; תפקיד: ספיגת חומרים לדם. מתערבב בהפרשות הלבלב והכבד. 3 חלקים: <b>duodenum</b> (מהקיבה), <b>jejunum</b>, <b>ileum</b> (אל המעי הגס).</li>\n<li>אפיתל מקופל עם <b>villi</b>, ולתאים שעליהם <b>microvilli</b>. שטח פנים: ~3,300 סמ\"ר בלי קפלים לעומת ~<b>2 מיליון סמ\"ר</b> (מגרש טניס).</li>\n<li>בכל villus: נימי דם ו-<b>lacteal</b> (כלי לימפה).</li>\n</ul>\n<h3>Pancreas</h3>\n<ul>\n<li>מאחורי הקיבה ומתחתיה. תאים <b>אנדוקריניים</b> (insulin, glucagon) ו<b>אקסוקריניים</b> (אנזימים ל-duodenum דרך <b>pancreatic duct</b>).</li>\n<li>אנזימים לפירוק 4 סוגי מזון (פחמימות, חלבונים, שומנים, חומצות גרעין): <b>trypsinogen, chymotrypsinogen, elastase, carboxypeptidase</b>, ו-<b>pancreatic amylase</b>. פועלים ב-pH ניטרלי-בסיסי, ולכן יש גם <b>bicarbonate</b> שמנטרל את ה-chyme החומצי.</li>\n</ul>\n<h3>Liver ו-Gallbladder</h3>\n<ul>\n<li>הכבד: ~1.5 ק\"ג, צד ימין מתחת ל-diaphragm. מפריש <b>bile</b> (עד 1,500 מ\"ל ליום) עם <b>bile salts</b> שנוצרים מכולסטרול.</li>\n<li>מעבד דם מהמעי דרך <b>hepatic portal vein</b>; מסיר עודף גלוקוז ומאחסן כ-<b>glycogen</b>; ה-hepatic vein מחזיר דם למחזור.</li>\n<li>תפקידים נוספים: macrophages מסלקים RBC ישנים; <b>bilirubin</b> (מפירוק heme) מופרש לתוך הבile, ו-<b>stercobilin</b> צובע צואה בחום; ניקוי רעלים (אלכוהול) והפרשת תרופות; אגירת ויטמינים <b>A, D, E, K</b>, B12 וברזל; המרת <b>ammonia ל-urea</b>.</li>\n<li><b>Gallbladder</b> – שק ירוק מאחורי הכבד, <b>אוגר</b> bile; מתכווץ ומרוקן דרך <b>common bile duct</b>; sphincter סוגר אותו כשאין מזון.</li>\n</ul>\n<h3>עיכול וספיגה במעי הדק</h3>\n<ul>\n<li>~9 ליטר נוזל ביום נכנסים ל-duodenum. <b>Pancreatic amylase</b> ממשיך עיכול פחמימות; <b>trypsin, chymotrypsin, carboxypeptidase, elastase</b> מפרקים פוליפפטידים.</li>\n<li><b>עיכול שומנים</b>: מלחי מרה עושים <b>emulsification</b> – גושי שומן נשברים לטיפות מצופות במלחים (טעונים שלילית ← דוחים זו את זו) ← שטח פנים גדול ל-lipase ← triglycerides ← monoglycerides + fatty acids.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מה נספג</th><th>לאן</th></tr>\n<tr><td>סוכרים פשוטים וחומצות אמינו</td><td>ישירות ל<b>נימי דם</b></td></tr>\n<tr><td>Monoglycerides + fatty acids ← <b>chylomicrons</b></td><td>ל-<b>lacteals</b> (לימפה). הנוזל החלבי = <b>chyle</b> ← thoracic duct ← subclavian vein</td></tr></table></div>\n<h3>Large intestine</h3>\n<ul>\n<li>רחב יותר (6.5 ס\"מ מול 2.5) אך קצר יותר. חלקים: <b>cecum</b> (עם ה-<b>appendix</b>; appendicitis – אנטיביוטיקה או ניתוח), <b>colon</b> (ascending, transverse, descending, sigmoid), <b>rectum</b> (15 ס\"מ אחרונים), <b>anal canal</b>.</li>\n<li>תפקיד: יצירת <b>feces</b> ע\"י ספיגת מים; ספיגת Na ו-K. חיידקים סימביוטיים מפרקים cellulose ומייצרים ויטמין <b>K</b>.</li>\n</ul>\n<h3>ויסות</h3>\n<ul>\n<li><b>עצבי</b>: קולטנים בדופן חשים מתיחת הקיבה, רמת פירוק החלקיקים, כמות נוזל וסוג חומרי המזון ← רפלקסים שמפעילים בלוטות ו-peristalsis.</li>\n<li><b>הורמונלי</b>: <b>Gastrin</b> (מהקיבה, כשהמזון מותח אותה) ← חומצה מ-parietal cells. מה-duodenum: <b>Secretin</b> ← bicarbonate מהלבלב; <b>CCK</b> ← אנזימי לבלב, bile מהכבד ושחרור bile מה-gallbladder.</li>\n</ul>\n<h3>תזונה</h3>\n<ul>\n<li>3 צרכים: <b>אנרגיה כימית</b>; <b>אבני בניין אורגניות</b> (פחמן, חנקן); <b>nutrients חיוניים</b> (חומצות אמינו ושומן חיוניות, ויטמינים, מינרלים).</li>\n<li><b>ויטמינים</b>: אורגניים, כמויות זעירות (0.01–100 מ\"ג), <b>13</b> בבני אדם. <b>Fat-soluble: A, D, E, K</b>; השאר water-soluble.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>ויטמין</th><th>תפקיד / חסר</th></tr>\n<tr><td><b>A</b> (retinol)</td><td>ראייה; חסר ← night blindness</td></tr>\n<tr><td><b>B1</b> (thiamin)</td><td>חסר ← beriberi</td></tr>\n<tr><td><b>B3</b> (niacin)</td><td>coenzyme; חסר ← pellagra</td></tr>\n<tr><td><b>B9</b> (folic acid)</td><td>coenzyme; חסר בהיריון פוגע במערכת העצבים של העובר</td></tr>\n<tr><td><b>C</b></td><td>בעצם, סחוס, שיניים; חסר ← <b>scurvy</b></td></tr>\n<tr><td><b>D</b></td><td>גדילת עצם וספיגת סידן; מיוצר בעור באור שמש; חסר ← <b>rickets</b></td></tr>\n<tr><td><b>E</b></td><td>נגד רדיקלים חופשיים</td></tr>\n<tr><td><b>K</b></td><td>קרישת דם</td></tr></table></div>\n<p><b>מינרלים</b> (מ-&lt;1 ל-2,500 מ\"ג ביום): Mg, Fe, S – מבנה חלבונים/אנזימים · Ca, Na, K – עצבים ושרירים · Na – איזון אוסמוטי · <b>יוד</b> – הורמוני בלוטת התריס · Ca, P, F – עצם ושיניים · Fe – hemoglobin.</p>\n<h3>מחלות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה / סיבה</th></tr>\n<tr><td><b>Reflux (GERD)</b></td><td>חומצה חוזרת ל-esophagus (sphincter לא תקין); צרבת</td></tr>\n<tr><td><b>Peptic ulcer</b></td><td>פצעים בדופן הקיבה/duodenum; <b>Helicobacter pylori</b> או שימוש ממושך ב-ibuprofen; כאב צורב</td></tr>\n<tr><td><b>Coeliac</b></td><td>אוטואימונית נגד gluten (חיטה, שעורה, שיפון); גנטית; דיאטה נטולת גלוטן</td></tr>\n<tr><td><b>IBS</b></td><td>מחלה כרונית של המעי הגס, סיבה לא ידועה; התכווצויות, נפיחות, שלשול או עצירות</td></tr>\n<tr><td><b>Ulcerative colitis</b></td><td>דלקת ופצעים ארוכי טווח; שלשול, דימום מהחלחולת</td></tr>\n<tr><td><b>Crohn's</b></td><td>אוטואימונית; פצעים לרוב במעי הדק; שלשול, ירידה במשקל, אנמיה</td></tr>\n<tr><td><b>Polyps / colon cancer</b></td><td>polyps בקולון עלולים להפוך לסרטניים; גיל וגנטיקה; <b>colonoscopy</b></td></tr>\n<tr><td><b>Hepatitis</b></td><td>דלקת כבד, לרוב נגיפית (A, B, C); B – מגע מיני ודם, C – דם; תרופות אנטי-ויראליות</td></tr>\n<tr><td><b>Cirrhosis</b></td><td>הכבד נעשה שומני ואז מוחלף ברקמת צלקת; אלכוהול והשמנה; jaundice, אי-ספיקת כבד, השתלה</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>שומנים נספגים ל-<b>לימפה</b> (lacteal), סוכרים וחלבונים ל<b>דם</b>.</li>\n<li>Pepsinogen מ-chief cells, HCl מ-parietal cells, mucus מ-mucous cells.</li>\n<li>Secretin ← bicarbonate; CCK ← אנזימים ו-bile.</li>\n<li>הכבד מפריש bile; ה-gallbladder רק אוגר אותה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Overview</h3>\n<ul>\n<li>A tube with two openings from mouth to anus = <b>GI tract</b> (alimentary tract), <b>6.5–9 m</b> long in an adult. Its contents are technically still “outside” the body – nutrients enter the body only when they pass into the blood.</li>\n<li>Organs: mouth, pharynx, esophagus, stomach, small and large intestine, rectum, anus. <b>Accessory organs</b>: salivary glands, liver, gallbladder, pancreas.</li>\n</ul>\n<h3>The mouth</h3>\n<ul>\n<li>32 teeth in adults (20 <b>primary</b> teeth in children). <b>Incisors</b> bite, <b>canines</b> tear, <b>premolars and molars</b> grind.</li>\n<li>Saliva: <b>salivary amylase</b> (breaks down starch), <b>mucins</b> (bind food into a <b>bolus</b>), <b>lingual lipase</b> (triglycerides → diglycerides + fatty acids).</li>\n<li>The <b>hard palate</b> is the firm surface the tongue presses against; tongue muscles push the bolus into the pharynx.</li>\n</ul>\n<h3>Esophagus</h3>\n<ul>\n<li>Muscular tube connecting mouth and stomach. <b>Peristalsis</b> – a wave of smooth-muscle contractions (a reflex triggered by swallowing) → you can swallow even with your mouth below your stomach.</li>\n</ul>\n<h3>Stomach</h3>\n<ul>\n<li>Continues mechanical and chemical digestion. A muscular pouch bracketed by <b>sphincters</b>. Empty → folds called <b>rugae</b>. J-shaped: <b>lesser curvature</b> (medial) and <b>greater curvature</b> (lateral).</li>\n<li>4 regions: <b>cardia</b> (smallest, near the esophagus), <b>fundus</b>, <b>body</b> (largest, “mixing tank”), <b>pylorus</b> (<b>antrum</b> + <b>pyloric canal</b> emptying into the <b>duodenum</b>).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Cell</th><th>Secretion</th></tr>\n<tr><td><b>Parietal</b></td><td><b>HCl</b>; pH 1.5–3.5, kills microbes</td></tr>\n<tr><td><b>Mucous</b></td><td>mucus – the <b>gastric-mucosal barrier</b> against the acid</td></tr>\n<tr><td><b>Chief</b></td><td><b>pepsinogen</b> – precursor of pepsin</td></tr></table></div>\n<ul>\n<li>Acid <b>denatures</b> proteins and activates pepsinogen → <b>pepsin</b>, which cleaves peptide bonds. Result: thick <b>chyme</b>.</li>\n<li>Emptying through the <b>pyloric sphincter</b> in small amounts, 2–6 hours (depends on fat content and acidity).</li>\n</ul>\n<h3>Small intestine</h3>\n<ul>\n<li>~6 m folded; function: absorb nutrients into the blood. Mixes with pancreatic and liver secretions. 3 parts: <b>duodenum</b> (from the stomach), <b>jejunum</b>, <b>ileum</b> (to the large intestine).</li>\n<li>Epithelium folded with <b>villi</b>, whose cells carry <b>microvilli</b>. Surface area ~3,300 cm² without them vs. ~<b>2 million cm²</b> (a tennis court).</li>\n<li>Each villus has blood capillaries and a <b>lacteal</b> (lymph vessel).</li>\n</ul>\n<h3>Pancreas</h3>\n<ul>\n<li>Behind and below the stomach. <b>Endocrine</b> cells (insulin, glucagon) and <b>exocrine</b> cells (enzymes into the duodenum through the <b>pancreatic duct</b>).</li>\n<li>Enzymes for the 4 food types (carbohydrates, proteins, lipids, nucleic acids): <b>trypsinogen, chymotrypsinogen, elastase, carboxypeptidase</b> and <b>pancreatic amylase</b>. They work at neutral-to-basic pH, so the juice also holds <b>bicarbonate</b> that neutralizes acidic chyme.</li>\n</ul>\n<h3>Liver and gallbladder</h3>\n<ul>\n<li>Liver: ~1.5 kg, right side under the diaphragm. Secretes <b>bile</b> (up to 1,500 mL/day) containing <b>bile salts</b> made from cholesterol.</li>\n<li>Processes blood from the intestine via the <b>hepatic portal vein</b>; removes excess glucose and stores it as <b>glycogen</b>; the hepatic vein returns blood to circulation.</li>\n<li>Other roles: macrophages remove old RBCs; <b>bilirubin</b> (from heme breakdown) goes into bile, and <b>stercobilin</b> makes feces brown; detoxifies alcohol and excretes drugs; stores vitamins <b>A, D, E, K</b>, B12 and iron; converts toxic <b>ammonia to urea</b>.</li>\n<li><b>Gallbladder</b> – green sac behind the liver that <b>stores</b> bile; contracts and empties it via the <b>common bile duct</b>; a sphincter closes it when no food passes.</li>\n</ul>\n<h3>Digestion and absorption in the small intestine</h3>\n<ul>\n<li>~9 L of fluid per day enter the duodenum. <b>Pancreatic amylase</b> continues carbohydrate digestion; <b>trypsin, chymotrypsin, carboxypeptidase, elastase</b> split polypeptides.</li>\n<li><b>Fat digestion</b>: bile salts <b>emulsify</b> – fat globules break into droplets coated with bile salts (negatively charged → repel each other) → large surface for lipase → triglycerides → monoglycerides + fatty acids.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Absorbed</th><th>Goes to</th></tr>\n<tr><td>Simple sugars and amino acids</td><td>Directly into <b>blood capillaries</b></td></tr>\n<tr><td>Monoglycerides + fatty acids → <b>chylomicrons</b></td><td>Into <b>lacteals</b> (lymph). Milky fluid = <b>chyle</b> → thoracic duct → subclavian vein</td></tr></table></div>\n<h3>Large intestine</h3>\n<ul>\n<li>Wider (6.5 cm vs. 2.5) but shorter. Parts: <b>cecum</b> (with the <b>appendix</b>; appendicitis – antibiotics or surgery), <b>colon</b> (ascending, transverse, descending, sigmoid), <b>rectum</b> (last 15 cm), <b>anal canal</b>.</li>\n<li>Function: forms <b>feces</b> by absorbing water; absorbs Na and K. Symbiotic microbes digest cellulose and make vitamin <b>K</b>.</li>\n</ul>\n<h3>Regulation</h3>\n<ul>\n<li><b>Neural</b>: wall receptors sense stomach stretch, how broken-down particles are, liquid amount and nutrient type → reflexes that activate glands and peristalsis.</li>\n<li><b>Hormonal</b>: <b>Gastrin</b> (stomach, released when food stretches it) → acid from parietal cells. From the duodenum: <b>Secretin</b> → bicarbonate from the pancreas; <b>CCK</b> → pancreatic enzymes, bile from the liver and gallbladder release.</li>\n</ul>\n<h3>Diet and nutrition</h3>\n<ul>\n<li>3 needs: <b>chemical energy</b>; <b>organic building blocks</b> (carbon, nitrogen); <b>essential nutrients</b> (essential amino acids and fatty acids, vitamins, minerals).</li>\n<li><b>Vitamins</b>: organic, tiny amounts (0.01–100 mg), <b>13</b> in humans. <b>Fat-soluble: A, D, E, K</b>; the rest water-soluble.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Vitamin</th><th>Role / deficiency</th></tr>\n<tr><td><b>A</b> (retinol)</td><td>Vision; deficiency → night blindness</td></tr>\n<tr><td><b>B1</b> (thiamin)</td><td>Deficiency → beriberi</td></tr>\n<tr><td><b>B3</b> (niacin)</td><td>Coenzyme; deficiency → pellagra</td></tr>\n<tr><td><b>B9</b> (folic acid)</td><td>Coenzyme; deficiency in pregnancy harms fetal nervous system</td></tr>\n<tr><td><b>C</b></td><td>Bone, cartilage, teeth; deficiency → <b>scurvy</b></td></tr>\n<tr><td><b>D</b></td><td>Bone growth and calcium absorption; made in skin with sunlight; deficiency → <b>rickets</b></td></tr>\n<tr><td><b>E</b></td><td>Counters free radicals</td></tr>\n<tr><td><b>K</b></td><td>Blood clotting</td></tr></table></div>\n<p><b>Minerals</b> (&lt;1 to 2,500 mg/day): Mg, Fe, S – protein/enzyme structure · Ca, Na, K – nerves and muscles · Na – osmotic balance · <b>iodine</b> – thyroid hormones · Ca, P, F – bones and teeth · Fe – hemoglobin.</p>\n<h3>Disorders</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>What / cause</th></tr>\n<tr><td><b>Reflux (GERD)</b></td><td>Acid flows back into the esophagus (imperfect sphincter); heartburn</td></tr>\n<tr><td><b>Peptic ulcer</b></td><td>Sores in the lining of the stomach/duodenum; <b>Helicobacter pylori</b> or long-term ibuprofen; burning pain</td></tr>\n<tr><td><b>Coeliac</b></td><td>Autoimmune response to gluten (wheat, barley, rye); genetic; gluten-free diet</td></tr>\n<tr><td><b>IBS</b></td><td>Chronic large-intestine condition, unknown cause; cramping, bloating, diarrhea or constipation</td></tr>\n<tr><td><b>Ulcerative colitis</b></td><td>Long-lasting inflammation and ulcers; diarrhea, rectal bleeding</td></tr>\n<tr><td><b>Crohn’s</b></td><td>Autoimmune; ulcers typically in the small intestine; diarrhea, weight loss, anemia</td></tr>\n<tr><td><b>Polyps / colon cancer</b></td><td>Colon polyps can turn cancerous; age and genetics; <b>colonoscopy</b></td></tr>\n<tr><td><b>Hepatitis</b></td><td>Liver inflammation, usually viral (A, B, C); B – sexual contact and blood, C – blood; antivirals</td></tr>\n<tr><td><b>Cirrhosis</b></td><td>Liver becomes fatty, then replaced by scar tissue; alcohol and obesity; jaundice, liver failure, transplant</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Fats are absorbed into <b>lymph</b> (lacteal); sugars and amino acids into <b>blood</b>.</li>\n<li>Pepsinogen from chief cells, HCl from parietal cells, mucus from mucous cells.</li>\n<li>Secretin → bicarbonate; CCK → enzymes and bile.</li>\n<li>The liver makes bile; the gallbladder only stores it.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Length of the GI tract",
+   "6.5–9 meters in an adult"
+  ],
+  [
+   "Accessory organs of digestion",
+   "Salivary glands, liver, gallbladder, pancreas"
+  ],
+  [
+   "Types of teeth and function",
+   "Incisors bite, canines tear, premolars and molars grind"
+  ],
+  [
+   "Salivary amylase",
+   "Breaks down starch in the mouth"
+  ],
+  [
+   "Mucins in saliva",
+   "Proteins that bind food into a lubricated bolus"
+  ],
+  [
+   "Lingual lipase",
+   "Starts lipid digestion: triglycerides → diglycerides + fatty acids"
+  ],
+  [
+   "Peristalsis",
+   "Wave of smooth-muscle contractions moving food along the tract (reflex started by swallowing)"
+  ],
+  [
+   "Rugae",
+   "Folds of the stomach wall when it is empty"
+  ],
+  [
+   "4 regions of the stomach",
+   "Cardia, fundus, body, pylorus"
+  ],
+  [
+   "Largest region of the stomach",
+   "The body – mixing tank for food and secretions"
+  ],
+  [
+   "Parietal cells",
+   "Secrete HCl (stomach pH 1.5–3.5)"
+  ],
+  [
+   "Chief cells",
+   "Secrete pepsinogen (precursor of pepsin)"
+  ],
+  [
+   "Mucous cells",
+   "Secrete mucus – the gastric-mucosal barrier protecting the lining from HCl"
+  ],
+  [
+   "How is pepsinogen activated?",
+   "By the stomach acid → pepsin, which cleaves peptide bonds in proteins"
+  ],
+  [
+   "Chyme",
+   "Thick mixture of food boluses with gastric juice"
+  ],
+  [
+   "3 parts of the small intestine",
+   "Duodenum, jejunum, ileum"
+  ],
+  [
+   "Why is the small intestine surface huge?",
+   "Folds + villi + microvilli → ~2 million cm² (tennis court)"
+  ],
+  [
+   "Lacteal",
+   "Lymphatic vessel inside each villus that absorbs fat"
+  ],
+  [
+   "Pancreatic juice – enzymes",
+   "Trypsinogen, chymotrypsinogen, elastase, carboxypeptidase, pancreatic amylase (+ lipase, nucleases)"
+  ],
+  [
+   "Why does pancreatic juice contain bicarbonate?",
+   "Neutralizes acidic chyme so enzymes work at neutral/basic pH"
+  ],
+  [
+   "Endocrine vs. exocrine pancreas",
+   "Endocrine: insulin, glucagon into blood\nExocrine: digestive enzymes via the pancreatic duct to the duodenum"
+  ],
+  [
+   "Bile – source and ingredients",
+   "Made by the liver (up to 1,500 mL/day); contains bile salts made from cholesterol"
+  ],
+  [
+   "Gallbladder function",
+   "Stores bile and releases it via the common bile duct"
+  ],
+  [
+   "Hepatic portal vein",
+   "Carries nutrient-rich blood from the intestine to the liver"
+  ],
+  [
+   "Liver and glucose",
+   "Removes excess glucose from blood and stores it as glycogen"
+  ],
+  [
+   "Bilirubin and stercobilin",
+   "Bilirubin: from heme breakdown, secreted in bile\nStercobilin: its product that makes feces brown"
+  ],
+  [
+   "Liver and ammonia",
+   "Converts toxic ammonia to urea"
+  ],
+  [
+   "Emulsification of fat",
+   "Bile salts break fat globules into small droplets → larger surface for lipase"
+  ],
+  [
+   "Products of fat digestion",
+   "Monoglycerides and fatty acids"
+  ],
+  [
+   "Where are sugars/amino acids vs. fats absorbed?",
+   "Sugars + amino acids → blood capillaries\nFats → chylomicrons → lacteals (lymph)"
+  ],
+  [
+   "Chylomicrons / chyle",
+   "Chylomicrons: lipoprotein droplets of fat; chyle: milky fluid of chylomicrons + lymph"
+  ],
+  [
+   "Parts of the large intestine",
+   "Cecum (appendix), colon (ascending, transverse, descending, sigmoid), rectum, anal canal"
+  ],
+  [
+   "Main function of the large intestine",
+   "Absorb water and compact the remains into feces (also Na⁺, K⁺, vitamin K from bacteria)"
+  ],
+  [
+   "Gastrin",
+   "Released when food stretches the stomach; stimulates parietal cells to secrete acid"
+  ],
+  [
+   "Secretin",
+   "From the duodenum; stimulates the pancreas to secrete bicarbonate"
+  ],
+  [
+   "Cholecystokinin (CCK)",
+   "From the duodenum; stimulates pancreatic enzymes and bile release (gallbladder contraction)"
+  ],
+  [
+   "Fat-soluble vitamins",
+   "A, D, E, K"
+  ],
+  [
+   "Vitamin deficiencies",
+   "A – night blindness\nB1 – beriberi\nB3 – pellagra\nC – scurvy\nD – rickets"
+  ],
+  [
+   "Vitamin K / D / E functions",
+   "K – clotting\nD – calcium absorption and bone growth (skin makes it with sunlight)\nE – counters free radicals"
+  ],
+  [
+   "Mineral functions",
+   "Iodine – thyroid hormones; iron – hemoglobin; Ca, P, F – bones and teeth; Na – osmotic balance"
+  ],
+  [
+   "Reflux (GERD)",
+   "Acid flows back into the esophagus because of an imperfect sphincter; heartburn"
+  ],
+  [
+   "Peptic ulcer – causes",
+   "Helicobacter pylori infection; long-term ibuprofen use"
+  ],
+  [
+   "Cirrhosis",
+   "Liver becomes fatty then replaced by scar tissue; alcohol, obesity; jaundice"
+  ],
+  [
+   "Hepatitis",
+   "Liver inflammation, usually viral (A, B, C)"
+  ],
+  [
+   "Crohn's vs. ulcerative colitis",
+   "Crohn's: autoimmune ulcers, typically small intestine\nUlcerative colitis: long-lasting inflammation and ulcers of the colon"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which cells of the stomach secrete hydrochloric acid?",
+   "o": [
+    "Goblet cells",
+    "Chief cells",
+    "Parietal cells",
+    "Mucous cells"
+   ],
+   "a": 2,
+   "e": "Chief – pepsinogen; mucous – mucus; parietal – HCl.",
+   "eEn": "Chief – pepsinogen; mucous – mucus; parietal – HCl."
+  },
+  {
+   "q": "Pepsinogen is secreted by:",
+   "o": [
+    "Chief cells",
+    "Mucous cells",
+    "Parietal cells",
+    "Hepatocytes"
+   ],
+   "a": 0,
+   "e": "Pepsinogen מופעל ל-pepsin ע\"י החומצה.",
+   "eEn": "Acid activates pepsinogen to pepsin."
+  },
+  {
+   "q": "What protects the stomach lining from its own acid?",
+   "o": [
+    "Pepsin",
+    "A layer of mucus secreted by mucous cells",
+    "Gastrin",
+    "Bile salts"
+   ],
+   "a": 1,
+   "e": "זהו ה-gastric-mucosal barrier.",
+   "eEn": "This is the gastric-mucosal barrier."
+  },
+  {
+   "q": "Starch digestion begins in the:",
+   "o": [
+    "Duodenum only",
+    "Mouth, by salivary amylase",
+    "Stomach, by pepsin",
+    "Large intestine"
+   ],
+   "a": 1,
+   "e": "Salivary amylase מתחיל לפרק עמילן בפה.",
+   "eEn": "Salivary amylase starts starch digestion in the mouth."
+  },
+  {
+   "q": "The thick mixture of food and gastric juice that leaves the stomach is the:",
+   "o": [
+    "Bolus",
+    "Chyme",
+    "Bile",
+    "Chyle"
+   ],
+   "a": 1,
+   "e": "Bolus – מהפה; chyme – מהקיבה; chyle – מהלימפה במעי.",
+   "eEn": "Bolus – from the mouth; chyme – from the stomach; chyle – intestinal lymph."
+  },
+  {
+   "q": "The first section of the small intestine is the:",
+   "o": [
+    "Cecum",
+    "Ileum",
+    "Jejunum",
+    "Duodenum"
+   ],
+   "a": 3,
+   "e": "Duodenum ← jejunum ← ileum.",
+   "eEn": "Duodenum → jejunum → ileum."
+  },
+  {
+   "q": "The folds, villi and microvilli of the small intestine mainly:",
+   "o": [
+    "Produce HCl",
+    "Secrete bile",
+    "Increase the surface area for absorption",
+    "Churn the chyme"
+   ],
+   "a": 2,
+   "e": "כ-2 מיליון סמ\"ר.",
+   "eEn": "About 2 million cm²."
+  },
+  {
+   "q": "Each villus contains a lymphatic vessel called a:",
+   "o": [
+    "Lacteal",
+    "Venule only",
+    "Sinusoid",
+    "Portal vein"
+   ],
+   "a": 0,
+   "e": "Lacteal סופג שומנים.",
+   "eEn": "The lacteal absorbs fat."
+  },
+  {
+   "q": "Products of fat digestion are absorbed into:",
+   "o": [
+    "The hepatic portal vein directly",
+    "Lacteals (lymph) as chylomicrons",
+    "The stomach wall",
+    "Blood capillaries as free glucose"
+   ],
+   "a": 1,
+   "e": "שומנים ← לימפה; סוכרים וחלבונים ← דם.",
+   "eEn": "Fats → lymph; sugars and proteins → blood."
+  },
+  {
+   "q": "Bile salts aid fat digestion by:",
+   "o": [
+    "Neutralizing stomach acid",
+    "Emulsifying fat into small droplets",
+    "Digesting triglycerides chemically",
+    "Activating pepsin"
+   ],
+   "a": 1,
+   "e": "Emulsification – לא פירוק כימי; הוא מגדיל שטח פנים ל-lipase.",
+   "eEn": "Emulsification is not chemical digestion; it increases surface area for lipase."
+  },
+  {
+   "q": "Which organ stores bile?",
+   "o": [
+    "Gallbladder",
+    "Liver",
+    "Pancreas",
+    "Duodenum"
+   ],
+   "a": 0,
+   "e": "הכבד מפריש; ה-gallbladder אוגר.",
+   "eEn": "The liver secretes bile; the gallbladder stores it."
+  },
+  {
+   "q": "Which hormone stimulates the pancreas to release bicarbonate?",
+   "o": [
+    "CCK",
+    "Gastrin",
+    "Insulin",
+    "Secretin"
+   ],
+   "a": 3,
+   "e": "Secretin ← bicarbonate; CCK ← אנזימים ו-bile.",
+   "eEn": "Secretin → bicarbonate; CCK → enzymes and bile."
+  },
+  {
+   "q": "Gastrin stimulates:",
+   "o": [
+    "Bile release",
+    "Pancreatic enzymes",
+    "Acid secretion by parietal cells",
+    "Bicarbonate secretion"
+   ],
+   "a": 2,
+   "e": "Gastrin משתחרר כשהקיבה מתמלאת.",
+   "eEn": "Gastrin is released when food stretches the stomach."
+  },
+  {
+   "q": "Blood from the small intestine reaches the liver via the:",
+   "o": [
+    "Hepatic portal vein",
+    "Renal vein",
+    "Hepatic artery only",
+    "Inferior vena cava"
+   ],
+   "a": 0,
+   "e": "הכבד מעבד חומרים לפני שהדם מגיע למחזור.",
+   "eEn": "The liver processes nutrients before blood joins the general circulation."
+  },
+  {
+   "q": "Which substance gives feces their brown color?",
+   "o": [
+    "Stercobilin",
+    "Lipase",
+    "Bilirubin directly",
+    "Urea"
+   ],
+   "a": 0,
+   "e": "Stercobilin – תוצר פירוק של bilirubin.",
+   "eEn": "Stercobilin is a breakdown product of bilirubin."
+  },
+  {
+   "q": "The liver converts toxic ammonia into:",
+   "o": [
+    "Glycogen",
+    "Glucose",
+    "Urea",
+    "Bilirubin"
+   ],
+   "a": 2,
+   "e": "Urea מופרש בכליות.",
+   "eEn": "Urea is excreted by the kidneys."
+  },
+  {
+   "q": "The main function of the large intestine is:",
+   "o": [
+    "Digesting proteins",
+    "Absorbing most fat",
+    "Absorbing water and forming feces",
+    "Secreting bile"
+   ],
+   "a": 2,
+   "e": "מעי גס – מים, Na, K ויצירת feces.",
+   "eEn": "Large intestine – water, Na, K and forming feces."
+  },
+  {
+   "q": "Deficiency of vitamin D can cause:",
+   "o": [
+    "Rickets",
+    "Scurvy",
+    "Pellagra",
+    "Beriberi"
+   ],
+   "a": 0,
+   "e": "C – scurvy; B3 – pellagra; B1 – beriberi.",
+   "eEn": "C – scurvy; B3 – pellagra; B1 – beriberi."
+  },
+  {
+   "q": "Which vitamin is needed for blood clotting?",
+   "o": [
+    "Vitamin A",
+    "Vitamin E",
+    "Vitamin K",
+    "Vitamin C"
+   ],
+   "a": 2,
+   "e": "חיידקי המעי הגס מייצרים גם K.",
+   "eEn": "Bacteria in the colon also produce vitamin K."
+  },
+  {
+   "q": "Which ulcer-causing bacterium infects the stomach lining?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Vibrio cholerae",
+    "Helicobacter pylori",
+    "Escherichia coli"
+   ],
+   "a": 2,
+   "e": "גורם נפוץ לכיבי קיבה, יחד עם ibuprofen.",
+   "eEn": "A common cause of ulcers, along with ibuprofen."
+  },
+  {
+   "q": "Which of these is an autoimmune reaction to gluten?",
+   "o": [
+    "Coeliac disease",
+    "GERD",
+    "Cirrhosis",
+    "IBS"
+   ],
+   "a": 0,
+   "e": "Coeliac – דיאטה נטולת גלוטן.",
+   "eEn": "Coeliac – treated with a gluten-free diet."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה איבר מפריש?",
+    "bins": {
+     "sal": "Salivary glands",
+     "sto": "Stomach",
+     "pan": "Pancreas",
+     "liv": "Liver and gallbladder",
+     "int": "Small intestine"
+    },
+    "items": [
+     [
+      "Salivary amylase",
+      "sal"
+     ],
+     [
+      "Lysozyme in saliva",
+      "sal"
+     ],
+     [
+      "Pepsin",
+      "sto"
+     ],
+     [
+      "Hydrochloric acid",
+      "sto"
+     ],
+     [
+      "Gastrin",
+      "sto"
+     ],
+     [
+      "Pancreatic lipase",
+      "pan"
+     ],
+     [
+      "Trypsin",
+      "pan"
+     ],
+     [
+      "Bicarbonate",
+      "pan"
+     ],
+     [
+      "Bile",
+      "liv"
+     ],
+     [
+      "Bile salts that emulsify fat",
+      "liv"
+     ],
+     [
+      "Lactase",
+      "int"
+     ],
+     [
+      "Maltase",
+      "int"
+     ]
+    ]
+   },
+   {
+    "t": "איזה חומר מזון מפורק?",
+    "bins": {
+     "car": "Carbohydrates",
+     "pro": "Proteins",
+     "fat": "Fats"
+    },
+    "items": [
+     [
+      "Amylase",
+      "car"
+     ],
+     [
+      "Lactase",
+      "car"
+     ],
+     [
+      "Sucrase",
+      "car"
+     ],
+     [
+      "Maltase",
+      "car"
+     ],
+     [
+      "Pepsin",
+      "pro"
+     ],
+     [
+      "Trypsin",
+      "pro"
+     ],
+     [
+      "Chymotrypsin",
+      "pro"
+     ],
+     [
+      "Peptidases",
+      "pro"
+     ],
+     [
+      "Lipase",
+      "fat"
+     ],
+     [
+      "Bile salts (emulsification)",
+      "fat"
+     ]
+    ]
+   },
+   {
+    "t": "באיזה חלק במערכת העיכול?",
+    "bins": {
+     "mou": "Mouth",
+     "sto": "Stomach",
+     "sm": "Small intestine",
+     "lg": "Large intestine"
+    },
+    "items": [
+     [
+      "Mechanical chewing",
+      "mou"
+     ],
+     [
+      "Starch digestion begins",
+      "mou"
+     ],
+     [
+      "Protein digestion begins",
+      "sto"
+     ],
+     [
+      "Churning of chyme",
+      "sto"
+     ],
+     [
+      "pH around 2",
+      "sto"
+     ],
+     [
+      "Most nutrient absorption",
+      "sm"
+     ],
+     [
+      "Villi and microvilli",
+      "sm"
+     ],
+     [
+      "Duodenum, jejunum and ileum",
+      "sm"
+     ],
+     [
+      "Water absorption",
+      "lg"
+     ],
+     [
+      "Bacterial flora",
+      "lg"
+     ],
+     [
+      "Forms feces",
+      "lg"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול המזון",
+    "steps": [
+     "Mouth",
+     "Pharynx",
+     "Esophagus",
+     "Stomach",
+     "Small intestine",
+     "Large intestine",
+     "Rectum",
+     "Anus"
+    ],
+    "note": "הבליעה מעבירה את המזון דרך הוושט בתנועות פריסטלטיות."
+   }
+  ]
+ }
+}

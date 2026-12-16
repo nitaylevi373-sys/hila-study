@@ -1,0 +1,431 @@
+{
+ "id": "amines",
+ "subject": "chem",
+ "group": "org",
+ "title": "אמינים ואמידים",
+ "en": "8.9 Amines and Amides",
+ "summary": "\n<h3>תרכובות עם חנקן</h3>\n<ul>\n<li>אמינים ואמידים מכילים <b>N</b>. תרכובות חנקן חשובות לחיים: <b>חומצות אמינו</b>, <b>חלבונים</b>, <b>חומצות גרעין</b> (DNA, RNA).</li>\n<li>לאמינים רבים <b>פעילות פיזיולוגית חזקה</b>: משמשים ברפואה כ<b>מפחיתי גודש</b>, <b>חומרי הרדמה</b> ו<b>תרופות הרגעה</b>.</li>\n<li>אמינים = <b>נגזרות של אמוניה</b> (NH₃): H אחד או יותר מוחלפים בקבוצות alkyl או ארומטיות.</li>\n</ul>\n\n<h3>סיווג אמינים</h3>\n<p>לפי מספר הפחמנים שקשורים <b>ישירות לאטום ה-N</b>:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>על ה-N</th><th>דוגמה</th></tr>\n<tr><td>‎<b>Primary</b> (1°)</td><td>קבוצת alkyl <b>אחת</b> + שני H</td><td>‎CH₃–NH₂ (methylamine)</td></tr>\n<tr><td>‎<b>Secondary</b> (2°)</td><td><b>שתי</b> קבוצות alkyl + H אחד</td><td>‎(CH₃)₂NH (dimethylamine)</td></tr>\n<tr><td>‎<b>Tertiary</b> (3°)</td><td><b>שלוש</b> קבוצות alkyl, בלי H</td><td>‎(CH₃)₃N (trimethylamine)</td></tr></table></div>\n<p>אם יש <b>C=O צמוד ל-N</b> – זה כבר לא אמין, זה <b>אמיד</b>.</p>\n\n<h3>מתן שם</h3>\n<ul>\n<li>שמות מקובלים (כשהקבוצות לא מסועפות): קבוצות ה-alkyl <b>לפי אלף-בית</b> + <b>amine</b>, מילה אחת. ‏<b>di / tri</b> לקבוצות זהות.</li>\n<li>‎CH₃CH₂–NH–CH₂CH₃ = <b>diethylamine</b> · CH₃CH₂–NH–CH₃ = <b>ethylmethylamine</b>.</li>\n<li>לאמינים <b>עדיפות נמוכה</b>, קצת מעל אתרים. עם קבוצה חזקה יותר – האמין הוא מתמיר בשם <b>amino</b>: ‏<b>4-aminooctanoic acid</b>.</li>\n<li>קבוצת <b>NO₂</b> תמיד מתמיר בשם <b>nitro</b>.</li>\n</ul>\n\n<h3>נקודת רתיחה</h3>\n<ul>\n<li>אמינים <b>ראשוניים ושניוניים</b> יוצרים קשרי מימן ביניהם ← רותחים <b>גבוה מאלקנים</b> בגודל דומה.</li>\n<li>אבל <b>נמוך מכוהלים</b>: O אלקטרושלילי יותר מ-N, לכן קשר המימן O⋯H חזק יותר מ-N⋯H.</li>\n<li>אמינים <b>שלישוניים</b> – אין H על ה-N ← <b>אין קשרי מימן ביניהם</b> ← רתיחה נמוכה בהרבה.</li>\n</ul>\n<div class=\"formula\">alcohols  &gt;  1° and 2° amines  &gt;  3° amines  &gt;  alkanes   ·   C₂H₅OH &gt; C₂H₅NH₂ &gt; C₃H₈</div>\n\n<h3>מסיסות במים</h3>\n<ul>\n<li>ה-N יוצר קשרי מימן עם מים. אמין ראשוני (NH₂) יוצר <b>יותר</b> קשרי מימן משניוני (NH).</li>\n<li>אמין שלישוני – רק <b>מקבל</b> קשרי מימן.</li>\n<li>אמינים קטנים (<b>עד 6 פחמנים</b>), <b>כולל שלישוניים</b>, מסיסים. המסיסות יורדת ככל שהחלק הלא-קוטבי גדל.</li>\n</ul>\n\n<h3>אמינים הם בסיסים</h3>\n<ul>\n<li>אמוניה היא <b>בסיס ברנסטד-לאורי</b>: מקבלת H⁺ מהמים ← NH₄⁺ + OH⁻.</li>\n<li>גם אמינים: <b>זוג האלקטרונים החופשי</b> על ה-N מקבל H⁺ ← <b>alkylammonium ion</b> + OH⁻.</li>\n<li>שמות: שם ה-alkyl + <b>ammonium</b> (בלי רווח): ‏methylammonium, ‏dimethylammonium.</li>\n<li>כל האמינים <b>בסיסים חלשים</b>, אבל עם Kb שונה: <b>tertiary &gt; secondary &gt; primary &gt; ammonia</b>.</li>\n</ul>\n<div class=\"formula\">CH₃–NH₂ + H₂O ⇌ CH₃–NH₃⁺ + OH⁻</div>\n\n<h3>מלחי אמוניום</h3>\n<p>בנטרול, אמין (בסיס) + חומצה ← <b>מלח אמוניום</b>. ה-N מקבל H⁺ ונוצר יון אמוניום, שיוצר תרכובת יונית עם האניון. השם: שם יון ה-alkylammonium + שם היון השלילי.</p>\n<div class=\"formula\">CH₃–NH₂ + HCl → CH₃–NH₃⁺ Cl⁻ (methylammonium chloride)</div>\n\n<h3>אמידים – Amides</h3>\n<ul>\n<li><b>נגזרות של חומצות קרבוקסיליות</b>: קבוצת חנקן מחליפה את ה-OH. הליבה: <b>C(=O)–N</b>.</li>\n<li><b>Amidation</b>: חומצה קרבוקסילית + <b>אמוניה</b> או אמין <b>ראשוני/שניוני</b> ← אמיד + <b>H₂O</b> (כמו יצירת אסטר).</li>\n<li>אמין <b>שלישוני לא יכול</b> לעבור amidation – אין לו H על ה-N.</li>\n<li>סיווג לפי מספר קבוצות ה-alkyl שמחוברות לליבה: <b>primary</b> – R אחד (R–CO–NH₂), ‏<b>secondary</b> – שתיים, ‏<b>tertiary</b> – שלוש.</li>\n<li>שם: <span class=\"iso\" dir=\"ltr\">-oic acid</span> ← <span class=\"iso\" dir=\"ltr\"><b>-amide</b></span>. למשל BrCH₂CH₂CONH₂ = ‏<b>3-bromopropanamide</b>.</li>\n</ul>\n<div class=\"formula\">R–COOH + H–NH–R′ → R–CO–NH–R′ + H₂O</div>\n\n<h3>הידרוליזה ומסיסות של אמידים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מוצרים</th></tr>\n<tr><td><b>Acid hydrolysis</b> (חומצה + מים)</td><td>‎<b>carboxylic acid + ammonium salt</b></td></tr>\n<tr><td>‎<b>Base hydrolysis</b></td><td><b>carboxylate salt + ammonia או amine</b></td></tr></table></div>\n<ul>\n<li>אמידים <b>אינם בסיסיים</b> כמו אמינים.</li>\n<li>יוצרים קשרי מימן עם מים ← מסיסים עד <b>5 פחמנים</b>; בגדולים יותר – פחות.</li>\n</ul>\n\n<h3>Heterocyclic nitrogen compounds</h3>\n<p>בתרכובות רבות ה-N נמצא <b>בתוך טבעת</b> עם פחמנים. טבעת שיש בה אטום שאינו פחמן = <b>heterocycle</b>. הטרוציקלים עם חנקן יכולים להיות <b>ארומטיים או לא ארומטיים</b>.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>סיווג אמין: סופרים קבוצות <b>על ה-N</b> (לא על הפחמן).</li>\n<li>N ליד C=O ← אמיד, לא אמין.</li>\n<li>אמינים רותחים <b>נמוך מכוהלים</b> (O אלקטרושלילי יותר) אבל גבוה מאלקנים.</li>\n<li>אמין שלישוני: לא יוצר קשרי מימן עם עצמו, לא עובר amidation – אבל קטן ממנו <b>כן מסיס</b> (מקבל).</li>\n<li>אמיד אינו בסיס.</li>\n<li>NO₂ = ‏nitro, ‏NH₂ כמתמיר = amino.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Nitrogen compounds</h3>\n<ul>\n<li>Amines and amides contain <b>N</b>. Nitrogen compounds are vital: <b>amino acids</b>, <b>proteins</b>, <b>nucleic acids</b> (DNA, RNA).</li>\n<li>Many amines have <b>strong physiological activity</b>: used in medicine as <b>decongestants</b>, <b>anesthetics</b> and <b>sedatives</b>.</li>\n<li>Amines = <b>derivatives of ammonia</b> (NH₃): one or more H replaced by alkyl or aromatic groups.</li>\n</ul>\n\n<h3>Classifying amines</h3>\n<p>By the number of carbons bonded <b>directly to the N</b>:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>On the N</th><th>Example</th></tr>\n<tr><td><b>Primary</b> (1°)</td><td><b>One</b> alkyl group + two H</td><td>CH₃–NH₂ (methylamine)</td></tr>\n<tr><td><b>Secondary</b> (2°)</td><td><b>Two</b> alkyl groups + one H</td><td>(CH₃)₂NH (dimethylamine)</td></tr>\n<tr><td><b>Tertiary</b> (3°)</td><td><b>Three</b> alkyl groups, no H</td><td>(CH₃)₃N (trimethylamine)</td></tr></table></div>\n<p>If there is a <b>C=O next to the N</b> it is no longer an amine – it is an <b>amide</b>.</p>\n\n<h3>Naming</h3>\n<ul>\n<li>Common names (unbranched groups): the alkyl groups <b>in alphabetical order</b> + <b>amine</b>, as one word. <b>di / tri</b> for identical groups.</li>\n<li>CH₃CH₂–NH–CH₂CH₃ = <b>diethylamine</b> · CH₃CH₂–NH–CH₃ = <b>ethylmethylamine</b>.</li>\n<li>Amines have <b>low priority</b>, just above ethers. With a stronger group the amine is a substituent called <b>amino</b>: <b>4-aminooctanoic acid</b>.</li>\n<li>The <b>NO₂</b> group is always a substituent called <b>nitro</b>.</li>\n</ul>\n\n<h3>Boiling point</h3>\n<ul>\n<li><b>Primary and secondary</b> amines hydrogen-bond with each other → they boil <b>higher than alkanes</b> of similar size.</li>\n<li>But <b>lower than alcohols</b>: O is more electronegative than N, so O⋯H hydrogen bonds are stronger than N⋯H.</li>\n<li><b>Tertiary</b> amines – no H on the N → <b>no hydrogen bonds between them</b> → a much lower boiling point.</li>\n</ul>\n<div class=\"formula\">alcohols  &gt;  1° and 2° amines  &gt;  3° amines  &gt;  alkanes   ·   C₂H₅OH &gt; C₂H₅NH₂ &gt; C₃H₈</div>\n\n<h3>Water solubility</h3>\n<ul>\n<li>The N hydrogen-bonds with water. A primary amine (NH₂) forms <b>more</b> hydrogen bonds than a secondary one (NH).</li>\n<li>A tertiary amine can only <b>accept</b> hydrogen bonds.</li>\n<li>Small amines (<b>up to 6 carbons</b>), <b>including tertiary ones</b>, are soluble. Solubility falls as the nonpolar part grows.</li>\n</ul>\n\n<h3>Amines are bases</h3>\n<ul>\n<li>Ammonia is a <b>Brønsted–Lowry base</b>: it takes H⁺ from water → NH₄⁺ + OH⁻.</li>\n<li>So are amines: the <b>lone pair</b> on the N accepts H⁺ → an <b>alkylammonium ion</b> + OH⁻.</li>\n<li>Names: the alkyl name + <b>ammonium</b> (no space): methylammonium, dimethylammonium.</li>\n<li>All amines are <b>weak bases</b>, with different Kb: <b>tertiary &gt; secondary &gt; primary &gt; ammonia</b>.</li>\n</ul>\n<div class=\"formula\">CH₃–NH₂ + H₂O ⇌ CH₃–NH₃⁺ + OH⁻</div>\n\n<h3>Ammonium salts</h3>\n<p>In neutralization an amine (base) + an acid → an <b>ammonium salt</b>. The N takes H⁺ to form an ammonium ion, which makes an ionic compound with the anion. Name: the alkylammonium ion name + the name of the negative ion.</p>\n<div class=\"formula\">CH₃–NH₂ + HCl → CH₃–NH₃⁺ Cl⁻ (methylammonium chloride)</div>\n\n<h3>Amides</h3>\n<ul>\n<li><b>Carboxylic acid derivatives</b>: a nitrogen group replaces the OH. The core: <b>C(=O)–N</b>.</li>\n<li><b>Amidation</b>: carboxylic acid + <b>ammonia</b> or a <b>primary/secondary</b> amine → amide + <b>H₂O</b> (like ester formation).</li>\n<li>A <b>tertiary amine cannot</b> undergo amidation – it has no H on the N.</li>\n<li>Classified by the number of alkyl groups on the core: <b>primary</b> – one R (R–CO–NH₂), <b>secondary</b> – two, <b>tertiary</b> – three.</li>\n<li>Name: -oic acid → <b>-amide</b>. For example BrCH₂CH₂CONH₂ = <b>3-bromopropanamide</b>.</li>\n</ul>\n<div class=\"formula\">R–COOH + H–NH–R′ → R–CO–NH–R′ + H₂O</div>\n\n<h3>Hydrolysis and solubility of amides</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Products</th></tr>\n<tr><td><b>Acid hydrolysis</b> (acid + water)</td><td><b>carboxylic acid + ammonium salt</b></td></tr>\n<tr><td><b>Base hydrolysis</b></td><td><b>carboxylate salt + ammonia or an amine</b></td></tr></table></div>\n<ul>\n<li>Amides are <b>not basic</b> like amines.</li>\n<li>They hydrogen-bond with water → soluble up to <b>5 carbons</b>; less so when larger.</li>\n</ul>\n\n<h3>Heterocyclic nitrogen compounds</h3>\n<p>In many compounds the N sits <b>inside a ring</b> with carbons. A ring containing an atom other than carbon = a <b>heterocycle</b>. Nitrogen heterocycles can be <b>aromatic or nonaromatic</b>.</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Classifying an amine: count the groups <b>on the N</b> (not on the carbon).</li>\n<li>N next to C=O → an amide, not an amine.</li>\n<li>Amines boil <b>lower than alcohols</b> (O is more electronegative) but higher than alkanes.</li>\n<li>A tertiary amine: no hydrogen bonds with itself, no amidation – but a small one <b>is</b> water soluble (acceptor).</li>\n<li>An amide is not a base.</li>\n<li>NO₂ = nitro; NH₂ as a substituent = amino.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Amines and amides – the key element",
+   "Nitrogen (N)"
+  ],
+  [
+   "Medical uses of amines",
+   "Decongestants, anesthetics and sedatives"
+  ],
+  [
+   "Amine – definition",
+   "A derivative of ammonia (NH₃) in which H atoms are replaced by alkyl or aromatic groups"
+  ],
+  [
+   "Primary amine",
+   "N bonded to one alkyl group (R–NH₂)"
+  ],
+  [
+   "Secondary amine",
+   "N bonded to two alkyl groups (R₂NH)"
+  ],
+  [
+   "Tertiary amine",
+   "N bonded to three alkyl groups (R₃N), no H on the N"
+  ],
+  [
+   "Common naming of amines",
+   "Alkyl groups in alphabetical order + \"amine\"; di / tri for identical groups"
+  ],
+  [
+   "CH₃CH₂–NH–CH₂CH₃",
+   "Diethylamine"
+  ],
+  [
+   "Amine as a substituent",
+   "Amino (e.g. 4-aminooctanoic acid)"
+  ],
+  [
+   "NO₂ as a substituent",
+   "Nitro – always named as a substituent"
+  ],
+  [
+   "Boiling point order",
+   "Alcohols > 1° and 2° amines > 3° amines > alkanes"
+  ],
+  [
+   "Why amines boil lower than alcohols",
+   "O is more electronegative than N, so O⋯H hydrogen bonds are stronger"
+  ],
+  [
+   "Why tertiary amines boil low",
+   "No H on the N – no hydrogen bonds between molecules"
+  ],
+  [
+   "Water solubility of amines",
+   "Up to 6 carbons, including tertiary (they accept H-bonds); 1° forms more H-bonds than 2°"
+  ],
+  [
+   "Amines in water",
+   "Brønsted–Lowry bases: the N lone pair accepts H⁺ → alkylammonium ion + OH⁻"
+  ],
+  [
+   "Naming the ion CH₃NH₃⁺",
+   "Methylammonium"
+  ],
+  [
+   "Base strength (Kb) order of amines",
+   "Tertiary > secondary > primary > ammonia"
+  ],
+  [
+   "Amine + acid",
+   "An ammonium salt (e.g. CH₃NH₃⁺Cl⁻, methylammonium chloride)"
+  ],
+  [
+   "Amide",
+   "A carboxylic acid derivative in which a nitrogen group replaces the OH; core C(=O)–N"
+  ],
+  [
+   "Amidation",
+   "Carboxylic acid + NH₃ or a 1°/2° amine → amide + H₂O"
+  ],
+  [
+   "Why a tertiary amine cannot form an amide",
+   "It has no H on the nitrogen"
+  ],
+  [
+   "Classifying amides",
+   "By the number of alkyl groups on the C(=O)–N core: one = primary, two = secondary, three = tertiary"
+  ],
+  [
+   "Acid hydrolysis of an amide",
+   "Carboxylic acid + ammonium salt"
+  ],
+  [
+   "Base hydrolysis of an amide",
+   "Carboxylate salt + ammonia or an amine"
+  ],
+  [
+   "Amides – basic? soluble?",
+   "Not basic; soluble in water up to 5 carbons"
+  ],
+  [
+   "Heterocycle",
+   "A ring that contains an atom other than carbon (e.g. N); can be aromatic or nonaromatic"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which molecule is a primary amine?",
+   "o": [
+    "(CH₃)₂NH",
+    "(CH₃)₃N",
+    "CH₃–CO–NH₂",
+    "CH₃CH₂–NH₂"
+   ],
+   "a": 3,
+   "e": "ב-1° ה-N קשור לפחמן אחד ולשני H. ‏CH₃CONH₂ הוא אמיד (C=O ליד ה-N).",
+   "eEn": "In a 1° amine the N is bonded to one carbon and two H. CH₃CONH₂ is an amide (C=O next to the N)."
+  },
+  {
+   "q": "A tertiary amine has how many hydrogen atoms bonded to the nitrogen?",
+   "o": [
+    "1",
+    "0",
+    "3",
+    "2"
+   ],
+   "a": 1,
+   "e": "שלוש קבוצות alkyl על ה-N – לא נשאר מקום ל-H.",
+   "eEn": "Three alkyl groups on the N – no room left for an H."
+  },
+  {
+   "q": "What is the common name of CH₃CH₂–NH–CH₂CH₃?",
+   "o": [
+    "Ethylamine",
+    "Dimethylamine",
+    "Diethylamine",
+    "Ethylethylamine"
+   ],
+   "a": 2,
+   "e": "שתי קבוצות ethyl זהות ← di + ethyl + amine.",
+   "eEn": "Two identical ethyl groups → di + ethyl + amine."
+  },
+  {
+   "q": "What is the common name of CH₃–NH–CH₂CH₃?",
+   "o": [
+    "Propylamine",
+    "Ethylmethylamine",
+    "Dimethylamine",
+    "Methylethylamine"
+   ],
+   "a": 1,
+   "e": "הקבוצות לפי אלף-בית: e לפני m.",
+   "eEn": "Groups in alphabetical order: e before m."
+  },
+  {
+   "q": "An octanoic acid chain carries an NH₂ group on carbon 4. Its IUPAC name is:",
+   "o": [
+    "4-aminooctanoic acid",
+    "4-amino-4-butylbutanoic acid",
+    "4-octylamine acid",
+    "3-aminoheptanoic acid"
+   ],
+   "a": 0,
+   "e": "החומצה קובעת את הבסיס; האמין הוא מתמיר amino.",
+   "eEn": "The acid sets the base name; the amine is an \"amino\" substituent."
+  },
+  {
+   "q": "Which gives the correct order of boiling points?",
+   "o": [
+    "C₃H₈ > C₂H₅NH₂ > C₂H₅OH",
+    "C₃H₈ > C₂H₅OH > C₂H₅NH₂",
+    "C₂H₅OH > C₂H₅NH₂ > C₃H₈",
+    "C₂H₅OH > C₃H₈ > C₂H₅NH₂"
+   ],
+   "a": 2,
+   "e": "כוהל > אמין (O אלקטרושלילי יותר) > אלקן (אין קשרי מימן).",
+   "eEn": "Alcohol > amine (O is more electronegative) > alkane (no hydrogen bonds)."
+  },
+  {
+   "q": "Tertiary amines have lower boiling points than primary amines of similar mass because:",
+   "o": [
+    "They are ionic",
+    "They are nonpolar",
+    "They are bigger",
+    "They have no H on the N and cannot hydrogen-bond with each other"
+   ],
+   "a": 3,
+   "e": "בלי H על ה-N אין תורם לקשר מימן.",
+   "eEn": "With no H on the N there is no hydrogen-bond donor."
+  },
+  {
+   "q": "Which statement about the water solubility of amines is correct?",
+   "o": [
+    "Secondary amines form more hydrogen bonds than primary amines",
+    "Small amines, including tertiary ones, are soluble",
+    "Tertiary amines are always insoluble",
+    "Solubility increases with chain length"
+   ],
+   "a": 1,
+   "e": "עד 6 פחמנים – מסיסים, גם שלישוניים (מקבלי קשר מימן). ‏1° יוצר יותר קשרים מ-2°.",
+   "eEn": "Up to 6 carbons – soluble, even tertiary ones (H-bond acceptors). 1° forms more bonds than 2°."
+  },
+  {
+   "q": "When an amine dissolves in water it acts as:",
+   "o": [
+    "A Brønsted–Lowry base",
+    "A neutral solvent",
+    "A Brønsted–Lowry acid",
+    "An oxidizing agent"
+   ],
+   "a": 0,
+   "e": "זוג האלקטרונים החופשי על ה-N מקבל H⁺ מהמים ← alkylammonium + OH⁻.",
+   "eEn": "The lone pair on the N accepts H⁺ from water → alkylammonium + OH⁻."
+  },
+  {
+   "q": "According to the course, which is the correct order of base strength?",
+   "o": [
+    "Tertiary > secondary > primary > ammonia",
+    "All amines have the same Kb",
+    "Primary > tertiary > ammonia > secondary",
+    "Ammonia > primary > secondary > tertiary"
+   ],
+   "a": 0,
+   "e": "כל האמינים בסיסים חלשים, אבל לפי השקפים: tertiary > secondary > primary > ammonia.",
+   "eEn": "All amines are weak bases, but per the slides: tertiary > secondary > primary > ammonia."
+  },
+  {
+   "q": "CH₃NH₂ reacts with HCl to give:",
+   "o": [
+    "Chloromethane and ammonia",
+    "Methanamide",
+    "Methylammonium chloride",
+    "Methanol and NH₄Cl"
+   ],
+   "a": 2,
+   "e": "נטרול: האמין מקבל H⁺ ← CH₃NH₃⁺ Cl⁻, מלח אמוניום.",
+   "eEn": "Neutralization: the amine takes H⁺ → CH₃NH₃⁺ Cl⁻, an ammonium salt."
+  },
+  {
+   "q": "An amide is formed when a carboxylic acid reacts with:",
+   "o": [
+    "Ammonia or a primary or secondary amine",
+    "An alcohol",
+    "Water",
+    "A tertiary amine"
+   ],
+   "a": 0,
+   "e": "Amidation – נפלטת מולקולת מים. לאמין שלישוני אין H על ה-N, לכן הוא לא יכול.",
+   "eEn": "Amidation – a water molecule is released. A tertiary amine has no H on the N, so it cannot react."
+  },
+  {
+   "q": "In acid hydrolysis of an amide, the products are:",
+   "o": [
+    "An alcohol and an amine",
+    "A carboxylate salt and an amine",
+    "An ester and ammonia",
+    "A carboxylic acid and an ammonium salt"
+   ],
+   "a": 3,
+   "e": "חומצה + מים ← חומצה קרבוקסילית + מלח אמוניום. בסיס ← מלח carboxylate + אמין/אמוניה.",
+   "eEn": "Acid + water → carboxylic acid + ammonium salt. Base → carboxylate salt + amine/ammonia."
+  },
+  {
+   "q": "Which statement about amides is correct?",
+   "o": [
+    "They cannot form hydrogen bonds",
+    "They are made from ketones and ammonia",
+    "They are strong bases",
+    "Amides with up to five carbons are soluble in water"
+   ],
+   "a": 3,
+   "e": "אמידים אינם בסיסיים, אבל יוצרים קשרי מימן עם מים – מסיסים עד 5 פחמנים.",
+   "eEn": "Amides are not basic, but they hydrogen-bond with water – soluble up to 5 carbons."
+  },
+  {
+   "q": "The NO₂ group in an organic name is always written as:",
+   "o": [
+    "Nitro",
+    "Nitrite",
+    "Nitrate",
+    "Amino"
+   ],
+   "a": 0,
+   "e": "NO₂ = nitro, תמיד כמתמיר.",
+   "eEn": "NO₂ = nitro, always as a substituent."
+  },
+  {
+   "q": "A ring compound that contains an atom other than carbon in the ring is called:",
+   "o": [
+    "An aromatic hydrocarbon",
+    "A cycloalkane",
+    "A heterocycle",
+    "An isomer"
+   ],
+   "a": 2,
+   "e": "Heterocycle. הטרוציקלים עם חנקן יכולים להיות ארומטיים או לא.",
+   "eEn": "Heterocycle. Nitrogen heterocycles can be aromatic or not."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג תרכובת חנקן?",
+    "bins": {
+     "p": "Primary amine",
+     "s": "Secondary amine",
+     "t": "Tertiary amine",
+     "am": "Amide"
+    },
+    "items": [
+     [
+      "CH₃–NH₂",
+      "p"
+     ],
+     [
+      "CH₃CH₂–NH₂",
+      "p"
+     ],
+     [
+      "Aniline (C₆H₅–NH₂)",
+      "p"
+     ],
+     [
+      "(CH₃)₂NH",
+      "s"
+     ],
+     [
+      "CH₃CH₂–NH–CH₃",
+      "s"
+     ],
+     [
+      "Diethylamine",
+      "s"
+     ],
+     [
+      "(CH₃)₃N",
+      "t"
+     ],
+     [
+      "Triethylamine",
+      "t"
+     ],
+     [
+      "CH₃–CO–NH₂",
+      "am",
+      "C=O צמוד ל-N ← אמיד."
+     ],
+     [
+      "CH₃–CO–NH–CH₃",
+      "am"
+     ]
+    ]
+   },
+   {
+    "t": "מה המוצרים?",
+    "bins": {
+     "sal": "Ammonium salt",
+     "amd": "Amide + H₂O",
+     "hyA": "Carboxylic acid + ammonium salt",
+     "hyB": "Carboxylate salt + amine or NH₃",
+     "none": "No amide forms"
+    },
+    "items": [
+     [
+      "Amine + HCl",
+      "sal"
+     ],
+     [
+      "CH₃NH₂ + HBr",
+      "sal"
+     ],
+     [
+      "Carboxylic acid + NH₃",
+      "amd"
+     ],
+     [
+      "Carboxylic acid + primary amine",
+      "amd"
+     ],
+     [
+      "Carboxylic acid + secondary amine",
+      "amd"
+     ],
+     [
+      "Carboxylic acid + tertiary amine",
+      "none",
+      "אין H על ה-N, לכן אין amidation."
+     ],
+     [
+      "Amide + H₂O + acid",
+      "hyA"
+     ],
+     [
+      "Amide + NaOH",
+      "hyB"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "נקודת רתיחה – מהגבוהה לנמוכה (גודל דומה)",
+    "steps": [
+     "Alcohol",
+     "Primary / secondary amine",
+     "Tertiary amine",
+     "Alkane"
+    ],
+    "note": "O אלקטרושלילי יותר מ-N; לאמין שלישוני אין H על ה-N."
+   },
+   {
+    "t": "חוזק בסיס (Kb) – מהחזק לחלש, לפי הקורס",
+    "steps": [
+     "Tertiary amine",
+     "Secondary amine",
+     "Primary amine",
+     "Ammonia"
+    ]
+   }
+  ]
+ }
+}

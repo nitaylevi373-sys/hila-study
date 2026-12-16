@@ -1,0 +1,224 @@
+{
+ "id": "bioorg",
+ "subject": "bio",
+ "group": "basic",
+ "title": "רמות הארגון הביולוגי",
+ "en": "1.2 Levels of Biological Organization",
+ "summary": "\n<h3>מהאטום לביוספרה</h3>\n<div class=\"formula\">Atom → Molecule → Macromolecule → Organelle → Cell → Tissue → Organ → Organ system → Organism → Population → Community → Ecosystem → Biosphere</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>רמה</th><th>הגדרה</th></tr>\n<tr><td><b>Chemical level</b></td><td>אטומים ומולקולות</td></tr>\n<tr><td><b>Cell</b></td><td><b>היחידה הבסיסית</b> של מבנה ותפקוד; הרכיב הפשוט ביותר שמבצע את כל פעילויות החיים</td></tr>\n<tr><td><b>Tissue</b></td><td>תאים שמתאגדים יחד (ברב-תאיים)</td></tr>\n<tr><td><b>Organ</b></td><td>רקמות שמאורגנות למבנה בעל תפקיד</td></tr>\n<tr><td><b>Organ system</b></td><td>קבוצה מתואמת של רקמות ואיברים שמבצעת תפקיד ביולוגי מרכזי</td></tr>\n<tr><td><b>Organism</b></td><td>מערכות שפועלות יחד ביצור רב-תאי</td></tr>\n<tr><td><b>Population</b></td><td>כל בני <b>אותו מין</b> באותו אזור באותו זמן</td></tr>\n<tr><td><b>Community</b></td><td>אוכלוסיות של <b>מינים שונים</b> באותו אזור, שמשפיעות זו על זו</td></tr>\n<tr><td><b>Ecosystem</b></td><td>חברה + <b>הסביבה הדוממת</b> שלה</td></tr>\n<tr><td><b>Biosphere</b></td><td><b>כל</b> המערכות האקולוגיות בכדור הארץ</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Population = מין <b>אחד</b>; community = <b>הרבה</b> מינים.</li>\n<li>Ecosystem כולל גם את <b>הסביבה הדוממת</b> (מים, אדמה, אקלים); community – רק יצורים חיים.</li>\n<li>Organelle נמצא <b>מתחת</b> לרמת התא; macromolecule מתחת ל-organelle.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>From the atom to the biosphere</h3>\n<div class=\"formula\">Atom → Molecule → Macromolecule → Organelle → Cell → Tissue → Organ → Organ system → Organism → Population → Community → Ecosystem → Biosphere</div>\n<div class=\"tw\"><table class=\"t\"><tr><th>Level</th><th>Definition</th></tr>\n<tr><td><b>Chemical level</b></td><td>Atoms and molecules</td></tr>\n<tr><td><b>Cell</b></td><td><b>The basic unit</b> of structure and function; the simplest component that carries out all life activities</td></tr>\n<tr><td><b>Tissue</b></td><td>Cells associated together (in multicellular organisms)</td></tr>\n<tr><td><b>Organ</b></td><td>Tissues organized into a functional structure</td></tr>\n<tr><td><b>Organ system</b></td><td>A coordinated group of tissues and organs performing a major biological function</td></tr>\n<tr><td><b>Organism</b></td><td>Organ systems working together in a multicellular organism</td></tr>\n<tr><td><b>Population</b></td><td>All members of <b>one species</b> in the same area at the same time</td></tr>\n<tr><td><b>Community</b></td><td>Populations of <b>different species</b> in one area that interact</td></tr>\n<tr><td><b>Ecosystem</b></td><td>A community + its <b>nonliving environment</b></td></tr>\n<tr><td><b>Biosphere</b></td><td><b>All</b> of Earth’s ecosystems</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Population = <b>one</b> species; community = <b>many</b> species.</li>\n<li>An ecosystem includes the <b>nonliving environment</b> (water, soil, climate); a community – only living things.</li>\n<li>An organelle is <b>below</b> the cell level; a macromolecule is below the organelle.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Order of biological organization",
+   "Atom → molecule → macromolecule → organelle → cell → tissue → organ → organ system → organism → population → community → ecosystem → biosphere"
+  ],
+  [
+   "Chemical level",
+   "Atoms and molecules"
+  ],
+  [
+   "Basic structural and functional unit of life",
+   "The cell"
+  ],
+  [
+   "Tissue",
+   "A group of associated cells in a multicellular organism"
+  ],
+  [
+   "Organ",
+   "Tissues organized into a functional structure"
+  ],
+  [
+   "Organ system",
+   "A coordinated group of tissues and organs performing a major function"
+  ],
+  [
+   "Population",
+   "All members of one species in the same area at the same time"
+  ],
+  [
+   "Community",
+   "Populations of different species living and interacting in one area"
+  ],
+  [
+   "Ecosystem",
+   "A community together with its nonliving environment"
+  ],
+  [
+   "Biosphere",
+   "All of Earth’s ecosystems – everywhere life exists"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "All members of one species living in the same area at the same time form a:",
+   "o": [
+    "Population",
+    "Community",
+    "Ecosystem",
+    "Biosphere"
+   ],
+   "a": 0,
+   "e": "Population – מין אחד, אזור אחד, אותו זמן.",
+   "eEn": "Population – one species, one area, the same time."
+  },
+  {
+   "q": "Populations of different species that inhabit an area and interact form a:",
+   "o": [
+    "Community",
+    "Population",
+    "Organ system",
+    "Biosphere"
+   ],
+   "a": 0,
+   "e": "Community – הרבה מינים שמשפיעים זה על זה.",
+   "eEn": "Community – many species interacting."
+  },
+  {
+   "q": "A community together with its nonliving environment is a(n):",
+   "o": [
+    "Biosphere",
+    "Organism",
+    "Ecosystem",
+    "Population"
+   ],
+   "a": 2,
+   "e": "Ecosystem = חברה + סביבה דוממת.",
+   "eEn": "Ecosystem = community + nonliving environment."
+  },
+  {
+   "q": "All of Earth’s ecosystems together make up the:",
+   "o": [
+    "Biosphere",
+    "Population",
+    "Community",
+    "Atmosphere"
+   ],
+   "a": 0,
+   "e": "הביוספרה כוללת את כל המערכות האקולוגיות.",
+   "eEn": "The biosphere includes all ecosystems."
+  },
+  {
+   "q": "The basic structural and functional unit of life is the:",
+   "o": [
+    "Tissue",
+    "Molecule",
+    "Cell",
+    "Organelle"
+   ],
+   "a": 2,
+   "e": "התא – הרכיב הפשוט ביותר שמבצע את כל פעילויות החיים.",
+   "eEn": "The cell – the simplest component that performs all life activities."
+  },
+  {
+   "q": "Which level comes directly between \"cell\" and \"organ\"?",
+   "o": [
+    "Organelle",
+    "Molecule",
+    "Organ system",
+    "Tissue"
+   ],
+   "a": 3,
+   "e": "תא ← רקמה ← איבר.",
+   "eEn": "Cell → tissue → organ."
+  },
+  {
+   "q": "Which level comes directly below \"cell\"?",
+   "o": [
+    "Population",
+    "Organelle",
+    "Tissue",
+    "Organ"
+   ],
+   "a": 1,
+   "e": "אברון ← תא.",
+   "eEn": "Organelle → cell."
+  },
+  {
+   "q": "Which is the correct order from smallest to largest?",
+   "o": [
+    "Population → organism → community → biosphere",
+    "Organism → population → community → ecosystem",
+    "Community → population → ecosystem → biosphere",
+    "Organism → population → ecosystem → community"
+   ],
+   "a": 1,
+   "e": "פרט ← אוכלוסייה ← חברה ← מערכת אקולוגית ← ביוספרה.",
+   "eEn": "Organism → population → community → ecosystem → biosphere."
+  },
+  {
+   "q": "The heart, blood vessels and blood working together are an example of:",
+   "o": [
+    "An organ",
+    "An organ system",
+    "A community",
+    "A tissue"
+   ],
+   "a": 1,
+   "e": "כמה איברים ורקמות שמבצעים תפקיד אחד = organ system.",
+   "eEn": "Several organs and tissues performing one function = an organ system."
+  }
+ ],
+ "lab": {
+  "order": [
+   {
+    "t": "רמות הארגון: מהקטן לגדול",
+    "steps": [
+     "Atom",
+     "Molecule",
+     "Macromolecule",
+     "Organelle",
+     "Cell",
+     "Tissue",
+     "Organ",
+     "Organ system",
+     "Organism",
+     "Population",
+     "Community",
+     "Ecosystem",
+     "Biosphere"
+    ]
+   }
+  ],
+  "sort": [
+   {
+    "t": "איזו רמת ארגון?",
+    "bins": {
+     "pop": "Population",
+     "com": "Community",
+     "eco": "Ecosystem",
+     "bio": "Biosphere"
+    },
+    "items": [
+     [
+      "All the lions in one savanna",
+      "pop"
+     ],
+     [
+      "All the humans in one city",
+      "pop"
+     ],
+     [
+      "Lions, zebras and grass in one savanna",
+      "com"
+     ],
+     [
+      "All the species in a pond",
+      "com"
+     ],
+     [
+      "The pond’s species plus its water, mud and sunlight",
+      "eco"
+     ],
+     [
+      "A coral reef with its seawater",
+      "eco"
+     ],
+     [
+      "Every place on Earth where life exists",
+      "bio"
+     ]
+    ]
+   }
+  ]
+ }
+}

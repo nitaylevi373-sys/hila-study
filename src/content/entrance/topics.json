@@ -1,0 +1,132 @@
+{
+ "3.1": {
+  "s": "bio",
+  "h": "מבוא למיקרוביולוגיה",
+  "e": "Introduction to Microbiology"
+ },
+ "3.2": {
+  "s": "bio",
+  "h": "חיידקים",
+  "e": "Bacteria"
+ },
+ "3.3": {
+  "s": "bio",
+  "h": "וירוסים",
+  "e": "Viruses"
+ },
+ "3.4": {
+  "s": "bio",
+  "h": "פטריות",
+  "e": "Fungi"
+ },
+ "3.5": {
+  "s": "bio",
+  "h": "פרוטיסטים",
+  "e": "Protists"
+ },
+ "4.3": {
+  "s": "bio",
+  "h": "המערכת האנדוקרינית",
+  "e": "The Endocrine System"
+ },
+ "7.1": {
+  "s": "chem",
+  "h": "חומצות ובסיסים",
+  "e": "Acids and Bases"
+ },
+ "7.2": {
+  "s": "chem",
+  "h": "pH",
+  "e": "Acidity and the pH Scale"
+ },
+ "7.3": {
+  "s": "chem",
+  "h": "בופרים",
+  "e": "Buffers"
+ },
+ "7.4": {
+  "s": "chem",
+  "h": "נטרול וטיטרציה",
+  "e": "Neutralization"
+ },
+ "8.1": {
+  "s": "chem",
+  "h": "סוגי תגובות אורגניות",
+  "e": "Types of Organic Reactions"
+ },
+ "8.2": {
+  "s": "chem",
+  "h": "אלקנים",
+  "e": "Alkanes"
+ },
+ "8.3": {
+  "s": "chem",
+  "h": "אלקנים ואלקינים",
+  "e": "Alkenes and Alkynes"
+ },
+ "8.4": {
+  "s": "chem",
+  "h": "הלואלקנים",
+  "e": "Haloalkanes"
+ },
+ "8.5": {
+  "s": "chem",
+  "h": "כוהלים ותיולים",
+  "e": "Alcohols and Thiols"
+ },
+ "8.6": {
+  "s": "chem",
+  "h": "חומצות קרבוקסיליות",
+  "e": "Carboxylic Acids"
+ },
+ "8.7": {
+  "s": "chem",
+  "h": "אתרים ואסטרים",
+  "e": "Ethers and Esters"
+ },
+ "8.8": {
+  "s": "chem",
+  "h": "אלדהידים וקטונים",
+  "e": "Aldehydes and Ketones"
+ },
+ "8.9": {
+  "s": "chem",
+  "h": "אמינים ואמידים",
+  "e": "Amines and Amides"
+ },
+ "8.10": {
+  "s": "chem",
+  "h": "איזומרים וסטריאוכימיה",
+  "e": "Isomers and Stereochemistry"
+ },
+ "8.11": {
+  "s": "chem",
+  "h": "תרכובות ארומטיות",
+  "e": "Aromatic Compounds"
+ },
+ "8.12": {
+  "s": "chem",
+  "h": "סיכום כימיה אורגנית",
+  "e": "Organic Chemistry Summary"
+ },
+ "G-bio": {
+  "s": "bio",
+  "h": "ביולוגיה כללית",
+  "e": "General biology"
+ },
+ "G-chem": {
+  "s": "chem",
+  "h": "כימיה כללית",
+  "e": "General chemistry"
+ },
+ "L-bio": {
+  "s": "bio",
+  "h": "ממבחן LSMU 2026 – ביולוגיה",
+  "e": "From the LSMU 2026 test – biology"
+ },
+ "L-chem": {
+  "s": "chem",
+  "h": "ממבחן LSMU 2026 – כימיה",
+  "e": "From the LSMU 2026 test – chemistry"
+ }
+}

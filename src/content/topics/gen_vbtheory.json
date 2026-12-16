@@ -1,0 +1,308 @@
+{
+ "id": "gen_vbtheory",
+ "subject": "chem",
+ "group": "bond",
+ "title": "תורת קשר הערכיות והיברידיזציה",
+ "en": "C2.6 Valence Bond Theory",
+ "summary": "\n<h3>קשרי σ ו-π</h3>\n<p>לפי תורת <b>קשר הערכיות (VB)</b>, קשר קוולנטי נוצר מחפיפה של אורביטלים חצי-מלאים של שני אטומים.</p>\n<ul>\n<li>קשר <b>בודד</b> = קשר σ אחד. קשר <b>כפול</b> = σ אחד + π אחד. קשר <b>משולש</b> = σ אחד + שני π.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>σ (sigma)</th><th>π (pi)</th></tr>\n<tr><td>היווצרות</td><td>חפיפה <b>חזיתית</b> לאורך ציר הקשר</td><td>חפיפה <b>צדדית</b> מעל ומתחת לציר</td></tr>\n<tr><td>חוזק</td><td>חזק יותר</td><td>חלש יותר</td></tr>\n<tr><td>סימטריה</td><td>סימטריה גלילית</td><td>אין</td></tr>\n<tr><td>סיבוב סביב הקשר</td><td><b>מותר</b></td><td><b>אסור</b> (קשיח)</td></tr></table></div>\n<p>דוגמה: ב-C₂H₄ יש <b>5 קשרי σ</b> (4 C–H ועוד אחד C–C) ו-<b>קשר π אחד</b>.</p>\n\n<h3>היברידיזציה (Hybridization)</h3>\n<p>מיזוג אורביטלים אטומיים לאורביטלים היברידיים, שקובע גאומטריה ותכונות קשר. נקבעת לפי <b>מספר קבוצות האלקטרונים</b> על האטום (קשר כפול ומשולש = קבוצה אחת):</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצות</th><th>היברידיזציה</th><th>גאומטריית אלקטרונים</th><th>זווית</th><th>דוגמה</th></tr>\n<tr><td>2</td><td><b>sp</b></td><td>linear</td><td>180°</td><td>C ב-HCN, CO₂</td></tr>\n<tr><td>3</td><td><b>sp²</b></td><td>trigonal planar</td><td>120°</td><td>C ב-C₂H₄, BF₃</td></tr>\n<tr><td>4</td><td><b>sp³</b></td><td>tetrahedral</td><td>109.5°</td><td>C ב-CH₄, N ב-NH₃, O ב-H₂O</td></tr></table></div>\n\n<h3>איך קובעים</h3>\n<ul>\n<li>סופרים קבוצות = שכנים + זוגות לא קושרים. CCl₄: 4 שכנים → sp³.</li>\n<li>N עם 3 שכנים וזוג לא קושר → 4 קבוצות → <b>sp³</b>. N עם 2 שכנים וזוג לא קושר (למשל באימין עם קשר כפול) → 3 קבוצות → <b>sp²</b>.</li>\n<li>אטום <b>sp</b> אפשרי רק עם שתי קבוצות: ב-N או O לא יתקבל (יש להם זוגות לא קושרים); בפחמן, כשהוא קשור לשני שכנים בלבד, כמו ב-H–C≡N.</li>\n<li>ב-C₂H₄ וב-C₂H₆ הפחמנים אינם sp: יש להם 3 או 4 שכנים.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>קשר כפול נספר כקבוצה <b>אחת</b> לעניין היברידיזציה.</li>\n<li>זוג לא קושר נספר כקבוצה: NH₃ ו-H₂O הם sp³.</li>\n<li>רק קשרי σ מאפשרים סיבוב. לכן לקשר כפול (עם π) יש איזומריה cis/trans.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>σ and π bonds</h3>\n<p>According to <b>valence bond (VB) theory</b>, a covalent bond forms by overlap of half-filled orbitals of two atoms.</p>\n<ul>\n<li><b>Single</b> bond = one σ bond. <b>Double</b> bond = one σ + one π. <b>Triple</b> bond = one σ + two π.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>σ (sigma)</th><th>π (pi)</th></tr>\n<tr><td>Formed by</td><td><b>Head-on</b> overlap along the bond axis</td><td><b>Side-to-side</b> overlap above and below the axis</td></tr>\n<tr><td>Strength</td><td>Stronger</td><td>Weaker</td></tr>\n<tr><td>Symmetry</td><td>Cylindrical symmetry</td><td>None</td></tr>\n<tr><td>Rotation around the bond</td><td><b>Allowed</b></td><td><b>Not allowed</b> (rigid)</td></tr></table></div>\n<p>Example: C₂H₄ has <b>5 σ bonds</b> (4 C–H plus one C–C) and <b>one π bond</b>.</p>\n\n<h3>Hybridization</h3>\n<p>Atomic orbitals mix into hybrid orbitals, which determines geometry and bonding. It is set by the <b>number of electron groups</b> on the atom (a double or triple bond = one group):</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Groups</th><th>Hybridization</th><th>Electron geometry</th><th>Angle</th><th>Example</th></tr>\n<tr><td>2</td><td><b>sp</b></td><td>linear</td><td>180°</td><td>C in HCN, CO₂</td></tr>\n<tr><td>3</td><td><b>sp²</b></td><td>trigonal planar</td><td>120°</td><td>C in C₂H₄, BF₃</td></tr>\n<tr><td>4</td><td><b>sp³</b></td><td>tetrahedral</td><td>109.5°</td><td>C in CH₄, N in NH₃, O in H₂O</td></tr></table></div>\n\n<h3>How to determine it</h3>\n<ul>\n<li>Count groups = neighbors + lone pairs. CCl₄: 4 neighbors → sp³.</li>\n<li>N with 3 neighbors and a lone pair → 4 groups → <b>sp³</b>. N with 2 neighbors and a lone pair (for example in an imine with a double bond) → 3 groups → <b>sp²</b>.</li>\n<li>An <b>sp</b> atom is only possible with two groups: not N or O (they have lone pairs); in carbon bonded to only two neighbors, as in H–C≡N.</li>\n<li>In C₂H₄ and C₂H₆ the carbons are not sp: they have 3 or 4 neighbors.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>A double bond counts as <b>one</b> group for hybridization.</li>\n<li>A lone pair counts as a group: NH₃ and H₂O are sp³.</li>\n<li>Only σ bonds allow rotation. That is why a double bond (with π) gives cis/trans isomerism.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Valence bond theory",
+   "A covalent bond forms by overlap of half-filled valence orbitals"
+  ],
+  [
+   "Bonds in single / double / triple bond",
+   "Single: 1σ\nDouble: 1σ + 1π\nTriple: 1σ + 2π"
+  ],
+  [
+   "σ bond",
+   "Head-on overlap; stronger; allows rotation"
+  ],
+  [
+   "π bond",
+   "Side-to-side overlap; weaker; rigid (no rotation)"
+  ],
+  [
+   "σ and π bonds in C₂H₄",
+   "5 σ bonds and 1 π bond"
+  ],
+  [
+   "Hybridization: 2 groups",
+   "sp, linear, 180°"
+  ],
+  [
+   "Hybridization: 3 groups",
+   "sp², trigonal planar, 120°"
+  ],
+  [
+   "Hybridization: 4 groups",
+   "sp³, tetrahedral, 109.5°"
+  ],
+  [
+   "How to count groups",
+   "Neighbors + lone pairs; a double/triple bond counts as one group"
+  ],
+  [
+   "Hybridization of N in NH₃",
+   "sp³ (3 bonds + 1 lone pair = 4 groups)"
+  ],
+  [
+   "Can N or O be sp hybridized?",
+   "No (they have lone pairs); carbon with two neighbors can (H–C≡N)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "In ethene (C₂H₄) there are:",
+   "o": [
+    "5 σ bonds and 1 π bond",
+    "6 σ bonds",
+    "2 σ and 4 π bonds",
+    "1 σ and 5 π bonds"
+   ],
+   "a": 0,
+   "e": "ארבעה קשרי C–H וקשר σ אחד בין הפחמנים, ובקשר הכפול גם π אחד.",
+   "eEn": "Four C–H bonds and one σ bond between the carbons, and the double bond adds one π."
+  },
+  {
+   "q": "What is the hybridization of the carbon atom in CCl₄?",
+   "o": [
+    "sp²",
+    "sp³",
+    "sp³d",
+    "sp"
+   ],
+   "a": 1,
+   "e": "ל-C ארבעה שכנים ולכן sp³.",
+   "eEn": "C has four neighbors, so sp³."
+  },
+  {
+   "q": "Which molecule contains an sp hybridized atom?",
+   "o": [
+    "C₂H₄",
+    "C₂H₆",
+    "HCO₂H",
+    "HCN"
+   ],
+   "a": 3,
+   "e": "ב-HCN ל-C שני שכנים בלבד (H ו-N), ולכן sp.",
+   "eEn": "In HCN the C has only two neighbors (H and N), so it is sp."
+  },
+  {
+   "q": "A bond that allows free rotation is:",
+   "o": [
+    "A double bond",
+    "A π bond",
+    "A σ bond",
+    "Only a triple bond"
+   ],
+   "a": 2,
+   "e": "קשר σ סימטרי גלילית ולכן מאפשר סיבוב.",
+   "eEn": "A σ bond is cylindrically symmetric, so it allows rotation."
+  },
+  {
+   "q": "A triple bond consists of:",
+   "o": [
+    "2 σ and 1 π bond",
+    "3 σ bonds",
+    "1 σ and 2 π bonds",
+    "3 π bonds"
+   ],
+   "a": 2,
+   "e": "קשר משולש = σ אחד ושני π.",
+   "eEn": "A triple bond = one σ and two π."
+  },
+  {
+   "q": "What is the hybridization of N in NH₃?",
+   "o": [
+    "No hybridization",
+    "sp³",
+    "sp",
+    "sp²"
+   ],
+   "a": 1,
+   "e": "3 קשרים וזוג לא קושר = 4 קבוצות: sp³.",
+   "eEn": "3 bonds and a lone pair = 4 groups: sp³."
+  },
+  {
+   "q": "The C=C carbons of ethene are hybridized as:",
+   "o": [
+    "sp³",
+    "sp",
+    "sp²",
+    "Unhybridized"
+   ],
+   "a": 2,
+   "e": "לכל פחמן שלוש קבוצות (שני H וקשר כפול ל-C): sp².",
+   "eEn": "Each carbon has three groups (two H and the double bond to C): sp²."
+  },
+  {
+   "q": "Which is NOT a characteristic of a π bond?",
+   "o": [
+    "Weaker than σ",
+    "Side-to-side overlap",
+    "Allows rotation",
+    "Found in double bonds"
+   ],
+   "a": 2,
+   "e": "קשר π קשיח ואינו מאפשר סיבוב.",
+   "eEn": "A π bond is rigid and does not allow rotation."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו הכלאה על האטום?",
+    "bins": {
+     "sp": "sp",
+     "sp2": "sp²",
+     "sp3": "sp³"
+    },
+    "items": [
+     [
+      "Carbon in CO₂",
+      "sp"
+     ],
+     [
+      "Carbon in C₂H₂",
+      "sp"
+     ],
+     [
+      "Carbon in HCN",
+      "sp"
+     ],
+     [
+      "Carbon in C₂H₄",
+      "sp2"
+     ],
+     [
+      "Carbon in CH₂O",
+      "sp2"
+     ],
+     [
+      "Boron in BF₃",
+      "sp2"
+     ],
+     [
+      "Carbon in CH₄",
+      "sp3"
+     ],
+     [
+      "Carbon in CCl₄",
+      "sp3"
+     ],
+     [
+      "Nitrogen in NH₃",
+      "sp3",
+      "3 קשרים + זוג בודד = 4 קבוצות."
+     ],
+     [
+      "Oxygen in H₂O",
+      "sp3"
+     ]
+    ]
+   },
+   {
+    "t": "קשר σ או קשר π?",
+    "bins": {
+     "s": "σ bond",
+     "p": "π bond"
+    },
+    "items": [
+     [
+      "Head-on overlap",
+      "s"
+     ],
+     [
+      "Side-to-side overlap",
+      "p"
+     ],
+     [
+      "Allows rotation",
+      "s"
+     ],
+     [
+      "Rigid: no rotation",
+      "p"
+     ],
+     [
+      "The only bond in a single bond",
+      "s"
+     ],
+     [
+      "The second bond of a double bond",
+      "p"
+     ],
+     [
+      "The stronger of the two",
+      "s"
+     ],
+     [
+      "The weaker of the two",
+      "p"
+     ],
+     [
+      "A C–H bond",
+      "s"
+     ],
+     [
+      "Both extra bonds of a triple bond",
+      "p"
+     ]
+    ]
+   },
+   {
+    "t": "כמה קשרי π במולקולה?",
+    "bins": {
+     "0": "0",
+     "1": "1",
+     "2": "2"
+    },
+    "items": [
+     [
+      "CH₄",
+      "0"
+     ],
+     [
+      "C₂H₆",
+      "0"
+     ],
+     [
+      "NH₃",
+      "0"
+     ],
+     [
+      "C₂H₄",
+      "1"
+     ],
+     [
+      "CH₂O",
+      "1"
+     ],
+     [
+      "O₂",
+      "1"
+     ],
+     [
+      "C₂H₂",
+      "2"
+     ],
+     [
+      "CO₂",
+      "2",
+      "כל קשר C=O כולל קשר π אחד."
+     ],
+     [
+      "HCN",
+      "2"
+     ],
+     [
+      "N₂",
+      "2"
+     ]
+    ]
+   }
+  ]
+ }
+}

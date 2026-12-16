@@ -1,0 +1,644 @@
+{
+ "id": "brain",
+ "subject": "bio",
+ "group": "neuro",
+ "title": "המוח",
+ "en": "4.1A The Brain",
+ "summary": "\n<h3>חלוקת מערכת העצבים</h3>\n<ul>\n<li><b>CNS</b> – מוח + חוט שדרה; אינטגרציה ועיבוד מידע.</li>\n<li><b>PNS</b> – כל הנוירונים מחוץ ל-CNS:\n<ul><li><b>Afferent</b> – מידע תחושתי <b>אל</b> ה-CNS.</li>\n<li><b>Efferent</b> – פקודות <b>מה</b>-CNS לגוף:\n<ul><li><b>Somatic</b> – רצוני; אפקטורים: <b>שרירי שלד</b>.</li>\n<li><b>Autonomic</b> – לא רצוני (עיכול, דופק); אפקטורים: <b>שריר חלק, שריר לב, בלוטות</b>.</li></ul></li></ul></li>\n<li><b>Enteric nervous system</b> – \"חלוקה שלישית\" מוצעת: נוירונים בדופן מערכת העיכול מהוושט עד פי הטבעת; יכולה לפעול גם לבד. עיכול, ואולי חסינות, בריאות נפשית וזיכרון.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Parasympathetic</th><th>Sympathetic</th></tr>\n<tr><td>מצב</td><td><b>Rest and digest</b> – חיסכון ושיקום אנרגיה</td><td><b>Fight or flight</b></td></tr>\n<tr><td>לב</td><td>מאט</td><td>מאיץ</td></tr>\n<tr><td>עיכול</td><td>מעודד</td><td>מעכב</td></tr>\n<tr><td>עוד</td><td>—</td><td>שחרור גלוקוז מהכבד</td></tr></table></div>\n\n<h3>4 חלקי המוח</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלק</th><th>תפקיד</th></tr>\n<tr><td><b>Cerebrum</b></td><td>רוב המוח</td></tr>\n<tr><td><b>Diencephalon</b></td><td>מעביר מידע תחושתי מגזע המוח ל-cerebrum, הומאוסטזיס; מעל גזע המוח ומתחת ל-cerebrum</td></tr>\n<tr><td><b>Cerebellum</b></td><td>תיאום דפוסי תנועה מורכבים</td></tr>\n<tr><td><b>Brain stem</b></td><td>מחבר לחוט השדרה; מרכז אוטונומי (לב, עיכול)</td></tr></table></div>\n\n<h3>Cerebrum</h3>\n<ul>\n<li><b>Left hemisphere</b> – שפה, החלטות לוגיות, שליפת עובדות.</li>\n<li><b>Right hemisphere</b> – עיבוד רגשי, משימות חזותיות-מרחביות (זיהוי פנים).</li>\n<li>4 אונות: <b>frontal, parietal, occipital, temporal</b>.</li>\n<li><b>Cerebral cortex</b> – השכבה החיצונית: <b>gyri</b> (הרמות) ו-<b>sulci</b> (חריצים).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>אזור</th><th>אונה</th><th>תפקיד</th></tr>\n<tr><td><b>Primary somatosensory cortex</b></td><td><b>Parietal</b></td><td>מגע, לחץ, חום, קור, כאב, proprioception. גודל האזור תלוי <b>במספר הקולטנים</b>, לא בגודל האיבר</td></tr>\n<tr><td><b>Primary motor cortex</b></td><td><b>Frontal</b></td><td>תנועה רצונית; גירוי ← כיווץ בצד <b>הנגדי</b>; יותר שטח לתנועות עדינות ומורכבות</td></tr>\n<tr><td><b>Primary visual cortex</b></td><td>Occipital (קצה אחורי)</td><td>ראייה</td></tr>\n<tr><td><b>Primary auditory cortex</b></td><td>Temporal</td><td>שמיעה</td></tr>\n<tr><td><b>Primary olfactory cortex</b></td><td>Temporal</td><td>ריח</td></tr>\n<tr><td><b>Primary gustatory cortex</b></td><td><b>Insula</b></td><td>טעם</td></tr>\n<tr><td><b>Prefrontal cortex</b></td><td>Frontal (קדמי)</td><td><b>Executive function</b>: טוב ורע, השלכות עתידיות, מטרות, שליטה חברתית</td></tr>\n<tr><td><b>Wernicke’s area</b></td><td>Temporal</td><td><b>הבנת שפה</b> (מדוברת וכתובה), בחירת מילים וסידורן ברצף</td></tr>\n<tr><td><b>Broca’s area</b></td><td>Frontal <b>שמאל</b>, ליד אזורי תנועה</td><td><b>היכולת לדבר</b></td></tr></table></div>\n<p><b>Association areas</b> – משלבים מידע וקושרים לניסיון קודם: somatosensory (לזהות עיפרון במגע), visual (זיהוי פנים), auditory (דיבור, מוזיקה או רעש).</p>\n<div class=\"tip\">טריק: <b>B</b>roca = <b>B</b>uild speech (דיבור). <b>W</b>ernicke = <b>W</b>ords understood (הבנה).</div>\n\n<h3>חומר אפור ולבן</h3>\n<ul>\n<li><b>Gray matter</b> – בקורטקס: גופי תאים, דנדריטים, תחילת אקסונים לא ממוילנים.</li>\n<li><b>White matter</b> – מתחת לקורטקס: <b>אקסונים ממוילנים</b> (השומן במיאלין נותן את הלבן). יוצר <b>tracts</b>.</li>\n<li><b>Corpus callosum</b> – רצועת חומר לבן שמחברת את שתי ההמיספרות.</li>\n</ul>\n\n<h3>המערכת הלימבית</h3>\n<p>כוללת חלקים מה-prefrontal וה-temporal, <b>hippocampus, amygdala</b>, חלקים מה-thalamus, ה-<b>hypothalamus</b> וגרעינים במוח התיכון. אחראית על רגש, תגמול ומוטיבציה.</p>\n<ul>\n<li><b>Amygdala</b> – מסננת מידע לפי צרכים רגשיים והישרדות; <b>פחד ותוקפנות</b>; בסכנה שולחת ל-hypothalamus.</li>\n<li><b>Hypothalamus</b> ← אותות ל-<b>adrenal</b> ← epinephrine ו-norepinephrine.</li>\n<li><b>Hippocampus</b> – העברה מזיכרון <b>קצר</b> לזיכרון <b>ארוך</b>, וזיכרון <b>מרחבי</b> (ניווט).</li>\n</ul>\n\n<h3>חתך מרכזי – חלקים תת-קורטיקליים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מבנה</th><th>תפקיד</th></tr>\n<tr><td><b>Fornix</b></td><td>סיבים לבנים בצורת C: hippocampus ← hypothalamus</td></tr>\n<tr><td><b>Thalamus</b></td><td>חלק מה-diencephalon; ממסר אותות תחושה ותנועה לקורטקס; שינה וערנות</td></tr>\n<tr><td><b>Hypothalamus</b></td><td>הורמונים, טמפרטורה, מחזורים יומיים, תיאבון, התנהגות מינית, רגש</td></tr>\n<tr><td><b>Interthalamic adhesion</b></td><td>מחבר את שני חלקי ה-thalamus</td></tr>\n<tr><td><b>Pituitary gland</b></td><td>בגודל אפונה, מחובר ל-hypothalamus; \"<b>master gland</b>\"</td></tr>\n<tr><td><b>Pineal gland</b> (epiphysis)</td><td>מפריש <b>melatonin</b> – שינה</td></tr>\n<tr><td><b>Optic chiasma</b></td><td>הצטלבות עצבי הראייה</td></tr></table></div>\n\n<h3>חדרי המוח ו-CSF</h3>\n<div class=\"formula\">lateral ventricles → foramen of Monro → 3rd ventricle → cerebral aqueduct → 4th ventricle → central canal</div>\n<ul>\n<li>שני ה-<b>lateral ventricles</b> (אחד בכל המיספרה) לא מחוברים ישירות זה לזה.</li>\n<li>ה-<b>third ventricle</b> ב-diencephalon; ה-<b>cerebral aqueduct</b> במוח התיכון.</li>\n<li>CSF מיוצר ב-<b>choroid plexus</b> (רשתות נימים בחדרים).</li>\n<li>תפקידי CSF: <b>בולם זעזועים</b>, ציפה (משקל אפקטיבי <b>1,500 ← 50 גרם</b>), הזנה ופינוי פסולת.</li>\n<li><b>Hydrocephalus</b> – בעיה בספיגת CSF בינקות ← גולגולת מוגדלת.</li>\n</ul>\n\n<h3>קרומי המוח (Meninges)</h3>\n<p>מבחוץ פנימה: <b>dura mater</b> (קשה) ← <b>arachnoid</b> ← <b>pia mater</b> (דקה, עם כלי דם, צמודה למוח). בין arachnoid ל-pia: <b>subarachnoid space</b> עם CSF.</p>\n<div class=\"tip\">טריק: <b>DAP</b> – Dura, Arachnoid, Pia (מבחוץ פנימה).</div>\n\n<h3>Cerebellum וגזע המוח</h3>\n<ul>\n<li><b>Cerebellum</b> (\"מוח קטן\") – <b>לא מתחיל</b> תנועה; אחראי על תיאום, דיוק ותזמון. פגיעה ← בעיות בתנועה עדינה, שיווי משקל, יציבה ולמידה מוטורית.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלק בגזע המוח</th><th>תפקיד</th></tr>\n<tr><td><b>Midbrain</b></td><td>ראייה, שמיעה, תנועה, שינה-ערות, ערנות, טמפרטורה</td></tr>\n<tr><td><b>Pons</b></td><td>מסלולים מה-cerebrum ל-medulla ול-cerebellum; מסלולי תחושה ל-thalamus</td></tr>\n<tr><td><b>Medulla oblongata</b></td><td>התחתון, ממשיך לחוט השדרה; מרכזי <b>לב, נשימה, הקאה, vasomotor</b> (דופק, נשימה, לחץ דם)</td></tr></table></div>\n\n<h3>מחלות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה זה</th><th>סיבה</th><th>תסמינים / טיפול</th></tr>\n<tr><td><b>Epilepsy</b></td><td>התקפים מפעילות חשמלית פתאומית</td><td>לא תמיד ידוע; גנטיקה, טראומה, שבץ</td><td>פרכוסים או אובדן מודעות; תרופות, ניתוח</td></tr>\n<tr><td><b>Alzheimer</b></td><td>ניוון ומוות של תאי מוח; הרקמה מתכווצת ו<b>החדרים גדלים</b></td><td>לא ידוע; גורם סיכון עיקרי – גיל</td><td>דמנציה; אין ריפוי</td></tr>\n<tr><td><b>Brain tumor</b></td><td>גידול, שפיר או ממאיר</td><td>חלקם גנטיים</td><td>תלוי בסוג ובמיקום</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Somatosensory ב-<b>parietal</b>; motor ב-<b>frontal</b>.</li>\n<li>Gustatory (טעם) ב-<b>insula</b>; olfactory (ריח) ו-auditory ב-temporal.</li>\n<li>Broca = דיבור (frontal שמאל); Wernicke = הבנה (temporal).</li>\n<li>Cerebellum לא <b>מתחיל</b> תנועה.</li>\n<li>Medulla = מרכזי לב ונשימה. Pineal = melatonin. Pituitary = master gland.</li>\n<li>CSF מיוצר ב-choroid plexus ונמצא ב-subarachnoid space (בין arachnoid ל-pia).</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Divisions of the nervous system</h3>\n<ul>\n<li><b>CNS</b> – brain + spinal cord; integration and information processing.</li>\n<li><b>PNS</b> – all neurons outside the CNS:\n<ul><li><b>Afferent</b> – sensory information <b>to</b> the CNS.</li>\n<li><b>Efferent</b> – commands <b>from</b> the CNS to the body:\n<ul><li><b>Somatic</b> – voluntary; effectors: <b>skeletal muscles</b>.</li>\n<li><b>Autonomic</b> – involuntary (digestion, heart rate); effectors: <b>smooth muscle, cardiac muscle, glands</b>.</li></ul></li></ul></li>\n<li><b>Enteric nervous system</b> – a proposed “third division”: neurons in the wall of the digestive tract from esophagus to anus; can also act independently. Digestion, and possibly immunity, mental health and memory.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Parasympathetic</th><th>Sympathetic</th></tr>\n<tr><td>State</td><td><b>Rest and digest</b> – saving and restoring energy</td><td><b>Fight or flight</b></td></tr>\n<tr><td>Heart</td><td>Slows</td><td>Speeds up</td></tr>\n<tr><td>Digestion</td><td>Promotes</td><td>Inhibits</td></tr>\n<tr><td>More</td><td>—</td><td>Glucose release from the liver</td></tr></table></div>\n\n<h3>4 parts of the brain</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Part</th><th>Function</th></tr>\n<tr><td><b>Cerebrum</b></td><td>Most of the brain</td></tr>\n<tr><td><b>Diencephalon</b></td><td>Relays sensory information from the brainstem to the cerebrum, homeostasis; above the brainstem and below the cerebrum</td></tr>\n<tr><td><b>Cerebellum</b></td><td>Coordinates complex movement patterns</td></tr>\n<tr><td><b>Brain stem</b></td><td>Connects to the spinal cord; autonomic center (heart, digestion)</td></tr></table></div>\n\n<h3>Cerebrum</h3>\n<ul>\n<li><b>Left hemisphere</b> – language, logical decisions, retrieving facts.</li>\n<li><b>Right hemisphere</b> – emotional processing, visual-spatial tasks (face recognition).</li>\n<li>4 lobes: <b>frontal, parietal, occipital, temporal</b>.</li>\n<li><b>Cerebral cortex</b> – the outer layer: <b>gyri</b> (ridges) and <b>sulci</b> (grooves).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Area</th><th>Lobe</th><th>Function</th></tr>\n<tr><td><b>Primary somatosensory cortex</b></td><td><b>Parietal</b></td><td>Touch, pressure, heat, cold, pain, proprioception. Area size depends on the <b>number of receptors</b>, not the size of the body part</td></tr>\n<tr><td><b>Primary motor cortex</b></td><td><b>Frontal</b></td><td>Voluntary movement; stimulation → contraction on the <b>opposite</b> side; more area for fine, complex movements</td></tr>\n<tr><td><b>Primary visual cortex</b></td><td>Occipital (back tip)</td><td>Vision</td></tr>\n<tr><td><b>Primary auditory cortex</b></td><td>Temporal</td><td>Hearing</td></tr>\n<tr><td><b>Primary olfactory cortex</b></td><td>Temporal</td><td>Smell</td></tr>\n<tr><td><b>Primary gustatory cortex</b></td><td><b>Insula</b></td><td>Taste</td></tr>\n<tr><td><b>Prefrontal cortex</b></td><td>Frontal (front)</td><td><b>Executive function</b>: right and wrong, future consequences, goals, social control</td></tr>\n<tr><td><b>Wernicke’s area</b></td><td>Temporal</td><td><b>Language comprehension</b> (spoken and written), word choice and sequencing</td></tr>\n<tr><td><b>Broca’s area</b></td><td><b>Left</b> frontal, near motor areas</td><td><b>The ability to speak</b></td></tr></table></div>\n<p><b>Association areas</b> – integrate information and link it to past experience: somatosensory (recognizing a pencil by touch), visual (face recognition), auditory (speech, music or noise).</p>\n<div class=\"tip\">Mnemonic: <b>B</b>roca = <b>B</b>uild speech. <b>W</b>ernicke = <b>W</b>ords understood.</div>\n\n<h3>Gray and white matter</h3>\n<ul>\n<li><b>Gray matter</b> – in the cortex: cell bodies, dendrites, beginnings of unmyelinated axons.</li>\n<li><b>White matter</b> – beneath the cortex: <b>myelinated axons</b> (the fat in myelin makes it white). Forms <b>tracts</b>.</li>\n<li><b>Corpus callosum</b> – a band of white matter connecting the two hemispheres.</li>\n</ul>\n\n<h3>The limbic system</h3>\n<p>Includes parts of the prefrontal and temporal cortex, the <b>hippocampus, amygdala</b>, parts of the thalamus, the <b>hypothalamus</b> and midbrain nuclei. Responsible for emotion, reward and motivation.</p>\n<ul>\n<li><b>Amygdala</b> – filters information by emotional and survival needs; <b>fear and aggression</b>; in danger it signals the hypothalamus.</li>\n<li><b>Hypothalamus</b> → signals to the <b>adrenal</b> → epinephrine and norepinephrine.</li>\n<li><b>Hippocampus</b> – transfer from <b>short-term</b> to <b>long-term</b> memory, and <b>spatial</b> memory (navigation).</li>\n</ul>\n\n<h3>Midsagittal section – subcortical parts</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Structure</th><th>Function</th></tr>\n<tr><td><b>Fornix</b></td><td>C-shaped white fibers: hippocampus → hypothalamus</td></tr>\n<tr><td><b>Thalamus</b></td><td>Part of the diencephalon; relays sensory and motor signals to the cortex; sleep and wakefulness</td></tr>\n<tr><td><b>Hypothalamus</b></td><td>Hormones, temperature, daily rhythms, appetite, sexual behavior, emotion</td></tr>\n<tr><td><b>Interthalamic adhesion</b></td><td>Connects the two halves of the thalamus</td></tr>\n<tr><td><b>Pituitary gland</b></td><td>Pea-sized, attached to the hypothalamus; the “<b>master gland</b>”</td></tr>\n<tr><td><b>Pineal gland</b> (epiphysis)</td><td>Secretes <b>melatonin</b> – sleep</td></tr>\n<tr><td><b>Optic chiasma</b></td><td>Crossing of the optic nerves</td></tr></table></div>\n\n<h3>Brain ventricles and CSF</h3>\n<div class=\"formula\">lateral ventricles → foramen of Monro → 3rd ventricle → cerebral aqueduct → 4th ventricle → central canal</div>\n<ul>\n<li>The two <b>lateral ventricles</b> (one per hemisphere) are not directly connected to each other.</li>\n<li>The <b>third ventricle</b> is in the diencephalon; the <b>cerebral aqueduct</b> in the midbrain.</li>\n<li>CSF is produced by the <b>choroid plexus</b> (capillary networks in the ventricles).</li>\n<li>CSF functions: <b>shock absorber</b>, buoyancy (effective weight <b>1,500 → 50 g</b>), nourishment and waste removal.</li>\n<li><b>Hydrocephalus</b> – a problem absorbing CSF in infancy → enlarged skull.</li>\n</ul>\n\n<h3>The meninges</h3>\n<p>From outside in: <b>dura mater</b> (tough) → <b>arachnoid</b> → <b>pia mater</b> (thin, with blood vessels, hugging the brain). Between the arachnoid and pia: the <b>subarachnoid space</b> with CSF.</p>\n<div class=\"tip\">Mnemonic: <b>DAP</b> – Dura, Arachnoid, Pia (outside in).</div>\n\n<h3>Cerebellum and brainstem</h3>\n<ul>\n<li><b>Cerebellum</b> (“little brain”) – does <b>not start</b> movement; responsible for coordination, precision and timing. Damage → problems with fine movement, balance, posture and motor learning.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Brainstem part</th><th>Function</th></tr>\n<tr><td><b>Midbrain</b></td><td>Vision, hearing, movement, sleep–wake, arousal, temperature</td></tr>\n<tr><td><b>Pons</b></td><td>Pathways from the cerebrum to the medulla and cerebellum; sensory pathways to the thalamus</td></tr>\n<tr><td><b>Medulla oblongata</b></td><td>Lowest, continues into the spinal cord; <b>cardiac, respiratory, vomiting, vasomotor</b> centers (heart rate, breathing, blood pressure)</td></tr></table></div>\n\n<h3>Diseases</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>What it is</th><th>Cause</th><th>Symptoms / treatment</th></tr>\n<tr><td><b>Epilepsy</b></td><td>Seizures from sudden electrical activity</td><td>Not always known; genetics, trauma, stroke</td><td>Convulsions or loss of awareness; drugs, surgery</td></tr>\n<tr><td><b>Alzheimer’s</b></td><td>Degeneration and death of brain cells; tissue shrinks and <b>ventricles enlarge</b></td><td>Unknown; main risk factor – age</td><td>Dementia; no cure</td></tr>\n<tr><td><b>Brain tumor</b></td><td>A growth, benign or malignant</td><td>Some are genetic</td><td>Depends on type and location</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Somatosensory is in the <b>parietal</b> lobe; motor in the <b>frontal</b>.</li>\n<li>Gustatory (taste) is in the <b>insula</b>; olfactory (smell) and auditory in the temporal lobe.</li>\n<li>Broca = speech (left frontal); Wernicke = comprehension (temporal).</li>\n<li>The cerebellum does not <b>start</b> movement.</li>\n<li>Medulla = heart and breathing centers. Pineal = melatonin. Pituitary = master gland.</li>\n<li>CSF is made by the choroid plexus and fills the subarachnoid space (between arachnoid and pia).</li>\n</ul></div>",
+ "cards": [
+  [
+   "CNS vs. PNS",
+   "CNS: brain + spinal cord (integration)\nPNS: neurons outside the CNS"
+  ],
+  [
+   "Afferent vs. Efferent division",
+   "Afferent: sensory info → CNS\nEfferent: commands CNS → body"
+  ],
+  [
+   "Somatic vs. Autonomic",
+   "Somatic: voluntary, skeletal muscle\nAutonomic: involuntary, smooth & cardiac muscle, glands"
+  ],
+  [
+   "Enteric nervous system",
+   "Neurons in the GI tract wall (esophagus → anus); can work independently"
+  ],
+  [
+   "Parasympathetic",
+   "\"Rest and digest\": slows the heart, stimulates digestion"
+  ],
+  [
+   "Sympathetic",
+   "\"Fight or flight\": speeds the heart, releases liver glucose, inhibits digestion"
+  ],
+  [
+   "4 parts of the brain",
+   "Cerebrum, diencephalon, cerebellum, brain stem"
+  ],
+  [
+   "Left vs. Right hemisphere",
+   "Left: language, logic, facts\nRight: emotions, visual–spatial (faces)"
+  ],
+  [
+   "4 lobes",
+   "Frontal, parietal, occipital, temporal"
+  ],
+  [
+   "Gyri vs. Sulci",
+   "Gyri = elevations; sulci = grooves of the cortex"
+  ],
+  [
+   "Primary somatosensory cortex",
+   "Parietal lobe; touch, pressure, temperature, pain, proprioception; area ∝ number of receptors"
+  ],
+  [
+   "Primary motor cortex",
+   "Frontal lobe; voluntary movement of the OPPOSITE side"
+  ],
+  [
+   "Primary visual cortex",
+   "Posterior tip of the occipital lobe"
+  ],
+  [
+   "Primary auditory & olfactory cortex",
+   "Temporal lobe"
+  ],
+  [
+   "Primary gustatory cortex",
+   "Insula"
+  ],
+  [
+   "Prefrontal cortex",
+   "Executive function: good/bad, consequences, goals, social control"
+  ],
+  [
+   "Wernicke’s area",
+   "Temporal lobe; language comprehension (spoken & written)"
+  ],
+  [
+   "Broca’s area",
+   "Left frontal lobe; ability to speak"
+  ],
+  [
+   "Gray vs. White matter",
+   "Gray: cell bodies, dendrites (cortex)\nWhite: myelinated axons (tracts)"
+  ],
+  [
+   "Corpus callosum",
+   "White-matter band connecting the two hemispheres"
+  ],
+  [
+   "Amygdala",
+   "Emotional filtering; fear & aggression; alerts the hypothalamus"
+  ],
+  [
+   "Hippocampus",
+   "Short → long-term memory; spatial memory (navigation)"
+  ],
+  [
+   "Fornix",
+   "C-shaped white fibers: hippocampus → hypothalamus"
+  ],
+  [
+   "Thalamus",
+   "Relays sensory & motor signals to the cortex; sleep & alertness"
+  ],
+  [
+   "Hypothalamus",
+   "Hormones, body temperature, daily cycles, appetite, sexual behavior, emotions"
+  ],
+  [
+   "Pituitary gland",
+   "Pea-sized \"master gland\" connected to the hypothalamus"
+  ],
+  [
+   "Pineal gland",
+   "Secretes melatonin (sleep patterns)"
+  ],
+  [
+   "CSF pathway",
+   "Lateral ventricles → foramen of Monro → 3rd ventricle → cerebral aqueduct → 4th ventricle → central canal"
+  ],
+  [
+   "Choroid plexus",
+   "Capillary networks in the ventricles that produce CSF"
+  ],
+  [
+   "Functions of CSF",
+   "Shock absorber, buoyancy (1,500 g → 50 g), nutrients & waste removal"
+  ],
+  [
+   "Hydrocephalus",
+   "Problem resorbing CSF in infancy → enlarged skull"
+  ],
+  [
+   "Meninges (outer → inner)",
+   "Dura mater → arachnoid → pia mater; CSF in the subarachnoid space"
+  ],
+  [
+   "Cerebellum",
+   "Does NOT initiate movement; coordination, precision, timing"
+  ],
+  [
+   "Midbrain",
+   "Vision, hearing, motor control, sleep–wake, alertness, temperature"
+  ],
+  [
+   "Pons",
+   "Tracts from cerebrum to medulla & cerebellum; sensory tracts to the thalamus"
+  ],
+  [
+   "Medulla oblongata",
+   "Cardiac, respiratory, vomiting & vasomotor centers"
+  ],
+  [
+   "Alzheimer’s disease",
+   "Neurons degenerate; tissue shrinks, ventricles enlarge; dementia; no cure"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The effectors of the somatic nervous system are:",
+   "o": [
+    "Cardiac muscle",
+    "Smooth muscle",
+    "Skeletal muscle",
+    "Glands"
+   ],
+   "a": 2,
+   "e": "המערכת האוטונומית שולטת בשריר חלק, בשריר הלב ובבלוטות.",
+   "eEn": "The autonomic system controls smooth muscle, cardiac muscle and glands."
+  },
+  {
+   "q": "Which effect is produced by the SYMPATHETIC nervous system?",
+   "o": [
+    "Slowing of the heart rate",
+    "Conservation of energy",
+    "Stimulation of digestion",
+    "Release of glucose from the liver"
+   ],
+   "a": 3,
+   "e": "סימפתטי = fight or flight. השאר שייכים לפאראסימפתטי (rest and digest).",
+   "eEn": "Sympathetic = fight or flight. The rest belong to the parasympathetic (rest and digest)."
+  },
+  {
+   "q": "The primary somatosensory cortex is located in the:",
+   "o": [
+    "Occipital lobe",
+    "Parietal lobe",
+    "Temporal lobe",
+    "Frontal lobe"
+   ],
+   "a": 1,
+   "e": "הקורטקס המוטורי נמצא באונה הקדמית.",
+   "eEn": "The motor cortex is in the frontal lobe."
+  },
+  {
+   "q": "The size of the somatosensory cortical area devoted to a body part depends on:",
+   "o": [
+    "The size of the body part",
+    "The number of receptors in that part",
+    "Its distance from the brain",
+    "The number of muscles in that part"
+   ],
+   "a": 1,
+   "e": "לכן לשפתיים ולאצבעות יש שטח גדול.",
+   "eEn": "That is why the lips and fingers have a large area."
+  },
+  {
+   "q": "Electrical stimulation of a point in the right primary motor cortex causes contraction of muscles:",
+   "o": [
+    "Only in the face",
+    "On the right side of the body",
+    "On the left side of the body",
+    "On both sides"
+   ],
+   "a": 2,
+   "e": "הקורטקס המוטורי שולט בצד הנגדי של הגוף.",
+   "eEn": "The motor cortex controls the opposite side of the body."
+  },
+  {
+   "q": "The primary gustatory (taste) cortex is located in the:",
+   "o": [
+    "Insula",
+    "Temporal lobe",
+    "Occipital lobe",
+    "Parietal lobe"
+   ],
+   "a": 0,
+   "e": "הריח והשמיעה מעובדים באונה הרקתית (temporal).",
+   "eEn": "Smell and hearing are processed in the temporal lobe."
+  },
+  {
+   "q": "A patient understands speech but cannot produce fluent speech. The damaged area is most likely:",
+   "o": [
+    "The occipital lobe",
+    "Wernicke’s area",
+    "The cerebellum",
+    "Broca’s area"
+   ],
+   "a": 3,
+   "e": "Broca (frontal שמאל) = דיבור. Wernicke (temporal) = הבנה.",
+   "eEn": "Broca (left frontal) = speech. Wernicke (temporal) = comprehension."
+  },
+  {
+   "q": "Executive functions, such as judging future consequences and social control, are carried out by the:",
+   "o": [
+    "Occipital lobe",
+    "Prefrontal cortex",
+    "Cerebellum",
+    "Medulla"
+   ],
+   "a": 1,
+   "e": "החלק הקדמי של האונה הקדמית.",
+   "eEn": "The front part of the frontal lobe."
+  },
+  {
+   "q": "White matter is white because of:",
+   "o": [
+    "Lipids in the myelin sheaths of axons",
+    "Neuron cell bodies",
+    "Dendrites",
+    "Cerebrospinal fluid"
+   ],
+   "a": 0,
+   "e": "החומר האפור מכיל גופי תאים ודנדריטים.",
+   "eEn": "Gray matter contains cell bodies and dendrites."
+  },
+  {
+   "q": "The band of white matter connecting the right and left hemispheres is the:",
+   "o": [
+    "Fornix",
+    "Pons",
+    "Corpus callosum",
+    "Interthalamic adhesion"
+   ],
+   "a": 2,
+   "e": "ה-Fornix מחבר את ה-hippocampus ל-hypothalamus.",
+   "eEn": "The fornix connects the hippocampus to the hypothalamus."
+  },
+  {
+   "q": "Which structure is most important in the experience of fear and aggression?",
+   "o": [
+    "Pineal gland",
+    "Amygdala",
+    "Thalamus",
+    "Hippocampus"
+   ],
+   "a": 1,
+   "e": "כשהיא מזהה סכנה, היא שולחת מידע ל-hypothalamus.",
+   "eEn": "When it detects danger, it sends information to the hypothalamus."
+  },
+  {
+   "q": "Consolidation of short-term memory into long-term memory depends mainly on the:",
+   "o": [
+    "Cerebellum",
+    "Medulla",
+    "Hippocampus",
+    "Amygdala"
+   ],
+   "a": 2,
+   "e": "ה-Hippocampus אחראי גם על זיכרון מרחבי.",
+   "eEn": "The hippocampus is also responsible for spatial memory."
+  },
+  {
+   "q": "The gland that secretes melatonin and modulates sleep patterns is the:",
+   "o": [
+    "Thyroid gland",
+    "Adrenal gland",
+    "Pituitary gland",
+    "Pineal gland"
+   ],
+   "a": 3,
+   "e": "ה-Pituitary הוא ה-\"master gland\".",
+   "eEn": "The pituitary is the “master gland”."
+  },
+  {
+   "q": "The thalamus mainly:",
+   "o": [
+    "Secretes melatonin",
+    "Controls breathing",
+    "Produces CSF",
+    "Relays sensory and motor signals to and from the cerebral cortex"
+   ],
+   "a": 3,
+   "e": "הוא גם מווסת שינה, ערנות ועירות.",
+   "eEn": "It also regulates sleep, alertness and arousal."
+  },
+  {
+   "q": "The third and fourth ventricles are connected by the:",
+   "o": [
+    "Central canal",
+    "Corpus callosum",
+    "Cerebral aqueduct",
+    "Foramen of Monro"
+   ],
+   "a": 2,
+   "e": "ה-Foramen of Monro מחבר את החדרים הצדדיים לחדר השלישי.",
+   "eEn": "The foramen of Monro connects the lateral ventricles to the third ventricle."
+  },
+  {
+   "q": "Cerebrospinal fluid is produced by the:",
+   "o": [
+    "Choroid plexus",
+    "Pineal gland",
+    "Dura mater",
+    "Arachnoid"
+   ],
+   "a": 0,
+   "e": "רשתות נימים מיוחדות בחדרי המוח.",
+   "eEn": "Special capillary networks in the brain ventricles."
+  },
+  {
+   "q": "Thanks to CSF buoyancy, the effective weight of the brain is reduced from about 1,500 g to about:",
+   "o": [
+    "500 g",
+    "5 g",
+    "150 g",
+    "50 g"
+   ],
+   "a": 3,
+   "e": "ה-CSF גם בולם זעזועים, מזין ומפנה פסולת.",
+   "eEn": "CSF also absorbs shocks, nourishes and removes waste."
+  },
+  {
+   "q": "The correct order of the meninges, from outer to inner, is:",
+   "o": [
+    "Dura → pia → arachnoid",
+    "Pia → arachnoid → dura",
+    "Arachnoid → dura → pia",
+    "Dura → arachnoid → pia"
+   ],
+   "a": 3,
+   "e": "ה-CSF נמצא ב-subarachnoid space, בין ה-arachnoid ל-pia.",
+   "eEn": "CSF is in the subarachnoid space, between the arachnoid and the pia."
+  },
+  {
+   "q": "Which statement about the cerebellum is correct?",
+   "o": [
+    "It initiates voluntary movement",
+    "It contains the respiratory center",
+    "It contributes to coordination, precision and timing of movement",
+    "It produces melatonin"
+   ],
+   "a": 2,
+   "e": "פגיעה בו פוגעת בתנועה עדינה, בשיווי משקל וביציבה.",
+   "eEn": "Damage to it impairs fine movement, balance and posture."
+  },
+  {
+   "q": "The cardiac, respiratory and vasomotor centers are located in the:",
+   "o": [
+    "Hypothalamus",
+    "Pons",
+    "Medulla oblongata",
+    "Midbrain"
+   ],
+   "a": 2,
+   "e": "זה החלק התחתון של גזע המוח, שממשיך לחוט השדרה.",
+   "eEn": "This is the lowest part of the brainstem, which continues into the spinal cord."
+  },
+  {
+   "q": "In Alzheimer’s disease, the brain ventricles:",
+   "o": [
+    "Disappear",
+    "Fill with blood",
+    "Grow larger",
+    "Shrink"
+   ],
+   "a": 2,
+   "e": "רקמת המוח מתכווצת, ולכן החדרים גדלים.",
+   "eEn": "Brain tissue shrinks, so the ventricles enlarge."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "brainLat",
+    "t": "המוח מהצד: אונות ואזורים"
+   },
+   {
+    "svg": "brainSag",
+    "t": "חתך אמצעי: מבנים פנימיים"
+   }
+  ],
+  "sort": [
+   {
+    "t": "איפה זה נמצא במוח?",
+    "bins": {
+     "ce": "Cerebrum",
+     "di": "Diencephalon",
+     "bs": "Brain stem",
+     "cb": "Cerebellum"
+    },
+    "items": [
+     [
+      "Frontal lobe",
+      "ce"
+     ],
+     [
+      "Corpus callosum",
+      "ce"
+     ],
+     [
+      "Hippocampus",
+      "ce",
+      "חלק מהמערכת הלימבית, באונה הרקתית."
+     ],
+     [
+      "Amygdala",
+      "ce"
+     ],
+     [
+      "Broca’s area",
+      "ce"
+     ],
+     [
+      "Thalamus",
+      "di"
+     ],
+     [
+      "Hypothalamus",
+      "di"
+     ],
+     [
+      "Relays sensory info from the brain stem to the cerebrum",
+      "di"
+     ],
+     [
+      "Midbrain",
+      "bs"
+     ],
+     [
+      "Pons",
+      "bs"
+     ],
+     [
+      "Medulla oblongata",
+      "bs"
+     ],
+     [
+      "Heart and breathing centers",
+      "bs",
+      "מרכזי הלב והנשימה ב-medulla."
+     ],
+     [
+      "Coordinates the timing and accuracy of movement",
+      "cb",
+      "לא מתחיל תנועה – רק מתאם אותה."
+     ]
+    ]
+   },
+   {
+    "t": "באיזו אונה?",
+    "bins": {
+     "fr": "Frontal",
+     "pa": "Parietal",
+     "te": "Temporal",
+     "oc": "Occipital",
+     "in": "Insula"
+    },
+    "items": [
+     [
+      "Primary motor cortex",
+      "fr"
+     ],
+     [
+      "Prefrontal cortex",
+      "fr"
+     ],
+     [
+      "Broca’s area",
+      "fr"
+     ],
+     [
+      "Primary somatosensory cortex",
+      "pa"
+     ],
+     [
+      "Primary auditory cortex",
+      "te"
+     ],
+     [
+      "Primary olfactory cortex",
+      "te"
+     ],
+     [
+      "Wernicke’s area",
+      "te"
+     ],
+     [
+      "Hippocampus",
+      "te"
+     ],
+     [
+      "Primary visual cortex",
+      "oc"
+     ],
+     [
+      "Primary gustatory cortex (taste)",
+      "in"
+     ]
+    ]
+   },
+   {
+    "t": "סימפתטי או פאראסימפתטי?",
+    "bins": {
+     "sy": "Sympathetic",
+     "pa": "Parasympathetic"
+    },
+    "items": [
+     [
+      "Fight or flight",
+      "sy"
+     ],
+     [
+      "Rest and digest",
+      "pa"
+     ],
+     [
+      "Speeds up the heart",
+      "sy"
+     ],
+     [
+      "Slows the heart",
+      "pa"
+     ],
+     [
+      "Inhibits digestion",
+      "sy"
+     ],
+     [
+      "Stimulates digestion",
+      "pa"
+     ],
+     [
+      "Releases glucose from the liver",
+      "sy"
+     ],
+     [
+      "Conserves energy",
+      "pa"
+     ]
+    ]
+   },
+   {
+    "t": "איזו המיספרה?",
+    "bins": {
+     "l": "Left hemisphere",
+     "r": "Right hemisphere"
+    },
+    "items": [
+     [
+      "Language",
+      "l"
+     ],
+     [
+      "Logical decisions",
+      "l"
+     ],
+     [
+      "Retrieving facts",
+      "l"
+     ],
+     [
+      "Emotional processing",
+      "r"
+     ],
+     [
+      "Face recognition",
+      "r"
+     ],
+     [
+      "Visual-spatial tasks",
+      "r"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "זרימת ה-CSF",
+    "steps": [
+     "Lateral ventricles",
+     "Foramen of Monro",
+     "Third ventricle",
+     "Cerebral aqueduct",
+     "Fourth ventricle",
+     "Central canal"
+    ],
+    "note": "ה-CSF מיוצר ב-choroid plexus. ה-third ventricle ב-diencephalon, וה-aqueduct במוח התיכון."
+   },
+   {
+    "t": "קרומי המוח מבחוץ פנימה",
+    "steps": [
+     "Dura mater",
+     "Arachnoid",
+     "Subarachnoid space (CSF)",
+     "Pia mater",
+     "Brain surface"
+    ],
+    "note": "DAP: Dura, Arachnoid, Pia."
+   }
+  ]
+ }
+}

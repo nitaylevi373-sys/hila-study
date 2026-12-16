@@ -1,0 +1,365 @@
+{
+ "id": "physintro",
+ "subject": "bio",
+ "group": "anat",
+ "title": "מבוא לפיזיולוגיה – מערכות הגוף",
+ "en": "1.2 Introduction to Physiology",
+ "summary": "\n<p><b>Physiology</b> – חקר <b>התפקוד</b> של המבנים האנטומיים. 11 מערכות הגוף:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>מערכת</th><th>רכיבים</th><th>תפקידים</th></tr>\n<tr><td><b>Integumentary</b> (עור)</td><td>עור, שיער, ציפורניים, בלוטות זיעה ושומן</td><td>הגנה, ויסות חום ובידוד, ייצור <b>ויטמין D</b>, חישה (כאב, קור), סילוק חלק מהפסולת</td></tr>\n<tr><td><b>Skeletal</b></td><td>עצמות, מפרקים, סחוס</td><td>תמיכה והגנה, חיבור לשרירים, תנועה, <b>ייצור תאי דם</b></td></tr>\n<tr><td><b>Muscular</b></td><td>שריר שלד, גידים</td><td>תנועה, <b>יציבה</b>, <b>ייצור חום</b></td></tr>\n<tr><td><b>Nervous</b></td><td>מוח, חוט שדרה, עצבים, איברי חישה</td><td>דחפים עצביים לוויסות; זיהוי שינויים ותגובה בכיווץ שריר והפרשת בלוטות</td></tr>\n<tr><td><b>Endocrine</b></td><td>בלוטות (pineal, thyroid, שחלות, אשכים) ותאים מפרישי הורמונים</td><td>ויסות בעזרת <b>הורמונים</b> שמגיעים לאיברי מטרה בדם</td></tr>\n<tr><td><b>Cardiovascular</b></td><td>דם, לב, כלי דם</td><td>הלב שואב דם; הובלת O₂ ומזון לתאים ו-CO₂ ופסולת מהם; ויסות חומצה-בסיס, חום ומים; הגנה ממחלות</td></tr>\n<tr><td><b>Lymphatic & immune</b></td><td>כלי ונוזל לימפה, <b>טחול</b>, <b>thymus</b>, בלוטות לימפה, שקדים</td><td>החזרת חלבונים ונוזל לדם; הובלת <b>שומנים</b> ממערכת העיכול לדם; הבשלה וריבוי של תאי <b>B ו-T</b></td></tr>\n<tr><td><b>Respiratory</b></td><td>ריאות, pharynx, larynx, trachea</td><td>חילוף גזים; ויסות חומצה-בסיס; הפקת קול במיתרי הקול</td></tr>\n<tr><td><b>Digestive</b></td><td>פה ← pharynx ← ושט ← קיבה ← מעיים ← פי הטבעת; איברי עזר: בלוטות רוק, כבד, כיס מרה, לבלב</td><td>פירוק פיזי וכימי של מזון, ספיגה, סילוק פסולת מוצקה</td></tr>\n<tr><td><b>Urinary</b></td><td>כליות, ureters, שלפוחית, urethra</td><td>ייצור, אחסון וסילוק שתן; ויסות נפח והרכב הדם; ויסות ייצור <b>תאי דם אדומים</b></td></tr>\n<tr><td><b>Reproductive</b></td><td>זכר: אשכים, epididymis, vas deferens, ערמונית, פין. נקבה: שחלות, רחם, נרתיק, בלוטות חלב</td><td>ייצור גמטות, הורמונים (בגרות), חלב</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>ויטמין D – מערכת העור; ייצור תאי דם – מערכת השלד (מח העצם).</li>\n<li>ייצור חום ויציבה – מערכת השרירים.</li>\n<li>הובלת שומנים ממערכת העיכול לדם – מערכת הלימפה.</li>\n<li>ויסות חומצה-בסיס: מערכת הדם וגם מערכת הנשימה.</li>\n<li>הכבד, כיס המרה והלבלב הם <b>איברי עזר</b> של מערכת העיכול.</li>\n<li>הכליות מווסתות גם את ייצור תאי הדם האדומים.</li>\n</ul></div>",
+ "summaryEn": "\n<p><b>Physiology</b> – the study of the <b>function</b> of anatomical structures. The 11 body systems:</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>System</th><th>Components</th><th>Functions</th></tr>\n<tr><td><b>Integumentary</b> (skin)</td><td>Skin, hair, nails, sweat and oil glands</td><td>Protection, temperature regulation and insulation, making <b>vitamin D</b>, sensation (pain, cold), eliminating some waste</td></tr>\n<tr><td><b>Skeletal</b></td><td>Bones, joints, cartilage</td><td>Support and protection, muscle attachment, movement, <b>producing blood cells</b></td></tr>\n<tr><td><b>Muscular</b></td><td>Skeletal muscle, tendons</td><td>Movement, <b>posture</b>, <b>heat production</b></td></tr>\n<tr><td><b>Nervous</b></td><td>Brain, spinal cord, nerves, sense organs</td><td>Nerve impulses to regulate activity; detecting changes and responding through muscle contraction and gland secretion</td></tr>\n<tr><td><b>Endocrine</b></td><td>Glands (pineal, thyroid, ovaries, testes) and hormone-producing cells</td><td>Regulation by <b>hormones</b> carried in blood to target organs</td></tr>\n<tr><td><b>Cardiovascular</b></td><td>Blood, heart, blood vessels</td><td>The heart pumps blood; carrying O₂ and nutrients to cells and CO₂ and wastes away; regulating acid–base balance, temperature and water; defense against disease</td></tr>\n<tr><td><b>Lymphatic & immune</b></td><td>Lymph vessels and fluid, <b>spleen</b>, <b>thymus</b>, lymph nodes, tonsils</td><td>Returning proteins and fluid to blood; carrying <b>lipids</b> from the digestive tract to blood; maturation and proliferation of <b>B and T cells</b></td></tr>\n<tr><td><b>Respiratory</b></td><td>Lungs, pharynx, larynx, trachea</td><td>Gas exchange; acid–base regulation; producing sounds in the vocal cords</td></tr>\n<tr><td><b>Digestive</b></td><td>Mouth → pharynx → esophagus → stomach → intestines → anus; accessory organs: salivary glands, liver, gallbladder, pancreas</td><td>Physical and chemical breakdown of food, absorption, eliminating solid waste</td></tr>\n<tr><td><b>Urinary</b></td><td>Kidneys, ureters, bladder, urethra</td><td>Producing, storing and eliminating urine; regulating blood volume and composition; regulating <b>red blood cell</b> production</td></tr>\n<tr><td><b>Reproductive</b></td><td>Male: testes, epididymis, vas deferens, prostate, penis. Female: ovaries, uterus, vagina, mammary glands</td><td>Producing gametes, hormones (puberty), milk</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Vitamin D – integumentary system; blood cell production – skeletal system (bone marrow).</li>\n<li>Heat production and posture – muscular system.</li>\n<li>Carrying lipids from the digestive tract to blood – lymphatic system.</li>\n<li>Acid–base regulation: the cardiovascular and also the respiratory system.</li>\n<li>The liver, gallbladder and pancreas are <b>accessory organs</b> of the digestive system.</li>\n<li>The kidneys also regulate red blood cell production.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Physiology",
+   "The study of the function of anatomical structures"
+  ],
+  [
+   "Integumentary system – components",
+   "Skin, hair, nails, sweat glands, oil glands"
+  ],
+  [
+   "Integumentary system – functions",
+   "Protection, temperature regulation, vitamin D, sensation, some waste elimination"
+  ],
+  [
+   "Skeletal system – functions",
+   "Support, protection, muscle attachment, movement, houses blood-cell-producing cells"
+  ],
+  [
+   "Muscular system – functions",
+   "Movement, posture, heat production"
+  ],
+  [
+   "Nervous system – components",
+   "Brain, spinal cord, nerves, sense organs"
+  ],
+  [
+   "Endocrine system",
+   "Hormone-producing glands and cells; regulate activity via hormones in blood"
+  ],
+  [
+   "Cardiovascular system – functions",
+   "Pumps blood; carries O₂, nutrients, CO₂, wastes; regulates pH, temperature, water; defense"
+  ],
+  [
+   "Lymphatic system – components",
+   "Lymph vessels and fluid, spleen, thymus, lymph nodes, tonsils"
+  ],
+  [
+   "Lymphatic system – functions",
+   "Returns proteins and fluid to blood, carries lipids from the gut, B and T cell maturation"
+  ],
+  [
+   "Respiratory system – functions",
+   "Gas exchange, acid–base balance, sound production"
+  ],
+  [
+   "Digestive accessory organs",
+   "Salivary glands, liver, gallbladder, pancreas"
+  ],
+  [
+   "Urinary system – functions",
+   "Make, store, eliminate urine; regulate blood volume and composition; regulate RBC production"
+  ],
+  [
+   "Male reproductive organs",
+   "Testes, epididymis, vas deferens, prostate, penis"
+  ],
+  [
+   "Female reproductive organs",
+   "Ovaries, uterus, vagina, mammary glands"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Physiology is the study of:",
+   "o": [
+    "Body structure",
+    "The function of anatomical structures",
+    "Body regions",
+    "Classification of organisms"
+   ],
+   "a": 1,
+   "e": "פיזיולוגיה = תפקוד.",
+   "eEn": "Physiology = function."
+  },
+  {
+   "q": "Which system helps make vitamin D?",
+   "o": [
+    "Skeletal",
+    "Digestive",
+    "Urinary",
+    "Integumentary"
+   ],
+   "a": 3,
+   "e": "העור מייצר ויטמין D.",
+   "eEn": "The skin makes vitamin D."
+  },
+  {
+   "q": "Which system houses the cells that produce blood cells?",
+   "o": [
+    "Muscular",
+    "Skeletal",
+    "Cardiovascular",
+    "Lymphatic"
+   ],
+   "a": 1,
+   "e": "מח העצם במערכת השלד.",
+   "eEn": "Bone marrow in the skeletal system."
+  },
+  {
+   "q": "Producing body heat and maintaining posture are functions of the:",
+   "o": [
+    "Endocrine system",
+    "Nervous system",
+    "Integumentary system",
+    "Muscular system"
+   ],
+   "a": 3,
+   "e": "מערכת השרירים.",
+   "eEn": "The muscular system."
+  },
+  {
+   "q": "The thymus, spleen and lymph nodes belong to the:",
+   "o": [
+    "Digestive system",
+    "Endocrine system",
+    "Urinary system",
+    "Lymphatic and immune system"
+   ],
+   "a": 3,
+   "e": "מערכת הלימפה והחיסון.",
+   "eEn": "The lymphatic and immune system."
+  },
+  {
+   "q": "Which system carries lipids from the digestive tract to the blood?",
+   "o": [
+    "Cardiovascular",
+    "Lymphatic",
+    "Respiratory",
+    "Urinary"
+   ],
+   "a": 1,
+   "e": "מערכת הלימפה.",
+   "eEn": "The lymphatic system."
+  },
+  {
+   "q": "Which system regulates body activities by releasing hormones?",
+   "o": [
+    "Nervous",
+    "Skeletal",
+    "Muscular",
+    "Endocrine"
+   ],
+   "a": 3,
+   "e": "מערכת ההורמונים.",
+   "eEn": "The endocrine system."
+  },
+  {
+   "q": "Besides gas exchange, the respiratory system:",
+   "o": [
+    "Stores minerals",
+    "Helps regulate acid–base balance and allows sound production",
+    "Produces gametes",
+    "Produces vitamin D"
+   ],
+   "a": 1,
+   "e": "גם ויסות pH וגם הפקת קול.",
+   "eEn": "Also pH regulation and sound production."
+  },
+  {
+   "q": "The liver, gallbladder and pancreas are:",
+   "o": [
+    "Lymphatic organs",
+    "Endocrine glands only",
+    "Accessory organs of the digestive system",
+    "Parts of the urinary system"
+   ],
+   "a": 2,
+   "e": "איברי עזר של מערכת העיכול.",
+   "eEn": "Accessory organs of the digestive system."
+  },
+  {
+   "q": "Which system helps regulate the production of red blood cells and blood volume?",
+   "o": [
+    "Muscular",
+    "Urinary",
+    "Digestive",
+    "Integumentary"
+   ],
+   "a": 1,
+   "e": "הכליות מווסתות נפח דם וייצור תאים אדומים.",
+   "eEn": "The kidneys regulate blood volume and red cell production."
+  },
+  {
+   "q": "The epididymis, vas deferens and prostate belong to the:",
+   "o": [
+    "Digestive system",
+    "Endocrine system",
+    "Male reproductive system",
+    "Urinary system"
+   ],
+   "a": 2,
+   "e": "מערכת הרבייה הזכרית.",
+   "eEn": "The male reproductive system."
+  },
+  {
+   "q": "Detecting changes and responding through muscle contractions and gland secretions is a function of the:",
+   "o": [
+    "Urinary system",
+    "Skeletal system",
+    "Lymphatic system",
+    "Nervous system"
+   ],
+   "a": 3,
+   "e": "מערכת העצבים.",
+   "eEn": "The nervous system."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "לאיזו מערכת שייך האיבר? (חלק א)",
+    "bins": {
+     "int": "Integumentary",
+     "ske": "Skeletal",
+     "ner": "Nervous",
+     "end": "Endocrine",
+     "car": "Cardiovascular"
+    },
+    "items": [
+     [
+      "Sweat glands",
+      "int"
+     ],
+     [
+      "Fingernails",
+      "int"
+     ],
+     [
+      "Cartilage and joints",
+      "ske"
+     ],
+     [
+      "Spinal cord",
+      "ner"
+     ],
+     [
+      "Sense organs such as the eyes",
+      "ner"
+     ],
+     [
+      "Thyroid gland",
+      "end"
+     ],
+     [
+      "Pineal gland",
+      "end"
+     ],
+     [
+      "Heart",
+      "car"
+     ],
+     [
+      "Blood vessels",
+      "car"
+     ]
+    ]
+   },
+   {
+    "t": "לאיזו מערכת שייך האיבר? (חלק ב)",
+    "bins": {
+     "lym": "Lymphatic",
+     "res": "Respiratory",
+     "dig": "Digestive",
+     "uri": "Urinary",
+     "rep": "Reproductive"
+    },
+    "items": [
+     [
+      "Spleen",
+      "lym"
+     ],
+     [
+      "Thymus",
+      "lym"
+     ],
+     [
+      "Tonsils",
+      "lym"
+     ],
+     [
+      "Larynx and trachea",
+      "res"
+     ],
+     [
+      "Gallbladder",
+      "dig"
+     ],
+     [
+      "Salivary glands",
+      "dig"
+     ],
+     [
+      "Ureters",
+      "uri"
+     ],
+     [
+      "Urethra",
+      "uri"
+     ],
+     [
+      "Prostate",
+      "rep"
+     ],
+     [
+      "Mammary glands",
+      "rep"
+     ]
+    ]
+   },
+   {
+    "t": "איזו מערכת אחראית?",
+    "bins": {
+     "int": "Integumentary",
+     "ske": "Skeletal",
+     "mus": "Muscular",
+     "lym": "Lymphatic",
+     "uri": "Urinary"
+    },
+    "items": [
+     [
+      "Makes vitamin D",
+      "int"
+     ],
+     [
+      "Insulation and sensation of cold",
+      "int"
+     ],
+     [
+      "Produces blood cells",
+      "ske"
+     ],
+     [
+      "Produces body heat",
+      "mus"
+     ],
+     [
+      "Maintains posture",
+      "mus"
+     ],
+     [
+      "Carries lipids from the gut to the blood",
+      "lym"
+     ],
+     [
+      "B and T cell maturation",
+      "lym"
+     ],
+     [
+      "Regulates red blood cell production",
+      "uri"
+     ]
+    ]
+   }
+  ]
+ }
+}

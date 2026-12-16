@@ -1,0 +1,397 @@
+{
+ "id": "enzymes",
+ "subject": "bio",
+ "group": "cell",
+ "title": "אנזימים",
+ "en": "2.12 Enzymes",
+ "summary": "\n<h3>מה זה אנזים</h3>\n<ul>\n<li>מולקולה (בדרך כלל <b>חלבון</b>) שמאיצה מאוד את קצב התגובה.</li>\n<li><b>ספציפי</b> לתגובה אחת; הופך <b>substrates</b> ל-<b>products</b>.</li>\n<li><b>Active site</b> (= catalytic site) – האזור שבו המצע נקשר ועובר תגובה.</li>\n</ul>\n\n<h3>6 קבוצות אנזימים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>קבוצה</th><th>מה היא עושה</th></tr>\n<tr><td><b>Oxidoreductases</b></td><td>תגובות חמצון-חיזור (redox)</td></tr>\n<tr><td><b>Transferases</b></td><td>העברת קבוצה פונקציונלית ממצע למצע</td></tr>\n<tr><td><b>Lyases</b></td><td>הסרת קבוצה פונקציונלית ממצע</td></tr>\n<tr><td><b>Hydrolases</b></td><td>הידרוליזה: פירוק קשרים גליקוזידיים, פפטידיים וכו'</td></tr>\n<tr><td><b>Ligases</b> (synthetases)</td><td>חיבור שני מצעים, למשל יצירת קשר פפטידי</td></tr>\n<tr><td><b>Isomerases</b></td><td>שינוי קשרים בתוך המולקולה ← איזומרים</td></tr></table></div>\n\n<h3>אנזימים ואנרגיית שפעול</h3>\n<ul>\n<li>אנזים מאיץ את התגובה כי הוא <b>מוריד את Ea</b>.</li>\n<li>אנזים <b>לא משנה את שיווי המשקל</b> ולא את K.</li>\n<li>אנזים <b>לא יוצר יותר תוצרים</b> – רק מגיע אליהם מהר יותר.</li>\n</ul>\n<div class=\"tip\">זה בדיוק מה שלמדת על זרזים בקינטיקה ובשיווי משקל: אנזים הוא זרז ביולוגי.</div>\n\n<h3>מודלים לקישור מצע</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מודל</th><th>רעיון</th></tr>\n<tr><td><b>Lock and Key</b> (ישן)</td><td>המצע מתאים לאתר הפעיל באופן קשיח, כמו מפתח למנעול</td></tr>\n<tr><td><b>Induced Fit</b> (חדש ומקובל)</td><td>האנזים גמיש; הוא משנה מעט את צורתו (<b>conformation</b>) כשהמצע נקשר</td></tr></table></div>\n\n<h3>עוזרים: Cofactors</h3>\n<ul>\n<li>חלק מהאנזימים צריכים <b>cofactor</b>; הקישור בדרך כלל <b>הפיך</b>, ולרוב באתר הפעיל.</li>\n<li><b>אנאורגני</b> – יוני מתכת: Zn²⁺, Mg²⁺, Fe²⁺. דוגמה: <b>Mg</b> הוא cofactor של <b>DNA polymerase</b>.</li>\n<li><b>אורגני = coenzyme</b> – מולקולה לא חלבונית, לרוב מ<b>ויטמינים</b>. דוגמה: <b>NADH</b> מוויטמין <b>B3 (niacin)</b>.</li>\n</ul>\n\n<h3>טמפרטורה ו-pH</h3>\n<ul>\n<li>מחוץ לתנאים המתאימים החלבון עובר <b>denaturation</b> – מאבד את צורתו ומפסיק לעבוד.</li>\n<li>הקצב עולה עם הטמפרטורה עד נקודה אופטימלית, ואז <b>צונח בחדות</b>.</li>\n<li>רוב האנזימים באדם: אופטימום <b>35–40°C</b>. חיידקים תרמופיליים (מעיינות חמים): <b>70°C ומעלה</b>.</li>\n<li>pH אופטימלי לרוב האנזימים: <b>6–8</b>. חריג: <b>pepsin</b> בקיבה – pH נמוך מאוד.</li>\n</ul>\n\n<h3>בקרה על אנזימים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>הפיך?</th><th>מנגנון</th><th>דוגמאות</th></tr>\n<tr><td><b>Competitive inhibition</b></td><td>כן (לא קוולנטי)</td><td>המעכב דומה למצע ונקשר <b>לאתר הפעיל</b></td><td>—</td></tr>\n<tr><td><b>Allosteric</b> inhibition / activation</td><td>כן (לא קוולנטי)</td><td>נקשר ב<b>אתר אחר</b> ומשנה את צורת האנזים</td><td>—</td></tr>\n<tr><td><b>Covalent</b></td><td><b>לא</b></td><td>קשר קוולנטי</td><td>רעלים, DDT ו-parathion (אנזימים במערכת העצבים), <b>penicillin</b> (חוסם אתר פעיל של אנזים לבניית דופן חיידקית)</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>אנזים <b>לא</b> משנה את K ולא את כמות התוצר.</li>\n<li>Coenzyme = cofactor <b>אורגני</b>. Mg²⁺ הוא cofactor אנאורגני, לא coenzyme.</li>\n<li>Competitive = באתר הפעיל; allosteric = באתר אחר.</li>\n<li>Pepsin עובד ב-pH חומצי מאוד, לא ב-6–8.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is an enzyme</h3>\n<ul>\n<li>A molecule (usually a <b>protein</b>) that greatly speeds up the rate of a reaction.</li>\n<li><b>Specific</b> to one reaction; converts <b>substrates</b> into <b>products</b>.</li>\n<li><b>Active site</b> (= catalytic site) – the region where the substrate binds and reacts.</li>\n</ul>\n\n<h3>6 enzyme classes</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Class</th><th>What it does</th></tr>\n<tr><td><b>Oxidoreductases</b></td><td>Oxidation–reduction (redox) reactions</td></tr>\n<tr><td><b>Transferases</b></td><td>Transfer a functional group from one substrate to another</td></tr>\n<tr><td><b>Lyases</b></td><td>Remove a functional group from a substrate</td></tr>\n<tr><td><b>Hydrolases</b></td><td>Hydrolysis: breaking glycosidic, peptide bonds, etc.</td></tr>\n<tr><td><b>Ligases</b> (synthetases)</td><td>Join two substrates, e.g. forming a peptide bond</td></tr>\n<tr><td><b>Isomerases</b></td><td>Rearrange bonds within a molecule → isomers</td></tr></table></div>\n\n<h3>Enzymes and activation energy</h3>\n<ul>\n<li>An enzyme speeds up the reaction because it <b>lowers Ea</b>.</li>\n<li>An enzyme <b>does not change the equilibrium</b> or K.</li>\n<li>An enzyme <b>does not make more product</b> – it just gets there faster.</li>\n</ul>\n<div class=\"tip\">This is exactly what you learned about catalysts in kinetics and equilibrium: an enzyme is a biological catalyst.</div>\n\n<h3>Substrate binding models</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Model</th><th>Idea</th></tr>\n<tr><td><b>Lock and Key</b> (old)</td><td>The substrate fits the active site rigidly, like a key in a lock</td></tr>\n<tr><td><b>Induced Fit</b> (newer, accepted)</td><td>The enzyme is flexible; it slightly changes shape (<b>conformation</b>) when the substrate binds</td></tr></table></div>\n\n<h3>Helpers: cofactors</h3>\n<ul>\n<li>Some enzymes need a <b>cofactor</b>; binding is usually <b>reversible</b>, mostly at the active site.</li>\n<li><b>Inorganic</b> – metal ions: Zn²⁺, Mg²⁺, Fe²⁺. Example: <b>Mg</b> is a cofactor of <b>DNA polymerase</b>.</li>\n<li><b>Organic = coenzyme</b> – a non-protein molecule, usually from <b>vitamins</b>. Example: <b>NADH</b> from vitamin <b>B3 (niacin)</b>.</li>\n</ul>\n\n<h3>Temperature and pH</h3>\n<ul>\n<li>Outside suitable conditions the protein undergoes <b>denaturation</b> – it loses its shape and stops working.</li>\n<li>The rate rises with temperature up to an optimum, then <b>drops sharply</b>.</li>\n<li>Most human enzymes: optimum <b>35–40°C</b>. Thermophilic bacteria (hot springs): <b>70°C and above</b>.</li>\n<li>Optimal pH for most enzymes: <b>6–8</b>. Exception: <b>pepsin</b> in the stomach – very low pH.</li>\n</ul>\n\n<h3>Enzyme regulation</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Reversible?</th><th>Mechanism</th><th>Examples</th></tr>\n<tr><td><b>Competitive inhibition</b></td><td>Yes (non-covalent)</td><td>The inhibitor resembles the substrate and binds the <b>active site</b></td><td>—</td></tr>\n<tr><td><b>Allosteric</b> inhibition / activation</td><td>Yes (non-covalent)</td><td>Binds at <b>another site</b> and changes the enzyme’s shape</td><td>—</td></tr>\n<tr><td><b>Covalent</b></td><td><b>No</b></td><td>Covalent bond</td><td>Poisons, DDT and parathion (nervous-system enzymes), <b>penicillin</b> (blocks the active site of an enzyme that builds the bacterial wall)</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>An enzyme does <b>not</b> change K or the amount of product.</li>\n<li>Coenzyme = <b>organic</b> cofactor. Mg²⁺ is an inorganic cofactor, not a coenzyme.</li>\n<li>Competitive = at the active site; allosteric = at another site.</li>\n<li>Pepsin works at very acidic pH, not 6–8.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Enzyme",
+   "Molecule (usually a protein) that speeds up a specific reaction"
+  ],
+  [
+   "Active site",
+   "Region where the substrate binds and reacts (= catalytic site)"
+  ],
+  [
+   "6 enzyme classes",
+   "Oxidoreductases, Transferases, Lyases, Hydrolases, Ligases, Isomerases"
+  ],
+  [
+   "Oxidoreductases",
+   "Catalyze redox reactions"
+  ],
+  [
+   "Transferases vs. Lyases",
+   "Transferases: move a functional group between substrates\nLyases: remove a functional group"
+  ],
+  [
+   "Hydrolases",
+   "Hydrolysis – break glycosidic, peptide and similar bonds"
+  ],
+  [
+   "Ligases (synthetases)",
+   "Link two substrates (e.g., form peptide bonds)"
+  ],
+  [
+   "Isomerases",
+   "Intramolecular bond changes → isomers"
+  ],
+  [
+   "How do enzymes speed up reactions?",
+   "Lower the activation energy (Ea)"
+  ],
+  [
+   "Enzymes & equilibrium",
+   "Do NOT change K or the amount of product – only the speed"
+  ],
+  [
+   "Lock and key vs. Induced fit",
+   "Lock & key: rigid, static fit (older)\nInduced fit: enzyme changes shape when substrate binds (accepted)"
+  ],
+  [
+   "Cofactor – inorganic",
+   "Metal ions: Zn²⁺, Mg²⁺, Fe²⁺ (Mg for DNA polymerase)"
+  ],
+  [
+   "Coenzyme",
+   "Organic non-protein cofactor, often from vitamins (NADH from B3)"
+  ],
+  [
+   "Optimal temperature",
+   "Most human enzymes 35–40°C; thermophilic bacteria ≥ 70°C"
+  ],
+  [
+   "Optimal pH",
+   "Most enzymes pH 6–8; pepsin works at very low pH"
+  ],
+  [
+   "Denaturation",
+   "Loss of the 3D shape → enzyme stops working"
+  ],
+  [
+   "Competitive inhibition",
+   "Inhibitor resembles the substrate and binds the active site (reversible)"
+  ],
+  [
+   "Allosteric regulation",
+   "Molecule binds a different site and changes enzyme shape (inhibits or activates)"
+  ],
+  [
+   "Irreversible inhibition",
+   "Covalent binding: toxins, DDT, parathion, penicillin"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Enzymes increase reaction rates by:",
+   "o": [
+    "Lowering the activation energy",
+    "Changing the equilibrium constant",
+    "Producing more product",
+    "Increasing the temperature"
+   ],
+   "a": 0,
+   "e": "אנזים לא משנה את K ולא את כמות התוצר.",
+   "eEn": "An enzyme does not change K or the amount of product."
+  },
+  {
+   "q": "Which enzyme class catalyzes the breaking of peptide and glycosidic bonds by adding water?",
+   "o": [
+    "Hydrolases",
+    "Transferases",
+    "Isomerases",
+    "Ligases"
+   ],
+   "a": 0,
+   "e": "הידרוליזה = פירוק בעזרת מים.",
+   "eEn": "Hydrolysis = breaking down with water."
+  },
+  {
+   "q": "An enzyme that links two substrates together, for example forming a peptide bond, is a:",
+   "o": [
+    "Oxidoreductase",
+    "Hydrolase",
+    "Ligase",
+    "Lyase"
+   ],
+   "a": 2,
+   "e": "Ligases נקראים גם synthetases. ‏Lyases מסירים קבוצה פונקציונלית.",
+   "eEn": "Ligases are also called synthetases. Lyases remove a functional group."
+  },
+  {
+   "q": "Which enzyme class catalyzes redox reactions?",
+   "o": [
+    "Transferases",
+    "Isomerases",
+    "Oxidoreductases",
+    "Lyases"
+   ],
+   "a": 2,
+   "e": "Redox = reduction-oxidation.",
+   "eEn": "Redox = reduction–oxidation."
+  },
+  {
+   "q": "According to the induced fit model:",
+   "o": [
+    "The active site is rigid and fits the substrate exactly",
+    "The substrate changes the enzyme permanently",
+    "Enzymes have no active site",
+    "The enzyme changes its shape slightly when the substrate binds"
+   ],
+   "a": 3,
+   "e": "המודל החדש והמקובל. מודל Lock and Key הישן מניח התאמה קשיחה.",
+   "eEn": "The newer, accepted model. The old lock-and-key model assumes a rigid fit."
+  },
+  {
+   "q": "Which is an example of an inorganic cofactor?",
+   "o": [
+    "NADH",
+    "Vitamin B3",
+    "Mg²⁺",
+    "FAD"
+   ],
+   "a": 2,
+   "e": "יוני מתכת הם cofactors אנאורגניים. NADH הוא coenzyme (אורגני).",
+   "eEn": "Metal ions are inorganic cofactors. NADH is a coenzyme (organic)."
+  },
+  {
+   "q": "NADH is a coenzyme derived from:",
+   "o": [
+    "Vitamin B3 (niacin)",
+    "Vitamin B2",
+    "Vitamin C",
+    "Magnesium"
+   ],
+   "a": 0,
+   "e": "FAD מגיע מוויטמין B2.",
+   "eEn": "FAD comes from vitamin B2."
+  },
+  {
+   "q": "Most human enzymes work best at about:",
+   "o": [
+    "35–40°C",
+    "50–60°C",
+    "20–25°C",
+    "70°C or higher"
+   ],
+   "a": 0,
+   "e": "70°C ומעלה מתאים לחיידקים תרמופיליים.",
+   "eEn": "70°C and above suits thermophilic bacteria."
+  },
+  {
+   "q": "Above its optimal temperature, an enzyme’s reaction rate:",
+   "o": [
+    "Stays constant",
+    "Keeps rising",
+    "Drops sharply because the enzyme denatures",
+    "Doubles"
+   ],
+   "a": 2,
+   "e": "החלבון מאבד את הצורה התלת-ממדית שלו.",
+   "eEn": "The protein loses its three-dimensional shape."
+  },
+  {
+   "q": "Pepsin, a digestive enzyme in the stomach, works best at:",
+   "o": [
+    "pH 6–8",
+    "pH 10",
+    "Any pH",
+    "A very low pH"
+   ],
+   "a": 3,
+   "e": "רוב האנזימים עובדים ב-pH 6–8, אבל פפסין הוא החריג.",
+   "eEn": "Most enzymes work at pH 6–8, but pepsin is the exception."
+  },
+  {
+   "q": "A molecule similar in shape to the substrate binds the active site and blocks the reaction. This is:",
+   "o": [
+    "Irreversible covalent inhibition",
+    "Denaturation",
+    "Competitive inhibition",
+    "Allosteric activation"
+   ],
+   "a": 2,
+   "e": "זו בקרה הפיכה, לא קוולנטית.",
+   "eEn": "This is reversible, non-covalent regulation."
+  },
+  {
+   "q": "A regulatory molecule binds a site other than the active site and changes the enzyme’s shape. This is:",
+   "o": [
+    "Hydrolysis",
+    "Allosteric regulation",
+    "Competitive inhibition",
+    "Induced fit"
+   ],
+   "a": 1,
+   "e": "בקרה אלוסטרית יכולה לעכב או להפעיל.",
+   "eEn": "Allosteric regulation can inhibit or activate."
+  },
+  {
+   "q": "Penicillin kills bacteria by:",
+   "o": [
+    "Blocking the active site of an enzyme used to build cell walls",
+    "Allosterically activating an enzyme",
+    "Acting as a coenzyme",
+    "Denaturing all bacterial proteins"
+   ],
+   "a": 0,
+   "e": "זו דוגמה לעיכוב בלתי הפיך.",
+   "eEn": "This is an example of irreversible inhibition."
+  },
+  {
+   "q": "Which statement about enzymes is FALSE?",
+   "o": [
+    "They are usually proteins",
+    "They are specific to a reaction",
+    "They lower the activation energy",
+    "They increase the amount of product formed at equilibrium"
+   ],
+   "a": 3,
+   "e": "אנזים מגיע לאותו שיווי משקל, רק מהר יותר.",
+   "eEn": "An enzyme reaches the same equilibrium, just faster."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "לאיזו קבוצה האנזים שייך?",
+    "bins": {
+     "ox": "Oxidoreductase",
+     "tr": "Transferase",
+     "ly": "Lyase",
+     "hy": "Hydrolase",
+     "li": "Ligase",
+     "is": "Isomerase"
+    },
+    "items": [
+     [
+      "Catalyzes a redox reaction",
+      "ox"
+     ],
+     [
+      "Moves a functional group from one substrate to another",
+      "tr"
+     ],
+     [
+      "Removes a functional group from a substrate",
+      "ly"
+     ],
+     [
+      "Breaks bonds by adding water",
+      "hy"
+     ],
+     [
+      "Breaks peptide or glycosidic bonds",
+      "hy"
+     ],
+     [
+      "Joins two substrates (e.g. peptide bond)",
+      "li"
+     ],
+     [
+      "Also called a synthetase",
+      "li"
+     ],
+     [
+      "Rearranges bonds inside one molecule",
+      "is"
+     ]
+    ]
+   },
+   {
+    "t": "מה אנזים משנה?",
+    "bins": {
+     "y": "משנה",
+     "n": "לא משנה"
+    },
+    "items": [
+     [
+      "Activation energy (Ea)",
+      "y"
+     ],
+     [
+      "Reaction rate",
+      "y"
+     ],
+     [
+      "Time needed to reach equilibrium",
+      "y"
+     ],
+     [
+      "The equilibrium constant K",
+      "n"
+     ],
+     [
+      "The amount of product at equilibrium",
+      "n"
+     ],
+     [
+      "ΔG of the reaction",
+      "n"
+     ]
+    ]
+   },
+   {
+    "t": "סוג ה-cofactor",
+    "bins": {
+     "in": "Inorganic (metal ion)",
+     "co": "Coenzyme (organic)"
+    },
+    "items": [
+     [
+      "Zn²⁺",
+      "in"
+     ],
+     [
+      "Mg²⁺ for DNA polymerase",
+      "in"
+     ],
+     [
+      "Fe²⁺",
+      "in"
+     ],
+     [
+      "NADH (from vitamin B3)",
+      "co"
+     ],
+     [
+      "Usually derived from vitamins",
+      "co"
+     ],
+     [
+      "Non-protein organic molecule",
+      "co"
+     ]
+    ]
+   },
+   {
+    "t": "איזה מעכב?",
+    "bins": {
+     "c": "Competitive",
+     "a": "Allosteric"
+    },
+    "items": [
+     [
+      "Binds the active site",
+      "c"
+     ],
+     [
+      "Binds a different site on the enzyme",
+      "a"
+     ],
+     [
+      "Competes with the substrate",
+      "c"
+     ],
+     [
+      "Changes the shape of the active site from afar",
+      "a"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "id": "gen_lipids",
+ "subject": "chem",
+ "group": "biochem",
+ "title": "ליפידים",
+ "en": "C9.2 Lipids",
+ "summary": "\n<h3>ליפידים ושומנים</h3>\n<p>ליפידים הם ביומולקולות שאינן מסיסות במים.</p>\n\n<h3>חומצות שומן</h3>\n<ul>\n<li>חומצות קרבוקסיליות עם שרשרת ארוכה (10–30 פחמנים). הראש הקרבוקסילי קוטבי, השרשרת לא. שרשרת קצרה: יותר מסיסה; ארוכה: לא מסיסה.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מבנה</th><th>נ״ה</th><th>דוגמה</th></tr>\n<tr><td><b>SFA</b> (רוויות)</td><td>קשרים יחידים בלבד, שרשרת ישרה, אריזה צפופה, London חזק</td><td>גבוהה (מוצק)</td><td>Palmitic (16:0), Stearic (18:0)</td></tr>\n<tr><td><b>MUFA</b></td><td>קשר כפול אחד, \"קפל\" בשרשרת</td><td>נמוכה (נוזל)</td><td>Oleic (18:1)</td></tr>\n<tr><td><b>PUFA</b></td><td>כמה קשרים כפולים, כמה קפלים</td><td>נמוכה מאוד</td><td>Linoleic (18:2), Linolenic (18:3), Arachidonic, EPA, DHA</td></tr></table></div>\n<ul>\n<li><b>cis</b>: קפל בשרשרת (נ״ה נמוכה). <b>trans</b>: שרשרת ישרה כמו רוויה, נ״ה <b>גבוהה</b> יותר מ-cis. דוגמה: Oleic (cis) לעומת Elaidic (trans).</li>\n<li>סימון 18:1 = 18 פחמנים וקשר כפול אחד.</li>\n<li><b>Omega-3</b>: קשר כפול בפחמן ה-3 מהקצה הרחוק מהקרבוקסיל (Linolenic, EPA, DHA, מדגים). <b>Omega-6</b>: בפחמן ה-6 (Linoleic, Arachidonic).</li>\n<li><b>חומצות שומן חיוניות</b>: Linoleic (ω-6) ו-Linolenic (ω-3), הגוף לא מסנתז, צריך לאכול.</li>\n</ul>\n\n<h3>טריגליצרידים (Triacylglycerols)</h3>\n<ul>\n<li>גליצרול + 3 חומצות שומן בקשרי <b>אסטר</b> (תגובת התייבשות, יוצאת מים).</li>\n<li>רוויים (כל השלוש רוויות): מוצקים בטמפרטורת החדר, <b>שומנים (fats)</b>. לא רוויים (לפחות אחת לא רוויה): נוזלים, <b>שמנים (oils)</b>.</li>\n</ul>\n\n<h3>תגובות של טריגליצרידים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תגובה</th><th>מה קורה</th></tr>\n<tr><td><b>הידרוגנציה</b></td><td>שמן + H₂ + זרז ניקל מחממים: קשרים כפולים הופכים ליחידים (רוויה). חלקית = מרגרינה. תוצר לוואי לא רצוי: <b>trans fat</b></td></tr>\n<tr><td><b>הידרוליזה</b></td><td>הפוכה להתייבשות: גליצרול + 3 חומצות שומן. באנזים <b>lipase</b> בעיכול</td></tr>\n<tr><td><b>Saponification</b></td><td>שומן + NaOH/KOH בחימום: גליצרול + מלח של חומצת שומן = <b>סבון</b>. נתרן: מוצק; אשלגן: רך/נוזלי</td></tr></table></div>\n\n<h3>בריאות</h3>\n<ul>\n<li>צריכת שומן רווי גבוהה: השמנה, סוכרת, מחלות לב. מקובל: רווי \"רע\", MUFA \"טוב\", PUFA תלוי באומגה.</li>\n<li><b>Trans fat</b> מעלה LDL ומוריד HDL. קיים גם טבעית בחלב ובשר.</li>\n<li>אומגה-3 טובה לבריאות (דגי מים קרים).</li>\n</ul>\n\n<h3>שעוות (Waxes)</h3>\n<p>אסטר של חומצת שומן אחת ואלכוהול ארוך. מצפה עלים ומונע איבוד מים; דוחה מים. דונג דבורים, נרות, פוליש.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות</b><ul>\n<li>ככל שיותר קשרים כפולים cis, נקודת ההתכה נמוכה יותר.</li>\n<li>סבון נוצר מ<b>בסיס</b> (NaOH/KOH), לא מחומצה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Lipids and fats</h3>\n<p>Lipids are biomolecules that are insoluble in water.</p>\n\n<h3>Fatty acids</h3>\n<ul>\n<li>Carboxylic acids with a long carbon chain (10–30 carbons). The carboxyl head is polar, the chain is not. Short chain: more soluble; long: insoluble.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Structure</th><th>Melting point</th><th>Example</th></tr>\n<tr><td><b>SFA</b> (saturated)</td><td>Single bonds only, straight chain, dense packing, strong London forces</td><td>High (solid)</td><td>Palmitic (16:0), Stearic (18:0)</td></tr>\n<tr><td><b>MUFA</b></td><td>One double bond, a “kink” in the chain</td><td>Low (liquid)</td><td>Oleic (18:1)</td></tr>\n<tr><td><b>PUFA</b></td><td>Several double bonds, several kinks</td><td>Very low</td><td>Linoleic (18:2), Linolenic (18:3), Arachidonic, EPA, DHA</td></tr></table></div>\n<ul>\n<li><b>cis</b>: kink in the chain (low melting point). <b>trans</b>: straight chain like a saturated one, <b>higher</b> melting point than cis. Example: Oleic (cis) vs. Elaidic (trans).</li>\n<li>18:1 notation = 18 carbons and one double bond.</li>\n<li><b>Omega-3</b>: double bond at the 3rd carbon from the end far from the carboxyl (Linolenic, EPA, DHA, from fish). <b>Omega-6</b>: at the 6th carbon (Linoleic, Arachidonic).</li>\n<li><b>Essential fatty acids</b>: Linoleic (ω-6) and Linolenic (ω-3); the body cannot make them, so they must be eaten.</li>\n</ul>\n\n<h3>Triglycerides (triacylglycerols)</h3>\n<ul>\n<li>Glycerol + 3 fatty acids joined by <b>ester</b> bonds (dehydration reaction, water released).</li>\n<li>Saturated (all three saturated): solid at room temperature, <b>fats</b>. Unsaturated (at least one unsaturated): liquid, <b>oils</b>.</li>\n</ul>\n\n<h3>Reactions of triglycerides</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Reaction</th><th>What happens</th></tr>\n<tr><td><b>Hydrogenation</b></td><td>Oil + H₂ + nickel catalyst, heated: double bonds become single (saturated). Partial = margarine. Unwanted by-product: <b>trans fat</b></td></tr>\n<tr><td><b>Hydrolysis</b></td><td>Opposite of dehydration: glycerol + 3 fatty acids. Catalyzed by <b>lipase</b> in digestion</td></tr>\n<tr><td><b>Saponification</b></td><td>Fat + NaOH/KOH, heated: glycerol + salt of the fatty acid = <b>soap</b>. Sodium: solid; potassium: soft/liquid</td></tr></table></div>\n\n<h3>Health</h3>\n<ul>\n<li>High saturated-fat intake: obesity, diabetes, heart disease. Popular view: saturated “bad”, MUFA “good”, PUFA depends on omega type.</li>\n<li><b>Trans fat</b> raises LDL and lowers HDL. Also occurs naturally in milk and beef.</li>\n<li>Omega-3 is good for health (cold-water fish).</li>\n</ul>\n\n<h3>Waxes</h3>\n<p>An ester of one fatty acid and one long-chain alcohol. Coats leaves and prevents water loss; water-repellent. Beeswax, candles, polish.</p>\n\n<div class=\"trap\"><b class=\"h\">Traps</b><ul>\n<li>The more cis double bonds, the lower the melting point.</li>\n<li>Soap is made with a <b>base</b> (NaOH/KOH), not an acid.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Fatty acid",
+   "Carboxylic acid with a long carbon chain (10–30 C); polar head, nonpolar tail"
+  ],
+  [
+   "Saturated fatty acid (SFA)",
+   "Only C–C single bonds; straight; packs densely; high melting point (palmitic)"
+  ],
+  [
+   "Monounsaturated (MUFA)",
+   "One C=C bond; kink; liquid at room temperature (oleic)"
+  ],
+  [
+   "Polyunsaturated (PUFA)",
+   "Several C=C bonds; lowest melting points (linoleic)"
+  ],
+  [
+   "cis vs. trans",
+   "cis: bent chain, lower mp\ntrans: straight chain, higher mp"
+  ],
+  [
+   "Omega-3 fatty acids",
+   "First double bond at carbon 3 from the far end (linolenic, EPA, DHA)"
+  ],
+  [
+   "Essential fatty acids",
+   "Linoleic (ω-6) and linolenic (ω-3); must come from the diet"
+  ],
+  [
+   "Triglyceride",
+   "Glycerol + 3 fatty acids via ester bonds (dehydration)"
+  ],
+  [
+   "Fats vs. oils",
+   "Fats: saturated, solid\nOils: unsaturated, liquid"
+  ],
+  [
+   "Hydrogenation",
+   "Adds H₂ (Ni catalyst) to double bonds; makes saturated fat; may create trans fat"
+  ],
+  [
+   "Hydrolysis of triglycerides",
+   "Glycerol + 3 fatty acids; catalyzed by lipase"
+  ],
+  [
+   "Saponification",
+   "Fat + NaOH/KOH → glycerol + soap"
+  ],
+  [
+   "Trans fat effect",
+   "Raises LDL, lowers HDL"
+  ],
+  [
+   "Wax",
+   "Ester of one fatty acid and one long-chain alcohol; water repellent"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which fatty acid has the lowest melting point?",
+   "o": [
+    "Palmitic acid 16:0",
+    "Linoleic acid 18:2",
+    "Stearic acid 18:0",
+    "Oleic acid 18:1"
+   ],
+   "a": 1,
+   "e": "יש לו שני קשרים כפולים ולכן יותר קפלים ופחות אריזה.",
+   "eEn": "It has two double bonds, so more kinks and less packing."
+  },
+  {
+   "q": "Triglycerides are formed by:",
+   "o": [
+    "Ester bonds from glycerol and 3 fatty acids",
+    "Glycosidic bonds",
+    "Peptide bonds",
+    "Phosphodiester bonds"
+   ],
+   "a": 0,
+   "e": "קבוצות OH של הגליצרול יוצרות אסטרים עם קרבוקסילים.",
+   "eEn": "The OH groups of glycerol form esters with carboxyl groups."
+  },
+  {
+   "q": "Why are saturated fats solid at room temperature?",
+   "o": [
+    "They are polar",
+    "They contain water",
+    "They have more double bonds",
+    "They pack tightly with strong London forces"
+   ],
+   "a": 3,
+   "e": "שרשרת ישרה נארזת היטב ומגבירה כוחות בין-מולקולריים.",
+   "eEn": "The straight chain packs well and increases intermolecular forces."
+  },
+  {
+   "q": "Hydrogenation of oils:",
+   "o": [
+    "Breaks C=C bonds by adding H₂",
+    "Hydrolyzes esters",
+    "Forms soap",
+    "Removes hydrogen"
+   ],
+   "a": 0,
+   "e": "הוספת H₂ עם זרז ניקל הופכת קשרים כפולים ליחידים.",
+   "eEn": "Adding H₂ with a nickel catalyst turns double bonds into single bonds."
+  },
+  {
+   "q": "Saponification is the reaction of a fat with:",
+   "o": [
+    "HCl",
+    "NaOH or KOH",
+    "Water only",
+    "H₂"
+   ],
+   "a": 1,
+   "e": "חימום עם בסיס חזק נותן גליצרול וסבון.",
+   "eEn": "Heating with a strong base gives glycerol and soap."
+  },
+  {
+   "q": "Which is an essential omega-3 fatty acid?",
+   "o": [
+    "Stearic acid",
+    "Palmitic acid",
+    "Oleic acid",
+    "Linolenic acid"
+   ],
+   "a": 3,
+   "e": "‏Linolenic (18:3) הוא ω-3 וחיוני.",
+   "eEn": "Linolenic (18:3) is ω-3 and essential."
+  },
+  {
+   "q": "Trans fat compared with cis fat has:",
+   "o": [
+    "No double bond",
+    "Lower melting point",
+    "Higher melting point and straighter chains",
+    "Fewer carbons"
+   ],
+   "a": 2,
+   "e": "‏trans ישר כמו רווי ולכן נ״ה גבוהה יותר.",
+   "eEn": "trans is straight like a saturated one, so a higher mp."
+  },
+  {
+   "q": "Which enzyme digests triglycerides?",
+   "o": [
+    "Maltase",
+    "Lipase",
+    "Protease",
+    "Amylase"
+   ],
+   "a": 1,
+   "e": "‏Lipase מזרז הידרוליזה של טריגליצרידים.",
+   "eEn": "Lipase catalyzes hydrolysis of triglycerides."
+  },
+  {
+   "q": "Waxes are:",
+   "o": [
+    "Esters of a fatty acid and a long-chain alcohol",
+    "Amino acids",
+    "Triglycerides",
+    "Polysaccharides"
+   ],
+   "a": 0,
+   "e": "שעוות הן אסטר של חומצת שומן ואלכוהול ארוך.",
+   "eEn": "Waxes are esters of a fatty acid and a long-chain alcohol."
+  },
+  {
+   "q": "Trans fat in the diet tends to:",
+   "o": [
+    "Raise both",
+    "Raise LDL and lower HDL",
+    "Lower LDL and raise HDL",
+    "Have no effect"
+   ],
+   "a": 1,
+   "e": "‏trans fat מעלה את הכולסטרול ה\"רע\" ומקטין את ה\"טוב\".",
+   "eEn": "Trans fat raises “bad” cholesterol and lowers “good” cholesterol."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "רווית, חד-בלתי-רווית או רב-בלתי-רווית?",
+    "bins": {
+     "sfa": "Saturated (SFA)",
+     "mufa": "Monounsaturated (MUFA)",
+     "pufa": "Polyunsaturated (PUFA)"
+    },
+    "items": [
+     [
+      "Palmitic acid",
+      "sfa"
+     ],
+     [
+      "Stearic acid",
+      "sfa"
+     ],
+     [
+      "Straight chain that packs densely",
+      "sfa"
+     ],
+     [
+      "High melting point",
+      "sfa"
+     ],
+     [
+      "Oleic acid",
+      "mufa"
+     ],
+     [
+      "One C=C bond",
+      "mufa"
+     ],
+     [
+      "A kink that keeps it liquid at room temperature",
+      "mufa"
+     ],
+     [
+      "Linoleic acid",
+      "pufa"
+     ],
+     [
+      "Linolenic acid",
+      "pufa"
+     ],
+     [
+      "EPA and DHA",
+      "pufa"
+     ],
+     [
+      "Several C=C bonds",
+      "pufa"
+     ],
+     [
+      "The lowest melting points",
+      "pufa"
+     ]
+    ]
+   },
+   {
+    "t": "cis או trans?",
+    "bins": {
+     "cis": "cis",
+     "trans": "trans"
+    },
+    "items": [
+     [
+      "Bent chain",
+      "cis"
+     ],
+     [
+      "Lower melting point",
+      "cis"
+     ],
+     [
+      "Oleic acid in nature",
+      "cis"
+     ],
+     [
+      "Most natural unsaturated fatty acids",
+      "cis"
+     ],
+     [
+      "Straight chain",
+      "trans"
+     ],
+     [
+      "Higher melting point",
+      "trans"
+     ],
+     [
+      "Raises LDL and lowers HDL",
+      "trans"
+     ],
+     [
+      "Can form during partial hydrogenation",
+      "trans"
+     ]
+    ]
+   },
+   {
+    "t": "איזה תהליך?",
+    "bins": {
+     "hyd": "Hydrogenation",
+     "hyl": "Hydrolysis (lipase)",
+     "sap": "Saponification"
+    },
+    "items": [
+     [
+      "Adds H₂ with a nickel catalyst",
+      "hyd"
+     ],
+     [
+      "Turns oil into solid fat",
+      "hyd"
+     ],
+     [
+      "May create trans fat",
+      "hyd"
+     ],
+     [
+      "Releases glycerol and 3 fatty acids",
+      "hyl"
+     ],
+     [
+      "Catalyzed by lipase",
+      "hyl"
+     ],
+     [
+      "Breaks ester bonds with water",
+      "hyl"
+     ],
+     [
+      "Fat + NaOH makes soap",
+      "sap"
+     ],
+     [
+      "Fat + KOH",
+      "sap"
+     ],
+     [
+      "Produces glycerol and soap",
+      "sap"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג שומנים?",
+    "bins": {
+     "tg": "Triglyceride",
+     "wax": "Wax",
+     "fa": "Fatty acid"
+    },
+    "items": [
+     [
+      "Glycerol + 3 fatty acids",
+      "tg"
+     ],
+     [
+      "Fats and oils",
+      "tg"
+     ],
+     [
+      "Energy storage in adipose tissue",
+      "tg"
+     ],
+     [
+      "Ester of one fatty acid and a long-chain alcohol",
+      "wax"
+     ],
+     [
+      "Beeswax",
+      "wax"
+     ],
+     [
+      "A water-repellent coating",
+      "wax"
+     ],
+     [
+      "A carboxylic acid with a long chain",
+      "fa"
+     ],
+     [
+      "Has a polar head and a nonpolar tail",
+      "fa"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "id": "gen_balancing",
+ "subject": "chem",
+ "group": "stoich",
+ "title": "איזון משוואות כימיות",
+ "en": "C4.3 Balancing Chemical Equations",
+ "summary": "\n<h3>מושגים</h3>\n<ul>\n<li><b>Cl₂</b> = מולקולה של שני אטומי כלור; <b>2Cl</b> = שני אטומי כלור נפרדים. המספר שלפני החומר הוא <b>מקדם סטויכיומטרי</b> (כמה מולקולות). המספר הקטן בכתב תחתון הוא חלק מהנוסחה ולא משנים אותו.</li>\n<li>משוואה: ריאקטנטים ← תוצרים. למשל CH₄ + 2O₂ → CO₂ + 2H₂O.</li>\n<li><b>חוק שימור המסה</b>: מספר האטומים מכל יסוד זהה משני צידי החץ.</li>\n</ul>\n\n<h3>טיפים לאיזון</h3>\n<ol>\n<li>מתחילים מהיסוד שמופיע ב<b>מספר המולקולות הקטן ביותר</b>, ומשאירים לסוף חמצן/מימן בצורתם היסודית.</li>\n<li>מותר להשתמש בשברים זמנית ואחר כך מכפילים להיפטר מהם.</li>\n<li>בסוף בודקים שהמקדמים <b>הקטנים ביותר האפשריים</b> (2N₂ + 6H₂ → 4NH₃ מצמצמים ל-N₂ + 3H₂ → 2NH₃).</li>\n</ol>\n<div class=\"tip\">C₂H₆ + O₂ → CO₂ + H₂O:<br>1. C ו-H: C₂H₆ + O₂ → 2CO₂ + 3H₂O<br>2. חמצן: 4 + 3 = 7 אטומים ← 3½ O₂<br>3. כפל ב-2: <b>2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O</b></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>לא משנים תחתיים בנוסחה (H₂O ל-H₂O₂ משנה חומר!).</li>\n<li>במשוואה מאוזנת מספר האטומים שווה, אבל מספר המולקולות לא בהכרח.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Concepts</h3>\n<ul>\n<li><b>Cl₂</b> = a molecule of two chlorine atoms; <b>2Cl</b> = two separate chlorine atoms. The number in front is the <b>stoichiometric coefficient</b> (how many molecules). Subscripts belong to the formula and are never changed.</li>\n<li>Equation: reactants → products. For example CH₄ + 2O₂ → CO₂ + 2H₂O.</li>\n<li><b>Law of conservation of mass</b>: the number of atoms of each element is the same on both sides of the arrow.</li>\n</ul>\n\n<h3>Balancing tips</h3>\n<ol>\n<li>Start with the element that appears in the <b>fewest molecules</b>, and leave elements like O or H in elemental form for last.</li>\n<li>You may use fractions temporarily and then multiply to remove them.</li>\n<li>Finally check that the coefficients are the <b>smallest possible</b> (2N₂ + 6H₂ → 4NH₃ reduces to N₂ + 3H₂ → 2NH₃).</li>\n</ol>\n<div class=\"tip\">C₂H₆ + O₂ → CO₂ + H₂O:<br>1. C and H: C₂H₆ + O₂ → 2CO₂ + 3H₂O<br>2. Oxygen: 4 + 3 = 7 atoms → 3½ O₂<br>3. Multiply by 2: <b>2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O</b></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Never change subscripts (H₂O to H₂O₂ is a different substance!).</li>\n<li>In a balanced equation the number of atoms is equal, but the number of molecules is not necessarily.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Cl₂ vs. 2Cl",
+   "Cl₂: one molecule with two Cl atoms\n2Cl: two separate Cl atoms"
+  ],
+  [
+   "Stoichiometric coefficient",
+   "Number in front of a substance: the relative number of molecules (moles)"
+  ],
+  [
+   "Law of conservation of mass",
+   "Atoms of each element are equal on both sides; mass is neither created nor destroyed"
+  ],
+  [
+   "Balancing tip 1",
+   "Start with the element in the fewest molecules; leave O and H for last"
+  ],
+  [
+   "Balancing tip 2",
+   "Use fractions temporarily, then multiply to clear them"
+  ],
+  [
+   "Balance: C₂H₆ + O₂ → CO₂ + H₂O",
+   "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O"
+  ],
+  [
+   "Balance: N₂ + H₂ → NH₃",
+   "N₂ + 3H₂ → 2NH₃"
+  ],
+  [
+   "Balance: Mg + O₂ → MgO",
+   "2Mg + O₂ → 2MgO"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "In a balanced chemical equation:",
+   "o": [
+    "The coefficients of reactants equal those of products",
+    "The number of molecules is equal on both sides",
+    "The number of atoms of each element is equal on both sides",
+    "The subscripts are equal on both sides"
+   ],
+   "a": 2,
+   "e": "שימור מסה: מספר האטומים מכל יסוד שווה בשני הצדדים.",
+   "eEn": "Conservation of mass: the number of atoms of each element is equal on both sides."
+  },
+  {
+   "q": "What is the coefficient of O₂ in the balanced equation C₃H₈ + O₂ → CO₂ + H₂O?",
+   "o": [
+    "5",
+    "3",
+    "4",
+    "7"
+   ],
+   "a": 0,
+   "e": "‏C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. ‏6 + 4 = 10 אטומי חמצן = 5 O₂.",
+   "eEn": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. 6 + 4 = 10 oxygen atoms = 5 O₂."
+  },
+  {
+   "q": "Balance: N₂ + H₂ → NH₃. The coefficient of H₂ is:",
+   "o": [
+    "2",
+    "6",
+    "1",
+    "3"
+   ],
+   "a": 3,
+   "e": "‏N₂ + 3H₂ → 2NH₃.",
+   "eEn": "N₂ + 3H₂ → 2NH₃."
+  },
+  {
+   "q": "Balance: 2C₂H₆ + ?O₂ → 4CO₂ + 6H₂O. What is ?",
+   "o": [
+    "6",
+    "14",
+    "7",
+    "5"
+   ],
+   "a": 2,
+   "e": "חמצן בתוצרים: 8 + 6 = 14 אטומים = 7 O₂.",
+   "eEn": "Oxygen in the products: 8 + 6 = 14 atoms = 7 O₂."
+  },
+  {
+   "q": "Which is NOT allowed when balancing?",
+   "o": [
+    "Multiplying all coefficients",
+    "Changing subscripts",
+    "Changing coefficients",
+    "Using fractions temporarily"
+   ],
+   "a": 1,
+   "e": "שינוי תחתיים משנה את החומר עצמו.",
+   "eEn": "Changing subscripts changes the substance itself."
+  },
+  {
+   "q": "2N₂ + 6H₂ → 4NH₃ is not in final form because:",
+   "o": [
+    "The coefficients can be divided by 2",
+    "N₂ should be N",
+    "It lacks states",
+    "It is unbalanced"
+   ],
+   "a": 0,
+   "e": "צריך מקדמים הקטנים ביותר: N₂ + 3H₂ → 2NH₃.",
+   "eEn": "You need the smallest coefficients: N₂ + 3H₂ → 2NH₃."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "האם המשוואה מאוזנת?",
+    "bins": {
+     "y": "Balanced",
+     "n": "Not balanced"
+    },
+    "items": [
+     [
+      "N₂ + 3H₂ → 2NH₃",
+      "y"
+     ],
+     [
+      "2Mg + O₂ → 2MgO",
+      "y"
+     ],
+     [
+      "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O",
+      "y"
+     ],
+     [
+      "CH₄ + 2O₂ → CO₂ + 2H₂O",
+      "y"
+     ],
+     [
+      "2H₂ + O₂ → 2H₂O",
+      "y"
+     ],
+     [
+      "H₂ + O₂ → H₂O",
+      "n",
+      "שני אטומי חמצן מימין ורק אחד משמאל."
+     ],
+     [
+      "Mg + O₂ → MgO",
+      "n"
+     ],
+     [
+      "C₂H₆ + O₂ → CO₂ + H₂O",
+      "n"
+     ],
+     [
+      "Al + O₂ → Al₂O₃",
+      "n"
+     ],
+     [
+      "N₂ + H₂ → NH₃",
+      "n"
+     ]
+    ]
+   },
+   {
+    "t": "מקדם או מנת אינדקס (subscript)?",
+    "bins": {
+     "co": "Coefficient (number of molecules or moles)",
+     "su": "Subscript (atoms in the molecule)"
+    },
+    "items": [
+     [
+      "The 3 in 3H₂",
+      "co"
+     ],
+     [
+      "The 4 in 4NH₃",
+      "co"
+     ],
+     [
+      "The 2 in 2Mg",
+      "co"
+     ],
+     [
+      "The 7 in 7O₂",
+      "co"
+     ],
+     [
+      "The 2 in H₂O",
+      "su",
+      "האינדקס אומר כמה אטומים יש במולקולה אחת."
+     ],
+     [
+      "The 3 in NH₃",
+      "su"
+     ],
+     [
+      "The 2 in O₂",
+      "su"
+     ],
+     [
+      "The 6 in C₂H₆",
+      "su"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "איזון משוואה כימית",
+    "steps": [
+     "Write the correct formulas of reactants and products",
+     "Count the atoms of each element on both sides",
+     "Start with the element found in the fewest molecules",
+     "Balance O and H last",
+     "Use fractions if needed, then multiply to clear them",
+     "Recount to check that every element is balanced"
+    ],
+    "note": "אסור לשנות אינדקסים, רק מקדמים."
+   }
+  ]
+ }
+}

@@ -1,0 +1,440 @@
+{
+ "id": "cytoskeleton",
+ "subject": "bio",
+ "group": "cell",
+ "title": "שלד התא",
+ "en": "2.3 The Cytoskeleton",
+ "summary": "\n<h3>מה זה שלד התא?</h3>\n<ul>\n<li>רשת צפופה של <b>סיבי חלבון</b> שנותנת לתא חוזק מכני, צורה ויכולת תנועה.</li>\n<li>משתתף גם ב<b>חלוקת התא</b> וב<b>הובלת חומרים</b> בתוכו.</li>\n<li>שלד התא <b>דינמי</b> ומשתנה כל הזמן.</li>\n</ul>\n\n<h3>שלושת סוגי הסיבים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Microfilaments (actin)</th><th>Intermediate filaments</th><th>Microtubules</th></tr>\n<tr><td>קוטר</td><td><b>7 nm</b> – הדקים ביותר</td><td><b>10 nm</b></td><td><b>25 nm</b> – העבים ביותר</td></tr>\n<tr><td>מבנה</td><td>סיבים <b>גמישים ומלאים</b>: שתי שרשראות שזורות של מולקולות <b>actin</b></td><td>סיבים <b>קשוחים וגמישים</b></td><td>צינורות <b>קשיחים וחלולים</b> מ-<b>α-tubulin + β-tubulin</b> (dimer)</td></tr>\n<tr><td>תפקידים</td><td>Cell cortex, כיווץ שריר, טבעת התכווצות בחלוקה, pseudopodia</td><td>הגנה מפני לחץ מכני, ייצוב צורת התא</td><td>הובלה בתוך התא, תנועה (ריסים ושוטונים), כישור החלוקה</td></tr>\n<tr><td>דוגמאות</td><td>Actin + myosin בשריר</td><td><b>Keratin</b>, ‏<b>neurofilaments</b></td><td>Axoneme (9+2), mitotic spindle</td></tr></table></div>\n<div class=\"tip\">דרך לזכור את הסדר לפי עובי: <b>7 – 10 – 25</b> ‏= מיקרו (actin) ← ביניים ← צינוריות.</div>\n\n<h3>Microfilaments – סיבי אקטין</h3>\n<ul>\n<li>ברבים מהתאים יש רשת של מיקרופילמנטים ממש מתחת לקרום – ה-<b>cell cortex</b>, שנותנת לו מרקם <b>דמוי ג׳ל</b> לעומת הציטוזול הנוזלי יותר.</li>\n<li>מחברים את שלד התא לחלבוני <b>integrin</b> בקרום.</li>\n<li><b>בשריר</b>: actin + חלבון המנוע <b>myosin</b> ← כיווץ.</li>\n<li><b>בחלוקת התא</b> (בתאים שאינם שריר): actin + myosin יוצרים <b>contractile ring</b> שחוצה את התא לשניים.</li>\n<li><b>זחילה</b> (אמבות, תאי דם לבנים, תאי סרטן): האקטין דוחף את הקרום החוצה ויוצר <b>pseudopodia</b> (\"רגליים מדומות\"), וכיווץ בצד השני דוחף את הציטופלזמה קדימה.</li>\n</ul>\n\n<h3>Intermediate filaments</h3>\n<ul>\n<li>מגנים מפני <b>לחץ מכני חיצוני</b>, נותנים חוזק ומייצבים את הצורה.</li>\n<li>בניגוד לשני הסוגים האחרים – <b>רק בחלק מקבוצות בעלי החיים</b>, כולל חולייתנים.</li>\n<li><b>Keratin</b> – בעור, ציפורניים, נוצות, קרניים ושיער. <b>Neurofilaments</b> – בתאי עצב.</li>\n</ul>\n\n<h3>Microtubules</h3>\n<ul>\n<li>לכל צינורית יש <b>קוטביות</b>: קצה <b>plus</b> (גדל מהר יותר) וקצה <b>minus</b>.</li>\n<li>גדלים מתוך ה-<b>centrosome</b>. בתא יש 1 או 2 צנטרוזומים, לפי שלב מחזור התא.</li>\n</ul>\n\n<h3>הובלה בתוך התא – \"כביש מהיר\"</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלבון מנוע</th><th>כיוון</th><th>שם ההובלה</th></tr>\n<tr><td><b>Kinesin</b></td><td>לכיוון קצה ה-<b>plus</b></td><td><b>Anterograde</b></td></tr>\n<tr><td><b>Dynein</b></td><td>לכיוון קצה ה-<b>minus</b></td><td><b>Retrograde</b></td></tr></table></div>\n<ul>\n<li>ל-kinesin שני פוליפפטידים גדולים, לכל אחד 3 חלקים: <b>head</b> (נקשר לצינורית), <b>tail</b> (נקשר לשלפוחית), <b>stalk</b> (מחבר).</li>\n<li>בעזרת <b>ATP</b> הקינזין \"צועד\" על המסילה לכיוון ה-plus.</li>\n</ul>\n\n<h3>ריסים ושוטונים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Flagella</th><th>Cilia</th></tr>\n<tr><td>מספר ואורך</td><td>אחד או כמה, <b>ארוכים</b> (~200 µm)</td><td><b>רבים וקצרים</b> (2–10 µm)</td></tr>\n<tr><td>תנועה</td><td>כמו <b>שוט</b>; כוח <b>ניצב</b> לפני התא</td><td>כמו ידיים של <b>שחיין</b>; כוח <b>מקביל</b> לפני התא</td></tr>\n<tr><td>דוגמה</td><td>זנב של תא זרע</td><td>תאים שמצפים את דרכי הנשימה</td></tr></table></div>\n<ul>\n<li>מבנה זהה: <b>axoneme</b> בסידור <b>9+2</b> – תשעה זוגות צינוריות בהיקף ושתי צינוריות בודדות במרכז.</li>\n<li>הזוגות מחליקים זה על פני זה; הכוח נוצר על ידי <b>dynein</b> בעזרת <b>ATP</b>.</li>\n</ul>\n\n<h3>בחלוקת התא</h3>\n<p>הצנטרוזום משתכפל, שני הצנטרוזומים נעים לקצוות מנוגדים, והצינוריות שיוצאות מהם בונות את ה-<b>mitotic spindle</b> – שנקשר לכרומוזומים ומושך אותם לצדדים.</p>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>הסדר לפי עובי: actin (7) &lt; intermediate (10) &lt; microtubules (25).</li>\n<li>Microtubules חלולים; microfilaments מלאים.</li>\n<li>Intermediate filaments קיימים רק בחלק מבעלי החיים – לא בכל התאים.</li>\n<li>Kinesin ← plus (anterograde); dynein ← minus (retrograde).</li>\n<li>ב-cilia ו-flagella הכוח נוצר על ידי <b>dynein</b>, לא kinesin.</li>\n<li>Cilia – כוח מקביל לפני התא; flagellum – כוח ניצב.</li>\n<li>טבעת ההתכווצות בחלוקה עשויה actin + myosin; הכישור עשוי microtubules.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is the cytoskeleton?</h3>\n<ul>\n<li>A dense network of <b>protein fibers</b> that gives cells mechanical strength, shape and the ability to move.</li>\n<li>Also takes part in <b>cell division</b> and the <b>transport of materials</b> inside the cell.</li>\n<li>The cytoskeleton is <b>dynamic</b> and constantly changing.</li>\n</ul>\n\n<h3>The three types of filaments</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Microfilaments (actin)</th><th>Intermediate filaments</th><th>Microtubules</th></tr>\n<tr><td>Diameter</td><td><b>7 nm</b> – the thinnest</td><td><b>10 nm</b></td><td><b>25 nm</b> – the thickest</td></tr>\n<tr><td>Structure</td><td><b>Flexible, solid</b> fibers: two intertwined chains of <b>actin</b> molecules</td><td><b>Tough, flexible</b> fibers</td><td><b>Rigid, hollow</b> rods of <b>α-tubulin + β-tubulin</b> (dimer)</td></tr>\n<tr><td>Roles</td><td>Cell cortex, muscle contraction, contractile ring in division, pseudopodia</td><td>Protection against mechanical stress, stabilizing cell shape</td><td>Transport inside the cell, movement (cilia and flagella), the division spindle</td></tr>\n<tr><td>Examples</td><td>Actin + myosin in muscle</td><td><b>Keratin</b>, <b>neurofilaments</b></td><td>Axoneme (9+2), mitotic spindle</td></tr></table></div>\n<div class=\"tip\">Remember the order by thickness: <b>7 – 10 – 25</b> = micro (actin) → intermediate → tubules.</div>\n\n<h3>Microfilaments – actin filaments</h3>\n<ul>\n<li>In many cells a network of microfilaments lies just inside the membrane – the <b>cell cortex</b> – giving it a <b>gel-like</b> consistency compared with the more fluid cytosol.</li>\n<li>They attach the cytoskeleton to <b>integrin</b> proteins of the membrane.</li>\n<li><b>In muscle</b>: actin + the motor protein <b>myosin</b> → contraction.</li>\n<li><b>In cell division</b> (non-muscle cells): actin + myosin form a <b>contractile ring</b> that cuts the cell in two.</li>\n<li><b>Crawling</b> (amoebas, white blood cells, cancer cells): actin pushes the membrane out to form <b>pseudopodia</b> (“false feet”), and contraction at the other end pushes the cytoplasm forward.</li>\n</ul>\n\n<h3>Intermediate filaments</h3>\n<ul>\n<li>Protect against <b>external mechanical stress</b>, give strength and stabilize shape.</li>\n<li>Unlike the other two types – found <b>only in some animal groups</b>, including vertebrates.</li>\n<li><b>Keratin</b> – in skin, nails, feathers, horns and hair. <b>Neurofilaments</b> – in nerve cells.</li>\n</ul>\n\n<h3>Microtubules</h3>\n<ul>\n<li>Each microtubule has <b>polarity</b>: a <b>plus</b> end (grows faster) and a <b>minus</b> end.</li>\n<li>They grow out of the <b>centrosome</b>. A cell has 1 or 2 centrosomes, depending on the cell-cycle stage.</li>\n</ul>\n\n<h3>Transport inside the cell – a “highway”</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Motor protein</th><th>Direction</th><th>Name of transport</th></tr>\n<tr><td><b>Kinesin</b></td><td>Toward the <b>plus</b> end</td><td><b>Anterograde</b></td></tr>\n<tr><td><b>Dynein</b></td><td>Toward the <b>minus</b> end</td><td><b>Retrograde</b></td></tr></table></div>\n<ul>\n<li>Kinesin has two large polypeptides, each with 3 parts: <b>head</b> (binds the microtubule), <b>tail</b> (binds the vesicle), <b>stalk</b> (connects them).</li>\n<li>Using <b>ATP</b>, kinesin “walks” along the track toward the plus end.</li>\n</ul>\n\n<h3>Cilia and flagella</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Flagella</th><th>Cilia</th></tr>\n<tr><td>Number and length</td><td>One or a few, <b>long</b> (~200 µm)</td><td><b>Many and short</b> (2–10 µm)</td></tr>\n<tr><td>Movement</td><td>Like a <b>whip</b>; force <b>perpendicular</b> to the cell surface</td><td>Like a <b>swimmer’s</b> arms; force <b>parallel</b> to the cell surface</td></tr>\n<tr><td>Example</td><td>Sperm tail</td><td>Cells lining the respiratory passages</td></tr></table></div>\n<ul>\n<li>Same structure: an <b>axoneme</b> in a <b>9+2</b> arrangement – nine pairs of microtubules around the edge and two single microtubules in the center.</li>\n<li>The pairs slide past each other; the force is generated by <b>dynein</b>, powered by <b>ATP</b>.</li>\n</ul>\n\n<h3>In cell division</h3>\n<p>The centrosome replicates, the two centrosomes move to opposite ends, and microtubules growing from them build the <b>mitotic spindle</b> – which attaches to the chromosomes and pulls them apart.</p>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Order by thickness: actin (7) &lt; intermediate (10) &lt; microtubules (25).</li>\n<li>Microtubules are hollow; microfilaments are solid.</li>\n<li>Intermediate filaments exist only in some animals – not in all cells.</li>\n<li>Kinesin → plus (anterograde); dynein → minus (retrograde).</li>\n<li>In cilia and flagella the force is generated by <b>dynein</b>, not kinesin.</li>\n<li>Cilia – force parallel to the cell surface; flagellum – perpendicular.</li>\n<li>The contractile ring in division is actin + myosin; the spindle is microtubules.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Functions of the cytoskeleton",
+   "Mechanical strength, shape, movement, cell division and transport inside the cell"
+  ],
+  [
+   "3 types of cytoskeleton filaments",
+   "Microfilaments (actin), intermediate filaments, microtubules"
+  ],
+  [
+   "Microfilament diameter and structure",
+   "~7 nm; flexible solid fibers of two intertwined actin chains"
+  ],
+  [
+   "Cell cortex",
+   "Network of microfilaments just inside the membrane; gives a gel-like consistency"
+  ],
+  [
+   "Contractile ring",
+   "Actin + myosin ring that cuts an animal cell in two during division"
+  ],
+  [
+   "Pseudopodia",
+   "“False feet” – bulges pushed out by actin assembly (amoebas, white blood cells, cancer cells)"
+  ],
+  [
+   "Intermediate filament diameter",
+   "~10 nm; tough, flexible fibers"
+  ],
+  [
+   "Function of intermediate filaments",
+   "Protection against mechanical stress, strength, stable cell shape"
+  ],
+  [
+   "Examples of intermediate filaments",
+   "Keratin (skin, nails, hair, feathers, horns) and neurofilaments (nerve cells)"
+  ],
+  [
+   "Which organisms have intermediate filaments?",
+   "Only some animal groups, including vertebrates"
+  ],
+  [
+   "Microtubule diameter and structure",
+   "~25 nm; rigid hollow rods of α- and β-tubulin dimers"
+  ],
+  [
+   "Microtubule polarity",
+   "A plus end (grows faster) and a minus end"
+  ],
+  [
+   "Where do microtubules grow from?",
+   "The centrosome (1 or 2 per cell, depending on the cycle stage)"
+  ],
+  [
+   "Kinesin",
+   "Motor protein moving cargo toward the plus end – anterograde transport"
+  ],
+  [
+   "Dynein (transport)",
+   "Motor protein moving cargo toward the minus end – retrograde transport"
+  ],
+  [
+   "Kinesin structure",
+   "Two polypeptides, each with a head (microtubule), stalk and tail (vesicle)"
+  ],
+  [
+   "Flagella",
+   "One or a few long appendages (~200 µm); whip-like, force perpendicular to the surface"
+  ],
+  [
+   "Cilia",
+   "Many short appendages (2–10 µm); swimmer-like strokes, force parallel to the surface"
+  ],
+  [
+   "Axoneme",
+   "9+2 arrangement: nine pairs of microtubules around two central single ones"
+  ],
+  [
+   "What powers the bending of cilia and flagella?",
+   "Dynein proteins, using ATP, slide the microtubule pairs past each other"
+  ],
+  [
+   "Mitotic spindle",
+   "Microtubules from two centrosomes that attach to chromosomes and pull them apart"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which cytoskeleton filaments are the thickest?",
+   "o": [
+    "Microtubules",
+    "Actin filaments",
+    "Microfilaments",
+    "Intermediate filaments"
+   ],
+   "a": 0,
+   "e": "Microtubules ~25 nm; intermediate ~10 nm; actin ~7 nm.",
+   "eEn": "Microtubules ~25 nm; intermediate ~10 nm; actin ~7 nm."
+  },
+  {
+   "q": "Microfilaments are made of:",
+   "o": [
+    "Tubulin",
+    "Actin",
+    "Keratin",
+    "Myosin only"
+   ],
+   "a": 1,
+   "e": "שתי שרשראות שזורות של מולקולות actin.",
+   "eEn": "Two intertwined chains of actin molecules."
+  },
+  {
+   "q": "The gel-like layer just inside the plasma membrane, rich in microfilaments, is called:",
+   "o": [
+    "The nuclear lamina",
+    "The axoneme",
+    "The centrosome",
+    "The cell cortex"
+   ],
+   "a": 3,
+   "e": "ה-cell cortex – רשת מיקרופילמנטים מתחת לקרום, דמוית ג׳ל.",
+   "eEn": "The cell cortex – a gel-like network of microfilaments under the membrane."
+  },
+  {
+   "q": "White blood cells crawl along a surface by forming pseudopodia. This depends mainly on:",
+   "o": [
+    "Intermediate filaments",
+    "Cilia",
+    "Microtubules and kinesin",
+    "Assembly and disassembly of actin microfilaments"
+   ],
+   "a": 3,
+   "e": "האקטין דוחף את הקרום החוצה; כיווץ בצד השני דוחף את הציטופלזמה קדימה.",
+   "eEn": "Actin pushes the membrane outward; contraction at the other end pushes the cytoplasm forward."
+  },
+  {
+   "q": "The contractile ring that divides an animal cell during cytokinesis is made of:",
+   "o": [
+    "Actin and myosin",
+    "Tubulin and dynein",
+    "Microtubules",
+    "Keratin"
+   ],
+   "a": 0,
+   "e": "בחלוקה actin מתחבר ל-myosin ויוצר טבעת שמתכווצת.",
+   "eEn": "During division actin associates with myosin to form a ring that contracts."
+  },
+  {
+   "q": "Keratin and neurofilaments are examples of:",
+   "o": [
+    "Microfilaments",
+    "Intermediate filaments",
+    "Microtubules",
+    "Motor proteins"
+   ],
+   "a": 1,
+   "e": "שתיהן intermediate filaments – keratin בעור ובשיער, neurofilaments בתאי עצב.",
+   "eEn": "Both are intermediate filaments – keratin in skin and hair, neurofilaments in nerve cells."
+  },
+  {
+   "q": "Which statement about intermediate filaments is correct?",
+   "o": [
+    "They are hollow tubes of tubulin",
+    "They are found only in some animal groups, including vertebrates",
+    "They form the mitotic spindle",
+    "They are found in all eukaryotic cells"
+   ],
+   "a": 1,
+   "e": "בניגוד לאקטין ולצינוריות, intermediate filaments קיימים רק בחלק מבעלי החיים.",
+   "eEn": "Unlike actin and microtubules, intermediate filaments exist only in some animals."
+  },
+  {
+   "q": "The main role of intermediate filaments is to:",
+   "o": [
+    "Move vesicles",
+    "Protect the cell against mechanical stress and stabilize its shape",
+    "Synthesize ATP",
+    "Form cilia"
+   ],
+   "a": 1,
+   "e": "הם קשוחים וגמישים ועמידים למתיחה – נותנים חוזק מכני.",
+   "eEn": "They are tough and flexible – they give mechanical strength."
+  },
+  {
+   "q": "Microtubules are built from:",
+   "o": [
+    "Keratin",
+    "Myosin heads",
+    "Actin monomers",
+    "α- and β-tubulin dimers"
+   ],
+   "a": 3,
+   "e": "צינורות חלולים מ-dimers של α-tubulin ו-β-tubulin.",
+   "eEn": "Hollow rods made of α-tubulin and β-tubulin dimers."
+  },
+  {
+   "q": "Which end of a microtubule grows faster?",
+   "o": [
+    "The plus end",
+    "The minus end",
+    "Both grow equally",
+    "Neither – microtubules do not grow"
+   ],
+   "a": 0,
+   "e": "קצה ה-plus גדל מהר יותר מקצה ה-minus.",
+   "eEn": "The plus end grows faster than the minus end."
+  },
+  {
+   "q": "Microtubules grow out of:",
+   "o": [
+    "The centrosome",
+    "The nucleolus",
+    "The Golgi apparatus",
+    "The cell cortex"
+   ],
+   "a": 0,
+   "e": "הצנטרוזום הוא מרכז ארגון הצינוריות.",
+   "eEn": "The centrosome is the microtubule-organizing center."
+  },
+  {
+   "q": "Kinesin moves cargo along microtubules:",
+   "o": [
+    "Toward the plus end (anterograde)",
+    "Without using ATP",
+    "In both directions equally",
+    "Toward the minus end (retrograde)"
+   ],
+   "a": 0,
+   "e": "Kinesin ← plus = anterograde; dynein ← minus = retrograde.",
+   "eEn": "Kinesin → plus = anterograde; dynein → minus = retrograde."
+  },
+  {
+   "q": "Which part of kinesin binds to the transport vesicle?",
+   "o": [
+    "The tail",
+    "The axoneme",
+    "The head",
+    "The stalk"
+   ],
+   "a": 0,
+   "e": "Head – לצינורית; tail – לשלפוחית; stalk – מחבר ביניהם.",
+   "eEn": "Head – to the microtubule; tail – to the vesicle; stalk – connects them."
+  },
+  {
+   "q": "Compared with flagella, cilia are:",
+   "o": [
+    "Fewer and longer",
+    "Found only in sperm",
+    "Made of actin",
+    "Many and short, with a force parallel to the cell surface"
+   ],
+   "a": 3,
+   "e": "ריסים – רבים וקצרים (2–10 µm), תנועה כמו שחיין. שוטון – ארוך, כמו שוט.",
+   "eEn": "Cilia – many and short (2–10 µm), swimmer-like strokes. A flagellum – long, whip-like."
+  },
+  {
+   "q": "The \"9+2\" arrangement of the axoneme refers to:",
+   "o": [
+    "Nine actin filaments and two microtubules",
+    "Nine single microtubules and two pairs",
+    "Nine pairs of microtubules around two single central microtubules",
+    "Nine centrioles and two centrosomes"
+   ],
+   "a": 2,
+   "e": "תשעה זוגות בהיקף ושתי צינוריות בודדות במרכז.",
+   "eEn": "Nine pairs around the edge and two single microtubules in the center."
+  },
+  {
+   "q": "The sliding of microtubule pairs that bends cilia and flagella is powered by:",
+   "o": [
+    "Actin polymerization",
+    "Kinesin and GTP",
+    "Myosin and ATP",
+    "Dynein and ATP"
+   ],
+   "a": 3,
+   "e": "Dynein מייצר את כוח ההחלקה בעזרת ATP.",
+   "eEn": "Dynein generates the sliding force using ATP."
+  },
+  {
+   "q": "The mitotic spindle is made of:",
+   "o": [
+    "Microfilaments",
+    "Microtubules growing from two centrosomes",
+    "Keratin",
+    "Intermediate filaments"
+   ],
+   "a": 1,
+   "e": "שני הצנטרוזומים בקצוות התא שולחים צינוריות שנקשרות לכרומוזומים ומושכות אותם.",
+   "eEn": "The two centrosomes at the ends of the cell send out microtubules that attach to and pull the chromosomes."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזה סוג סיב?",
+    "bins": {
+     "mf": "Microfilament (actin)",
+     "inf": "Intermediate filament",
+     "mt": "Microtubule"
+    },
+    "items": [
+     [
+      "7 nm, solid and flexible",
+      "mf"
+     ],
+     [
+      "Cell cortex",
+      "mf"
+     ],
+     [
+      "Contractile ring in cytokinesis",
+      "mf"
+     ],
+     [
+      "Pseudopodia",
+      "mf"
+     ],
+     [
+      "Works with myosin in muscle",
+      "mf"
+     ],
+     [
+      "10 nm, tough and flexible",
+      "inf"
+     ],
+     [
+      "Keratin",
+      "inf"
+     ],
+     [
+      "Neurofilaments",
+      "inf"
+     ],
+     [
+      "Only in some animals",
+      "inf",
+      "בניגוד לשני הסוגים האחרים."
+     ],
+     [
+      "25 nm, rigid and hollow",
+      "mt"
+     ],
+     [
+      "Made of α- and β-tubulin",
+      "mt"
+     ],
+     [
+      "Track for kinesin and dynein",
+      "mt"
+     ],
+     [
+      "Axoneme of cilia",
+      "mt"
+     ],
+     [
+      "Mitotic spindle",
+      "mt"
+     ]
+    ]
+   },
+   {
+    "t": "ריסים או שוטונים?",
+    "bins": {
+     "c": "Cilia",
+     "f": "Flagella",
+     "b": "Both"
+    },
+    "items": [
+     [
+      "Many short appendages (2–10 µm)",
+      "c"
+     ],
+     [
+      "Force parallel to the cell surface",
+      "c"
+     ],
+     [
+      "Line the respiratory passages",
+      "c"
+     ],
+     [
+      "One or a few long appendages (~200 µm)",
+      "f"
+     ],
+     [
+      "Whip-like movement",
+      "f"
+     ],
+     [
+      "Sperm tail",
+      "f"
+     ],
+     [
+      "9+2 axoneme",
+      "b"
+     ],
+     [
+      "Bending powered by dynein and ATP",
+      "b",
+      "אותו מבנה ואותו מנגנון בשניהם."
+     ]
+    ]
+   },
+   {
+    "t": "לאן זז חלבון המנוע?",
+    "bins": {
+     "p": "Toward the plus end",
+     "m": "Toward the minus end"
+    },
+    "items": [
+     [
+      "Kinesin",
+      "p"
+     ],
+     [
+      "Anterograde transport",
+      "p"
+     ],
+     [
+      "Dynein (on microtubule tracks)",
+      "m"
+     ],
+     [
+      "Retrograde transport",
+      "m"
+     ]
+    ]
+   }
+  ]
+ }
+}

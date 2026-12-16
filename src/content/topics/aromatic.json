@@ -1,0 +1,483 @@
+{
+ "id": "aromatic",
+ "subject": "chem",
+ "group": "org",
+ "title": "תרכובות ארומטיות",
+ "en": "8.11 Aromatic Compounds",
+ "summary": "\n<h3>בנזן ותרכובות ארומטיות</h3>\n<ul>\n<li><b>Benzene</b> – טבעת של 6 פחמנים עם תכונות מיוחדות. לתרכובות רבות עם בנזן <b>ריח נעים</b> ← <b>aromatic compounds</b> או <b>arenes</b>.</li>\n<li>דוגמאות: <b>anisole</b> (אניס), ‏<b>estragole</b> (טרגון), ‏<b>thymol</b> (טימין).</li>\n</ul>\n\n<h3>המבנה של בנזן</h3>\n<ul>\n<li>נוסחה: <b>C₆H₆</b>. פעם חשבו שיש בו 3 קשרים כפולים ו-3 יחידים לסירוגין – <b>לא נכון</b>.</li>\n<li>6 אלקטרוני ה\"קשר הכפול\" <b>חופשיים לנוע על כל הטבעת</b> ומשותפים באופן שווה לכל 6 הפחמנים.</li>\n<li>מבנה ממוצע בין שני מבנים אפשריים = <b>resonance</b>.</li>\n<li>כל 6 קשרי C–C <b>זהים</b>, ובאורך <b>ביניים</b>: קצרים מקשר יחיד וארוכים מקשר כפול. קשרי C–H – רגילים.</li>\n<li>לכן בנזן <b>יציב במיוחד</b>. מסמנים אותו כמשושה עם <b>עיגול</b> במרכז.</li>\n<li>בנזן <b>לא קוטבי</b>, <b>לא מסיס במים</b>, <b>נדיף</b> ו<b>דליק</b>.</li>\n</ul>\n<div class=\"formula\">C–C bond length:  single  &gt;  benzene  &gt;  double</div>\n\n<h3>מתן שם</h3>\n<ul>\n<li>שם הבסיס: <b>benzene</b>. מתמיר <b>אחד</b> ← לא ממספרים (bromobenzene).</li>\n<li>שניים ויותר ← ממספרים כך שהמתמירים יקבלו את <b>המספרים הנמוכים</b>. עדיפות שווה ← מספר 1 למתמיר <b>הראשון באלף-בית</b>.</li>\n<li>בדיוק שני מתמירים ← אפשר גם כינויים: <b>ortho (o-)</b> = 1,2 · ‏<b>meta (m-)</b> = 1,3 · ‏<b>para (p-)</b> = 1,4.</li>\n</ul>\n<div class=\"formula\">1-bromo-4-ethylbenzene = p-bromoethylbenzene   ·   1,2-dichlorobenzene = o-dichlorobenzene</div>\n\n<h3>שמות מקובלים שמשמשים כבסיס</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>עדיפות</th><th>שם הבסיס</th><th>המתמיר על הטבעת</th></tr>\n<tr><td>‎<b>1</b></td><td>‎<b>Benzoic acid</b></td><td>‎–COOH (carboxylic acid)</td></tr>\n<tr><td>‎<b>2</b></td><td>‎<b>Benzaldehyde</b></td><td>‎–CHO (aldehyde)</td></tr>\n<tr><td>‎<b>3</b></td><td>‎<b>Phenol</b></td><td>‎–OH (hydroxyl)</td></tr>\n<tr><td>‎<b>4</b></td><td>‎<b>Aniline</b></td><td>‎–NH₂ (amine)</td></tr>\n<tr><td>‎<b>5</b></td><td>‎<b>Toluene</b></td><td>‎–CH₃ (methyl)</td></tr>\n<tr><td>‎<b>6</b></td><td>‎<b>Benzene</b></td><td>אף אחד מהם</td></tr></table></div>\n<p>גם <b>anisole</b> = בנזן + <span class=\"iso\" dir=\"ltr\">–OCH₃</span> (האתר הארומטי הפשוט).</p>\n<ul>\n<li>הקבוצה שנותנת את שם הבסיס נמצאת על פחמן <b>1</b>, ו<b>לא כותבים</b> את המספר שלה.</li>\n<li>הכיוון בטבעת – כדי שהמתמירים האחרים יקבלו מספרים נמוכים. המתמירים לפי <b>אלף-בית</b>. אפשר גם o-/m-/p-.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>מבנה</th><th>שם</th><th>למה</th></tr>\n<tr><td>phenol עם Br על 2, 4, 6</td><td>‎<b>2,4,6-tribromophenol</b></td><td>OH = 1; המולקולה סימטרית</td></tr>\n<tr><td>NH₂ על 1, Cl על 2, Br על 5</td><td>‎<b>5-bromo-2-chloroaniline</b></td><td>NH₂ = 1, הכיוון לעבר ה-Cl</td></tr>\n<tr><td>CHO ו-CH₃ בעמדות para</td><td>‎<b>4-methylbenzaldehyde</b></td><td>CHO עדיף על CH₃ ← benzaldehyde, לא toluene</td></tr>\n<tr><td>COOH על 1, OH על 2, NH₂ על 5</td><td>‎<b>5-amino-2-hydroxybenzoic acid</b></td><td>COOH עדיף על הכול</td></tr></table></div>\n\n<h3>תגובות של בנזן – התמרה</h3>\n<p>בגלל היציבות, בנזן עובר <b>התמרה</b> (substitution) – H על הטבעת מוחלף – ולא סיפוח.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>תגובה</th><th>מגיב</th><th>זרז</th><th>מה נכנס</th></tr>\n<tr><td>‎<b>Nitration</b></td><td>‎HNO₃ (nitric acid)</td><td>‎H₂SO₄</td><td>‎–NO₂ ← nitrobenzene</td></tr>\n<tr><td>‎<b>Halogenation</b></td><td>Br₂ או Cl₂</td><td>FeBr₃ או FeCl₃</td><td>‎–Br / –Cl ← bromobenzene</td></tr>\n<tr><td>‎<b>Sulfonation</b></td><td>‎SO₃</td><td>H₂SO₄ מרוכזת</td><td>‎–SO₃H ← benzenesulfonic acid</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>בבנזן <b>אין</b> קשרים כפולים ויחידים לסירוגין, והוא <b>לא</b> תערובת של שני מבנים. כל הקשרים זהים.</li>\n<li>קשרי C–C בבנזן ארוכים מ-C=C וקצרים מ-C–C. קשרי C–H – באורך רגיל.</li>\n<li>שני מתמירים בעדיפות שווה ← מספר 1 לפי אלף-בית: 1-bromo-4-ethylbenzene.</li>\n<li>עם קבוצה שנותנת שם בסיס (phenol, aniline…) – אין לה מספר בשם.</li>\n<li>‎o = 1,2 · m = 1,3 · p = 1,4.</li>\n<li>הלוגנציה של בנזן – עם FeBr₃/FeCl₃; של אלקן – בלי זרז (סיפוח).</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Benzene and aromatic compounds</h3>\n<ul>\n<li><b>Benzene</b> – a six-carbon ring with special properties. Many benzene compounds have <b>fragrant odors</b> → <b>aromatic compounds</b> or <b>arenes</b>.</li>\n<li>Examples: <b>anisole</b> (anise), <b>estragole</b> (tarragon), <b>thymol</b> (thyme).</li>\n</ul>\n\n<h3>Structure of benzene</h3>\n<ul>\n<li>Formula: <b>C₆H₆</b>. It was once thought to have 3 double and 3 single bonds alternating – <b>not true</b>.</li>\n<li>The 6 \"double-bond\" electrons are <b>free to move over the whole ring</b>, shared equally by all 6 carbons.</li>\n<li>An average structure between two possible structures = <b>resonance</b>.</li>\n<li>All 6 C–C bonds are <b>identical</b> and of <b>intermediate</b> length: shorter than a single bond, longer than a double bond. C–H bonds are normal.</li>\n<li>That makes benzene <b>especially stable</b>. It is drawn as a hexagon with a <b>circle</b> inside.</li>\n<li>Benzene is <b>nonpolar</b>, <b>insoluble in water</b>, <b>volatile</b> and <b>flammable</b>.</li>\n</ul>\n<div class=\"formula\">C–C bond length:  single  &gt;  benzene  &gt;  double</div>\n\n<h3>Naming</h3>\n<ul>\n<li>Base name: <b>benzene</b>. <b>One</b> substituent → no number (bromobenzene).</li>\n<li>Two or more → number to give the substituents the <b>lowest numbers</b>. Equal priority → number 1 goes to the substituent <b>first in the alphabet</b>.</li>\n<li>Exactly two substituents → nicknames may be used: <b>ortho (o-)</b> = 1,2 · <b>meta (m-)</b> = 1,3 · <b>para (p-)</b> = 1,4.</li>\n</ul>\n<div class=\"formula\">1-bromo-4-ethylbenzene = p-bromoethylbenzene   ·   1,2-dichlorobenzene = o-dichlorobenzene</div>\n\n<h3>Common names used as base names</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Priority</th><th>Base name</th><th>Group on the ring</th></tr>\n<tr><td><b>1</b></td><td><b>Benzoic acid</b></td><td>–COOH (carboxylic acid)</td></tr>\n<tr><td><b>2</b></td><td><b>Benzaldehyde</b></td><td>–CHO (aldehyde)</td></tr>\n<tr><td><b>3</b></td><td><b>Phenol</b></td><td>–OH (hydroxyl)</td></tr>\n<tr><td><b>4</b></td><td><b>Aniline</b></td><td>–NH₂ (amine)</td></tr>\n<tr><td><b>5</b></td><td><b>Toluene</b></td><td>–CH₃ (methyl)</td></tr>\n<tr><td><b>6</b></td><td><b>Benzene</b></td><td>None of these</td></tr></table></div>\n<p>Also <b>anisole</b> = benzene + –OCH₃ (the simplest aromatic ether).</p>\n<ul>\n<li>The group that gives the base name sits on carbon <b>1</b>, and its number is <b>not written</b>.</li>\n<li>The ring direction gives the other substituents low numbers. Substituents in <b>alphabetical</b> order. o-/m-/p- may be used too.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Structure</th><th>Name</th><th>Why</th></tr>\n<tr><td>Phenol with Br on 2, 4, 6</td><td><b>2,4,6-tribromophenol</b></td><td>OH = 1; the molecule is symmetric</td></tr>\n<tr><td>NH₂ on 1, Cl on 2, Br on 5</td><td><b>5-bromo-2-chloroaniline</b></td><td>NH₂ = 1, direction toward the Cl</td></tr>\n<tr><td>CHO and CH₃ para to each other</td><td><b>4-methylbenzaldehyde</b></td><td>CHO outranks CH₃ → benzaldehyde, not toluene</td></tr>\n<tr><td>COOH on 1, OH on 2, NH₂ on 5</td><td><b>5-amino-2-hydroxybenzoic acid</b></td><td>COOH outranks everything</td></tr></table></div>\n\n<h3>Reactions of benzene – substitution</h3>\n<p>Because it is so stable, benzene undergoes <b>substitution</b> – a ring H is replaced – not addition.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Reaction</th><th>Reagent</th><th>Catalyst</th><th>What goes in</th></tr>\n<tr><td><b>Nitration</b></td><td>HNO₃ (nitric acid)</td><td>H₂SO₄</td><td>–NO₂ → nitrobenzene</td></tr>\n<tr><td><b>Halogenation</b></td><td>Br₂ or Cl₂</td><td>FeBr₃ or FeCl₃</td><td>–Br / –Cl → bromobenzene</td></tr>\n<tr><td><b>Sulfonation</b></td><td>SO₃</td><td>concentrated H₂SO₄</td><td>–SO₃H → benzenesulfonic acid</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Benzene does <b>not</b> have alternating double and single bonds, and it is <b>not</b> a mixture of two structures. All bonds are identical.</li>\n<li>C–C bonds in benzene are longer than C=C and shorter than C–C. C–H bonds are normal length.</li>\n<li>Two substituents with equal priority → number 1 alphabetically: 1-bromo-4-ethylbenzene.</li>\n<li>The group that gives the base name (phenol, aniline…) gets no number in the name.</li>\n<li>o = 1,2 · m = 1,3 · p = 1,4.</li>\n<li>Halogenation of benzene uses FeBr₃/FeCl₃; of an alkene – no catalyst (addition).</li>\n</ul></div>",
+ "cards": [
+  [
+   "Aromatic compounds (arenes)",
+   "Compounds containing a benzene ring; many have fragrant odors"
+  ],
+  [
+   "Natural aromatic compounds",
+   "Anisole (anise), estragole (tarragon), thymol (thyme)"
+  ],
+  [
+   "Molecular formula of benzene",
+   "C₆H₆"
+  ],
+  [
+   "Bonding in benzene",
+   "6 electrons delocalized over the whole ring; all C–C bonds identical"
+  ],
+  [
+   "Resonance",
+   "An average structure between two possible structures"
+  ],
+  [
+   "C–C bond length in benzene",
+   "Between single and double: single > benzene > double"
+  ],
+  [
+   "How benzene is drawn",
+   "A hexagon with a circle in the center"
+  ],
+  [
+   "Physical properties of benzene",
+   "Nonpolar, insoluble in water, volatile, flammable; very stable"
+  ],
+  [
+   "Naming a benzene with one substituent",
+   "No number (e.g. bromobenzene)"
+  ],
+  [
+   "Two substituents with equal priority",
+   "Number 1 goes to the one first alphabetically (1-bromo-4-ethylbenzene)"
+  ],
+  [
+   "Ortho / meta / para",
+   "o = 1,2 · m = 1,3 · p = 1,4 (exactly two substituents)"
+  ],
+  [
+   "Phenol",
+   "Benzene + –OH"
+  ],
+  [
+   "Aniline",
+   "Benzene + –NH₂"
+  ],
+  [
+   "Toluene",
+   "Benzene + –CH₃"
+  ],
+  [
+   "Benzoic acid",
+   "Benzene + –COOH (simplest aromatic carboxylic acid)"
+  ],
+  [
+   "Benzaldehyde",
+   "Benzene + –CHO (simplest aromatic aldehyde)"
+  ],
+  [
+   "Anisole",
+   "Benzene + –OCH₃ (simplest aromatic ether)"
+  ],
+  [
+   "Benzene naming priority",
+   "Benzoic acid > benzaldehyde > phenol > aniline > toluene > benzene"
+  ],
+  [
+   "Numbering in phenol / aniline / toluene",
+   "The OH / NH₂ / CH₃ carbon is 1 and is not written"
+  ],
+  [
+   "Name: CHO and CH₃ para on a ring",
+   "4-methylbenzaldehyde"
+  ],
+  [
+   "Reaction type typical of benzene",
+   "Substitution (a ring H is replaced), not addition"
+  ],
+  [
+   "Nitration of benzene",
+   "HNO₃ with H₂SO₄ catalyst → nitrobenzene (–NO₂)"
+  ],
+  [
+   "Halogenation of benzene",
+   "Br₂ / Cl₂ with FeBr₃ / FeCl₃ catalyst → bromo- / chlorobenzene"
+  ],
+  [
+   "Sulfonation of benzene",
+   "SO₃ in concentrated H₂SO₄ → benzenesulfonic acid (–SO₃H)"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which statement about the structure of benzene is true?",
+   "o": [
+    "Benzene is a 1:1 mixture of two equilibrating structures",
+    "All the C–H bonds in benzene are longer than a typical C–H bond",
+    "All the C–C bonds in benzene are longer than a typical C=C",
+    "Benzene contains alternating double and single bonds"
+   ],
+   "a": 2,
+   "e": "קשרי C–C בבנזן בין יחיד לכפול: ארוכים מ-C=C, קצרים מ-C–C. קשרי C–H רגילים.",
+   "eEn": "Benzene C–C bonds are between single and double: longer than C=C, shorter than C–C. C–H bonds are normal."
+  },
+  {
+   "q": "What is the molecular formula of benzene?",
+   "o": [
+    "C₆H₆",
+    "C₆H₁₀",
+    "C₆H₁₂",
+    "C₆H₁₄"
+   ],
+   "a": 0,
+   "e": "C₆H₆ – טבעת של 6 פחמנים, H אחד על כל פחמן.",
+   "eEn": "C₆H₆ – a 6-carbon ring with one H on each carbon."
+  },
+  {
+   "q": "The phenomenon of an average structure between two possible structures is called:",
+   "o": [
+    "Isomerism",
+    "Hydrogenation",
+    "Resonance",
+    "Chirality"
+   ],
+   "a": 2,
+   "e": "Resonance: האלקטרונים מפוזרים על כל הטבעת.",
+   "eEn": "Resonance: the electrons are spread over the whole ring."
+  },
+  {
+   "q": "Which property does benzene have?",
+   "o": [
+    "It is very polar",
+    "It is nonpolar, volatile and flammable",
+    "It dissolves well in water",
+    "It is a strong acid"
+   ],
+   "a": 1,
+   "e": "בנזן לא קוטבי, לא מסיס במים, נדיף ודליק.",
+   "eEn": "Benzene is nonpolar, insoluble in water, volatile and flammable."
+  },
+  {
+   "q": "A benzene ring carries a bromine and an ethyl group in para positions. Its IUPAC name is:",
+   "o": [
+    "4-ethyl-1-bromobenzene",
+    "1-bromo-4-ethylbenzene",
+    "4-bromo-1-ethylbenzene",
+    "1-ethyl-4-bromobenzene"
+   ],
+   "a": 1,
+   "e": "עדיפות שווה ← מספר 1 לפי אלף-בית (bromo), ה-ethyl על 4.",
+   "eEn": "Equal priority → number 1 alphabetically (bromo); ethyl on 4."
+  },
+  {
+   "q": "On a disubstituted benzene, \"meta\" means positions:",
+   "o": [
+    "1,3",
+    "1,4",
+    "1,2",
+    "1,5"
+   ],
+   "a": 0,
+   "e": "ortho = 1,2 · meta = 1,3 · para = 1,4.",
+   "eEn": "Ortho = 1,2 · meta = 1,3 · para = 1,4."
+  },
+  {
+   "q": "Benzene with an –NH₂ group is called:",
+   "o": [
+    "Phenol",
+    "Toluene",
+    "Anisole",
+    "Aniline"
+   ],
+   "a": 3,
+   "e": "Aniline = NH₂, ‏phenol = OH, ‏toluene = CH₃, ‏anisole = OCH₃.",
+   "eEn": "Aniline = NH₂, phenol = OH, toluene = CH₃, anisole = OCH₃."
+  },
+  {
+   "q": "Which structure is 2,4,6-tribromophenol?",
+   "o": [
+    "OH on C1 and Br on C2, C4 and C6",
+    "A benzene ring with three Br and no OH",
+    "NH₂ on C1 and Br on C2, C4 and C6",
+    "OH on C1 and Br on C3, C4 and C5"
+   ],
+   "a": 0,
+   "e": "Phenol ← OH על פחמן 1; ה-Br על 2, ‏4, ‏6.",
+   "eEn": "Phenol → OH on carbon 1; Br on 2, 4 and 6."
+  },
+  {
+   "q": "An aniline ring has Cl on carbon 2 and Br on carbon 5. Its name is:",
+   "o": [
+    "1-amino-2-chloro-5-bromobenzene",
+    "5-bromo-2-chloroaniline",
+    "2-chloro-5-bromoaniline",
+    "1-chloro-4-bromo-2-aniline"
+   ],
+   "a": 1,
+   "e": "NH₂ = 1 (לא כותבים). המתמירים לפי אלף-בית: bromo לפני chloro.",
+   "eEn": "NH₂ = 1 (not written). Substituents alphabetically: bromo before chloro."
+  },
+  {
+   "q": "A ring carries –CHO and –CH₃ para to each other. What is its IUPAC name?",
+   "o": [
+    "1-methylbenzaldehyde",
+    "4-methylbenzaldehyde",
+    "4-toluyaldehyde",
+    "4-aldyltoluene"
+   ],
+   "a": 1,
+   "e": "ל-CHO עדיפות על CH₃ ← benzaldehyde; ה-methyl על 4.",
+   "eEn": "CHO outranks CH₃ → benzaldehyde; methyl on 4."
+  },
+  {
+   "q": "A ring has COOH on carbon 1, OH on carbon 2 and NH₂ on carbon 5. Its name is:",
+   "o": [
+    "3-amino-2-hydroxybenzoic acid",
+    "3-amino-6-hydroxybenzoic acid",
+    "5-amino-2-hydroxybenzoic acid",
+    "3-carboxy-4-hydroxyaniline"
+   ],
+   "a": 2,
+   "e": "COOH עדיף על הכול ← benzoic acid. המתמירים לפי אלף-בית: amino לפני hydroxy.",
+   "eEn": "COOH outranks all → benzoic acid. Substituents alphabetically: amino before hydroxy."
+  },
+  {
+   "q": "Which is the correct order of priority for benzene base names?",
+   "o": [
+    "Phenol > benzoic acid > aniline",
+    "Benzoic acid > benzaldehyde > phenol > aniline > toluene",
+    "Toluene > aniline > phenol",
+    "Aniline > phenol > benzaldehyde"
+   ],
+   "a": 1,
+   "e": "עוקב אחרי סדר העדיפויות של IUPAC: חומצה ‏> אלדהיד ‏> כוהל ‏> אמין ‏> methyl.",
+   "eEn": "It follows the IUPAC order: acid > aldehyde > alcohol > amine > methyl."
+  },
+  {
+   "q": "Benzene typically undergoes which type of reaction?",
+   "o": [
+    "Substitution",
+    "Rearrangement",
+    "Addition",
+    "Elimination"
+   ],
+   "a": 0,
+   "e": "הטבעת יציבה מאוד, לכן H מוחלף (התמרה) ולא נפתח קשר (סיפוח).",
+   "eEn": "The ring is very stable, so an H is replaced (substitution) rather than a bond opening (addition)."
+  },
+  {
+   "q": "The nitration of benzene uses:",
+   "o": [
+    "SO₃ with H₂SO₄",
+    "H₂ with Pt",
+    "HNO₃ with H₂SO₄ as catalyst",
+    "Br₂ with FeBr₃"
+   ],
+   "a": 2,
+   "e": "Nitration: ‏HNO₃ + זרז H₂SO₄ ← nitrobenzene.",
+   "eEn": "Nitration: HNO₃ + H₂SO₄ catalyst → nitrobenzene."
+  },
+  {
+   "q": "Which catalyst is used for the bromination of benzene?",
+   "o": [
+    "LiAlH₄",
+    "Pt",
+    "H₂SO₄",
+    "FeBr₃"
+   ],
+   "a": 3,
+   "e": "Br₂ + FeBr₃ (או Cl₂ + FeCl₃).",
+   "eEn": "Br₂ + FeBr₃ (or Cl₂ + FeCl₃)."
+  },
+  {
+   "q": "Sulfonation of benzene introduces which group?",
+   "o": [
+    "–NO₂",
+    "–Br",
+    "–SO₃H",
+    "–COOH"
+   ],
+   "a": 2,
+   "e": "SO₃ בחומצה גופרתית מרוכזת ← ‏–SO₃H (benzenesulfonic acid).",
+   "eEn": "SO₃ in concentrated sulfuric acid → –SO₃H (benzenesulfonic acid)."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "benzene",
+    "t": "עמדות על טבעת הבנזן (phenol)"
+   }
+  ],
+  "sort": [
+   {
+    "t": "מה שם הבסיס?",
+    "bins": {
+     "ba": "Benzoic acid",
+     "bz": "Benzaldehyde",
+     "ph": "Phenol",
+     "an": "Aniline",
+     "to": "Toluene",
+     "bn": "Benzene"
+    },
+    "items": [
+     [
+      "Ring + COOH",
+      "ba"
+     ],
+     [
+      "Ring + COOH + OH + NH₂",
+      "ba",
+      "COOH עדיף על הכול."
+     ],
+     [
+      "Ring + CHO",
+      "bz"
+     ],
+     [
+      "Ring + CHO + CH₃",
+      "bz"
+     ],
+     [
+      "Ring + OH",
+      "ph"
+     ],
+     [
+      "Ring + OH + 3 Br",
+      "ph"
+     ],
+     [
+      "Ring + OH + NH₂",
+      "ph"
+     ],
+     [
+      "Ring + NH₂",
+      "an"
+     ],
+     [
+      "Ring + NH₂ + Cl + Br",
+      "an"
+     ],
+     [
+      "Ring + CH₃",
+      "to"
+     ],
+     [
+      "Ring + CH₃ + NO₂",
+      "to"
+     ],
+     [
+      "Ring + Br + ethyl",
+      "bn",
+      "אין קבוצה עם שם מיוחד ← benzene."
+     ],
+     [
+      "Ring + Cl",
+      "bn"
+     ]
+    ]
+   },
+   {
+    "t": "איזו תגובה של בנזן?",
+    "bins": {
+     "n": "Nitration",
+     "h": "Halogenation",
+     "s": "Sulfonation"
+    },
+    "items": [
+     [
+      "HNO₃ + H₂SO₄",
+      "n"
+     ],
+     [
+      "Product: nitrobenzene",
+      "n"
+     ],
+     [
+      "Adds –NO₂",
+      "n"
+     ],
+     [
+      "Br₂ + FeBr₃",
+      "h"
+     ],
+     [
+      "Cl₂ + FeCl₃",
+      "h"
+     ],
+     [
+      "Product: bromobenzene",
+      "h"
+     ],
+     [
+      "SO₃ + concentrated H₂SO₄",
+      "s"
+     ],
+     [
+      "Adds –SO₃H",
+      "s"
+     ],
+     [
+      "Product: benzenesulfonic acid",
+      "s"
+     ]
+    ]
+   },
+   {
+    "t": "ortho, meta או para?",
+    "bins": {
+     "o": "ortho (o-)",
+     "m": "meta (m-)",
+     "p": "para (p-)"
+    },
+    "items": [
+     [
+      "1,2-dichlorobenzene",
+      "o"
+     ],
+     [
+      "2-chlorophenol",
+      "o"
+     ],
+     [
+      "2-methylbenzoic acid",
+      "o"
+     ],
+     [
+      "1,3-dibromobenzene",
+      "m"
+     ],
+     [
+      "3-nitrotoluene",
+      "m"
+     ],
+     [
+      "3-bromoaniline",
+      "m"
+     ],
+     [
+      "1,4-dimethylbenzene",
+      "p"
+     ],
+     [
+      "4-methylbenzaldehyde",
+      "p"
+     ],
+     [
+      "1-bromo-4-ethylbenzene",
+      "p"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "שמות הבסיס – מהעדיפות הגבוהה לנמוכה",
+    "steps": [
+     "Benzoic acid",
+     "Benzaldehyde",
+     "Phenol",
+     "Aniline",
+     "Toluene",
+     "Benzene"
+    ]
+   }
+  ]
+ }
+}

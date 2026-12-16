@@ -1,0 +1,436 @@
+{
+ "id": "membrane",
+ "subject": "bio",
+ "group": "cell",
+ "title": "קרום התא",
+ "en": "2.1 The Cell Membrane",
+ "summary": "\n<h3>דיפוזיה ואוסמוזה</h3>\n<ul>\n<li><b>Diffusion</b> – תנועה ספונטנית של חומר <b>מריכוז גבוה לריכוז נמוך</b>.</li>\n<li><b>Osmosis</b> – תנועה של <b>מולקולות הממס (מים)</b> דרך קרום בררני, בכיוון שמשווה את ריכוזי המומסים בשני הצדדים.</li>\n<li>במילים פשוטות: המים עוברים <b>מהצד שבו ריכוז המומסים נמוך</b> לצד שבו ריכוז המומסים <b>גבוה</b>.</li>\n</ul>\n\n<h3>תא בעל חיים בתמיסות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תמיסה</th><th>ריכוז המומסים בחוץ</th><th>תנועת המים</th><th>מה קורה לתא</th></tr>\n<tr><td><b>Hypertonic</b></td><td>גבוה יותר מבפנים</td><td>מים <b>יוצאים</b></td><td>התא <b>מצטמק</b> (shrivels)</td></tr>\n<tr><td><b>Hypotonic</b></td><td>נמוך יותר מבפנים</td><td>מים <b>נכנסים</b></td><td>התא <b>מתנפח</b> ואפילו מתפוצץ</td></tr>\n<tr><td><b>Isotonic</b></td><td>שווה</td><td>אין תנועה נטו</td><td>התא שומר על גודלו</td></tr></table></div>\n<div class=\"tip\">תמיסה איזוטונית לתאי דם אדומים: <b>0.9% NaCl</b> = ‏<b>physiological saline</b> (סליין).</div>\n\n<h3>המבנה – פוספוליפידים</h3>\n<ul>\n<li>הקרום בנוי מ-<b>phospholipid bilayer</b> (שכבה כפולה) עם חלבונים משובצים בה ← <b>fluid-mosaic model</b>: החלבונים יוצרים \"פסיפס\" בתוך שכבת שומן נוזלית.</li>\n<li>לפוספוליפיד <b>ראש קוטבי הידרופילי</b> ו<b>זנב לא-קוטבי הידרופובי</b>.</li>\n<li>הראשים פונים החוצה לשני הכיוונים: בשכבה החיצונית – לסביבה, בשכבה הפנימית – לציטופלזמה.</li>\n<li>הזנבות פונים זה אל זה, <b>למרכז השכבה הכפולה</b>, שם אין מים.</li>\n</ul>\n\n<h3>המבנה – חלבונים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג</th><th>מאפיין</th></tr>\n<tr><td><b>Integral (transmembrane)</b></td><td><b>חוצים</b> את הקרום מצד לצד. הצורה הנפוצה של החלק שבתוך הקרום: <b>amphipathic alpha-helix</b></td></tr>\n<tr><td><b>Peripheral</b></td><td>נמצאים על הקרום אבל <b>לא חוצים</b> אותו</td></tr></table></div>\n<ul>\n<li>החלבונים בצד החיצוני <b>שונים</b> מאלה שבצד הפנימי.</li>\n<li>הקרום <b>לא סטטי</b>: רוב הפוספוליפידים וחלק מהחלבונים זזים <b>הצידה</b> (במישור הקרום). קפיצה של פוספוליפיד מצד לצד – <b>נדירה מאוד</b>.</li>\n</ul>\n\n<h3>כולסטרול – \"בופר נזילות\"</h3>\n<ul>\n<li>נותן תמיכה מבנית ומווסת את נזילות הקרום.</li>\n<li><b>בטמפרטורה גבוהה</b> – מפחית נזילות (מגביל את תנועת הפוספוליפידים).</li>\n<li><b>בטמפרטורה נמוכה</b> – מגביר נזילות (מונע מהפוספוליפידים להיצמד זה לזה, כך שהקרום לא מתמצק).</li>\n<li>כולסטרול גם <b>מפחית את החדירות</b> של הקרום.</li>\n</ul>\n\n<h3>חדירות בררנית</h3>\n<ul>\n<li>כדי לעבור, חלקיק צריך <b>להתמוסס דרך הקרום</b>. לכן מולקולות <b>לא-קוטביות</b> (הידרופוביות) עוברות בקלות, ומולקולות קוטביות ויונים – לא.</li>\n<li><b>מולקולות קטנות</b> עוברות בקלות רבה יותר מגדולות.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג המולקולה</th><th>דוגמה</th><th>מעבר</th></tr>\n<tr><td>קטנה לא-קוטבית</td><td>O₂, CO₂, N₂</td><td>מהיר</td></tr>\n<tr><td>קוטבית קטנה מאוד</td><td>מים</td><td>עוברת</td></tr>\n<tr><td>קוטבית קטנה</td><td>Glycerol</td><td>פחות סביר</td></tr>\n<tr><td>קוטבית גדולה</td><td>Sucrose</td><td>כמעט לא</td></tr>\n<tr><td><b>יונים</b></td><td>Na⁺, K⁺</td><td><b>לא עוברים כלל</b> – רק בעזרת חלבוני תעלה</td></tr></table></div>\n\n<h3>מה משפיע על החדירות?</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>גורם</th><th>השפעה</th></tr>\n<tr><td><b>רוויה של הזנבות</b></td><td>זנבות <b>רוויים</b> (בלי קשרים כפולים) נארזים צפוף ← חדירות <b>נמוכה</b>. זנבות <b>בלתי רוויים</b> עם \"כיפופים\" ← מרווחים ← חדירות <b>גבוהה</b></td></tr>\n<tr><td><b>אורך הזנב</b></td><td>זנב <b>ארוך</b> יותר ← כוחות משיכה חזקים יותר ← חדירות <b>נמוכה</b></td></tr>\n<tr><td><b>כולסטרול</b></td><td>מפחית חדירות</td></tr>\n<tr><td><b>טמפרטורה</b></td><td>בטמפרטורה נמוכה מאוד הקרום מתחיל להתמצק ← חדירות נמוכה</td></tr></table></div>\n\n<h3>פחמימות בקרום</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Glycolipids</th><th>Glycoproteins</th></tr>\n<tr><td>מה זה</td><td>פחמימה שקשורה ל<b>ליפיד</b></td><td>שרשרת פחמימה קצרה שקשורה ל<b>חלבון</b></td></tr>\n<tr><td>איפה</td><td><b>תמיד בצד החיצוני</b>, הפחמימה פונה החוצה</td><td>על חלבוני הקרום</td></tr>\n<tr><td>תפקידים</td><td>יציבות הקרום, הגנה (חומציות, אנזימים מפרקים), זיהוי תאים והידבקות תא-לתא</td><td>תקשורת וזיהוי תאים (חשוב ב<b>מערכת החיסון</b>), היקשרות הזרע לביצית</td></tr></table></div>\n<p>סוג הדם (A, B, AB, O) נקבע על ידי glycolipids ו-glycoproteins מסוימים על קרום תאי הדם האדומים.</p>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>אוסמוזה = תנועת <b>מים</b>, לא מומסים. המים זורמים לכיוון הריכוז <b>הגבוה</b> של המומסים.</li>\n<li>Hypertonic ← התא מצטמק; hypotonic ← התא מתנפח.</li>\n<li>יונים לא עוברים בכלל דרך השכבה הכפולה בלי חלבון – גם אם הם קטנים מאוד.</li>\n<li>כולסטרול מוריד נזילות בחום ומעלה נזילות בקור.</li>\n<li>זנבות רוויים וארוכים ← חדירות נמוכה; בלתי רוויים וקצרים ← חדירות גבוהה.</li>\n<li>Glycolipids תמיד בצד החיצוני של הקרום.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Diffusion and osmosis</h3>\n<ul>\n<li><b>Diffusion</b> – spontaneous movement of a substance <b>from high to low concentration</b>.</li>\n<li><b>Osmosis</b> – movement of <b>solvent (water) molecules</b> through a selectively permeable membrane, in the direction that equalizes solute concentrations on both sides.</li>\n<li>Simply put: water moves <b>from the side with lower solute concentration</b> to the side with <b>higher</b> solute concentration.</li>\n</ul>\n\n<h3>Animal cells in solutions</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Solution</th><th>Solutes outside</th><th>Water movement</th><th>What happens to the cell</th></tr>\n<tr><td><b>Hypertonic</b></td><td>Higher than inside</td><td>Water moves <b>out</b></td><td>The cell <b>shrivels</b></td></tr>\n<tr><td><b>Hypotonic</b></td><td>Lower than inside</td><td>Water moves <b>in</b></td><td>The cell <b>swells</b> or even bursts</td></tr>\n<tr><td><b>Isotonic</b></td><td>Equal</td><td>No net movement</td><td>The cell keeps its size</td></tr></table></div>\n<div class=\"tip\">Isotonic solution for red blood cells: <b>0.9% NaCl</b> = <b>physiological saline</b>.</div>\n\n<h3>Structure – phospholipids</h3>\n<ul>\n<li>The membrane is a <b>phospholipid bilayer</b> with embedded proteins → the <b>fluid-mosaic model</b>: proteins form a “mosaic” within a fluid lipid layer.</li>\n<li>A phospholipid has a <b>polar hydrophilic head</b> and a <b>nonpolar hydrophobic tail</b>.</li>\n<li>Heads face outward on both sides: the outer layer toward the environment, the inner layer toward the cytoplasm.</li>\n<li>Tails point toward each other, <b>to the center of the bilayer</b>, where there is no water.</li>\n</ul>\n\n<h3>Structure – proteins</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type</th><th>Feature</th></tr>\n<tr><td><b>Integral (transmembrane)</b></td><td><b>Cross</b> the membrane from side to side. Most common shape of the part inside the membrane: <b>amphipathic alpha-helix</b></td></tr>\n<tr><td><b>Peripheral</b></td><td>Found on the membrane but <b>do not cross</b> it</td></tr></table></div>\n<ul>\n<li>Proteins on the outer surface <b>differ</b> from those on the inner surface.</li>\n<li>The membrane is <b>not static</b>: most phospholipids and some proteins move <b>sideways</b> (in the plane of the membrane). A phospholipid “jumping” from side to side is <b>very rare</b>.</li>\n</ul>\n\n<h3>Cholesterol – a “fluidity buffer”</h3>\n<ul>\n<li>Gives structural support and moderates membrane fluidity.</li>\n<li><b>At high temperature</b> – makes the membrane less fluid (limits phospholipid movement).</li>\n<li><b>At low temperature</b> – makes it more fluid (prevents close packing, so the membrane does not solidify).</li>\n<li>Cholesterol also <b>reduces permeability</b>.</li>\n</ul>\n\n<h3>Selective permeability</h3>\n<ul>\n<li>To cross, a particle must <b>dissolve through the membrane</b>. So <b>nonpolar</b> (hydrophobic) molecules cross easily, while polar molecules and ions do not.</li>\n<li><b>Smaller molecules</b> cross more easily than large ones.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Type of molecule</th><th>Example</th><th>Crossing</th></tr>\n<tr><td>Small nonpolar</td><td>O₂, CO₂, N₂</td><td>Fast</td></tr>\n<tr><td>Very small polar</td><td>Water</td><td>Can cross</td></tr>\n<tr><td>Small polar</td><td>Glycerol</td><td>Less likely</td></tr>\n<tr><td>Large polar</td><td>Sucrose</td><td>Hardly crosses</td></tr>\n<tr><td><b>Ions</b></td><td>Na⁺, K⁺</td><td><b>Cannot cross at all</b> – only with channel proteins</td></tr></table></div>\n\n<h3>What affects permeability?</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Factor</th><th>Effect</th></tr>\n<tr><td><b>Tail saturation</b></td><td><b>Saturated</b> tails (no double bonds) pack closely → <b>lower</b> permeability. <b>Unsaturated</b> tails have “kinks” → more spaced → <b>higher</b> permeability</td></tr>\n<tr><td><b>Tail length</b></td><td><b>Longer</b> tails → stronger forces → <b>lower</b> permeability</td></tr>\n<tr><td><b>Cholesterol</b></td><td>Reduces permeability</td></tr>\n<tr><td><b>Temperature</b></td><td>At very low temperature the bilayer starts to solidify → lower permeability</td></tr></table></div>\n\n<h3>Carbohydrates in the membrane</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Glycolipids</th><th>Glycoproteins</th></tr>\n<tr><td>What</td><td>Carbohydrate attached to a <b>lipid</b></td><td>Short carbohydrate chain attached to a <b>protein</b></td></tr>\n<tr><td>Where</td><td><b>Always on the outside</b>, carbohydrate facing out</td><td>On membrane proteins</td></tr>\n<tr><td>Roles</td><td>Membrane stability, protection (acidity, degrading enzymes), cell recognition and cell-to-cell adhesion</td><td>Cell communication and recognition (important in the <b>immune system</b>), binding of sperm to the egg</td></tr></table></div>\n<p>Blood type (A, B, AB, O) is determined by specific glycolipids and glycoproteins on the red blood cell membrane.</p>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Osmosis = movement of <b>water</b>, not solutes. Water flows toward the <b>higher</b> solute concentration.</li>\n<li>Hypertonic → the cell shrivels; hypotonic → the cell swells.</li>\n<li>Ions cannot cross the bilayer without a protein – even very small ones.</li>\n<li>Cholesterol lowers fluidity when hot and raises fluidity when cold.</li>\n<li>Saturated, long tails → low permeability; unsaturated, short tails → high permeability.</li>\n<li>Glycolipids are always on the outer side of the membrane.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Diffusion",
+   "Spontaneous movement of a substance from high to low concentration"
+  ],
+  [
+   "Osmosis",
+   "Movement of water through a selectively permeable membrane toward the side with higher solute concentration"
+  ],
+  [
+   "Hypertonic solution",
+   "More solutes outside than inside → water leaves → the cell shrivels"
+  ],
+  [
+   "Hypotonic solution",
+   "Fewer solutes outside than inside → water enters → the cell swells or bursts"
+  ],
+  [
+   "Isotonic solution",
+   "Equal solute concentrations → the cell keeps its size"
+  ],
+  [
+   "Physiological saline",
+   "0.9% NaCl – isotonic for human red blood cells"
+  ],
+  [
+   "Fluid-mosaic model",
+   "Phospholipid bilayer with embedded proteins forming a mosaic in a fluid layer"
+  ],
+  [
+   "Phospholipid structure",
+   "Polar hydrophilic head + nonpolar hydrophobic tails"
+  ],
+  [
+   "Where do the phospholipid tails point?",
+   "Toward each other, to the center of the bilayer (no water there)"
+  ],
+  [
+   "Integral (transmembrane) proteins",
+   "Cross the membrane from side to side; usually an amphipathic alpha-helix inside the membrane"
+  ],
+  [
+   "Peripheral proteins",
+   "Found on the membrane surface but do not cross it"
+  ],
+  [
+   "Movement in the membrane",
+   "Lipids and some proteins move sideways; flipping from side to side is very rare"
+  ],
+  [
+   "Cholesterol at high temperature",
+   "Makes the membrane less fluid"
+  ],
+  [
+   "Cholesterol at low temperature",
+   "Makes the membrane more fluid (prevents close packing)"
+  ],
+  [
+   "Which molecules cross the bilayer most easily?",
+   "Small nonpolar molecules: O₂, CO₂, N₂"
+  ],
+  [
+   "Ions and the bilayer",
+   "Cannot cross at all without transmembrane channel proteins"
+  ],
+  [
+   "Saturated vs. unsaturated tails",
+   "Saturated pack closely → lower permeability; unsaturated have kinks → higher permeability"
+  ],
+  [
+   "Effect of tail length",
+   "Longer tails → stronger forces → lower permeability"
+  ],
+  [
+   "Glycolipids",
+   "Carbohydrate + lipid, always on the outside; stability, protection, cell recognition and adhesion"
+  ],
+  [
+   "Glycoproteins",
+   "Carbohydrate chain + membrane protein; cell recognition (immune system), sperm binding to egg"
+  ],
+  [
+   "What determines ABO blood type?",
+   "Specific glycolipids and glycoproteins on the red blood cell membrane"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Osmosis is the movement of:",
+   "o": [
+    "Water across a selectively permeable membrane",
+    "Solute particles from high to low concentration",
+    "Large molecules by vesicles",
+    "Ions through channel proteins"
+   ],
+   "a": 0,
+   "e": "אוסמוזה = תנועת הממס (מים) דרך קרום בררני, לכיוון שמשווה את ריכוזי המומסים.",
+   "eEn": "Osmosis = movement of the solvent (water) through a selectively permeable membrane, toward equal solute concentrations."
+  },
+  {
+   "q": "A red blood cell is placed in a solution that has a higher solute concentration than the cytoplasm. What happens?",
+   "o": [
+    "It actively pumps water in",
+    "Nothing changes",
+    "It shrivels",
+    "It swells and bursts"
+   ],
+   "a": 2,
+   "e": "תמיסה היפרטונית ← מים יוצאים מהתא באוסמוזה ← התא מצטמק.",
+   "eEn": "A hypertonic solution → water leaves the cell by osmosis → the cell shrivels."
+  },
+  {
+   "q": "A cell placed in a hypotonic solution will:",
+   "o": [
+    "Keep its size",
+    "Shrink",
+    "Lose its membrane proteins",
+    "Swell, and may burst"
+   ],
+   "a": 3,
+   "e": "בחוץ פחות מומסים ← המים נכנסים לתא ← התא מתנפח ועלול להתפוצץ.",
+   "eEn": "Fewer solutes outside → water enters → the cell swells and may burst."
+  },
+  {
+   "q": "Physiological saline (isotonic for human blood cells) is:",
+   "o": [
+    "0.09% NaCl",
+    "9% NaCl",
+    "0.9% glucose",
+    "0.9% NaCl"
+   ],
+   "a": 3,
+   "e": "0.9% NaCl – הריכוז שבו תאי הדם שומרים על גודלם.",
+   "eEn": "0.9% NaCl – the concentration at which blood cells keep their size."
+  },
+  {
+   "q": "Why is the plasma membrane described by the \"fluid-mosaic model\"?",
+   "o": [
+    "It is made of fluid carbohydrates",
+    "Proteins form a mosaic pattern within a fluid phospholipid bilayer",
+    "It is a rigid crystal of lipids",
+    "It contains only one type of protein"
+   ],
+   "a": 1,
+   "e": "החלבונים יוצרים \"פסיפס\" בתוך שכבה כפולה נוזלית של פוספוליפידים.",
+   "eEn": "The proteins form a “mosaic” within a fluid phospholipid bilayer."
+  },
+  {
+   "q": "In the phospholipid bilayer, the hydrophobic tails:",
+   "o": [
+    "Are bound to cholesterol on the outside",
+    "Point toward each other in the center of the bilayer",
+    "Face the cytoplasm",
+    "Face the external environment"
+   ],
+   "a": 1,
+   "e": "הזנבות ההידרופוביים פונים זה אל זה, למרכז השכבה, שם אין מים. הראשים פונים למים משני הצדדים.",
+   "eEn": "The hydrophobic tails point toward each other in the center, where there is no water. The heads face water on both sides."
+  },
+  {
+   "q": "Proteins that cross the membrane from side to side are called:",
+   "o": [
+    "Peripheral proteins",
+    "Integral (transmembrane) proteins",
+    "Histones",
+    "Glycolipids"
+   ],
+   "a": 1,
+   "e": "חלבונים אינטגרליים חוצים את הקרום; הצורה הנפוצה בתוכו היא amphipathic alpha-helix.",
+   "eEn": "Integral proteins cross the membrane; the common shape inside it is an amphipathic alpha-helix."
+  },
+  {
+   "q": "Which movement of membrane components is very rare?",
+   "o": [
+    "Sideways movement of phospholipids",
+    "Sideways movement of some proteins",
+    "Rotation of phospholipids in place",
+    "A phospholipid flipping from one layer to the other"
+   ],
+   "a": 3,
+   "e": "רוב הפוספוליפידים זזים הצידה בקלות; קפיצה מצד לצד נדירה מאוד.",
+   "eEn": "Most phospholipids move sideways easily; flipping from side to side is very rare."
+  },
+  {
+   "q": "At low temperatures, cholesterol in the membrane:",
+   "o": [
+    "Breaks down the bilayer",
+    "Makes the membrane more fluid by preventing close packing",
+    "Makes the membrane less fluid",
+    "Has no effect"
+   ],
+   "a": 1,
+   "e": "בקור הכולסטרול מונע מהפוספוליפידים להיצמד ← הקרום לא מתמצק. בחום הוא עושה את ההפך.",
+   "eEn": "In the cold, cholesterol prevents close packing → the membrane does not solidify. In heat it does the opposite."
+  },
+  {
+   "q": "Which of the following crosses a pure lipid bilayer most easily?",
+   "o": [
+    "Glycerol",
+    "Na⁺",
+    "Sucrose",
+    "O₂"
+   ],
+   "a": 3,
+   "e": "מולקולה קטנה ולא-קוטבית ← מתמוססת בקרום ועוברת מהר. יונים לא עוברים כלל.",
+   "eEn": "Small and nonpolar → dissolves in the membrane and crosses fast. Ions do not cross at all."
+  },
+  {
+   "q": "Ions such as K⁺ cross the membrane:",
+   "o": [
+    "Easily, because they are small",
+    "Only with the help of transmembrane channel proteins",
+    "Only when cholesterol is present",
+    "By dissolving in the hydrophobic core"
+   ],
+   "a": 1,
+   "e": "יונים טעונים לא יכולים להתמוסס בליבה ההידרופובית – רק חלבוני תעלה מעבירים אותם.",
+   "eEn": "Charged ions cannot dissolve in the hydrophobic core – only channel proteins let them through."
+  },
+  {
+   "q": "Rank by ease of crossing a lipid bilayer, from easiest to hardest:",
+   "o": [
+    "Ions > water > CO₂ > sucrose",
+    "CO₂ > water > glycerol > sucrose > ions",
+    "Water > ions > CO₂ > glycerol",
+    "Sucrose > glycerol > water > CO₂"
+   ],
+   "a": 1,
+   "e": "קטן ולא-קוטבי (CO₂) ← קוטבי קטן מאוד (מים) ← קוטבי קטן (glycerol) ← קוטבי גדול (sucrose) ← יונים.",
+   "eEn": "Small nonpolar (CO₂) → very small polar (water) → small polar (glycerol) → large polar (sucrose) → ions."
+  },
+  {
+   "q": "Which membrane has the HIGHEST permeability?",
+   "o": [
+    "Long, saturated tails with much cholesterol",
+    "Short, unsaturated tails",
+    "Long, saturated tails at low temperature",
+    "Long tails with no double bonds"
+   ],
+   "a": 1,
+   "e": "זנבות קצרים ובלתי רוויים (\"כיפופים\") ← רווח בין המולקולות ← חדירות גבוהה.",
+   "eEn": "Short, unsaturated tails (“kinks”) → more space between molecules → high permeability."
+  },
+  {
+   "q": "Unsaturated phospholipid tails increase permeability because:",
+   "o": [
+    "Their double bonds create kinks, so they pack loosely",
+    "They are longer",
+    "They bind cholesterol",
+    "They are charged"
+   ],
+   "a": 0,
+   "e": "הקשרים הכפולים יוצרים כיפופים ← הזנבות מרווחים ← כוחות חלשים יותר ← חדירות גבוהה.",
+   "eEn": "Double bonds create kinks → tails are spaced apart → weaker forces → higher permeability."
+  },
+  {
+   "q": "Glycolipids are located:",
+   "o": [
+    "In the center of the bilayer",
+    "Always on the outer surface, with the carbohydrate facing out",
+    "Only on the inner surface of the membrane",
+    "Inside the nucleus"
+   ],
+   "a": 1,
+   "e": "Glycolipids תמיד בצד החיצוני; הם נותנים יציבות, הגנה, וזיהוי והידבקות בין תאים.",
+   "eEn": "Glycolipids are always on the outer side; they give stability, protection, and cell recognition and adhesion."
+  },
+  {
+   "q": "Which molecules allow the sperm to bind to the surface of the egg and are critical for immune recognition?",
+   "o": [
+    "Glycoproteins",
+    "Phospholipids",
+    "Cholesterol",
+    "Peripheral lipids"
+   ],
+   "a": 0,
+   "e": "Glycoproteins – שרשרת פחמימה על חלבון קרום. משמשים לזיהוי תאים ובהפריה.",
+   "eEn": "Glycoproteins – a carbohydrate chain on a membrane protein. Used for cell recognition and in fertilization."
+  },
+  {
+   "q": "Human ABO blood type is determined by:",
+   "o": [
+    "Hemoglobin structure",
+    "Specific glycolipids and glycoproteins on the red blood cell membrane",
+    "The number of aquaporins",
+    "Cholesterol levels in red blood cells"
+   ],
+   "a": 1,
+   "e": "סוג הדם נקבע על ידי glycolipids ו-glycoproteins על קרום תאי הדם האדומים.",
+   "eEn": "Blood type is determined by glycolipids and glycoproteins on the red blood cell membrane."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה קורה לתא בעל חיים?",
+    "bins": {
+     "sh": "Shrivels",
+     "sw": "Swells / bursts",
+     "st": "Keeps its size"
+    },
+    "items": [
+     [
+      "Hypertonic solution",
+      "sh"
+     ],
+     [
+      "Seawater (very salty)",
+      "sh",
+      "יותר מומסים בחוץ ← מים יוצאים."
+     ],
+     [
+      "20% NaCl",
+      "sh"
+     ],
+     [
+      "Hypotonic solution",
+      "sw"
+     ],
+     [
+      "Distilled water",
+      "sw",
+      "אין מומסים בחוץ ← מים נכנסים."
+     ],
+     [
+      "0.1% NaCl",
+      "sw"
+     ],
+     [
+      "Isotonic solution",
+      "st"
+     ],
+     [
+      "0.9% NaCl",
+      "st",
+      "סליין פיזיולוגי – איזוטוני לתאי דם."
+     ],
+     [
+      "Physiological saline",
+      "st"
+     ]
+    ]
+   },
+   {
+    "t": "כמה קל לעבור דרך השכבה הכפולה?",
+    "bins": {
+     "f": "Crosses fast",
+     "s": "Crosses slowly / poorly",
+     "n": "Cannot cross without a protein"
+    },
+    "items": [
+     [
+      "O₂",
+      "f"
+     ],
+     [
+      "CO₂",
+      "f"
+     ],
+     [
+      "N₂",
+      "f"
+     ],
+     [
+      "Water",
+      "s",
+      "קוטבית אבל קטנה מאוד – עוברת."
+     ],
+     [
+      "Glycerol",
+      "s"
+     ],
+     [
+      "Sucrose",
+      "s"
+     ],
+     [
+      "Na⁺",
+      "n"
+     ],
+     [
+      "K⁺",
+      "n"
+     ],
+     [
+      "Cl⁻",
+      "n",
+      "יונים לא עוברים כלל בלי חלבון תעלה."
+     ]
+    ]
+   },
+   {
+    "t": "חדירות גבוהה או נמוכה?",
+    "bins": {
+     "hi": "Higher permeability",
+     "lo": "Lower permeability"
+    },
+    "items": [
+     [
+      "Unsaturated tails (kinks)",
+      "hi"
+     ],
+     [
+      "Shorter tails",
+      "hi"
+     ],
+     [
+      "Saturated tails",
+      "lo"
+     ],
+     [
+      "Longer tails",
+      "lo"
+     ],
+     [
+      "More cholesterol",
+      "lo"
+     ],
+     [
+      "Very low temperature",
+      "lo",
+      "הקרום מתחיל להתמצק."
+     ]
+    ]
+   }
+  ]
+ }
+}

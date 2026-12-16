@@ -1,0 +1,404 @@
+{
+ "id": "thermoreg",
+ "subject": "bio",
+ "group": "neuro",
+ "title": "ויסות חום (רשות)",
+ "en": "4.x Thermoregulation (optional)",
+ "summary": "\n<h3>מה זה ויסות חום?</h3>\n<ul>\n<li><b>Thermoregulation</b>: התהליך שבו בעלי חיים שומרים על טמפרטורת הגוף בטווח הרצוי.</li>\n<li>טמפרטורה חריגה פוגעת בתגובות אנזימטיות, משנה את נזילות הממברנות, ויכולה להיות קטלנית.</li>\n<li>תזכורת: <b>חום</b> הוא צורה של אנרגיה. <b>טמפרטורה</b> היא מדד לכמות האנרגיה שיש לגוף.</li>\n</ul>\n\n<h3>אנדותרמים ואקטותרמים – מקור החום</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Endotherms</th><th>Ectotherms</th></tr>\n<tr><td>מקור החום</td><td>בעיקר <b>מטבוליזם פנימי</b></td><td>בעיקר <b>מקורות חיצוניים</b></td></tr>\n<tr><td>דוגמאות</td><td>יונקים, ציפורים, וחלק מהדגים, החרקים והזוחלים</td><td>דו-חיים, הרבה זוחלים ודגים, רוב חסרי החוליות</td></tr>\n<tr><td>יציבות</td><td>טמפרטורה פנימית יציבה גם כשהסביבה משתנה מאוד</td><td>סובלים תנודות גדולות יותר בטמפרטורה הפנימית</td></tr>\n<tr><td>ויסות</td><td>מייצרים חום בקור, ומשתמשים במנגנוני קירור בחום</td><td>בעיקר <b>התנהגות</b>: חיפוש צל או השתזפות</td></tr>\n<tr><td>אנרגיה</td><td>צריכים הרבה אנרגיה ומזון</td><td>צריכים <b>פחות</b> אנרגיה ומזון</td></tr></table></div>\n\n<h3>פויקילותרמים והומאותרמים – יציבות הטמפרטורה</h3>\n<ul>\n<li><b>Poikilotherms</b>: טמפרטורת הגוף משתנה הרבה.</li>\n<li><b>Homeotherms</b>: טמפרטורת גוף יציבה יחסית.</li>\n</ul>\n<div class=\"tip\">זה <b>לא</b> אותו דבר כמו אקטותרם ואנדותרם! דגים ימיים רבים הם אקטותרמים, אבל חיים במים עם טמפרטורה יציבה, אז הטמפרטורה שלהם יציבה. גם יש אנדותרמים שהטמפרטורה שלהם משתנה מאוד. \"דם קר\" ו\"דם חם\" הם מונחים מטעים: לטאות אקטותרמיות יכולות להגיע לטמפרטורה גבוהה מאוד בשמש.</div>\n\n<h3>מנגנוני ויסות</h3>\n<p>העיקרון: לשמור על <b>קצב קבלת חום שווה לקצב איבוד החום</b>, על ידי הקטנת חילופי החום הכוללים או העדפת כיוון מסוים.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>מנגנון</th><th>איך זה עובד</th></tr>\n<tr><td><b>בידוד</b> (insulation)</td><td>מעל העור: שיער ונוצות. מתחת: רקמת שומן. מזקיפים פרווה או נוצות בקור כדי ללכוד אוויר. ליונקים ימיים (לוויתנים, ניבתנים) יש שכבת שומן עבה, <b>blubber</b></td></tr>\n<tr><td><b>התאמות במחזור הדם</b></td><td>בחום: <b>vasodilation</b> של כלי דם שטחיים, יותר דם ליד העור ויותר איבוד חום. בקור: <b>vasoconstriction</b>, פחות דם לעור ופחות איבוד חום</td></tr>\n<tr><td><b>קירור באידוי</b></td><td>מים בולעים הרבה חום כשהם מתאדים. בני אדם וסוסים <b>מזיעים</b>. כלבים וציפורים, שאין להם בלוטות זיעה, <b>מתנשפים</b> (אידוי מהלשון ומהפה)</td></tr>\n<tr><td><b>התנהגות</b></td><td>בקור: מחפשים מקום חם ופונים למקור חום. בחום: נכנסים למים, עוברים למקום קריר, מקטינים חשיפה לשמש. בעיקר באקטותרמים, אבל גם באנדותרמים</td></tr>\n<tr><td><b>ייצור חום מטבולי</b></td><td>אנדותרמים מאבדים חום כל הזמן כי הם חמים מהסביבה, ומפצים ב-<b>thermogenesis</b>. היא עולה עם פעילות שרירים: תנועה ו<b>רעד</b></td></tr></table></div>\n\n<h3>ויסות חום בבני אדם</h3>\n<ul>\n<li>שני מעגלי <b>משוב שלילי</b> שמווסתים את טמפרטורת הגוף.</li>\n<li>חיישנים ב<b>עור</b>, ב<b>חוט השדרה</b> וב<b>היפותלמוס</b> שולחים אותות להיפותלמוס, שהוא מרכז הבקרה.</li>\n</ul>\n<div class=\"formula\">hypothalamus → anterior pituitary → TSH → thyroid gland → T3 + T4</div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>אנדותרם/אקטותרם = <b>מקור</b> החום. הומאותרם/פויקילותרם = <b>יציבות</b> הטמפרטורה.</li>\n<li>אקטותרמים צריכים פחות מזון מאנדותרמים בגודל דומה.</li>\n<li>בחום: הרחבת כלי דם שטחיים. בקור: היצרות.</li>\n<li>הוויסות בבני אדם מבוסס על משוב <b>שלילי</b>, והמרכז הוא ההיפותלמוס.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is thermoregulation?</h3>\n<ul>\n<li><b>Thermoregulation</b>: the process by which animals keep their body temperature within a desired range.</li>\n<li>Abnormal temperature harms enzymatic reactions, changes membrane fluidity, and can be fatal.</li>\n<li>Reminder: <b>heat</b> is a form of energy. <b>Temperature</b> is a measure of how much energy a body has.</li>\n</ul>\n\n<h3>Endotherms and ectotherms – the heat source</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Endotherms</th><th>Ectotherms</th></tr>\n<tr><td>Heat source</td><td>Mainly <b>internal metabolism</b></td><td>Mainly <b>external sources</b></td></tr>\n<tr><td>Examples</td><td>Mammals, birds, and some fish, insects and reptiles</td><td>Amphibians, many reptiles and fish, most invertebrates</td></tr>\n<tr><td>Stability</td><td>Stable internal temperature even when the environment changes a lot</td><td>Tolerate larger swings in internal temperature</td></tr>\n<tr><td>Regulation</td><td>Produce heat in the cold, and use cooling mechanisms in the heat</td><td>Mainly <b>behavior</b>: seeking shade or basking</td></tr>\n<tr><td>Energy</td><td>Need a lot of energy and food</td><td>Need <b>less</b> energy and food</td></tr></table></div>\n\n<h3>Poikilotherms and homeotherms – temperature stability</h3>\n<ul>\n<li><b>Poikilotherms</b>: body temperature varies a lot.</li>\n<li><b>Homeotherms</b>: relatively stable body temperature.</li>\n</ul>\n<div class=\"tip\">This is <b>not</b> the same as ectotherm and endotherm! Many marine fish are ectotherms but live in water with a stable temperature, so their temperature is stable. Some endotherms also have widely varying temperatures. “Cold-blooded” and “warm-blooded” are misleading terms: ectothermic lizards can get very hot in the sun.</div>\n\n<h3>Regulation mechanisms</h3>\n<p>The principle: keep the <b>rate of heat gain equal to the rate of heat loss</b>, by reducing total heat exchange or favoring a certain direction.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Mechanism</th><th>How it works</th></tr>\n<tr><td><b>Insulation</b></td><td>Above the skin: hair and feathers. Below: adipose tissue. Fur or feathers are raised in the cold to trap air. Marine mammals (whales, walruses) have a thick fat layer, <b>blubber</b></td></tr>\n<tr><td><b>Circulatory adaptations</b></td><td>In heat: <b>vasodilation</b> of superficial vessels, more blood near the skin and more heat loss. In cold: <b>vasoconstriction</b>, less blood to the skin and less heat loss</td></tr>\n<tr><td><b>Evaporative cooling</b></td><td>Water absorbs a lot of heat as it evaporates. Humans and horses <b>sweat</b>. Dogs and birds, which lack sweat glands, <b>pant</b> (evaporation from the tongue and mouth)</td></tr>\n<tr><td><b>Behavior</b></td><td>In cold: seek a warm place and face a heat source. In heat: enter water, move somewhere cool, reduce sun exposure. Mainly in ectotherms, but also in endotherms</td></tr>\n<tr><td><b>Metabolic heat production</b></td><td>Endotherms constantly lose heat because they are warmer than their surroundings, and compensate with <b>thermogenesis</b>. It increases with muscle activity: movement and <b>shivering</b></td></tr></table></div>\n\n<h3>Thermoregulation in humans</h3>\n<ul>\n<li>Two <b>negative feedback</b> loops regulate body temperature.</li>\n<li>Sensors in the <b>skin</b>, <b>spinal cord</b> and <b>hypothalamus</b> send signals to the hypothalamus, which is the control center.</li>\n</ul>\n<div class=\"formula\">hypothalamus → anterior pituitary → TSH → thyroid gland → T3 + T4</div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Endotherm/ectotherm = the heat <b>source</b>. Homeotherm/poikilotherm = temperature <b>stability</b>.</li>\n<li>Ectotherms need less food than endotherms of similar size.</li>\n<li>In heat: superficial vessels dilate. In cold: they constrict.</li>\n<li>Human regulation is based on <b>negative</b> feedback, and the center is the hypothalamus.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Thermoregulation",
+   "Maintaining body temperature within a desired range"
+  ],
+  [
+   "Why does abnormal temperature matter?",
+   "It disrupts enzymatic reactions and membrane fluidity; can be fatal"
+  ],
+  [
+   "Heat vs. temperature",
+   "Heat: a form of energy\nTemperature: indicates how much energy an object has"
+  ],
+  [
+   "Endotherms",
+   "Warmed mostly by internal metabolism (mammals, birds)"
+  ],
+  [
+   "Ectotherms",
+   "Gain heat mostly from external sources (amphibians, many reptiles and fish)"
+  ],
+  [
+   "Ectotherms – energy needs",
+   "Need less energy and food than similar endotherms"
+  ],
+  [
+   "Poikilotherms",
+   "Body temperature varies considerably"
+  ],
+  [
+   "Homeotherms",
+   "Relatively constant body temperature"
+  ],
+  [
+   "Endotherm vs. homeotherm",
+   "Different concepts: heat SOURCE vs. temperature STABILITY"
+  ],
+  [
+   "\"Cold-blooded\" / \"warm-blooded\"",
+   "Misleading terms – some ectothermic lizards get very hot in the sun"
+  ],
+  [
+   "Essence of thermoregulation",
+   "Equal rates of heat gain and heat loss"
+  ],
+  [
+   "Thermal insulation",
+   "Hair, feathers (above skin); fat (below skin)"
+  ],
+  [
+   "Blubber",
+   "Very thick fat layer in marine mammals (whales, walruses)"
+  ],
+  [
+   "Response to heat – blood vessels",
+   "Vasodilation of superficial vessels → more heat loss"
+  ],
+  [
+   "Response to cold – blood vessels",
+   "Vasoconstriction of superficial vessels → less heat loss"
+  ],
+  [
+   "Evaporative cooling",
+   "Sweating (humans, horses) or panting (dogs, birds)"
+  ],
+  [
+   "Thermogenesis",
+   "Metabolic heat production; increased by muscle activity and shivering"
+  ],
+  [
+   "Human thermoregulation control center",
+   "The hypothalamus (sensors in skin, spinal cord, hypothalamus)"
+  ],
+  [
+   "Hormonal pathway in thermoregulation",
+   "Hypothalamus → anterior pituitary → TSH → thyroid → T3, T4"
+  ],
+  [
+   "Type of feedback in human thermoregulation",
+   "Two negative feedback loops"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Endothermic animals are warmed mainly by:",
+   "o": [
+    "Sunlight",
+    "Warm water",
+    "Heat generated by internal metabolism",
+    "Friction with the environment"
+   ],
+   "a": 2,
+   "e": "אנדותרמים, כמו יונקים וציפורים, מקבלים את רוב החום מהמטבוליזם שלהם.",
+   "eEn": "Endotherms, like mammals and birds, get most of their heat from their own metabolism."
+  },
+  {
+   "q": "Compared with endotherms of similar size, ectotherms:",
+   "o": [
+    "Cannot regulate temperature at all",
+    "Always have a lower body temperature",
+    "Need more food",
+    "Need less energy and food"
+   ],
+   "a": 3,
+   "e": "אקטותרמים מקבלים חום מבחוץ, ולכן צריכים פחות אנרגיה ומזון. הם מווסתים בעיקר בהתנהגות.",
+   "eEn": "Ectotherms get heat from outside, so they need less energy and food. They regulate mainly by behavior."
+  },
+  {
+   "q": "An animal whose body temperature remains relatively constant is called a:",
+   "o": [
+    "Ectotherm",
+    "Poikilotherm",
+    "Endotherm",
+    "Homeotherm"
+   ],
+   "a": 3,
+   "e": "הומאותרם מתאר יציבות טמפרטורה. אנדותרם ואקטותרם מתארים את מקור החום.",
+   "eEn": "Homeotherm describes temperature stability. Endotherm and ectotherm describe the heat source."
+  },
+  {
+   "q": "A marine fish living in water with a very stable temperature is most likely:",
+   "o": [
+    "An endotherm and a poikilotherm",
+    "An ectotherm and a poikilotherm",
+    "An endotherm and a homeotherm",
+    "An ectotherm and a homeotherm"
+   ],
+   "a": 3,
+   "e": "הדג מקבל חום מהסביבה (אקטותרם), אבל הסביבה יציבה, אז גם הטמפרטורה שלו יציבה (הומאותרם).",
+   "eEn": "The fish gets heat from its surroundings (ectotherm), but the surroundings are stable, so its temperature is stable too (homeotherm)."
+  },
+  {
+   "q": "Why are the terms \"cold-blooded\" and \"warm-blooded\" considered misleading?",
+   "o": [
+    "Some ectotherms can reach very high body temperatures",
+    "Endotherms have no blood vessels in the skin",
+    "All animals have the same blood temperature",
+    "They refer only to birds"
+   ],
+   "a": 0,
+   "e": "לטאות אקטותרמיות יכולות להגיע לטמפרטורת גוף גבוהה מאוד בשמש, אז \"דם קר\" לא מתאר אותן נכון.",
+   "eEn": "Ectothermic lizards can reach very high body temperatures in the sun, so “cold-blooded” does not describe them well."
+  },
+  {
+   "q": "The essence of thermoregulation is:",
+   "o": [
+    "Maximizing heat gain",
+    "Preventing all heat loss",
+    "Maintaining equal rates of heat gain and heat loss",
+    "Keeping the skin cold"
+   ],
+   "a": 2,
+   "e": "העיקרון הוא איזון בין קבלת חום לאיבוד חום.",
+   "eEn": "The principle is balancing heat gain against heat loss."
+  },
+  {
+   "q": "When it is hot, superficial blood vessels:",
+   "o": [
+    "Dilate, increasing heat loss",
+    "Constrict, reducing heat loss",
+    "Close completely",
+    "Do not change"
+   ],
+   "a": 0,
+   "e": "הרחבת כלי הדם השטחיים מביאה יותר דם וחום לעור, ומשם החום עובר לאוויר.",
+   "eEn": "Dilating superficial vessels brings more blood and heat to the skin, from where heat passes to the air."
+  },
+  {
+   "q": "Raising fur or feathers in cold conditions helps by:",
+   "o": [
+    "Reducing metabolism",
+    "Increasing blood flow to the skin",
+    "Trapping more air close to the body, increasing insulation",
+    "Increasing evaporation"
+   ],
+   "a": 2,
+   "e": "האוויר שנלכד ליד הגוף משמש כשכבת בידוד ומקטין איבוד חום.",
+   "eEn": "Air trapped near the body acts as an insulating layer and reduces heat loss."
+  },
+  {
+   "q": "Whales and walruses keep warm in cold water mainly thanks to:",
+   "o": [
+    "Panting",
+    "Vasodilation",
+    "Sweating",
+    "Blubber"
+   ],
+   "a": 3,
+   "e": "שכבת השומן העבה (blubber) מבודדת כל כך טוב שהם צריכים כמעט אותה אנרגיה כמו יונקי יבשה דומים.",
+   "eEn": "The thick fat layer (blubber) insulates so well that they need about the same energy as similar land mammals."
+  },
+  {
+   "q": "Dogs, which lack sweat glands over most of their body, cool down mainly by:",
+   "o": [
+    "Shivering",
+    "Raising their fur",
+    "Panting",
+    "Vasoconstriction"
+   ],
+   "a": 2,
+   "e": "ההתנשפות גורמת למים להתאדות מהלשון ומהפה, וזה קירור באידוי.",
+   "eEn": "Panting makes water evaporate from the tongue and mouth – evaporative cooling."
+  },
+  {
+   "q": "Shivering helps thermoregulation by:",
+   "o": [
+    "Reducing blood flow to muscles",
+    "Increasing thermogenesis (heat production)",
+    "Lowering the metabolic rate",
+    "Increasing evaporative cooling"
+   ],
+   "a": 1,
+   "e": "פעילות שרירים, כולל רעד, מגבירה את ייצור החום המטבולי.",
+   "eEn": "Muscle activity, including shivering, increases metabolic heat production."
+  },
+  {
+   "q": "Which brain structure is the control center for body temperature in humans?",
+   "o": [
+    "Occipital lobe",
+    "Medulla oblongata",
+    "Cerebellum",
+    "Hypothalamus"
+   ],
+   "a": 3,
+   "e": "חיישנים בעור, בחוט השדרה ובהיפותלמוס שולחים אותות להיפותלמוס, שמתאם את התגובה.",
+   "eEn": "Sensors in the skin, spinal cord and hypothalamus send signals to the hypothalamus, which coordinates the response."
+  },
+  {
+   "q": "In the hormonal pathway of human thermoregulation, the anterior pituitary secretes:",
+   "o": [
+    "TSH",
+    "Insulin",
+    "ADH",
+    "T3 and T4"
+   ],
+   "a": 0,
+   "e": "ההיפותלמוס מאותת לבלוטת יותרת המוח הקדמית, שמפרישה TSH. ה-TSH גורם לבלוטת התריס להפריש T3 ו-T4.",
+   "eEn": "The hypothalamus signals the anterior pituitary, which secretes TSH. TSH makes the thyroid secrete T3 and T4."
+  },
+  {
+   "q": "Human body temperature is regulated by:",
+   "o": [
+    "The skin alone without the brain",
+    "One positive feedback loop",
+    "Behavior only",
+    "Two negative feedback loops"
+   ],
+   "a": 3,
+   "e": "יש שני מעגלי משוב שלילי: כשהטמפרטורה סוטה מהטווח, הגוף מגיב בכיוון ההפוך.",
+   "eEn": "There are two negative feedback loops: when temperature leaves the range, the body responds in the opposite direction."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "skin",
+    "t": "העור בוויסות החום",
+    "ask": [
+     "vessel",
+     "sweat",
+     "arrector",
+     "hypo",
+     "shaft"
+    ],
+    "h": {
+     "vessel": "בחום: vasodilation – יותר דם ליד העור ויותר איבוד חום. בקור: vasoconstriction.",
+     "sweat": "קירור באידוי: הזיעה מתאדה מהעור ולוקחת איתה חום.",
+     "arrector": "בקור מזקיף שיער ולוכד שכבת אוויר מבודדת.",
+     "hypo": "שכבת השומן היא בידוד מתחת לעור.",
+     "shaft": "שיער ונוצות הם בידוד מעל העור."
+    }
+   }
+  ],
+  "sort": [
+   {
+    "t": "אנדותרם או אקטותרם?",
+    "bins": {
+     "en": "Endotherm",
+     "ec": "Ectotherm"
+    },
+    "items": [
+     [
+      "Mammals",
+      "en"
+     ],
+     [
+      "Birds",
+      "en"
+     ],
+     [
+      "Amphibians",
+      "ec"
+     ],
+     [
+      "Most invertebrates",
+      "ec"
+     ],
+     [
+      "Heat mainly from internal metabolism",
+      "en"
+     ],
+     [
+      "Heat mainly from the environment",
+      "ec"
+     ],
+     [
+      "Needs less food and energy",
+      "ec"
+     ],
+     [
+      "Basks in the sun to warm up",
+      "ec"
+     ]
+    ]
+   },
+   {
+    "t": "לאבד חום או לשמור עליו?",
+    "bins": {
+     "lo": "Losing heat (hot)",
+     "ke": "Keeping or making heat (cold)"
+    },
+    "items": [
+     [
+      "Vasodilation of superficial vessels",
+      "lo"
+     ],
+     [
+      "Vasoconstriction of superficial vessels",
+      "ke"
+     ],
+     [
+      "Sweating",
+      "lo"
+     ],
+     [
+      "Panting",
+      "lo"
+     ],
+     [
+      "Raising fur or feathers",
+      "ke"
+     ],
+     [
+      "Shivering",
+      "ke"
+     ],
+     [
+      "Moving to the shade or bathing",
+      "lo"
+     ],
+     [
+      "Seeking a warm place",
+      "ke"
+     ]
+    ]
+   },
+   {
+    "t": "מקור החום או יציבות הטמפרטורה?",
+    "bins": {
+     "so": "Heat source",
+     "st": "Temperature stability"
+    },
+    "items": [
+     [
+      "Endotherm",
+      "so"
+     ],
+     [
+      "Ectotherm",
+      "so"
+     ],
+     [
+      "Homeotherm",
+      "st"
+     ],
+     [
+      "Poikilotherm",
+      "st"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "המסלול ההורמונלי",
+    "steps": [
+     "Hypothalamus",
+     "Anterior pituitary",
+     "TSH",
+     "Thyroid gland",
+     "T3 and T4"
+    ]
+   }
+  ]
+ }
+}

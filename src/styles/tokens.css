@@ -1,0 +1,124 @@
+/* ===== Design tokens =====
+   A study notebook with a lily on the cover: lilac-tinted paper, aubergine ink, the rose of the lily as the
+   one accent, sage for "right", berry for "wrong", honey for "almost". Fredoka for headings (round, friendly,
+   like the dogs), IBM Plex Sans Hebrew for reading (clear with the many English science terms). */
+:root {
+  --paper: #f5f1f7;
+  --paper-2: #efe8f2;
+  --surface: #ffffff;
+  --surface-2: #faf7fb;
+  --ink: #2a1f30;
+  --ink-2: #6c5d76;
+  --ink-3: #9a8ca3;
+  --rule: #e6dcea;
+  --rule-2: #d9cbdf;
+
+  --rose: #d6467a;
+  --rose-2: #ef86ac;
+  --rose-soft: #fbe5ee;
+  --rose-ink: #a5285a;
+  --plum: #7a3b6e;
+  --sage: #2f8a63;
+  --sage-soft: #e1f3ea;
+  --berry: #c9364f;
+  --berry-soft: #fce7eb;
+  --honey: #d9952a;
+  --honey-soft: #fcf0d9;
+  --sky: #4a7bd0;
+  --sky-soft: #e5edfb;
+
+  /* lily drawing */
+  --petal-a: #ffd3e3;
+  --petal-b: #f78fb3;
+  --stamen: #c2185b;
+
+  --font-display: 'Fredoka', 'IBM Plex Sans Hebrew', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans Hebrew', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* type scale (1.2) */
+  --fs-xs: 0.78rem;
+  --fs-s: 0.875rem;
+  --fs-m: 1rem;
+  --fs-l: 1.2rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 1.9rem;
+  --fs-3xl: 2.4rem;
+
+  --r-s: 10px;
+  --r-m: 14px;
+  --r-l: 20px;
+  --r-xl: 28px;
+
+  --lift: 0 1px 2px rgba(74, 32, 70, 0.06), 0 6px 20px -10px rgba(122, 59, 110, 0.25);
+  --lift-2: 0 2px 4px rgba(74, 32, 70, 0.06), 0 18px 40px -18px rgba(122, 59, 110, 0.38);
+  --ring: 0 0 0 3px color-mix(in srgb, var(--rose) 35%, transparent);
+
+  --page: 1080px;
+  --read: 760px;
+  --bar-h: 64px;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --paper: #16111a;
+  --paper-2: #1c1521;
+  --surface: #211a27;
+  --surface-2: #281f2f;
+  --ink: #f4ebf5;
+  --ink-2: #bba9c4;
+  --ink-3: #8d7c97;
+  --rule: #372b40;
+  --rule-2: #46384f;
+  --rose: #ff7aa6;
+  --rose-2: #ff9cc0;
+  --rose-soft: #3a1c2c;
+  --rose-ink: #ffb3cf;
+  --plum: #f0b5d6;
+  --sage: #63d3a0;
+  --sage-soft: #16372a;
+  --berry: #ff7d91;
+  --berry-soft: #45202a;
+  --honey: #f2b65a;
+  --honey-soft: #3e2f17;
+  --sky: #8ab2f2;
+  --sky-soft: #1d2a44;
+  --petal-a: #6b2a4a;
+  --petal-b: #ff7aa8;
+  --stamen: #ffd0e1;
+  --lift: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  --lift-2: 0 2px 6px rgba(0, 0, 0, 0.35), 0 20px 44px -18px rgba(0, 0, 0, 0.7);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --paper: #16111a;
+    --paper-2: #1c1521;
+    --surface: #211a27;
+    --surface-2: #281f2f;
+    --ink: #f4ebf5;
+    --ink-2: #bba9c4;
+    --ink-3: #8d7c97;
+    --rule: #372b40;
+    --rule-2: #46384f;
+    --rose: #ff7aa6;
+    --rose-2: #ff9cc0;
+    --rose-soft: #3a1c2c;
+    --rose-ink: #ffb3cf;
+    --plum: #f0b5d6;
+    --sage: #63d3a0;
+    --sage-soft: #16372a;
+    --berry: #ff7d91;
+    --berry-soft: #45202a;
+    --honey: #f2b65a;
+    --honey-soft: #3e2f17;
+    --sky: #8ab2f2;
+    --sky-soft: #1d2a44;
+    --petal-a: #6b2a4a;
+    --petal-b: #ff7aa8;
+    --stamen: #ffd0e1;
+    --lift: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+    --lift-2: 0 2px 6px rgba(0, 0, 0, 0.35), 0 20px 44px -18px rgba(0, 0, 0, 0.7);
+    color-scheme: dark;
+  }
+}

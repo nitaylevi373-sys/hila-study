@@ -1,0 +1,217 @@
+{
+ "id": "gen_physchem",
+ "subject": "chem",
+ "group": "matter",
+ "title": "תכונות ושינויים פיזיקליים וכימיים",
+ "en": "C3.5 Physical and Chemical Properties",
+ "summary": "\n<h3>תכונות</h3>\n<ul>\n<li><b>תכונה פיזיקלית</b>: ניתנת לצפייה בלי לשנות את זהות החומר. דוגמאות: צבע, מצב צבירה, נקודת התכה, נקודת רתיחה, קשיות, צפיפות.</li>\n<li><b>תכונה כימית</b>: מתארת איך החומר עובר (או לא עובר) שינוי לחומר חדש. דוגמאות: דליקות, פירוק, תגובתיות או חוסר תגובתיות עם חומרים מסוימים.</li>\n</ul>\n\n<h3>שינויים</h3>\n<ul>\n<li><b>שינוי פיזיקלי</b>: משתנה תכונה פיזיקלית, והחומר נשאר אותו חומר. למשל שינוי מצב צבירה (התכה, רתיחה), המסת סוכר, חיתוך.</li>\n<li><b>שינוי כימי</b>: משתנה ההרכב הכימי ונוצרים חומרים חדשים (תגובה כימית). למשל בעירה, חלודה, פירוק מי חמצן, עיכול.</li>\n</ul>\n\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>פיזיקלי</th><th>כימי</th></tr>\n<tr><td>זהות החומר</td><td>נשארת</td><td>משתנה (חומר חדש)</td></tr>\n<tr><td>דוגמאות לתכונה</td><td>צבע, נ״ר, נ״ה, קשיות</td><td>דליקות, תגובתיות</td></tr>\n<tr><td>דוגמאות לשינוי</td><td>התכת קרח, אידוי מים</td><td>בעירת עץ, חלודה</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>\"דליק\" היא תכונה כימית, אבל \"נקודת רתיחה\" היא פיזיקלית.</li>\n<li>שינוי מצב צבירה הוא תמיד שינוי פיזיקלי.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Properties</h3>\n<ul>\n<li><b>Physical property</b>: can be observed without changing the identity of the substance. Examples: color, physical state, melting point, boiling point, hardness, density.</li>\n<li><b>Chemical property</b>: describes how a substance undergoes (or resists) change into a new substance. Examples: flammability, decomposition, reactivity or non-reactivity with certain substances.</li>\n</ul>\n\n<h3>Changes</h3>\n<ul>\n<li><b>Physical change</b>: a physical property changes and the substance stays the same. For example a change of state (melting, boiling), dissolving sugar, cutting.</li>\n<li><b>Chemical change</b>: the chemical composition changes and new substances form (a chemical reaction). For example burning, rusting, decomposing hydrogen peroxide, digestion.</li>\n</ul>\n\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Physical</th><th>Chemical</th></tr>\n<tr><td>Identity of the substance</td><td>Stays the same</td><td>Changes (new substance)</td></tr>\n<tr><td>Property examples</td><td>Color, mp, bp, hardness</td><td>Flammability, reactivity</td></tr>\n<tr><td>Change examples</td><td>Melting ice, evaporating water</td><td>Burning wood, rusting</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>“Flammable” is a chemical property, but “boiling point” is physical.</li>\n<li>A change of state is always a physical change.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Physical property",
+   "Observed without changing the substance’s identity (color, state, mp, bp, hardness)"
+  ],
+  [
+   "Chemical property",
+   "How a substance reacts to form a new substance (flammability, reactivity)"
+  ],
+  [
+   "Physical change",
+   "Change in a physical property; same substance (change of state)"
+  ],
+  [
+   "Chemical change",
+   "Chemical composition changes; new substances form (reaction)"
+  ],
+  [
+   "Is flammability physical or chemical?",
+   "Chemical property"
+  ],
+  [
+   "Is melting physical or chemical?",
+   "Physical change"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which is a physical property?",
+   "o": [
+    "Reactivity with acid",
+    "Decomposition",
+    "Flammability",
+    "Boiling point"
+   ],
+   "a": 3,
+   "e": "נקודת רתיחה נמדדת בלי לשנות את החומר. השאר תכונות כימיות.",
+   "eEn": "Boiling point is measured without changing the substance. The others are chemical properties."
+  },
+  {
+   "q": "Which is a chemical change?",
+   "o": [
+    "Burning of wood",
+    "Dissolving sugar in water",
+    "Cutting paper",
+    "Melting of ice"
+   ],
+   "a": 0,
+   "e": "בעירה יוצרת חומרים חדשים (CO₂, אפר ועוד).",
+   "eEn": "Burning forms new substances (CO₂, ash and others)."
+  },
+  {
+   "q": "Which is a chemical property?",
+   "o": [
+    "Hardness",
+    "Density",
+    "Flammability",
+    "Color"
+   ],
+   "a": 2,
+   "e": "דליקות מתארת תגובה עם חמצן.",
+   "eEn": "Flammability describes reaction with oxygen."
+  },
+  {
+   "q": "Water boiling to steam is:",
+   "o": [
+    "A chemical change",
+    "A decomposition",
+    "A physical change",
+    "A combustion"
+   ],
+   "a": 2,
+   "e": "המולקולות נשארות H₂O, ורק מצב הצבירה משתנה.",
+   "eEn": "The molecules stay H₂O; only the state changes."
+  },
+  {
+   "q": "Rusting of iron is:",
+   "o": [
+    "A chemical change",
+    "A change of state",
+    "A separation by filtration",
+    "A physical change"
+   ],
+   "a": 0,
+   "e": "ברזל מגיב עם חמצן ונוצר חומר חדש (Fe₂O₃).",
+   "eEn": "Iron reacts with oxygen to form a new substance (Fe₂O₃)."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "תכונה פיזיקלית או כימית?",
+    "bins": {
+     "ph": "Physical property",
+     "ch": "Chemical property"
+    },
+    "items": [
+     [
+      "Color",
+      "ph"
+     ],
+     [
+      "Melting point",
+      "ph"
+     ],
+     [
+      "Boiling point",
+      "ph"
+     ],
+     [
+      "Density",
+      "ph"
+     ],
+     [
+      "Hardness",
+      "ph"
+     ],
+     [
+      "Electrical conductivity",
+      "ph"
+     ],
+     [
+      "Solubility in water",
+      "ph"
+     ],
+     [
+      "Flammability",
+      "ch",
+      "מתארת איך החומר מגיב ונהפך לחומר חדש."
+     ],
+     [
+      "Reactivity with acid",
+      "ch"
+     ],
+     [
+      "Tendency to rust",
+      "ch"
+     ],
+     [
+      "Tendency to corrode",
+      "ch"
+     ],
+     [
+      "Toxicity",
+      "ch"
+     ]
+    ]
+   },
+   {
+    "t": "שינוי פיזיקלי או כימי?",
+    "bins": {
+     "ph": "Physical change",
+     "ch": "Chemical change"
+    },
+    "items": [
+     [
+      "Ice melting",
+      "ph"
+     ],
+     [
+      "Water boiling",
+      "ph"
+     ],
+     [
+      "Sugar dissolving in water",
+      "ph"
+     ],
+     [
+      "Dry ice subliming",
+      "ph"
+     ],
+     [
+      "Crushing a can",
+      "ph"
+     ],
+     [
+      "Ethanol evaporating",
+      "ph"
+     ],
+     [
+      "Iron rusting",
+      "ch",
+      "נוצר חומר חדש: תחמוצת ברזל."
+     ],
+     [
+      "Wood burning",
+      "ch"
+     ],
+     [
+      "Milk souring",
+      "ch"
+     ],
+     [
+      "Baking a cake",
+      "ch"
+     ],
+     [
+      "Frying an egg",
+      "ch"
+     ],
+     [
+      "Silver tarnishing",
+      "ch"
+     ]
+    ]
+   }
+  ]
+ }
+}

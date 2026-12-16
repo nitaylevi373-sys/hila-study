@@ -1,0 +1,432 @@
+{
+ "id": "gen_inorganic",
+ "subject": "chem",
+ "group": "biochem",
+ "title": "תרכובות אי-אורגניות",
+ "en": "C10.1 Inorganic Compounds",
+ "summary": "\n<h3>שכיחות יסודות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>איפה</th><th>הנפוץ ביותר</th></tr>\n<tr><td>היקום</td><td>מימן, אחריו הליום</td></tr>\n<tr><td>קרום כדור הארץ</td><td>חמצן, אחריו סיליקון. מתכת: אלומיניום, ברזל, סידן</td></tr>\n<tr><td>גוף האדם</td><td>חמצן (במים). מתכת: סידן</td></tr>\n<tr><td>האטמוספרה</td><td>חנקן (78%), חמצן (21%)</td></tr></table></div>\n\n<h3>אלוטרופים (צורות של אותו יסוד)</h3>\n<ul>\n<li><b>חמצן</b>: O₂ ו-O₃ (אוזון, חוסם UV).</li>\n<li><b>פחמן</b>: יהלום (קשה, שקוף), גרפיט (שכבות, מוליך חשמל), פולרן C₆₀ (בוקמינסטרפולרן), פחם (אמורפי ונקבובי, סופח).</li>\n<li><b>גופרית</b>: S₈ מעוינית (צהוב). <b>זרחן</b>: לבן, אדום ועוד.</li>\n</ul>\n\n<h3>חומרים רעילים ומזהמי אוויר</h3>\n<ul>\n<li>מתכות: כספית Hg, עופרת Pb, כרום Cr, קדמיום Cd, ארסן As.</li>\n<li><b>CO</b> נקשר להמוגלובין וחוסם העברת חמצן. אוזון O₃ גורם לקשיי נשימה. Cl₂, אמוניה NH₃ רעילים. רדון Rn לא רעיל כימית אך מעלה סיכון לסרטן. ציאנידים (CN⁻, HCN) רעילים מאוד.</li>\n<li><b>SO₂</b>: גז חריף מבעירת דלקים, גורם לגשם חומצי (ומשמש משמר ביין). <b>NO₂</b>: גז חום-אדום רעיל, יוצר ערפיח (smog).</li>\n</ul>\n\n<h3>מצבי צבירה בטמפרטורת החדר</h3>\n<ul>\n<li>רוב היסודות מוצקים. נוזלים: <b>כספית Hg</b> ו<b>ברום Br</b> בלבד.</li>\n<li>גזים: הגזים האצילים (He, Ne, Ar, Kr, Xe, Rn) והדו-אטומיים H₂, O₂, N₂, F₂, Cl₂.</li>\n<li>ההלוגנים (7A) הם הקבוצה היחידה עם כל שלושת המצבים: F, Cl גזים; Br נוזל; I, At מוצקים.</li>\n</ul>\n\n<h3>מימן</h3>\n<ul>\n<li>איזוטופים: פרוטיום ¹H (הנפוץ), דאוטריום ²H, טריטיום ³H (רדיואקטיבי).</li>\n<li><b>הידרידים</b>: יוניים (1A/2A: NaH, CaH₂), ביניים (מתכות מעבר ו-Al: FeH, AlH₃), קוולנטיים (אל-מתכות: H₂O, HCl).</li>\n<li><b>הידרוקסידים</b>: מתכות 1A הן בסיסים חזקים (LiOH, NaOH, KOH); מתכות 2A: Mg(OH)₂, Ca(OH)₂, Ba(OH)₂ בסיסים חזקים או חלשים.</li>\n<li><b>הלידים של מימן</b>: HCl, HBr, HI חומצות חזקות; <b>HF חומצה חלשה</b>.</li>\n</ul>\n\n<h3>חמצן</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>סוג תחמוצת</th><th>נוצר מ…</th><th>דוגמאות</th></tr>\n<tr><td><b>בסיסית</b></td><td>מתכות</td><td>Na₂O, MgO, CaO (סיד חי)</td></tr>\n<tr><td><b>חומצית</b></td><td>אל-מתכות</td><td>P₄O₁₀, Cl₂O</td></tr>\n<tr><td><b>אמפוטרית</b></td><td>מתכות גבול ומטלואידים</td><td>Al₂O₃ (מגיבה כבסיס וכחומצה)</td></tr>\n<tr><td><b>נייטרלית</b></td><td></td><td>CO, NO, N₂O</td></tr></table></div>\n<ul>\n<li><b>פראוקסיד</b>: יון O₂²⁻, מצב חמצון של O הוא <b>−1</b> (H₂O₂). מחמצן חזק, יכול לפגוע בתאים.</li>\n</ul>\n\n<h3>מתכות והפקתן</h3>\n<ul>\n<li>עפרות: בעיקר תחמוצות וסולפידים. מטלורגיה = הפקה בחיזור קטיונים.</li>\n<li>מתכות פחות פעילות מפחמן (Zn, Fe, Sn, Pb, Cu) מחוזרות בחימום עם פחמן/CO: Fe₂O₃ + 3CO → 2Fe + 3CO₂.</li>\n<li>מתכות פעילות יותר מפחמן (Na, K, Al) מופקות ב<b>אלקטרוליזה</b>. מתכות אצילות (זהב, פלטינה) נמצאות טהורות.</li>\n<li><b>סדרת הפעילות</b>: מתכת גבוהה יותר מחזרת קטיון של מתכת נמוכה ממנה. Mg + CuSO₄ → MgSO₄ + Cu. <b>Cu + ZnSO₄ → אין תגובה</b> (Cu פחות פעיל מ-Zn).</li>\n</ul>\n\n<h3>צבעי להבה</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מתכת</th><th>צבע</th></tr>\n<tr><td>Li</td><td>אדום עמוק</td></tr><tr><td>Na</td><td>צהוב</td></tr><tr><td>K</td><td>לילך</td></tr>\n<tr><td>Mg</td><td>לבן</td></tr><tr><td>Ca</td><td>כתום-אדום</td></tr><tr><td>Ba</td><td>ירוק חיוור</td></tr></table></div>\n\n<h3>קשיות מים</h3>\n<ul>\n<li>מים קשים: ריכוז גבוה של Ca²⁺ ו-Mg²⁺. מפריעים לסבון ויוצרים משקעים בצנרת.</li>\n<li><b>קשיות זמנית</b>: קרבונטים/ביקרבונטים (Ca(HCO₃)₂), מוסרת ברתיחה. <b>קשיות קבועה</b>: סולפטים וכלורידים (CaSO₄).</li>\n<li>מרככים: שרף יוני מחליף Ca²⁺/Mg²⁺ ב-Na⁺/K⁺.</li>\n</ul>\n\n<h3>התנהגות חיזור-חמצון</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>יסוד</th><th>תפקיד</th><th>מצבי חמצון</th></tr>\n<tr><td>H</td><td>בעיקר מחזר</td><td>+1; 0 ב-H₂; −1 בהידרידים (NaH)</td></tr>\n<tr><td>O</td><td>מחמצן</td><td>−2; 0 ב-O₂; −1 בפראוקסידים</td></tr>\n<tr><td>C</td><td>בעיקר מחזר</td><td>מ-−4 (CH₄) עד +4 (CO₂)</td></tr>\n<tr><td>N</td><td>משתנה</td><td>מ-−3 (NH₃) עד +5 (HNO₃)</td></tr>\n<tr><td>מתכות 1A / 2A</td><td>מחזרים</td><td>+1 / +2</td></tr>\n<tr><td>הלוגנים</td><td>מחמצנים</td><td>−1; חיובי עם חמצן או הלוגן אלקטרושלילי יותר</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות</b><ul>\n<li>H לא תמיד מחזר: עם מתכות אלקליות הוא מחמצן (−1).</li>\n<li>כלור במצב חמצון חיובי רק עם חמצן או פלואור.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Abundance of elements</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Where</th><th>Most abundant</th></tr>\n<tr><td>The universe</td><td>Hydrogen, followed by helium</td></tr>\n<tr><td>Earth's crust</td><td>Oxygen, followed by silicon. Metal: aluminum, iron, calcium</td></tr>\n<tr><td>Human body</td><td>Oxygen (as water). Metal: calcium</td></tr>\n<tr><td>Atmosphere</td><td>Nitrogen (78%), oxygen (21%)</td></tr></table></div>\n\n<h3>Allotropes (forms of the same element)</h3>\n<ul>\n<li><b>Oxygen</b>: O₂ and O₃ (ozone, blocks UV).</li>\n<li><b>Carbon</b>: diamond (hard, transparent), graphite (layers, conducts electricity), fullerene C₆₀ (buckminsterfullerene), charcoal (amorphous, porous, adsorbent).</li>\n<li><b>Sulfur</b>: rhombic S₈ (yellow). <b>Phosphorus</b>: white, red and others.</li>\n</ul>\n\n<h3>Toxic substances and air pollutants</h3>\n<ul>\n<li>Metals: mercury Hg, lead Pb, chromium Cr, cadmium Cd, arsenic As.</li>\n<li><b>CO</b> binds to hemoglobin and blocks oxygen transport. Ozone O₃ causes breathing difficulty. Cl₂ and ammonia NH₃ are toxic. Radon Rn is not chemically toxic but raises cancer risk. Cyanides (CN⁻, HCN) are highly toxic.</li>\n<li><b>SO₂</b>: a sharp gas from burning fuels, causes acid rain (and is used as a wine preservative). <b>NO₂</b>: a reddish-brown toxic gas, creates smog.</li>\n</ul>\n\n<h3>States of matter at room temperature</h3>\n<ul>\n<li>Most elements are solid. Liquids: only <b>mercury Hg</b> and <b>bromine Br</b>.</li>\n<li>Gases: the noble gases (He, Ne, Ar, Kr, Xe, Rn) and the diatomic H₂, O₂, N₂, F₂, Cl₂.</li>\n<li>The halogens (7A) are the only group with all three states: F, Cl gases; Br liquid; I, At solids.</li>\n</ul>\n\n<h3>Hydrogen</h3>\n<ul>\n<li>Isotopes: protium ¹H (most abundant), deuterium ²H, tritium ³H (radioactive).</li>\n<li><b>Hydrides</b>: ionic (1A/2A: NaH, CaH₂), interstitial (transition metals and Al: FeH, AlH₃), covalent (nonmetals: H₂O, HCl).</li>\n<li><b>Hydroxides</b>: group 1A metals are strong bases (LiOH, NaOH, KOH); group 2A: Mg(OH)₂, Ca(OH)₂, Ba(OH)₂ are strong or weak bases.</li>\n<li><b>Hydrogen halides</b>: HCl, HBr, HI are strong acids; <b>HF is a weak acid</b>.</li>\n</ul>\n\n<h3>Oxygen</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Oxide type</th><th>Formed by</th><th>Examples</th></tr>\n<tr><td><b>Basic</b></td><td>Metals</td><td>Na₂O, MgO, CaO (quicklime)</td></tr>\n<tr><td><b>Acidic</b></td><td>Nonmetals</td><td>P₄O₁₀, Cl₂O</td></tr>\n<tr><td><b>Amphoteric</b></td><td>Boundary metals and metalloids</td><td>Al₂O₃ (reacts as a base and as an acid)</td></tr>\n<tr><td><b>Neutral</b></td><td></td><td>CO, NO, N₂O</td></tr></table></div>\n<ul>\n<li><b>Peroxide</b>: the O₂²⁻ ion, oxidation state of O is <b>−1</b> (H₂O₂). A strong oxidizer that can damage cells.</li>\n</ul>\n\n<h3>Metals and their extraction</h3>\n<ul>\n<li>Ores: mostly oxides and sulfides. Metallurgy = extraction by reducing cations.</li>\n<li>Metals less active than carbon (Zn, Fe, Sn, Pb, Cu) are reduced by heating with carbon/CO: Fe₂O₃ + 3CO → 2Fe + 3CO₂.</li>\n<li>Metals more active than carbon (Na, K, Al) are obtained by <b>electrolysis</b>. Noble metals (gold, platinum) are found pure.</li>\n<li><b>Activity series</b>: a higher metal reduces the cation of a lower metal. Mg + CuSO₄ → MgSO₄ + Cu. <b>Cu + ZnSO₄ → no reaction</b> (Cu is less active than Zn).</li>\n</ul>\n\n<h3>Flame colors</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Metal</th><th>Color</th></tr>\n<tr><td>Li</td><td>Deep red</td></tr><tr><td>Na</td><td>Yellow</td></tr><tr><td>K</td><td>Lilac</td></tr>\n<tr><td>Mg</td><td>White</td></tr><tr><td>Ca</td><td>Orange-red</td></tr><tr><td>Ba</td><td>Pale green</td></tr></table></div>\n\n<h3>Hardness of water</h3>\n<ul>\n<li>Hard water: high concentration of Ca²⁺ and Mg²⁺. Interferes with soap and forms deposits in pipes.</li>\n<li><b>Temporary hardness</b>: carbonates/bicarbonates (Ca(HCO₃)₂), removed by boiling. <b>Permanent hardness</b>: sulfates and chlorides (CaSO₄).</li>\n<li>Softeners: an ion-exchange resin replaces Ca²⁺/Mg²⁺ with Na⁺/K⁺.</li>\n</ul>\n\n<h3>Redox behavior</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Element</th><th>Role</th><th>Oxidation states</th></tr>\n<tr><td>H</td><td>Mostly reducing</td><td>+1; 0 in H₂; −1 in hydrides (NaH)</td></tr>\n<tr><td>O</td><td>Oxidizing</td><td>−2; 0 in O₂; −1 in peroxides</td></tr>\n<tr><td>C</td><td>Mostly reducing</td><td>From −4 (CH₄) to +4 (CO₂)</td></tr>\n<tr><td>N</td><td>Varies</td><td>From −3 (NH₃) to +5 (HNO₃)</td></tr>\n<tr><td>1A / 2A metals</td><td>Reducing agents</td><td>+1 / +2</td></tr>\n<tr><td>Halogens</td><td>Oxidizing agents</td><td>−1; positive with oxygen or a more electronegative halogen</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Traps</b><ul>\n<li>H is not always a reducing agent: with alkali metals it is an oxidizer (−1).</li>\n<li>Chlorine has a positive oxidation state only with oxygen or fluorine.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Most abundant element in the universe",
+   "Hydrogen (then helium)"
+  ],
+  [
+   "Most abundant element in the atmosphere",
+   "Nitrogen (78%), then oxygen (21%)"
+  ],
+  [
+   "Allotropes of carbon",
+   "Diamond, graphite, fullerene (C₆₀), charcoal"
+  ],
+  [
+   "Allotropes of oxygen",
+   "O₂ and O₃ (ozone)"
+  ],
+  [
+   "Liquid elements at room temperature",
+   "Mercury (Hg) and bromine (Br)"
+  ],
+  [
+   "Gaseous elements at room temperature",
+   "Noble gases and H₂, O₂, N₂, F₂, Cl₂"
+  ],
+  [
+   "Why is CO toxic?",
+   "It binds hemoglobin and blocks oxygen transport"
+  ],
+  [
+   "SO₂ and NO₂ as pollutants",
+   "SO₂: acid rain; NO₂: smog and breathing difficulty"
+  ],
+  [
+   "Types of hydrides",
+   "Ionic (NaH), interstitial (FeH, AlH₃), covalent (H₂O, HCl)"
+  ],
+  [
+   "Which hydrogen halide is a weak acid?",
+   "HF"
+  ],
+  [
+   "Basic / acidic / amphoteric oxides",
+   "Metals / nonmetals / Al₂O₃-type (boundary metals)"
+  ],
+  [
+   "Peroxide oxidation state of O",
+   "−1 (O₂²⁻, as in H₂O₂)"
+  ],
+  [
+   "Extraction of metals less active than C",
+   "Reduction with C/CO (Fe₂O₃ + 3CO → 2Fe + 3CO₂)"
+  ],
+  [
+   "Extraction of Na, K, Al",
+   "Electrolysis"
+  ],
+  [
+   "Does Cu react with ZnSO₄?",
+   "No; Cu is less active than Zn"
+  ],
+  [
+   "Flame colors: Li, Na, K, Ca, Ba",
+   "Deep red, yellow, lilac, orange-red, pale green"
+  ],
+  [
+   "Temporary vs. permanent hardness",
+   "Temporary: bicarbonates, removed by boiling\nPermanent: sulfates/chlorides"
+  ],
+  [
+   "Oxidation state of H in NaH",
+   "−1"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What are the products of Cu + ZnSO₄?",
+   "o": [
+    "No reaction",
+    "Copper oxide, zinc oxide and sulfur dioxide",
+    "Copper oxide and zinc sulfite",
+    "Copper sulfate and zinc"
+   ],
+   "a": 0,
+   "e": "נחושת פחות פעילה מאבץ ולכן אינה מוציאה אותו מהמלח.",
+   "eEn": "Copper is less active than zinc, so it cannot displace it from the salt."
+  },
+  {
+   "q": "Which statement about hydrogen is FALSE?",
+   "o": [
+    "Hydrogen can reduce metal oxides to metals",
+    "With alkali metals hydrogen acts as an oxidizing agent",
+    "With nonmetals, hydrogen is a reducing agent",
+    "Hydrogen has one electron so it always acts as a reducing agent"
+   ],
+   "a": 3,
+   "e": "בהידרידים (NaH) מימן במצב חמצון −1 ומשמש מחמצן.",
+   "eEn": "In hydrides (NaH) hydrogen is −1 and acts as an oxidizer."
+  },
+  {
+   "q": "Chlorine can have a positive oxidation state if it combines with:",
+   "o": [
+    "Hydrogen",
+    "An alkali metal",
+    "Oxygen or fluorine",
+    "Bromine or iodine"
+   ],
+   "a": 2,
+   "e": "רק עם יסודות אלקטרושליליים ממנו (חמצן, פלואור).",
+   "eEn": "Only with elements more electronegative than it (oxygen, fluorine)."
+  },
+  {
+   "q": "Which element is a liquid at room temperature?",
+   "o": [
+    "Cl",
+    "F",
+    "I",
+    "Br"
+   ],
+   "a": 3,
+   "e": "ברום ונוזל; כלור ופלואור גזים; יוד מוצק.",
+   "eEn": "Bromine is a liquid; chlorine and fluorine are gases; iodine is a solid."
+  },
+  {
+   "q": "Which oxide is amphoteric?",
+   "o": [
+    "Na₂O",
+    "CO",
+    "P₄O₁₀",
+    "Al₂O₃"
+   ],
+   "a": 3,
+   "e": "‏Al₂O₃ מגיב גם כבסיס וגם כחומצה.",
+   "eEn": "Al₂O₃ reacts both as a base and as an acid."
+  },
+  {
+   "q": "Which weak acid is a hydrogen halide?",
+   "o": [
+    "HBr",
+    "HF",
+    "HI",
+    "HCl"
+   ],
+   "a": 1,
+   "e": "‏HF חומצה חלשה; שאר ההידרוהלידים חזקים.",
+   "eEn": "HF is a weak acid; the other hydrogen halides are strong."
+  },
+  {
+   "q": "Which metal is extracted by electrolysis?",
+   "o": [
+    "Al",
+    "Zn",
+    "Cu",
+    "Fe"
+   ],
+   "a": 0,
+   "e": "אלומיניום פעיל יותר מפחמן ולכן לא ניתן לחזר אותו בפחמן.",
+   "eEn": "Aluminum is more active than carbon so it cannot be reduced with carbon."
+  },
+  {
+   "q": "A sodium flame is:",
+   "o": [
+    "Deep red",
+    "Yellow",
+    "Pale green",
+    "Lilac"
+   ],
+   "a": 1,
+   "e": "נתרן צהוב, ליתיום אדום, אשלגן לילך, בריום ירוק.",
+   "eEn": "Sodium is yellow, lithium red, potassium lilac, barium green."
+  },
+  {
+   "q": "Water hardness removed by boiling is caused by:",
+   "o": [
+    "Bicarbonates of Ca²⁺ and Mg²⁺",
+    "Chlorides",
+    "Nitrates",
+    "Sulfates"
+   ],
+   "a": 0,
+   "e": "קשיות זמנית נגרמת מביקרבונטים.",
+   "eEn": "Temporary hardness is caused by bicarbonates."
+  },
+  {
+   "q": "The oxidation state of O in H₂O₂ is:",
+   "o": [
+    "−1",
+    "+1",
+    "0",
+    "−2"
+   ],
+   "a": 0,
+   "e": "בפראוקסיד לכל חמצן −1.",
+   "eEn": "In a peroxide each oxygen is −1."
+  },
+  {
+   "q": "Which allotrope of carbon conducts electricity?",
+   "o": [
+    "Graphite",
+    "Neither",
+    "Diamond",
+    "Both"
+   ],
+   "a": 0,
+   "e": "לגרפיט יש שכבות עם אלקטרונים ניידים.",
+   "eEn": "Graphite has layers with mobile electrons."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "תחמוצת חומצית, בסיסית או אמפוטרית?",
+    "bins": {
+     "ac": "Acidic oxide",
+     "ba": "Basic oxide",
+     "am": "Amphoteric oxide"
+    },
+    "items": [
+     [
+      "CO₂",
+      "ac",
+      "תחמוצות של אל-מתכות הן חומצות."
+     ],
+     [
+      "SO₂",
+      "ac"
+     ],
+     [
+      "SO₃",
+      "ac"
+     ],
+     [
+      "NO₂",
+      "ac"
+     ],
+     [
+      "P₄O₁₀",
+      "ac"
+     ],
+     [
+      "Na₂O",
+      "ba",
+      "תחמוצות של מתכות הן בסיסיות."
+     ],
+     [
+      "CaO",
+      "ba"
+     ],
+     [
+      "MgO",
+      "ba"
+     ],
+     [
+      "K₂O",
+      "ba"
+     ],
+     [
+      "Al₂O₃",
+      "am",
+      "מגיבה גם עם חומצה וגם עם בסיס."
+     ],
+     [
+      "ZnO",
+      "am"
+     ]
+    ]
+   },
+   {
+    "t": "באיזה צבע הלהבה?",
+    "bins": {
+     "red": "Deep red",
+     "yel": "Yellow",
+     "lil": "Lilac (purple)",
+     "ora": "Orange-red",
+     "gre": "Pale green"
+    },
+    "items": [
+     [
+      "Lithium",
+      "red"
+     ],
+     [
+      "Li₂CO₃",
+      "red"
+     ],
+     [
+      "Sodium",
+      "yel"
+     ],
+     [
+      "NaCl",
+      "yel"
+     ],
+     [
+      "Potassium",
+      "lil"
+     ],
+     [
+      "KNO₃",
+      "lil"
+     ],
+     [
+      "Calcium",
+      "ora"
+     ],
+     [
+      "CaCl₂",
+      "ora"
+     ],
+     [
+      "Barium",
+      "gre"
+     ],
+     [
+      "BaCl₂",
+      "gre"
+     ]
+    ]
+   },
+   {
+    "t": "איך מפיקים את המתכת?",
+    "bins": {
+     "red": "Reduction with carbon or CO",
+     "ele": "Electrolysis"
+    },
+    "items": [
+     [
+      "Sodium",
+      "ele",
+      "מתכות פעילות מאוד מופקות באלקטרוליזה."
+     ],
+     [
+      "Potassium",
+      "ele"
+     ],
+     [
+      "Aluminum",
+      "ele"
+     ],
+     [
+      "Magnesium",
+      "ele"
+     ],
+     [
+      "Calcium",
+      "ele"
+     ],
+     [
+      "Iron",
+      "red",
+      "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+     ],
+     [
+      "Zinc",
+      "red"
+     ],
+     [
+      "Tin",
+      "red"
+     ],
+     [
+      "Lead",
+      "red"
+     ]
+    ]
+   },
+   {
+    "t": "איזה סוג הידריד?",
+    "bins": {
+     "ion": "Ionic hydride",
+     "int": "Interstitial hydride",
+     "cov": "Covalent hydride"
+    },
+    "items": [
+     [
+      "NaH",
+      "ion",
+      "במימן במצב חמצון 1−."
+     ],
+     [
+      "CaH₂",
+      "ion"
+     ],
+     [
+      "LiH",
+      "ion"
+     ],
+     [
+      "FeH",
+      "int"
+     ],
+     [
+      "PdH",
+      "int"
+     ],
+     [
+      "TiH₂",
+      "int"
+     ],
+     [
+      "H₂O",
+      "cov"
+     ],
+     [
+      "HCl",
+      "cov"
+     ],
+     [
+      "NH₃",
+      "cov"
+     ],
+     [
+      "CH₄",
+      "cov"
+     ],
+     [
+      "H₂S",
+      "cov"
+     ]
+    ]
+   }
+  ]
+ }
+}

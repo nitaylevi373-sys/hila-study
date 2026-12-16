@@ -1,0 +1,382 @@
+{
+ "id": "buffers",
+ "subject": "chem",
+ "group": "acid",
+ "title": "בופרים",
+ "en": "7.3 Buffers",
+ "summary": "\n<h3>מה זה בופר?</h3>\n<ul>\n<li>תמיסה ש<b>מתנגדת לשינוי pH</b> כשמוסיפים חומצה או בסיס.</li>\n<li>מכילה <b>חומצה</b> שמנטרלת בסיס שמוסיפים, ו<b>בסיס</b> שמנטרל חומצה – והם <b>לא מנטרלים זה את זה</b>.</li>\n<li>הפתרון: <b>זוג מצומד חלש</b> – ‏CH₃COOH / CH₃COO⁻ או NH₄⁺ / NH₃.</li>\n<li>מכינים: <b>חומצה (או בסיס) חלשה + מלח של המצומד שלה</b>. למשל CH₃COOH + CH₃COONa; ‏NH₃ + NH₄Cl.</li>\n<li><b>חומצה חזקה + המלח שלה (HCl + NaCl, HNO₃ + NaNO₃) – לא בופר!</b></li>\n</ul>\n\n<h3>Henderson–Hasselbalch</h3>\n<div class=\"formula\">pH = pKa + log([base] / [acid])   ·   pKa = −log Ka</div>\n<ul>\n<li>[base] = ריכוז ה<b>מלח</b>/הבסיס המצומד; [acid] = ריכוז החומצה החלשה.</li>\n<li><span class=\"iso\" dir=\"ltr\">[base] = [acid]</span> ← <span class=\"iso\" dir=\"ltr\"><b>pH = pKa</b></span>. <span class=\"iso\" dir=\"ltr\">[base]</span> פי 10 ← <span class=\"iso\" dir=\"ltr\">pH = pKa + 1</span>.</li>\n</ul>\n<div class=\"tip\">דוגמה: acetic acid pKa = 4.75, ‏[acid] = 0.2, ‏[salt] = 2.0 ← pH = 4.75 + log 10 = <b>5.75</b></div>\n\n<h3>קיבולת וטווח</h3>\n<ul>\n<li><b>Capacity</b> – כמה חומצה/בסיס הבופר יכול לנטרל. גדלה כש: הריכוזים <b>שווים יותר</b>, והריכוזים <b>גבוהים יותר</b>.</li>\n<li><b>Range</b> – טווח ה-pH שבו הבופר יעיל: <b>pKa ± 1</b>.</li>\n</ul>\n\n<h3>בופרים בגוף</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>נוזל</th><th>pH</th><th>נוזל</th><th>pH</th></tr>\n<tr><td>Blood plasma</td><td><b>7.4</b></td><td>Gastric juice</td><td><b>1.6–1.8</b></td></tr>\n<tr><td>Interstitial fluid</td><td>7.4</td><td>Pancreatic juice</td><td>7.5–8.8</td></tr>\n<tr><td>Cytosol</td><td>7.0</td><td>Intestinal juice</td><td>6.3–8.0</td></tr>\n<tr><td>Saliva</td><td>5.8–7.1</td><td>Urine</td><td>4.6–8.0</td></tr>\n<tr><td colspan=\"2\"></td><td>Sweat</td><td>4.0–6.8</td></tr></table></div>\n<p>הדם ונוזל הביניים (שליש מנוזלי הגוף) – <b>מעט בסיסיים</b>. ה-pH בדם נשמר בבופר <b>carbonic acid–bicarbonate</b>:</p>\n<div class=\"formula\">CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H₃O⁺</div>\n<ul>\n<li>H₂CO₃ לא יציבה ובשיווי משקל עם CO₂ ומים. המערכת תלויה ב<b>סילוק CO₂</b>.</li>\n<li>יותר H₃O⁺ ← שמאלה ← יותר CO₂. פחות H₃O⁺ ← ימינה.</li>\n<li>מאגרי HCO₃⁻ ב<b>נוזל הבין-תאי</b> וב<b>כליות</b>.</li>\n</ul>\n\n<h3>הפרעות pH</h3>\n<p>pH דם תקין: <b>7.35–7.45</b>. נמוך יותר = <b>acidosis</b>; גבוה יותר = <b>alkalosis</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>סיבה</th><th>דוגמאות</th></tr>\n<tr><td><b>Respiratory acidosis</b></td><td><b>CO₂ גבוה</b> (hypoventilation)</td><td>emphysema, אסתמה, חסימת דרכי אוויר</td></tr>\n<tr><td><b>Respiratory alkalosis</b></td><td><b>CO₂ נמוך</b> (hyperventilation)</td><td>היסטריה, חרדה, חום גבוה</td></tr>\n<tr><td><b>Metabolic acidosis</b></td><td><b>HCO₃⁻ נמוך</b></td><td>סוכרת קשה, שלשול קשה; זמני: <b>lactic acid</b> אחרי מאמץ</td></tr>\n<tr><td><b>Metabolic alkalosis</b></td><td><b>HCO₃⁻ גבוה</b></td><td><b>הקאות</b> ממושכות, תרופות שמשנות Na⁺/K⁺/Cl⁻</td></tr></table></div>\n<div class=\"tip\">טריק: Respiratory = <b>CO₂</b> (נשימה). Metabolic = <b>HCO₃⁻</b>. ‏CO₂ מתנהג כמו <b>חומצה</b>; HCO₃⁻ כמו <b>בסיס</b>. הקאה = מאבדים חומצת קיבה ← alkalosis. שלשול = מאבדים ביקרבונט ← acidosis.</div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>בופר = חלש + מלח המצומד. חומצה חזקה לא מתאימה.</li>\n<li>חומצה חלשה לבד (0.2 M CH₃COOH) או מלח לבד (KCN) – לא בופר.</li>\n<li>H-H: ‏<b>base למעלה</b>, acid למטה.</li>\n<li>טווח = pKa ± 1.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is a buffer?</h3>\n<ul>\n<li>A solution that <b>resists pH change</b> when acid or base is added.</li>\n<li>It contains an <b>acid</b> that neutralizes added base, and a <b>base</b> that neutralizes added acid – and they <b>don’t neutralize each other</b>.</li>\n<li>The solution: a <b>weak conjugate pair</b> – CH₃COOH / CH₃COO⁻ or NH₄⁺ / NH₃.</li>\n<li>To prepare: a <b>weak acid (or base) + a salt of its conjugate</b>. E.g. CH₃COOH + CH₃COONa; NH₃ + NH₄Cl.</li>\n<li><b>A strong acid + its salt (HCl + NaCl, HNO₃ + NaNO₃) is not a buffer!</b></li>\n</ul>\n\n<h3>Henderson–Hasselbalch</h3>\n<div class=\"formula\">pH = pKa + log([base] / [acid])   ·   pKa = −log Ka</div>\n<ul>\n<li>[base] = concentration of the <b>salt</b>/conjugate base; [acid] = concentration of the weak acid.</li>\n<li>[base] = [acid] → <b>pH = pKa</b>. [base] 10× larger → pH = pKa + 1.</li>\n</ul>\n<div class=\"tip\">Example: acetic acid pKa = 4.75, [acid] = 0.2, [salt] = 2.0 → pH = 4.75 + log 10 = <b>5.75</b></div>\n\n<h3>Capacity and range</h3>\n<ul>\n<li><b>Capacity</b> – how much acid/base the buffer can neutralize. It increases when the concentrations are <b>more equal</b> and <b>higher</b>.</li>\n<li><b>Range</b> – the pH range in which the buffer is effective: <b>pKa ± 1</b>.</li>\n</ul>\n\n<h3>Buffers in the body</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Fluid</th><th>pH</th><th>Fluid</th><th>pH</th></tr>\n<tr><td>Blood plasma</td><td><b>7.4</b></td><td>Gastric juice</td><td><b>1.6–1.8</b></td></tr>\n<tr><td>Interstitial fluid</td><td>7.4</td><td>Pancreatic juice</td><td>7.5–8.8</td></tr>\n<tr><td>Cytosol</td><td>7.0</td><td>Intestinal juice</td><td>6.3–8.0</td></tr>\n<tr><td>Saliva</td><td>5.8–7.1</td><td>Urine</td><td>4.6–8.0</td></tr>\n<tr><td colspan=\"2\"></td><td>Sweat</td><td>4.0–6.8</td></tr></table></div>\n<p>Blood and interstitial fluid (a third of body fluids) are <b>slightly basic</b>. Blood pH is maintained by the <b>carbonic acid–bicarbonate</b> buffer:</p>\n<div class=\"formula\">CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H₃O⁺</div>\n<ul>\n<li>H₂CO₃ is unstable and in equilibrium with CO₂ and water. The system depends on <b>removing CO₂</b>.</li>\n<li>More H₃O⁺ → shifts left → more CO₂. Less H₃O⁺ → shifts right.</li>\n<li>HCO₃⁻ reservoirs are in the <b>interstitial fluid</b> and the <b>kidneys</b>.</li>\n</ul>\n\n<h3>pH disorders</h3>\n<p>Normal blood pH: <b>7.35–7.45</b>. Lower = <b>acidosis</b>; higher = <b>alkalosis</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Cause</th><th>Examples</th></tr>\n<tr><td><b>Respiratory acidosis</b></td><td><b>High CO₂</b> (hypoventilation)</td><td>Emphysema, asthma, airway obstruction</td></tr>\n<tr><td><b>Respiratory alkalosis</b></td><td><b>Low CO₂</b> (hyperventilation)</td><td>Hysteria, anxiety, high fever</td></tr>\n<tr><td><b>Metabolic acidosis</b></td><td><b>Low HCO₃⁻</b></td><td>Severe diabetes, severe diarrhea; temporary: <b>lactic acid</b> after exercise</td></tr>\n<tr><td><b>Metabolic alkalosis</b></td><td><b>High HCO₃⁻</b></td><td>Prolonged <b>vomiting</b>, drugs that change Na⁺/K⁺/Cl⁻</td></tr></table></div>\n<div class=\"tip\">Trick: Respiratory = <b>CO₂</b> (breathing). Metabolic = <b>HCO₃⁻</b>. CO₂ behaves like an <b>acid</b>; HCO₃⁻ like a <b>base</b>. Vomiting = losing stomach acid → alkalosis. Diarrhea = losing bicarbonate → acidosis.</div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Buffer = weak + the conjugate’s salt. A strong acid doesn’t work.</li>\n<li>A weak acid alone (0.2 M CH₃COOH) or a salt alone (KCN) – not a buffer.</li>\n<li>H-H: <b>base on top</b>, acid on the bottom.</li>\n<li>Range = pKa ± 1.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Buffer",
+   "Solution that resists pH change when acid or base is added"
+  ],
+  [
+   "Buffer components",
+   "A weak acid–base conjugate pair (e.g., CH₃COOH/CH₃COO⁻, NH₄⁺/NH₃)"
+  ],
+  [
+   "How to prepare a buffer",
+   "Weak acid (or base) + a salt of its conjugate (e.g., CH₃COOH + CH₃COONa)"
+  ],
+  [
+   "Can HNO₃ + NaNO₃ make a buffer?",
+   "No – HNO₃ is a strong acid"
+  ],
+  [
+   "Henderson–Hasselbalch equation",
+   "pH = pKa + log([base]/[acid])"
+  ],
+  [
+   "pKa",
+   "pKa = −log Ka"
+  ],
+  [
+   "pH when [base] = [acid]",
+   "pH = pKa"
+  ],
+  [
+   "Buffer capacity",
+   "How much added acid or base it can neutralize"
+  ],
+  [
+   "Capacity increases when…",
+   "Acid and base concentrations are more equal and higher"
+  ],
+  [
+   "Buffer range",
+   "pKa ± 1"
+  ],
+  [
+   "Blood buffer system",
+   "Carbonic acid–bicarbonate: CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H₃O⁺"
+  ],
+  [
+   "Normal blood pH",
+   "7.35–7.45 (≈7.4, slightly basic)"
+  ],
+  [
+   "Gastric juice pH",
+   "1.6–1.8"
+  ],
+  [
+   "Cytosol pH",
+   "7.0"
+  ],
+  [
+   "Bicarbonate reservoirs",
+   "Interstitial fluids and kidneys"
+  ],
+  [
+   "Acidosis / Alkalosis",
+   "Blood pH too low / too high"
+  ],
+  [
+   "Respiratory acidosis",
+   "High blood CO₂ – hypoventilation (emphysema, asthma, obstruction)"
+  ],
+  [
+   "Respiratory alkalosis",
+   "Low blood CO₂ – hyperventilation (anxiety, hysteria, high fever)"
+  ],
+  [
+   "Metabolic acidosis",
+   "Low HCO₃⁻ – severe diabetes, severe diarrhea, lactic acid after exercise"
+  ],
+  [
+   "Metabolic alkalosis",
+   "High HCO₃⁻ – prolonged vomiting, certain medications"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which one of the following is a buffer solution?",
+   "o": [
+    "0.20 M CH₃COOH",
+    "1.0 M HNO₃ and 1.0 M NaNO₃",
+    "0.40 M HCN and 0.10 M KCN",
+    "0.50 M HCl and 0.10 M NaCl"
+   ],
+   "a": 2,
+   "e": "HCN חלשה + KCN (מלח של המצומד). ‏HNO₃ ו-HCl חזקות.",
+   "eEn": "HCN is weak + KCN (a salt of its conjugate). HNO₃ and HCl are strong."
+  },
+  {
+   "q": "Buffers could be made from all of the following pairs EXCEPT:",
+   "o": [
+    "NH₃ and NH₄Cl",
+    "H₂CO₃ and NaHCO₃",
+    "HNO₃ and NaNO₃",
+    "CH₃COOH and CH₃COONa"
+   ],
+   "a": 2,
+   "e": "HNO₃ היא חומצה חזקה.",
+   "eEn": "HNO₃ is a strong acid."
+  },
+  {
+   "q": "A buffer resists changes in pH because it contains:",
+   "o": [
+    "A strong acid and a strong base",
+    "A weak acid and its conjugate base",
+    "Only water",
+    "Only a strong acid"
+   ],
+   "a": 1,
+   "e": "החומצה מנטרלת בסיס שמוסיפים, והבסיס המצומד מנטרל חומצה.",
+   "eEn": "The acid neutralizes added base, and the conjugate base neutralizes added acid."
+  },
+  {
+   "q": "The pKa of acetic acid is 4.75. What is the pH of a buffer with [acid] = 0.20 M and [salt] = 2.0 M?",
+   "o": [
+    "5.75",
+    "7.00",
+    "3.75",
+    "4.75"
+   ],
+   "a": 0,
+   "e": "pH = 4.75 + log(2.0/0.2) = 4.75 + 1 = 5.75.",
+   "eEn": "pH = 4.75 + log(2.0/0.2) = 4.75 + 1 = 5.75."
+  },
+  {
+   "q": "What is the pH of a buffer that is 0.05 M benzoic acid and 0.15 M sodium benzoate? (Ka = 6.5 × 10⁻⁵)",
+   "o": [
+    "5.19",
+    "4.66",
+    "3.71",
+    "4.19"
+   ],
+   "a": 1,
+   "e": "pKa = 4.19; ‏pH = 4.19 + log 3 = 4.19 + 0.48 = 4.66.",
+   "eEn": "pKa = 4.19; pH = 4.19 + log 3 = 4.19 + 0.48 = 4.66."
+  },
+  {
+   "q": "What concentration of formic acid is needed with 0.90 M sodium formate to make a buffer of pH 4.78? (Ka = 1.8 × 10⁻⁴)",
+   "o": [
+    "0.083 M",
+    "0.17 M",
+    "9.8 M",
+    "0.041 M"
+   ],
+   "a": 0,
+   "e": "pKa = 3.745; ‏log(0.9/[acid]) = 1.035 ← ‏[acid] = 0.9/10¹·⁰³⁵ = 0.083 M.",
+   "eEn": "pKa = 3.745; log(0.9/[acid]) = 1.035 → [acid] = 0.9/10¹·⁰³⁵ = 0.083 M."
+  },
+  {
+   "q": "When [conjugate base] = [weak acid] in a buffer:",
+   "o": [
+    "pH = pKa",
+    "pH = 2 × pKa",
+    "pH = 7",
+    "pH = 14 − pKa"
+   ],
+   "a": 0,
+   "e": "log 1 = 0, ולכן pH = pKa.",
+   "eEn": "log 1 = 0, so pH = pKa."
+  },
+  {
+   "q": "The effective range of a buffer is:",
+   "o": [
+    "pKa ± 1",
+    "pKa ± 3",
+    "pH 6–8 only",
+    "pKa ± 0.1"
+   ],
+   "a": 0,
+   "e": "מעבר לזה היחס בין הרכיבים גדול מפי 10 והבופר לא יעיל.",
+   "eEn": "Beyond that the ratio of components exceeds 10× and the buffer is ineffective."
+  },
+  {
+   "q": "Buffer capacity increases when:",
+   "o": [
+    "The acid and base concentrations are very different",
+    "The solution is diluted",
+    "The acid and base concentrations are more equal and higher",
+    "A strong acid is added"
+   ],
+   "a": 2,
+   "e": "יותר חומר ויחס מאוזן ← אפשר לנטרל יותר.",
+   "eEn": "More material and a balanced ratio → can neutralize more."
+  },
+  {
+   "q": "Blood pH is maintained mainly by the:",
+   "o": [
+    "Acetate buffer",
+    "Ammonia buffer",
+    "Carbonic acid–bicarbonate buffer",
+    "Phosphate buffer"
+   ],
+   "a": 2,
+   "e": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H₃O⁺.",
+   "eEn": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H₃O⁺."
+  },
+  {
+   "q": "The normal pH range of human blood is:",
+   "o": [
+    "7.6–7.8",
+    "7.0–7.2",
+    "7.35–7.45",
+    "6.8–7.0"
+   ],
+   "a": 2,
+   "e": "מעט בסיסי, ≈7.4.",
+   "eEn": "Slightly basic, ≈7.4."
+  },
+  {
+   "q": "Hypoventilation due to emphysema leads to:",
+   "o": [
+    "Respiratory alkalosis",
+    "Metabolic acidosis",
+    "Respiratory acidosis",
+    "Metabolic alkalosis"
+   ],
+   "a": 2,
+   "e": "CO₂ מצטבר ← שיווי המשקל זז ימינה ← יותר H₃O⁺.",
+   "eEn": "CO₂ builds up → equilibrium shifts right → more H₃O⁺."
+  },
+  {
+   "q": "Hyperventilation caused by anxiety leads to:",
+   "o": [
+    "Metabolic acidosis",
+    "Respiratory acidosis",
+    "Metabolic alkalosis",
+    "Respiratory alkalosis"
+   ],
+   "a": 3,
+   "e": "יותר מדי CO₂ נפלט ← שיווי המשקל זז שמאלה ← פחות H₃O⁺.",
+   "eEn": "Too much CO₂ is exhaled → equilibrium shifts left → less H₃O⁺."
+  },
+  {
+   "q": "Prolonged vomiting can cause:",
+   "o": [
+    "Respiratory alkalosis",
+    "Metabolic alkalosis",
+    "Metabolic acidosis",
+    "Respiratory acidosis"
+   ],
+   "a": 1,
+   "e": "רמת HCO₃⁻ בדם גבוהה מהרגיל.",
+   "eEn": "Blood HCO₃⁻ is higher than normal."
+  },
+  {
+   "q": "Severe diarrhea or severe diabetes can cause:",
+   "o": [
+    "Respiratory acidosis",
+    "Metabolic acidosis",
+    "Respiratory alkalosis",
+    "Metabolic alkalosis"
+   ],
+   "a": 1,
+   "e": "HCO₃⁻ נמוך מהרגיל. גם lactic acid אחרי מאמץ גורם ל-metabolic acidosis זמני.",
+   "eEn": "HCO₃⁻ is lower than normal. Lactic acid after exercise also causes temporary metabolic acidosis."
+  },
+  {
+   "q": "Which body fluid has the lowest pH?",
+   "o": [
+    "Gastric juice",
+    "Urine",
+    "Saliva",
+    "Pancreatic juice"
+   ],
+   "a": 0,
+   "e": "מיץ הקיבה: 1.6–1.8.",
+   "eEn": "Gastric juice: 1.6–1.8."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "איזו הפרעה?",
+    "bins": {
+     "ra": "Respiratory acidosis",
+     "rl": "Respiratory alkalosis",
+     "ma": "Metabolic acidosis",
+     "ml": "Metabolic alkalosis"
+    },
+    "items": [
+     [
+      "Emphysema / asthma (hypoventilation)",
+      "ra"
+     ],
+     [
+      "Anxiety or hysteria (hyperventilation)",
+      "rl"
+     ],
+     [
+      "High fever with rapid breathing",
+      "rl"
+     ],
+     [
+      "Severe diarrhea",
+      "ma"
+     ],
+     [
+      "Severe diabetes",
+      "ma"
+     ],
+     [
+      "Lactic acid after strenuous exercise",
+      "ma"
+     ],
+     [
+      "Prolonged vomiting",
+      "ml"
+     ],
+     [
+      "High blood CO₂",
+      "ra"
+     ],
+     [
+      "Low blood HCO₃⁻",
+      "ma"
+     ],
+     [
+      "High blood HCO₃⁻",
+      "ml"
+     ]
+    ]
+   },
+   {
+    "t": "בופר או לא?",
+    "bins": {
+     "y": "בופר",
+     "n": "לא בופר"
+    },
+    "items": [
+     [
+      "CH₃COOH + CH₃COONa",
+      "y"
+     ],
+     [
+      "NH₃ + NH₄Cl",
+      "y"
+     ],
+     [
+      "HCN + KCN",
+      "y"
+     ],
+     [
+      "H₂CO₃ + NaHCO₃",
+      "y"
+     ],
+     [
+      "HCl + NaCl",
+      "n",
+      "HCl חזקה."
+     ],
+     [
+      "HNO₃ + NaNO₃",
+      "n"
+     ],
+     [
+      "CH₃COOH alone",
+      "n"
+     ],
+     [
+      "KCN alone",
+      "n"
+     ]
+    ]
+   }
+  ]
+ }
+}

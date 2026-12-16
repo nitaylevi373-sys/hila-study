@@ -1,0 +1,399 @@
+{
+ "id": "kinetics",
+ "subject": "chem",
+ "group": "chem",
+ "title": "קינטיקה כימית",
+ "en": "5.2 Chemical Kinetics",
+ "summary": "\n<h3>קצב תגובה</h3>\n<p><b>Reaction rate</b> הוא השינוי בריכוז ליחידת זמן, ביחידות <b>M/s</b>. הקצב <b>תמיד חיובי</b>.</p>\n<div class=\"formula\">aA + bB → cC + dD<br>Rate = −(1/a)Δ[A]/Δt = −(1/b)Δ[B]/Δt = (1/c)Δ[C]/Δt = (1/d)Δ[D]/Δt</div>\n<ul>\n<li><b>מינוס</b> למגיבים (הם נעלמים), פלוס לתוצרים.</li>\n<li>מחלקים <b>במקדם הסטוכיומטרי</b>, וכך הקצב יוצא אותו מספר לכל חומר.</li>\n<li><b>Instantaneous rate</b>: השיפוע של גרף הריכוז מול הזמן בנקודה. בדרך כלל הקצב יורד עם הזמן.</li>\n</ul>\n<div class=\"tip\">דוגמה: 2CH₄ + 3O₂ → 2CO₂ + 4H₂O. ‏O₂ נצרך בקצב 0.400. קצב יצירת H₂O = 0.400 × 4/3 = <b>0.533</b>.<br>דוגמה: 2HBr → H₂ + Br₂. ‏HBr נעלם בקצב 0.140, אז קצב התגובה = 0.140/2 = <b>0.070</b>.</div>\n\n<h3>חוק הקצב (Rate law)</h3>\n<div class=\"formula\">Rate = k[A]ᵐ[B]ⁿ        overall order = m + n</div>\n<ul>\n<li><b>k</b> הוא קבוע הקצב. הוא תלוי <b>בטמפרטורה</b> (ובזרז), <b>לא בריכוזים</b>.</li>\n<li>הסדרים <b>נקבעים בניסוי</b> ואין להם קשר למקדמים במשוואה.</li>\n<li>[A] בלי חזקה פירושו [A]¹.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>סדר</th><th>חוק</th><th>התנהגות</th><th>אם מכפילים את [A] פי x</th></tr>\n<tr><td>0</td><td>Rate = k</td><td>קצב קבוע</td><td>לא משתנה</td></tr>\n<tr><td>1</td><td>Rate = k[A]</td><td>מאט עם הזמן</td><td>פי x</td></tr>\n<tr><td>2</td><td>Rate = k[A]²</td><td>מאט מהר יותר</td><td>פי x²</td></tr></table></div>\n<div class=\"tip\">באופן כללי: אם [B] גדל פי x ו-rate ∝ [B]ⁿ, אז הקצב גדל פי xⁿ. למשל k[A][B]³ עם [B] כפול: 2³ = <b>8</b>.</div>\n\n<h3>תורת ההתנגשויות (Collision theory)</h3>\n<ol>\n<li>הקצב פרופורציונלי למספר ההתנגשויות: ריכוז גבוה יותר נותן יותר התנגשויות.</li>\n<li>ההתנגשות צריכה להיות <b>בכיוון הנכון</b> (orientation).</li>\n<li>ההתנגשות צריכה <b>אנרגיה ≥ Ea</b> (activation energy).</li>\n</ol>\n<ul>\n<li>Ea גבוהה: תגובה <b>איטית</b>. Ea נמוכה: תגובה <b>מהירה</b>.</li>\n<li><b>חימום</b> מעלה את האנרגיה הממוצעת, ולכן יותר חלקיקים עוברים את Ea. <b>החימום לא משנה את Ea!</b></li>\n</ul>\n\n<h3>דיאגרמות אנרגיה</h3>\n<ul>\n<li>אקסו או אנדו נקבע <b>רק לפי ΔH</b>, ההפרש בין התוצרים למגיבים. ל-Ea אין קשר לזה.</li>\n<li>המהירות נקבעת <b>לפי Ea</b>: ככל שהיא נמוכה יותר, התגובה מהירה יותר.</li>\n<li><b>Transition state</b>: נקודת השיא בגרף. החומר שנוצר בה הוא <b>activated complex</b>, תיאורטי, אנרגטי מאוד ולא יציב.</li>\n</ul>\n<div class=\"formula\">Ea(reverse) = Ea(forward) − ΔH</div>\n<div class=\"tip\">דוגמה: Ea קדמית 25 ו-ΔH = −95, אז Ea הפוכה = 25 − (−95) = <b>120 kJ/mol</b>.</div>\n\n<h3>זרזים (Catalysts)</h3>\n<ul>\n<li>משנים את הקצב <b>בלי להיצרך</b>. הם משתתפים בתגובה וחוזרים בסופה.</li>\n<li><b>Positive catalyst</b> מוריד את Ea. <b>Negative catalyst (inhibitor)</b> מאט את התגובה.</li>\n<li>משנים את <b>מנגנון</b> התגובה.</li>\n<li>מאיצים <b>את שני הכיוונים</b>, קדמי והפוך.</li>\n</ul>\n\n<h3>4 גורמים שמשפיעים על הקצב</h3>\n<p>ריכוז · טמפרטורה · זרז · שטח פנים (מגע גדול יותר נותן יותר התנגשויות).</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>לא לשכוח את המינוס למגיבים ואת החלוקה במקדם.</li>\n<li>סדר התגובה לא קשור למקדמים.</li>\n<li>טמפרטורה משנה את k, ולא את Ea. ריכוזים משנים את הקצב, ולא את k.</li>\n<li>זרז מאיץ גם את התגובה ההפוכה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Reaction rate</h3>\n<p><b>Reaction rate</b> is the change in concentration per unit time, in <b>M/s</b>. The rate is <b>always positive</b>.</p>\n<div class=\"formula\">aA + bB → cC + dD<br>Rate = −(1/a)Δ[A]/Δt = −(1/b)Δ[B]/Δt = (1/c)Δ[C]/Δt = (1/d)Δ[D]/Δt</div>\n<ul>\n<li><b>Minus</b> for reactants (they disappear), plus for products.</li>\n<li>Divide by the <b>stoichiometric coefficient</b>, so the rate comes out the same for every substance.</li>\n<li><b>Instantaneous rate</b>: the slope of the concentration–time graph at a point. Usually the rate decreases over time.</li>\n</ul>\n<div class=\"tip\">Example: 2CH₄ + 3O₂ → 2CO₂ + 4H₂O. O₂ is consumed at 0.400. Rate of H₂O formation = 0.400 × 4/3 = <b>0.533</b>.<br>Example: 2HBr → H₂ + Br₂. HBr disappears at 0.140, so the reaction rate = 0.140/2 = <b>0.070</b>.</div>\n\n<h3>The rate law</h3>\n<div class=\"formula\">Rate = k[A]ᵐ[B]ⁿ        overall order = m + n</div>\n<ul>\n<li><b>k</b> is the rate constant. It depends on <b>temperature</b> (and a catalyst), <b>not on concentrations</b>.</li>\n<li>Orders are <b>determined experimentally</b> and have nothing to do with the coefficients in the equation.</li>\n<li>[A] with no exponent means [A]¹.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Order</th><th>Law</th><th>Behavior</th><th>If [A] is multiplied by x</th></tr>\n<tr><td>0</td><td>Rate = k</td><td>Constant rate</td><td>No change</td></tr>\n<tr><td>1</td><td>Rate = k[A]</td><td>Slows over time</td><td>×x</td></tr>\n<tr><td>2</td><td>Rate = k[A]²</td><td>Slows faster</td><td>×x²</td></tr></table></div>\n<div class=\"tip\">In general: if [B] increases by x and rate ∝ [B]ⁿ, the rate increases by xⁿ. E.g. k[A][B]³ with [B] doubled: 2³ = <b>8</b>.</div>\n\n<h3>Collision theory</h3>\n<ol>\n<li>The rate is proportional to the number of collisions: higher concentration gives more collisions.</li>\n<li>The collision must have the <b>correct orientation</b>.</li>\n<li>The collision must have <b>energy ≥ Ea</b> (activation energy).</li>\n</ol>\n<ul>\n<li>High Ea: <b>slow</b> reaction. Low Ea: <b>fast</b> reaction.</li>\n<li><b>Heating</b> raises the average energy, so more particles exceed Ea. <b>Heating does not change Ea!</b></li>\n</ul>\n\n<h3>Energy diagrams</h3>\n<ul>\n<li>Exo or endo is determined <b>only by ΔH</b>, the difference between products and reactants. Ea has nothing to do with it.</li>\n<li>Speed is determined <b>by Ea</b>: the lower it is, the faster the reaction.</li>\n<li><b>Transition state</b>: the peak of the graph. The species formed there is the <b>activated complex</b> – theoretical, very energetic and unstable.</li>\n</ul>\n<div class=\"formula\">Ea(reverse) = Ea(forward) − ΔH</div>\n<div class=\"tip\">Example: forward Ea 25 and ΔH = −95, so reverse Ea = 25 − (−95) = <b>120 kJ/mol</b>.</div>\n\n<h3>Catalysts</h3>\n<ul>\n<li>Change the rate <b>without being consumed</b>. They take part in the reaction and are regenerated at the end.</li>\n<li>A <b>positive catalyst</b> lowers Ea. A <b>negative catalyst (inhibitor)</b> slows the reaction.</li>\n<li>They change the reaction <b>mechanism</b>.</li>\n<li>They speed up <b>both directions</b>, forward and reverse.</li>\n</ul>\n\n<h3>4 factors that affect rate</h3>\n<p>Concentration · temperature · catalyst · surface area (more contact gives more collisions).</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Don’t forget the minus for reactants and dividing by the coefficient.</li>\n<li>Reaction order is not related to the coefficients.</li>\n<li>Temperature changes k, not Ea. Concentrations change the rate, not k.</li>\n<li>A catalyst also speeds up the reverse reaction.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Reaction rate",
+   "Change in concentration per unit time; M/s; always positive"
+  ],
+  [
+   "Rate for aA + bB → cC + dD",
+   "Rate = −(1/a)Δ[A]/Δt = −(1/b)Δ[B]/Δt = (1/c)Δ[C]/Δt = (1/d)Δ[D]/Δt"
+  ],
+  [
+   "Instantaneous rate",
+   "Slope of the concentration–time curve at a given point"
+  ],
+  [
+   "Rate law",
+   "Rate = k[A]ᵐ[B]ⁿ\nk = rate constant; m, n = reaction orders"
+  ],
+  [
+   "Zero / First / Second order",
+   "Zero: rate constant\nFirst: slows with time\nSecond: slows even faster"
+  ],
+  [
+   "Overall reaction order",
+   "Sum of the exponents (m + n)"
+  ],
+  [
+   "Are orders related to coefficients?",
+   "NO – they are determined experimentally"
+  ],
+  [
+   "What changes k?",
+   "Temperature (and a catalyst) – NOT concentrations"
+  ],
+  [
+   "Collision theory – 3 conditions",
+   "1) Collision  2) Correct orientation  3) Energy ≥ Ea"
+  ],
+  [
+   "Activation energy (Ea)",
+   "Minimum energy needed to form product in a collision; high Ea → slow"
+  ],
+  [
+   "Why does heating speed up reactions?",
+   "More particles have energy above Ea (Ea itself does NOT change)"
+  ],
+  [
+   "Exo/endo in an energy diagram",
+   "Depends only on ΔH (products vs. reactants) – not on Ea"
+  ],
+  [
+   "Ea of the reverse reaction",
+   "Ea(reverse) = Ea(forward) − ΔH"
+  ],
+  [
+   "Activated complex",
+   "Unstable, high-energy species at the transition state"
+  ],
+  [
+   "Catalyst",
+   "Lowers Ea, changes mechanism, not consumed, speeds up BOTH directions"
+  ],
+  [
+   "4 factors affecting rate",
+   "Concentration, temperature, catalyst, surface area"
+  ],
+  [
+   "Rate ∝ [X]ⁿ and [X] is multiplied by x",
+   "Rate is multiplied by xⁿ"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which expression is NOT a valid expression for the average rate of:\n4NH₃ + 7O₂ → 4NO₂ + 6H₂O",
+   "o": [
+    "−(1/7) Δ[O₂]/Δt",
+    "(1/4) Δ[NO₂]/Δt",
+    "(1/4) Δ[NH₃]/Δt",
+    "(1/6) Δ[H₂O]/Δt"
+   ],
+   "a": 2,
+   "e": "NH₃ הוא מגיב, אז חסר סימן מינוס: ‏−(1/4)Δ[NH₃]/Δt.",
+   "eEn": "NH₃ is a reactant, so it is missing a minus sign: −(1/4)Δ[NH₃]/Δt."
+  },
+  {
+   "q": "2CH₄(g) + 3O₂(g) → 2CO₂(g) + 4H₂O(g)\nO₂ is consumed at 0.400 mol L⁻¹s⁻¹. What is the rate of formation of H₂O?",
+   "o": [
+    "0.300 mol L⁻¹s⁻¹",
+    "0.400 mol L⁻¹s⁻¹",
+    "0.533 mol L⁻¹s⁻¹",
+    "0.800 mol L⁻¹s⁻¹"
+   ],
+   "a": 2,
+   "e": "על כל 3 מול O₂ נוצרים 4 מול H₂O, ולכן 0.400 × 4/3 = 0.533.",
+   "eEn": "For every 3 mol O₂, 4 mol H₂O form, so 0.400 × 4/3 = 0.533."
+  },
+  {
+   "q": "2HBr(g) → H₂(g) + Br₂(g)\nHBr disappears at 0.140 M/s. The rate of reaction is:",
+   "o": [
+    "0.280 M/s",
+    "0.140 M/s",
+    "0.0700 M/s",
+    "0.0196 M/s"
+   ],
+   "a": 2,
+   "e": "מחלקים במקדם: 0.140 / 2 = 0.0700 M/s.",
+   "eEn": "Divide by the coefficient: 0.140 / 2 = 0.0700 M/s."
+  },
+  {
+   "q": "For the reaction A + 3B → 2C, Δ[C]/Δt may also be expressed as:",
+   "o": [
+    "Δ[A]/Δt",
+    "−(3/2) Δ[B]/Δt",
+    "−(2/3) Δ[B]/Δt",
+    "−(1/2) Δ[A]/Δt"
+   ],
+   "a": 2,
+   "e": "מההגדרה: −Δ[A]/Δt = −(1/3)Δ[B]/Δt = (1/2)Δ[C]/Δt. לכן Δ[C]/Δt = −(2/3)Δ[B]/Δt.",
+   "eEn": "By definition: −Δ[A]/Δt = −(1/3)Δ[B]/Δt = (1/2)Δ[C]/Δt. So Δ[C]/Δt = −(2/3)Δ[B]/Δt."
+  },
+  {
+   "q": "A reaction has the rate law rate = k[A][B]². The overall order is:",
+   "o": [
+    "1st",
+    "2nd",
+    "3rd",
+    "4th"
+   ],
+   "a": 2,
+   "e": "סכום החזקות: 1 + 2 = 3. ‏[A] בלי חזקה הוא [A]¹, לא [A]⁰.",
+   "eEn": "Sum of exponents: 1 + 2 = 3. [A] with no exponent is [A]¹, not [A]⁰."
+  },
+  {
+   "q": "A + 2B + C → D + 2E is first order in A, first order in B and second order in C. The rate law is:",
+   "o": [
+    "rate = k[A][B][C]²",
+    "rate = k[A][B]²[C]",
+    "rate = k[A][2B][C]",
+    "rate = [A][B][C]²"
+   ],
+   "a": 0,
+   "e": "החזקות הן הסדרים שנמדדו, לא המקדמים. ולא לשכוח את k.",
+   "eEn": "The exponents are the measured orders, not the coefficients. And don’t forget k."
+  },
+  {
+   "q": "rate = k[A][B]³. If [B] is doubled while [A] is unchanged, the rate increases by a factor of:",
+   "o": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "a": 3,
+   "e": "2³ = 8.",
+   "eEn": "2³ = 8."
+  },
+  {
+   "q": "A reaction is zero order in A. Tripling [A] will make the rate:",
+   "o": [
+    "remain constant",
+    "triple",
+    "increase 9-fold",
+    "increase 27-fold"
+   ],
+   "a": 0,
+   "e": "בסדר אפס הקצב לא תלוי בכלל ב-[A].",
+   "eEn": "In zero order the rate does not depend on [A] at all."
+  },
+  {
+   "q": "rate = k[A]². If [A] is tripled, the rate:",
+   "o": [
+    "triples",
+    "increases 6-fold",
+    "increases 9-fold",
+    "stays the same"
+   ],
+   "a": 2,
+   "e": "3² = 9.",
+   "eEn": "3² = 9."
+  },
+  {
+   "q": "For a reaction with rate = k[A]²[B], which change affects the value of k?",
+   "o": [
+    "Increasing the temperature",
+    "Changing [A]",
+    "Changing [B]",
+    "Changing [C]"
+   ],
+   "a": 0,
+   "e": "ריכוזים משנים את הקצב, אבל לא את k.",
+   "eEn": "Concentrations change the rate, but not k."
+  },
+  {
+   "q": "The rate of a reaction increases with temperature because:",
+   "o": [
+    "The activation energy increases",
+    "The activation energy decreases",
+    "More reactant molecules are present",
+    "Molecules move faster, collide more often, and more collisions are effective"
+   ],
+   "a": 3,
+   "e": "הטמפרטורה לא משנה את Ea, אבל יותר מולקולות עוברות אותה.",
+   "eEn": "Temperature does not change Ea, but more molecules get over it."
+  },
+  {
+   "q": "The forward Ea is 25 kJ/mol and ΔH = −95 kJ/mol. What is Ea for the reverse reaction?",
+   "o": [
+    "70 kJ/mol",
+    "95 kJ/mol",
+    "120 kJ/mol",
+    "−70 kJ/mol"
+   ],
+   "a": 2,
+   "e": "לפי Ea(reverse) = Ea(forward) − ΔH: ‏25 − (−95) = 120 kJ/mol.",
+   "eEn": "Ea(reverse) = Ea(forward) − ΔH: 25 − (−95) = 120 kJ/mol."
+  },
+  {
+   "q": "The forward Ea is 80 kJ/mol and ΔH = +30 kJ/mol. Ea for the reverse reaction is:",
+   "o": [
+    "110 kJ/mol",
+    "50 kJ/mol",
+    "30 kJ/mol",
+    "80 kJ/mol"
+   ],
+   "a": 1,
+   "e": "80 − 30 = 50. בתגובה אנדותרמית ה-Ea של התגובה ההפוכה קטנה מזו של הקדמית.",
+   "eEn": "80 − 30 = 50. In an endothermic reaction the reverse Ea is smaller than the forward one."
+  },
+  {
+   "q": "Which statement about catalysts is FALSE?",
+   "o": [
+    "A catalyst increases the forward rate but does not change the reverse rate",
+    "A catalyst changes the reaction mechanism",
+    "A catalyst changes the activation energy",
+    "A catalyst may be altered but is always regenerated"
+   ],
+   "a": 0,
+   "e": "זרז מוריד את האנרגיה של מצב המעבר, ולכן מאיץ את שני הכיוונים.",
+   "eEn": "A catalyst lowers the energy of the transition state, so it speeds up both directions."
+  },
+  {
+   "q": "In an energy diagram, whether a reaction is exothermic or endothermic depends on:",
+   "o": [
+    "The height of the activation energy",
+    "The energy difference between products and reactants",
+    "The presence of a catalyst",
+    "The reaction order"
+   ],
+   "a": 1,
+   "e": "רק ΔH קובע אם התגובה אקסו או אנדו. Ea קובעת את המהירות.",
+   "eEn": "Only ΔH determines whether the reaction is exo or endo. Ea determines the speed."
+  },
+  {
+   "q": "Reaction A has a higher activation energy than reaction B (same temperature). Therefore:",
+   "o": [
+    "A is faster than B",
+    "A is slower than B",
+    "A is more exothermic than B",
+    "A has a larger ΔH than B"
+   ],
+   "a": 1,
+   "e": "Ea גבוהה פירושה פחות התנגשויות אפקטיביות. אין לזה קשר ל-ΔH.",
+   "eEn": "Higher Ea means fewer effective collisions. It has nothing to do with ΔH."
+  },
+  {
+   "q": "Which is NOT one of the four factors that affect reaction rate?",
+   "o": [
+    "Surface area",
+    "Temperature",
+    "Catalyst",
+    "The value of ΔH"
+   ],
+   "a": 3,
+   "e": "ארבעת הגורמים: ריכוז, טמפרטורה, זרז ושטח פנים.",
+   "eEn": "The four factors: concentration, temperature, catalyst and surface area."
+  },
+  {
+   "q": "A + B → C. [A] drops from 1.0 M to 0 M in 45 s. The average rate is:",
+   "o": [
+    "0.0222 M/s",
+    "0.0444 M/s",
+    "0.178 M/s",
+    "45 M/s"
+   ],
+   "a": 0,
+   "e": "הקצב: −(0 − 1) / 45 = 0.0222 M/s.",
+   "eEn": "Rate: −(0 − 1) / 45 = 0.0222 M/s."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מה קורה לקצב התגובה?",
+    "bins": {
+     "up": "עולה",
+     "dn": "יורד",
+     "no": "לא משתנה"
+    },
+    "items": [
+     [
+      "Raising the temperature",
+      "up"
+     ],
+     [
+      "Adding a catalyst",
+      "up"
+     ],
+     [
+      "Raising [A] when Rate = k[A]",
+      "up"
+     ],
+     [
+      "Lowering the temperature",
+      "dn"
+     ],
+     [
+      "Lowering [A] when Rate = k[A]²",
+      "dn"
+     ],
+     [
+      "Raising [A] when Rate = k (zero order)",
+      "no"
+     ]
+    ]
+   },
+   {
+    "t": "מכפילים את [A]. פי כמה גדל הקצב?",
+    "bins": {
+     "x1": "×1",
+     "x2": "×2",
+     "x4": "×4",
+     "x8": "×8"
+    },
+    "items": [
+     [
+      "Rate = k",
+      "x1"
+     ],
+     [
+      "Rate = k[A]",
+      "x2"
+     ],
+     [
+      "Rate = k[A]²",
+      "x4"
+     ],
+     [
+      "Rate = k[A][B]",
+      "x2"
+     ],
+     [
+      "Rate = k[A]³",
+      "x8"
+     ],
+     [
+      "Rate = k[B]²",
+      "x1"
+     ],
+     [
+      "Rate = k[A]²[B]",
+      "x4"
+     ]
+    ]
+   },
+   {
+    "t": "האם k משתנה?",
+    "bins": {
+     "y": "k משתנה",
+     "n": "k לא משתנה"
+    },
+    "items": [
+     [
+      "Changing the temperature",
+      "y"
+     ],
+     [
+      "Adding a catalyst",
+      "y"
+     ],
+     [
+      "Changing reactant concentrations",
+      "n"
+     ],
+     [
+      "Letting the reaction run longer",
+      "n"
+     ]
+    ]
+   }
+  ]
+ }
+}

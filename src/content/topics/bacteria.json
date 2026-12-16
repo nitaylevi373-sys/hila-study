@@ -1,0 +1,486 @@
+{
+ "id": "bacteria",
+ "subject": "bio",
+ "group": "micro",
+ "title": "חיידקים",
+ "en": "3.2 Bacteria",
+ "summary": "\n<h3>מבנה התא החיידקי</h3>\n<ul>\n<li>חיידקים = אחד מ-3 ה-domains; <b>פרוקריוטים חד-תאיים</b>.</li>\n<li>תאים <b>קטנים מאוד</b>, <b>בלי</b> אברונים עטופי ממברנה (אין גרעין, אין מיטוכונדריה).</li>\n<li>יש להם <b>nucleoid</b> – אזור גרעיני שמכיל את ה-DNA (בלי ממברנה).</li>\n<li>יש <b>דופן תא</b>; חלקם מייצרים גם <b>capsule</b> רירית מסביב לדופן.</li>\n<li>רבים נעים בעזרת <b>flagella</b> מסתובבים.</li>\n</ul>\n\n<h3>צורות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>צורה</th><th>שם</th><th>בשרשרת</th></tr>\n<tr><td>כדור</td><td><b>cocci</b></td><td>streptococci</td></tr>\n<tr><td>מוט</td><td><b>bacilli</b></td><td>streptobacilli</td></tr>\n<tr><td>ספירלה</td><td>גמישה: <b>spirochete</b> · קשיחה: <b>spirillum</b> או <b>vibrio</b></td><td></td></tr></table></div>\n\n<h3>דופן התא וצביעת גראם</h3>\n<p>הדופן תומכת ושומרת על צורת התא. בנויה מ-<b>peptidoglycan</b> – פולימר של שני סוגי סוכרים שמחוברים בפוליפפטידים קצרים.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Gram-positive</th><th>Gram-negative</th></tr>\n<tr><td>מבנה</td><td>דופן <b>עבה מאוד</b>, בעיקר peptidoglycan</td><td>2 שכבות: peptidoglycan <b>דק</b> + <b>outer membrane</b> עבה (דומה לממברנת התא)</td></tr>\n<tr><td>צבע בצביעת גראם</td><td><b>כחול/סגול</b></td><td><b>אדום/ורוד</b></td></tr>\n<tr><td>טיפול</td><td><b>קל יותר</b> לטפל בהם</td><td>קשה יותר</td></tr></table></div>\n\n<h3>הגנום</h3>\n<ul>\n<li>DNA <b>דו-גדילי</b>, מולקולה <b>מעגלית אחת</b>.</li>\n<li><b>Plasmids</b> – מולקולות DNA מעגליות קטנות, <b>נפרדות</b> מה-DNA הראשי ומשתכפלות בנפרד.</li>\n<li>מכילים מעט גנים <b>לא חיוניים</b> שנותנים יתרון, למשל <b>עמידות לאנטיביוטיקה</b>. לפעמים משתלבים ב-DNA הראשי.</li>\n</ul>\n\n<h3>רבייה: Binary fission</h3>\n<ul>\n<li>רבייה <b>א-מינית</b>: תא אחד מתחלק לשני תאים <b>זהים</b>.</li>\n<li>קודם ה-DNA המעגלי משוכפל ושתי המולקולות נפרדות, ואז הממברנה והדופן \"נכנסות פנימה\" והתא מתפצל.</li>\n<li>מהיר מאוד: בתנאים אידאליים <b>פחות מ-20 דקות</b>. חיידק אחד יכול להפוך ל<b>יותר ממיליארד</b> תוך <b>10 שעות</b>.</li>\n</ul>\n\n<h3>העברת גנים</h3>\n<p>Binary fission לא יוצר שונות, אבל חיידקים מחליפים חומר גנטי:</p>\n<ul>\n<li><b>Vertical gene transfer</b> – מהורה לצאצא.</li>\n<li><b>Horizontal gene transfer</b> – לחיידק אחר שאינו צאצא. 3 דרכים:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>שיטה</th><th>מה קורה</th></tr>\n<tr><td><b>Transformation</b></td><td>התא קולט <b>DNA זר מהסביבה</b> (למשל מחיידק מת)</td></tr>\n<tr><td><b>Transduction</b></td><td><b>Bacteriophage</b> (וירוס) נושא בטעות גנים מחיידק אחד לחיידק אחר</td></tr>\n<tr><td><b>Conjugation</b></td><td><b>מגע ישיר</b> בין שני תאים דרך <b>sex pilus</b></td></tr></table></div>\n<p><b>Conjugation</b> תלוי ב-<b>conjugative plasmid</b> כמו <b>F plasmid</b> ב-E. coli: תא <b>F⁺</b> (תורם) מעביר את ה-F plasmid לתא <b>F⁻</b> (מקבל). ה-sex pilus של F⁺ נקשר ל-F⁻ ויוצר <b>conjugation bridge</b>; ה-plasmid משתכפל ועובר דרכו.</p>\n\n<h3>חיידקים ומחלות</h3>\n<ul>\n<li>במאה ה-19, בזכות <b>Louis Pasteur</b> ואחרים: <b>germ theory of disease</b>.</li>\n<li><b>Robert Koch</b> חקר את <b>anthrax</b> והציע <b>4 postulates</b> להוכחה שמיקרואורגניזם גורם למחלה:</li>\n</ul>\n<ol>\n<li>המיקרואורגניזם נמצא <b>בכל חולה</b> ו<b>לא</b> אצל בריאים.</li>\n<li>אפשר <b>לבודד</b> אותו ולגדל ב-<b>pure culture</b>.</li>\n<li>הדבקת מאכסן <b>בריא</b> בתרבית גורמת <b>לאותה מחלה</b>.</li>\n<li>אפשר לבודד <b>שוב</b> את אותו מיקרואורגניזם מהמאכסן החדש.</li>\n</ol>\n\n<h3>רעלנים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Endotoxins</th><th>Exotoxins</th></tr>\n<tr><td>מה זה</td><td><b>Lipopolysaccharides</b> – חלק מהשכבה החיצונית של דופן <b>gram-negative</b></td><td><b>חלבונים מסיסים</b> שהחיידק <b>מפריש</b></td></tr>\n<tr><td>מי מייצר</td><td>רק gram-negative</td><td>גם gram-positive וגם gram-negative</td></tr>\n<tr><td>השפעה</td><td><b>מקומית</b>, ליד הזיהום: חום, הקאות, שלשולים (salmonella, E. coli)</td><td>מתפשטים <b>בדם לכל הגוף</b>; כוללים רעלנים קטלניים: <b>botulinum</b>, <b>tetanus</b></td></tr></table></div>\n\n<h3>אנטיביוטיקה</h3>\n<ul>\n<li><b>Antimetabolites</b> – מפריעים למסלולים מטבוליים (למשל חוסמים סינתזת DNA).</li>\n<li>מעכבי <b>transcription/translation</b> – מעכבים סינתזת חלבון.</li>\n<li><b>Cell wall agents</b> – מונעים קשרים בין שרשראות peptidoglycan. דוגמה: <b>penicillin</b>. משפיע <b>רק על תאים שגדלים</b>.</li>\n<li><b>Cell membrane agents</b> – פוגעים בממברנה: מטבוליטים דולפים או מים נכנסים ← אובדן הומאוסטזיס.</li>\n</ul>\n<p>היעילות תלויה ב: <b>ריכוז</b> התרופה באזור, <b>pH</b> מקומי, ו<b>רגישות</b> הפתוגן. חיידק <b>עמיד</b> לא מושפע <b>בשום מינון</b>.</p>\n<p>מחלות חיידקיות לדוגמה: TB, botulism, pneumonia, chlamydia, cholera, salmonella, E. coli.</p>\n\n<div class=\"tip\">טריק: <b>P</b>ositive = <b>P</b>urple. <span dir=\"ltr\">Gram-negative = red/pink</span>.</div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Gram-positive = דופן peptidoglycan <b>עבה</b>, בלי outer membrane. Gram-negative = דק + outer membrane.</li>\n<li>Endotoxin = חלק מהדופן של gram-negative (לא מופרש). Exotoxin = חלבון מופרש.</li>\n<li>Transduction = דרך וירוס; Transformation = DNA מהסביבה; Conjugation = pilus ומגע.</li>\n<li>Plasmid = לא חיוני, משתכפל בנפרד.</li>\n<li>Penicillin פוגע רק בתאים שגדלים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Structure of the bacterial cell</h3>\n<ul>\n<li>Bacteria = one of the 3 domains; <b>unicellular prokaryotes</b>.</li>\n<li><b>Very small</b> cells, <b>without</b> membrane-bound organelles (no nucleus, no mitochondria).</li>\n<li>They have a <b>nucleoid</b> – a nuclear region containing the DNA (no membrane).</li>\n<li>They have a <b>cell wall</b>; some also make a mucous <b>capsule</b> around the wall.</li>\n<li>Many move with rotating <b>flagella</b>.</li>\n</ul>\n\n<h3>Shapes</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Shape</th><th>Name</th><th>In a chain</th></tr>\n<tr><td>Sphere</td><td><b>cocci</b></td><td>streptococci</td></tr>\n<tr><td>Rod</td><td><b>bacilli</b></td><td>streptobacilli</td></tr>\n<tr><td>Spiral</td><td>Flexible: <b>spirochete</b> · rigid: <b>spirillum</b> or <b>vibrio</b></td><td></td></tr></table></div>\n\n<h3>Cell wall and Gram staining</h3>\n<p>The wall supports the cell and keeps its shape. It is made of <b>peptidoglycan</b> – a polymer of two kinds of sugars linked by short polypeptides.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Gram-positive</th><th>Gram-negative</th></tr>\n<tr><td>Structure</td><td><b>Very thick</b> wall, mainly peptidoglycan</td><td>2 layers: <b>thin</b> peptidoglycan + a thick <b>outer membrane</b> (similar to the plasma membrane)</td></tr>\n<tr><td>Gram stain color</td><td><b>Blue/purple</b></td><td><b>Red/pink</b></td></tr>\n<tr><td>Treatment</td><td><b>Easier</b> to fight</td><td>Harder</td></tr></table></div>\n\n<h3>The genome</h3>\n<ul>\n<li><b>Double-stranded</b> DNA, a <b>single circular</b> molecule.</li>\n<li><b>Plasmids</b> – small circular DNA molecules, <b>separate</b> from the main DNA and replicated separately.</li>\n<li>They carry a few <b>non-essential</b> genes that give an advantage, such as <b>antibiotic resistance</b>. Sometimes they integrate into the main DNA.</li>\n</ul>\n\n<h3>Reproduction: binary fission</h3>\n<ul>\n<li><b>Asexual</b> reproduction: one cell divides into two <b>identical</b> cells.</li>\n<li>First the circular DNA is replicated and the two molecules separate, then the membrane and wall grow inward and the cell splits.</li>\n<li>Very fast: under ideal conditions <b>less than 20 minutes</b>. One bacterium can become <b>over a billion</b> in <b>10 hours</b>.</li>\n</ul>\n\n<h3>Gene transfer</h3>\n<p>Binary fission creates no variation, but bacteria exchange genetic material:</p>\n<ul>\n<li><b>Vertical gene transfer</b> – from parent to offspring.</li>\n<li><b>Horizontal gene transfer</b> – to another bacterium that is not its offspring. 3 ways:</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Method</th><th>What happens</th></tr>\n<tr><td><b>Transformation</b></td><td>The cell takes up <b>foreign DNA from the environment</b> (e.g. from a dead bacterium)</td></tr>\n<tr><td><b>Transduction</b></td><td>A <b>bacteriophage</b> (virus) accidentally carries genes from one bacterium to another</td></tr>\n<tr><td><b>Conjugation</b></td><td><b>Direct contact</b> between two cells via a <b>sex pilus</b></td></tr></table></div>\n<p><b>Conjugation</b> depends on a <b>conjugative plasmid</b> such as the <b>F plasmid</b> in E. coli: an <b>F⁺</b> cell (donor) transfers the F plasmid to an <b>F⁻</b> cell (recipient). The F⁺ sex pilus binds the F⁻ cell and forms a <b>conjugation bridge</b>; the plasmid replicates and passes through it.</p>\n\n<h3>Bacteria and disease</h3>\n<ul>\n<li>In the 19th century, thanks to <b>Louis Pasteur</b> and others: the <b>germ theory of disease</b>.</li>\n<li><b>Robert Koch</b> studied <b>anthrax</b> and proposed <b>4 postulates</b> to prove that a microorganism causes a disease:</li>\n</ul>\n<ol>\n<li>The microorganism is present <b>in every sick person</b> and <b>not</b> in healthy people.</li>\n<li>It can be <b>isolated</b> and grown in <b>pure culture</b>.</li>\n<li>Infecting a <b>healthy</b> host with the culture causes <b>the same disease</b>.</li>\n<li>The same microorganism can be isolated <b>again</b> from the new host.</li>\n</ol>\n\n<h3>Toxins</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Endotoxins</th><th>Exotoxins</th></tr>\n<tr><td>What</td><td><b>Lipopolysaccharides</b> – part of the outer layer of the <b>gram-negative</b> wall</td><td><b>Soluble proteins</b> that the bacterium <b>secretes</b></td></tr>\n<tr><td>Made by</td><td>Gram-negative only</td><td>Both gram-positive and gram-negative</td></tr>\n<tr><td>Effect</td><td><b>Local</b>, near the infection: fever, vomiting, diarrhea (salmonella, E. coli)</td><td>Spread <b>through the blood to the whole body</b>; include deadly toxins: <b>botulinum</b>, <b>tetanus</b></td></tr></table></div>\n\n<h3>Antibiotics</h3>\n<ul>\n<li><b>Antimetabolites</b> – interfere with metabolic pathways (e.g. block DNA synthesis).</li>\n<li><b>Transcription/translation</b> inhibitors – inhibit protein synthesis.</li>\n<li><b>Cell wall agents</b> – prevent linkages between peptidoglycan chains. Example: <b>penicillin</b>. Affects <b>only growing cells</b>.</li>\n<li><b>Cell membrane agents</b> – damage the membrane: metabolites leak out or water rushes in → loss of homeostasis.</li>\n</ul>\n<p>Effectiveness depends on: drug <b>concentration</b> at the site, local <b>pH</b>, and pathogen <b>susceptibility</b>. A <b>resistant</b> bacterium is not affected <b>at any dose</b>.</p>\n<p>Example bacterial diseases: TB, botulism, pneumonia, chlamydia, cholera, salmonella, E. coli.</p>\n\n<div class=\"tip\">Mnemonic: <b>P</b>ositive = <b>P</b>urple. Gram-negative = red/pink.</div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Gram-positive = <b>thick</b> peptidoglycan wall, no outer membrane. Gram-negative = thin + outer membrane.</li>\n<li>Endotoxin = part of the gram-negative wall (not secreted). Exotoxin = a secreted protein.</li>\n<li>Transduction = via a virus; transformation = DNA from the environment; conjugation = pilus and contact.</li>\n<li>Plasmid = non-essential, replicates separately.</li>\n<li>Penicillin harms only growing cells.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Bacteria – cell type",
+   "Unicellular prokaryotes – no membrane-enclosed organelles"
+  ],
+  [
+   "Nucleoid",
+   "Nuclear AREA (no membrane) that contains the bacterial DNA"
+  ],
+  [
+   "Capsule",
+   "Mucous layer some bacteria produce around the cell wall"
+  ],
+  [
+   "How do bacteria move?",
+   "Rotating flagella"
+  ],
+  [
+   "Cocci / Streptococci",
+   "Spherical bacteria / a chain of cocci"
+  ],
+  [
+   "Bacilli / Streptobacilli",
+   "Rod-shaped bacteria / a chain of bacilli"
+  ],
+  [
+   "Spirochete vs spirillum/vibrio",
+   "Spiral bacteria: spirochete = flexible; spirillum or vibrio = rigid"
+  ],
+  [
+   "Peptidoglycan",
+   "Bacterial cell-wall polymer: two types of sugars linked by short polypeptides"
+  ],
+  [
+   "Gram-positive wall",
+   "Very thick, mainly peptidoglycan → stains blue/purple"
+  ],
+  [
+   "Gram-negative wall",
+   "Thin peptidoglycan + thick outer membrane → stains red/pink"
+  ],
+  [
+   "Which gram type is easier to fight?",
+   "Gram-positive"
+  ],
+  [
+   "Bacterial genome",
+   "Double-stranded DNA, a single circular molecule"
+  ],
+  [
+   "Plasmids",
+   "Small circular DNA molecules, separate from the main DNA and replicate separately; few non-essential genes (e.g., antibiotic resistance)"
+  ],
+  [
+   "Binary fission",
+   "Asexual division of one cell into two identical cells"
+  ],
+  [
+   "Binary fission – speed",
+   "Under ideal conditions < 20 minutes; 1 bacterium → over 1 billion in 10 hours"
+  ],
+  [
+   "Vertical gene transfer",
+   "Genetic material passes from parent to offspring"
+  ],
+  [
+   "Horizontal gene transfer",
+   "Genetic material passes to another bacterium that is not its offspring"
+  ],
+  [
+   "Transformation",
+   "Cell takes up foreign DNA from the environment (e.g., from a dead bacterium)"
+  ],
+  [
+   "Transduction",
+   "A bacteriophage carries genes from one bacterium to another"
+  ],
+  [
+   "Conjugation",
+   "Direct contact between two cells; DNA (e.g., F plasmid) passes through a conjugation bridge"
+  ],
+  [
+   "F⁺ / F⁻ cells",
+   "F⁺ = donor (has the F plasmid); F⁻ = recipient"
+  ],
+  [
+   "Sex pilus",
+   "Hair-like extension of an F⁺ cell that binds an F⁻ cell and forms the conjugation bridge"
+  ],
+  [
+   "Germ theory of disease",
+   "19th century (Pasteur et al.): microorganisms can cause disease"
+  ],
+  [
+   "Robert Koch",
+   "Studied anthrax; proposed 4 postulates to prove a microbe causes a disease"
+  ],
+  [
+   "Koch postulate 1",
+   "Microbe present in every sick person and absent from healthy individuals"
+  ],
+  [
+   "Koch postulate 2",
+   "Microbe can be isolated and grown in pure culture"
+  ],
+  [
+   "Koch postulate 3",
+   "Cultured microbe causes the same disease in a healthy host"
+  ],
+  [
+   "Koch postulate 4",
+   "The same microbe can be isolated again from the new host"
+  ],
+  [
+   "Endotoxins",
+   "Lipopolysaccharides in the outer layer of the GRAM-NEGATIVE cell wall; local effect (fever, vomiting, diarrhea)"
+  ],
+  [
+   "Exotoxins",
+   "Soluble PROTEINS secreted by gram+ and gram− bacteria; spread through the blood (e.g., botulinum, tetanus)"
+  ],
+  [
+   "Antimetabolites",
+   "Antibiotics that interfere with metabolic pathways (e.g., block DNA synthesis)"
+  ],
+  [
+   "Cell wall agents",
+   "Prevent linkages between peptidoglycan strands (e.g., penicillin); affect only growing cells"
+  ],
+  [
+   "Cell membrane agents",
+   "Damage the membrane → metabolites leak out / water moves in → loss of homeostasis"
+  ],
+  [
+   "Antibiotic effectiveness depends on…",
+   "Drug concentration at the site, local pH, susceptibility of the pathogen"
+  ],
+  [
+   "Antibiotic-resistant bacteria",
+   "Not affected by the antibiotic regardless of the dose"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which structure is found in a bacterial cell?",
+   "o": [
+    "Endoplasmic reticulum",
+    "Nucleoid",
+    "Nucleus",
+    "Mitochondria"
+   ],
+   "a": 1,
+   "e": "לחיידקים אין אברונים עם ממברנה. ה-DNA נמצא באזור שנקרא nucleoid.",
+   "eEn": "Bacteria have no membrane-bound organelles. The DNA is in a region called the nucleoid."
+  },
+  {
+   "q": "Rod-shaped bacteria are called:",
+   "o": [
+    "Spirochetes",
+    "Vibrio",
+    "Bacilli",
+    "Cocci"
+   ],
+   "a": 2,
+   "e": "Bacilli = מוטות; cocci = כדורים; spirochete = ספירלה גמישה.",
+   "eEn": "Bacilli = rods; cocci = spheres; spirochete = flexible spiral."
+  },
+  {
+   "q": "A rigid spiral-shaped bacterium is called:",
+   "o": [
+    "Spirillum",
+    "Bacillus",
+    "Streptococcus",
+    "Spirochete"
+   ],
+   "a": 0,
+   "e": "ספירלה קשיחה = spirillum או vibrio. ספירלה גמישה = spirochete.",
+   "eEn": "Rigid spiral = spirillum or vibrio. Flexible spiral = spirochete."
+  },
+  {
+   "q": "The bacterial cell wall is made of:",
+   "o": [
+    "Phospholipids only",
+    "Cellulose",
+    "Chitin",
+    "Peptidoglycan"
+   ],
+   "a": 3,
+   "e": "Peptidoglycan = סוכרים שמחוברים בפוליפפטידים קצרים. כיטין זה בפטריות.",
+   "eEn": "Peptidoglycan = sugars linked by short polypeptides. Chitin is in fungi."
+  },
+  {
+   "q": "Gram-negative bacteria:",
+   "o": [
+    "Have a very thick peptidoglycan wall",
+    "Are easier to fight than gram-positive bacteria",
+    "Stain blue/purple",
+    "Have a thin peptidoglycan layer and an outer membrane"
+   ],
+   "a": 3,
+   "e": "Gram-negative: שכבת peptidoglycan דקה + outer membrane, נצבעים אדום/ורוד.",
+   "eEn": "Gram-negative: thin peptidoglycan layer + outer membrane, stain red/pink."
+  },
+  {
+   "q": "After Gram staining, gram-positive bacteria appear:",
+   "o": [
+    "Green",
+    "Red/pink",
+    "Blue/purple",
+    "Colorless"
+   ],
+   "a": 2,
+   "e": "Positive = Purple.",
+   "eEn": "Positive = Purple."
+  },
+  {
+   "q": "Which statement about plasmids is correct?",
+   "o": [
+    "They often carry genes for antibiotic resistance",
+    "They replicate only together with the main chromosome",
+    "They contain the essential genes of the bacterium",
+    "They are linear double-stranded DNA"
+   ],
+   "a": 0,
+   "e": "פלסמידים: מעגליים, קטנים, משתכפלים בנפרד, עם גנים לא חיוניים כמו עמידות לאנטיביוטיקה.",
+   "eEn": "Plasmids: circular, small, replicate separately, with non-essential genes such as antibiotic resistance."
+  },
+  {
+   "q": "Under ideal conditions, how fast can some bacteria divide?",
+   "o": [
+    "Less than 20 minutes",
+    "About 2 hours",
+    "About 10 hours",
+    "About 24 hours"
+   ],
+   "a": 0,
+   "e": "פחות מ-20 דקות, ולכן מיליארד חיידקים תוך 10 שעות.",
+   "eEn": "Less than 20 minutes, hence a billion bacteria in 10 hours."
+  },
+  {
+   "q": "A bacterium takes up DNA released from a dead bacterium. This is:",
+   "o": [
+    "Conjugation",
+    "Transformation",
+    "Transduction",
+    "Binary fission"
+   ],
+   "a": 1,
+   "e": "Transformation = קליטת DNA זר מהסביבה.",
+   "eEn": "Transformation = uptake of foreign DNA from the environment."
+  },
+  {
+   "q": "Transfer of bacterial genes by a bacteriophage is called:",
+   "o": [
+    "Conjugation",
+    "Transformation",
+    "Vertical gene transfer",
+    "Transduction"
+   ],
+   "a": 3,
+   "e": "Transduction = הווירוס נושא בטעות גנים מחיידק לחיידק.",
+   "eEn": "Transduction = a virus accidentally carries genes from bacterium to bacterium."
+  },
+  {
+   "q": "In conjugation, the sex pilus extends from:",
+   "o": [
+    "Both cells equally",
+    "A bacteriophage",
+    "The F⁻ recipient cell",
+    "The F⁺ donor cell"
+   ],
+   "a": 3,
+   "e": "ה-pilus של תא F⁺ נקשר לתא F⁻ ויוצר את ה-conjugation bridge.",
+   "eEn": "The pilus of an F⁺ cell binds an F⁻ cell and forms the conjugation bridge."
+  },
+  {
+   "q": "Which of Koch’s postulates is correct?",
+   "o": [
+    "The microbe must be found in healthy individuals",
+    "The microbe must be grown in pure culture",
+    "The microbe must be a virus",
+    "The microbe must kill the host"
+   ],
+   "a": 1,
+   "e": "אחד הקריטריונים: לבודד ולגדל את המיקרואורגניזם בתרבית טהורה.",
+   "eEn": "One of the criteria: isolate the microorganism and grow it in pure culture."
+  },
+  {
+   "q": "Robert Koch studied in detail the disease:",
+   "o": [
+    "Anthrax",
+    "Cholera",
+    "Malaria",
+    "Tuberculosis"
+   ],
+   "a": 0,
+   "e": "Koch בודד וגידל את האורגניזם שגורם ל-anthrax.",
+   "eEn": "Koch isolated and grew the organism that causes anthrax."
+  },
+  {
+   "q": "Endotoxins are:",
+   "o": [
+    "Toxins that always spread through the whole body",
+    "Botulinum and tetanus toxins",
+    "Proteins secreted by gram-positive bacteria",
+    "Lipopolysaccharides in the cell wall of gram-negative bacteria"
+   ],
+   "a": 3,
+   "e": "Endotoxin = חלק מהדופן של gram-negative, עם השפעה מקומית.",
+   "eEn": "Endotoxin = part of the gram-negative cell wall, with a local effect."
+  },
+  {
+   "q": "Botulinum and tetanus toxins are examples of:",
+   "o": [
+    "Endotoxins",
+    "Plasmids",
+    "Exotoxins",
+    "Lipopolysaccharides"
+   ],
+   "a": 2,
+   "e": "אלה exotoxins: חלבונים מופרשים שמתפשטים בדם.",
+   "eEn": "These are exotoxins: secreted proteins that spread through the blood."
+  },
+  {
+   "q": "Penicillin acts by:",
+   "o": [
+    "Dissolving the plasma membrane",
+    "Preventing linkages between peptidoglycan strands",
+    "Blocking DNA synthesis",
+    "Inhibiting translation"
+   ],
+   "a": 1,
+   "e": "Penicillin הוא cell wall agent, ולכן משפיע רק על תאים שגדלים.",
+   "eEn": "Penicillin is a cell wall agent, so it affects only growing cells."
+  },
+  {
+   "q": "Which factor does NOT affect the effectiveness of an antibiotic, according to the lecture?",
+   "o": [
+    "Susceptibility of the pathogen",
+    "The color of the bacteria after gram staining",
+    "Drug concentration in the affected area",
+    "Local pH"
+   ],
+   "a": 1,
+   "e": "הגורמים: ריכוז, pH מקומי ורגישות הפתוגן.",
+   "eEn": "The factors: concentration, local pH and susceptibility of the pathogen."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "Gram-positive או Gram-negative?",
+    "bins": {
+     "p": "Gram-positive",
+     "n": "Gram-negative"
+    },
+    "items": [
+     [
+      "Very thick peptidoglycan wall",
+      "p"
+     ],
+     [
+      "Thin peptidoglycan layer",
+      "n"
+     ],
+     [
+      "Has an outer membrane",
+      "n"
+     ],
+     [
+      "Stains blue/purple",
+      "p"
+     ],
+     [
+      "Stains red/pink",
+      "n"
+     ],
+     [
+      "Easier to fight with drugs",
+      "p"
+     ],
+     [
+      "Source of endotoxins (lipopolysaccharides)",
+      "n",
+      "endotoxins הם חלק מהשכבה החיצונית של דופן gram-negative."
+     ]
+    ]
+   },
+   {
+    "t": "איזו העברת גנים?",
+    "bins": {
+     "tf": "Transformation",
+     "td": "Transduction",
+     "cj": "Conjugation"
+    },
+    "items": [
+     [
+      "Uptake of DNA from a dead bacterium",
+      "tf"
+     ],
+     [
+      "A bacteriophage carries the genes",
+      "td"
+     ],
+     [
+      "Sex pilus forms a bridge",
+      "cj"
+     ],
+     [
+      "F⁺ cell → F⁻ cell",
+      "cj"
+     ],
+     [
+      "Foreign DNA taken from the environment",
+      "tf"
+     ],
+     [
+      "A virus accidentally moves bacterial genes",
+      "td"
+     ]
+    ]
+   },
+   {
+    "t": "Endotoxin או Exotoxin?",
+    "bins": {
+     "en": "Endotoxin",
+     "ex": "Exotoxin"
+    },
+    "items": [
+     [
+      "Lipopolysaccharide",
+      "en"
+     ],
+     [
+      "Soluble secreted protein",
+      "ex"
+     ],
+     [
+      "Only gram-negative bacteria",
+      "en"
+     ],
+     [
+      "Both gram+ and gram−",
+      "ex"
+     ],
+     [
+      "Botulinum toxin",
+      "ex"
+     ],
+     [
+      "Tetanus toxin",
+      "ex"
+     ],
+     [
+      "Mainly a local effect near the infection",
+      "en"
+     ],
+     [
+      "Spreads through the blood",
+      "ex"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "Koch’s postulates",
+    "steps": [
+     "Microbe found in every sick person, not in healthy ones",
+     "Isolate and grow it in pure culture",
+     "Infect a healthy host → same disease",
+     "Isolate the same microbe again"
+    ],
+    "note": "ארבעת הקריטריונים של Koch להוכחה שמיקרואורגניזם גורם למחלה."
+   }
+  ]
+ }
+}

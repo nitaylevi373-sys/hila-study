@@ -1,0 +1,464 @@
+{
+ "id": "mendel",
+ "subject": "bio",
+ "group": "gen",
+ "title": "גנטיקה מנדלית",
+ "en": "5.1 Mendelian Genetics",
+ "summary": "\n<h3>מושגי יסוד</h3>\n<ul>\n<li><b>Trait</b> – כל תכונה של פרט, ממראה חיצוני (גובה, צבע עיניים) ועד מבנה של חלבון.</li>\n<li><b>Heredity / inheritance</b> – העברת תכונות מהורים לצאצאים. <b>Genetics</b> – המדע של התורשה.</li>\n<li><b>Gregor Mendel</b> – נזיר אוסטרי, אמצע המאה ה-19. עבד עם <b>אפונה</b> כ-<b>model organism</b>.</li>\n<li>למה אפונה? <b>7 תכונות polymorphic</b> (שתי צורות או יותר: זרע עגול/מקומט, פרח סגול/לבן, זרע צהוב/ירוק), ואפשר לשלוט בהפריה: במקום <b>self-fertilization</b> טבעית – <b>cross-fertilization</b>.</li>\n</ul>\n\n<h3>הניסויים של מנדל</h3>\n<ul>\n<li><b>Pure line (true-breeding)</b> – צאצאים זהים להורים בהפריה עצמית.</li>\n<li><b>Monohybrid cross</b> – הכלאה בין קווים טהורים שנבדלים בתכונה <b>אחת</b>.</li>\n<li><b>P</b> = דור ההורים; <b>F1</b> = הדור הראשון; <b>F2</b> = מהפריה עצמית של F1.</li>\n<li>סגול × לבן ← <b>כל F1 סגולים</b>. ב-F2: <b>¾ סגולים, ¼ לבנים</b> – הלבן חזר!</li>\n<li>היחס <b>3:1</b> = <b>Mendelian ratio</b> של monohybrid cross.</li>\n<li><b>Dominant</b> – התכונה שמופיעה ב-F1 (סגול). <b>Recessive</b> – התכונה שנעלמת ב-F1 וחוזרת ב-F2 (לבן).</li>\n</ul>\n\n<h3>מונחים מודרניים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מונח</th><th>משמעות</th></tr>\n<tr><td><b>Gene</b></td><td>יחידה תורשתית שקובעת תכונה. מקבלים עותק אחד מכל הורה (על כרומוזומים הומולוגיים)</td></tr>\n<tr><td><b>Allele</b></td><td>צורה חלופית של גן (סגול / לבן)</td></tr>\n<tr><td><b>Homozygous</b></td><td>שני אללים <b>זהים</b> (PP או pp)</td></tr>\n<tr><td><b>Heterozygous</b></td><td>שני אללים <b>שונים</b> (Pp)</td></tr>\n<tr><td><b>Phenotype</b></td><td>התכונה <b>הנראית</b> (צבע הפרח)</td></tr>\n<tr><td><b>Genotype</b></td><td>ההרכב <b>הגנטי</b> (PP, Pp, pp)</td></tr></table></div>\n<p>כתיבה: אלל דומיננטי – <b>אות גדולה</b>, רצסיבי – <b>אות קטנה</b>. בהטרוזיגוט – הדומיננטי ראשון (Pp). הכלאה מסומנת ב-×.</p>\n\n<h3>שלושת החוקים של מנדל</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חוק</th><th>מה אומר</th></tr>\n<tr><td>1. <b>Law of dominance</b></td><td>מספיק אלל דומיננטי <b>אחד</b> כדי להציג את התכונה הדומיננטית; הרצסיבי מוסתר</td></tr>\n<tr><td>2. <b>Law of segregation</b></td><td>שני האללים של גן <b>נפרדים</b> ביצירת הגמטות, ומתאחדים באקראי בהפריה. הבסיס: הכרומוזומים ההומולוגיים נפרדים ב-<b>meiosis I</b></td></tr>\n<tr><td>3. <b>Law of independent assortment</b></td><td>כל זוג אללים נפרד <b>באופן בלתי תלוי</b> בזוגות אחרים. רק לגנים על <b>כרומוזומים שונים</b> (או רחוקים מאוד על אותו כרומוזום)</td></tr></table></div>\n\n<h3>הסבר התוצאות – ריבוע פנט</h3>\n<ul>\n<li>PP × pp ← כל F1 = <b>Pp</b> (סגולים).</li>\n<li>Pp × Pp ← <b>Punnett square</b>: ¼ PP, ½ Pp, ¼ pp.</li>\n</ul>\n<div class=\"formula\">Pp × Pp → genotypes 1 PP : 2 Pp : 1 pp → phenotypes 3 purple : 1 white</div>\n\n<h3>Testcross</h3>\n<ul>\n<li>פרט עם תכונה דומיננטית יכול להיות PP או Pp. מכליאים אותו עם <b>הומוזיגוט רצסיבי</b> (pp).</li>\n<li>כל הצאצאים דומיננטיים ← ההורה <b>PP</b>. חצי-חצי (1:1) ← ההורה <b>Pp</b>.</li>\n</ul>\n\n<h3>Dihybrid cross – שתי תכונות</h3>\n<ul>\n<li>YYRR (צהוב-עגול) × yyrr (ירוק-מקומט) ← כל F1 = <b>YyRr</b> (צהוב-עגול).</li>\n<li>F1 יוצר <b>4 סוגי גמטות</b>: YR, Yr, yR, yr ← ב-F2 יחס <b>9:3:3:1</b>.</li>\n<li>אם הגנים היו עוברים יחד (dependent assortment) – היה יוצא 3:1. התוצאות של מנדל תמכו ב-<b>independent assortment</b>.</li>\n</ul>\n<div class=\"formula\">YyRr × YyRr → 9 Y_R_ : 3 Y_rr : 3 yyR_ : 1 yyrr</div>\n\n<h3>טריקים לפתרון שאלות</h3>\n<ul>\n<li>מספר סוגי גמטות = <b>2ⁿ</b>, כש-n = מספר הגנים ההטרוזיגוטיים. aaBbcc ← רק Bb הטרוזיגוטי ← <b>2</b> גמטות (aBc, abc).</li>\n<li>בהכלאה דו-הטרוזיגוטית עם דומיננטיות מלאה: <b>4 פנוטיפים</b>, <b>9 גנוטיפים</b>, 16 צירופים.</li>\n<li>הסתברות לשתי תכונות בלתי תלויות = <b>מכפלה</b>: ¾ × ¾ = 9/16; כפול-הטרוזיגוט מ-RrLl × RrLl = ½ × ½ = <b>4/16</b>.</li>\n<li>צאצא רצסיבי (aa) ← כל אחד מההורים תרם a. שני הורים דומיננטיים עם צאצא רצסיבי ← <b>שניהם הטרוזיגוטים</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>3:1 הוא יחס <b>פנוטיפי</b>; היחס הגנוטיפי הוא 1:2:1.</li>\n<li>אל תבלבלי: segregation = שני אללים של <b>אותו גן</b> נפרדים; independent assortment = גנים <b>שונים</b>.</li>\n<li>Independent assortment לא חל על גנים צמודים על אותו כרומוזום.</li>\n<li>Testcross תמיד עם <b>הומוזיגוט רצסיבי</b>.</li>\n<li>מספר הגמטות = 2ⁿ כש-n הוא מספר הגנים ה<b>הטרוזיגוטיים</b> בלבד.</li>\n<li>QqRr × QqRr עם דומיננטיות מלאה ← 4 פנוטיפים (לא 9 ולא 16).</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Basic concepts</h3>\n<ul>\n<li><b>Trait</b> – any characteristic of an individual, from outward appearance (height, eye color) to the structure of a protein.</li>\n<li><b>Heredity / inheritance</b> – transmission of traits from parents to offspring. <b>Genetics</b> – the science of heredity.</li>\n<li><b>Gregor Mendel</b> – an Austrian monk, mid-19th century. He used <b>garden peas</b> as a <b>model organism</b>.</li>\n<li>Why peas? <b>7 polymorphic traits</b> (two or more forms: round/wrinkled seeds, purple/white flowers, yellow/green seeds), and fertilization could be controlled: instead of natural <b>self-fertilization</b> – <b>cross-fertilization</b>.</li>\n</ul>\n\n<h3>Mendel’s experiments</h3>\n<ul>\n<li><b>Pure line (true-breeding)</b> – offspring identical to the parents when self-fertilized.</li>\n<li><b>Monohybrid cross</b> – crossing pure lines that differ in <b>one</b> trait.</li>\n<li><b>P</b> = parental generation; <b>F1</b> = first filial generation; <b>F2</b> = from self-fertilizing F1.</li>\n<li>Purple × white → <b>all F1 purple</b>. In F2: <b>¾ purple, ¼ white</b> – white reappeared!</li>\n<li>The <b>3:1</b> ratio = the <b>Mendelian ratio</b> of a monohybrid cross.</li>\n<li><b>Dominant</b> – the trait seen in F1 (purple). <b>Recessive</b> – the trait that disappears in F1 and returns in F2 (white).</li>\n</ul>\n\n<h3>Modern terms</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Term</th><th>Meaning</th></tr>\n<tr><td><b>Gene</b></td><td>A hereditary unit determining a trait. One copy comes from each parent (on homologous chromosomes)</td></tr>\n<tr><td><b>Allele</b></td><td>An alternative form of a gene (purple / white)</td></tr>\n<tr><td><b>Homozygous</b></td><td>Two <b>identical</b> alleles (PP or pp)</td></tr>\n<tr><td><b>Heterozygous</b></td><td>Two <b>different</b> alleles (Pp)</td></tr>\n<tr><td><b>Phenotype</b></td><td>The <b>observable</b> trait (flower color)</td></tr>\n<tr><td><b>Genotype</b></td><td>The <b>genetic</b> makeup (PP, Pp, pp)</td></tr></table></div>\n<p>Notation: dominant allele – <b>uppercase</b>, recessive – <b>lowercase</b>. In a heterozygote the dominant comes first (Pp). A cross is written with ×.</p>\n\n<h3>Mendel’s three laws</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Law</th><th>What it says</th></tr>\n<tr><td>1. <b>Law of dominance</b></td><td><b>One</b> dominant allele is enough to show the dominant trait; the recessive one is masked</td></tr>\n<tr><td>2. <b>Law of segregation</b></td><td>The two alleles of a gene <b>separate</b> during gamete formation and reunite at random at fertilization. Basis: homologous chromosomes separate in <b>meiosis I</b></td></tr>\n<tr><td>3. <b>Law of independent assortment</b></td><td>Each allele pair segregates <b>independently</b> of other pairs. Only for genes on <b>different chromosomes</b> (or very far apart on one chromosome)</td></tr></table></div>\n\n<h3>Explaining the results – the Punnett square</h3>\n<ul>\n<li>PP × pp → all F1 = <b>Pp</b> (purple).</li>\n<li>Pp × Pp → <b>Punnett square</b>: ¼ PP, ½ Pp, ¼ pp.</li>\n</ul>\n<div class=\"formula\">Pp × Pp → genotypes 1 PP : 2 Pp : 1 pp → phenotypes 3 purple : 1 white</div>\n\n<h3>Testcross</h3>\n<ul>\n<li>An individual with the dominant trait may be PP or Pp. Cross it with a <b>homozygous recessive</b> (pp).</li>\n<li>All offspring dominant → the parent is <b>PP</b>. Half and half (1:1) → the parent is <b>Pp</b>.</li>\n</ul>\n\n<h3>Dihybrid cross – two traits</h3>\n<ul>\n<li>YYRR (yellow-round) × yyrr (green-wrinkled) → all F1 = <b>YyRr</b> (yellow-round).</li>\n<li>F1 makes <b>4 types of gametes</b>: YR, Yr, yR, yr → F2 ratio <b>9:3:3:1</b>.</li>\n<li>If the genes moved together (dependent assortment) the result would be 3:1. Mendel’s results supported <b>independent assortment</b>.</li>\n</ul>\n<div class=\"formula\">YyRr × YyRr → 9 Y_R_ : 3 Y_rr : 3 yyR_ : 1 yyrr</div>\n\n<h3>Problem-solving tricks</h3>\n<ul>\n<li>Number of gamete types = <b>2ⁿ</b>, where n = number of heterozygous genes. aaBbcc → only Bb is heterozygous → <b>2</b> gametes (aBc, abc).</li>\n<li>In a dihybrid cross with complete dominance: <b>4 phenotypes</b>, <b>9 genotypes</b>, 16 combinations.</li>\n<li>Probability of two independent traits = <b>product</b>: ¾ × ¾ = 9/16; double heterozygote from RrLl × RrLl = ½ × ½ = <b>4/16</b>.</li>\n<li>A recessive offspring (aa) → each parent gave an a. Two dominant parents with a recessive child → <b>both are heterozygous</b>.</li>\n</ul>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>3:1 is a <b>phenotypic</b> ratio; the genotypic ratio is 1:2:1.</li>\n<li>Do not mix them up: segregation = the two alleles of <b>one gene</b> separate; independent assortment = <b>different</b> genes.</li>\n<li>Independent assortment does not apply to linked genes on the same chromosome.</li>\n<li>A testcross is always with a <b>homozygous recessive</b>.</li>\n<li>Number of gametes = 2ⁿ, where n counts only <b>heterozygous</b> genes.</li>\n<li>QqRr × QqRr with complete dominance → 4 phenotypes (not 9 or 16).</li>\n</ul></div>",
+ "cards": [
+  [
+   "Trait",
+   "Any characteristic of an individual, from appearance to protein structure"
+  ],
+  [
+   "Why garden peas?",
+   "7 polymorphic traits, and Mendel could control fertilization (cross- instead of self-fertilization)"
+  ],
+  [
+   "Pure (true-breeding) line",
+   "Produces offspring identical to itself when self-fertilized"
+  ],
+  [
+   "Monohybrid cross",
+   "Cross between pure lines differing in one trait"
+  ],
+  [
+   "P, F1, F2",
+   "Parental generation, first filial generation, second filial generation"
+  ],
+  [
+   "Mendelian ratio (monohybrid F2)",
+   "3:1 phenotypic ratio"
+  ],
+  [
+   "Dominant vs. recessive trait",
+   "Dominant: appears in F1 heterozygotes\nRecessive: masked in F1, reappears in F2"
+  ],
+  [
+   "Allele",
+   "An alternative form of a gene"
+  ],
+  [
+   "Homozygous vs. heterozygous",
+   "Homozygous: two identical alleles (PP, pp)\nHeterozygous: two different alleles (Pp)"
+  ],
+  [
+   "Phenotype vs. genotype",
+   "Phenotype: observable traits\nGenotype: genetic makeup"
+  ],
+  [
+   "Law of dominance (1st law)",
+   "One dominant allele is enough to show the dominant trait"
+  ],
+  [
+   "Law of segregation (2nd law)",
+   "The two alleles of a gene separate into different gametes and reunite at random at fertilization"
+  ],
+  [
+   "Molecular basis of segregation",
+   "Homologous chromosomes separate during meiosis I"
+  ],
+  [
+   "Law of independent assortment (3rd law)",
+   "Allele pairs of different genes segregate independently (genes on different chromosomes)"
+  ],
+  [
+   "Genotypic ratio of Pp × Pp",
+   "1 PP : 2 Pp : 1 pp"
+  ],
+  [
+   "Testcross",
+   "Crossing a dominant-phenotype individual with a homozygous recessive to reveal its genotype"
+  ],
+  [
+   "Testcross results",
+   "All dominant → PP\n1:1 → Pp"
+  ],
+  [
+   "Dihybrid cross F2 ratio",
+   "9:3:3:1"
+  ],
+  [
+   "Gametes of YyRr",
+   "YR, Yr, yR, yr"
+  ],
+  [
+   "Number of gamete types",
+   "2ⁿ, where n = number of heterozygous genes"
+  ],
+  [
+   "Albinism: Aa × Aa",
+   "¼ (25%) chance of an albino (aa) child"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Mendel chose garden peas partly because:",
+   "o": [
+    "They had traits appearing in two forms, and he could control which plants mated",
+    "They have only one chromosome",
+    "They cannot self-fertilize",
+    "They reproduce only asexually"
+   ],
+   "a": 0,
+   "e": "7 תכונות polymorphic ושליטה בהפריה (cross-fertilization).",
+   "eEn": "7 polymorphic traits and control over fertilization (cross-fertilization)."
+  },
+  {
+   "q": "A pure-breeding purple plant is crossed with a white plant; all F1 are purple. Purple is therefore:",
+   "o": [
+    "Recessive",
+    "Codominant",
+    "Sex-linked",
+    "Dominant"
+   ],
+   "a": 3,
+   "e": "התכונה שמופיעה ב-F1 היא הדומיננטית.",
+   "eEn": "The trait seen in F1 is the dominant one."
+  },
+  {
+   "q": "In Mendel’s F2 generation from purple × white, the phenotypic ratio was about:",
+   "o": [
+    "1:1",
+    "3:1",
+    "1:2:1",
+    "9:3:3:1"
+   ],
+   "a": 1,
+   "e": "¾ סגולים, ¼ לבנים = 3:1.",
+   "eEn": "¾ purple, ¼ white = 3:1."
+  },
+  {
+   "q": "The genotypic ratio of the F2 from Pp × Pp is:",
+   "o": [
+    "9:3:3:1",
+    "3:1",
+    "1:2:1",
+    "1:1"
+   ],
+   "a": 2,
+   "e": "¼ PP, ½ Pp, ¼ pp = 1:2:1. היחס 3:1 הוא פנוטיפי.",
+   "eEn": "¼ PP, ½ Pp, ¼ pp = 1:2:1. The 3:1 ratio is phenotypic."
+  },
+  {
+   "q": "An organism with two different alleles for a gene is:",
+   "o": [
+    "Homozygous",
+    "Hemizygous",
+    "A pure line",
+    "Heterozygous"
+   ],
+   "a": 3,
+   "e": "שני אללים שונים = הטרוזיגוט.",
+   "eEn": "Two different alleles = heterozygous."
+  },
+  {
+   "q": "The observable traits of an organism are its:",
+   "o": [
+    "Phenotype",
+    "Alleles",
+    "Karyotype",
+    "Genotype"
+   ],
+   "a": 0,
+   "e": "Phenotype = מה שנראה; genotype = ההרכב הגנטי.",
+   "eEn": "Phenotype = what is seen; genotype = the genetic makeup."
+  },
+  {
+   "q": "The molecular basis of Mendel’s law of segregation is:",
+   "o": [
+    "Separation of homologous chromosomes in meiosis I",
+    "DNA replication in S phase",
+    "Fertilization",
+    "Crossing over in mitosis"
+   ],
+   "a": 0,
+   "e": "האללים נמצאים על כרומוזומים הומולוגיים, שנפרדים במיוזה I.",
+   "eEn": "The alleles are on homologous chromosomes, which separate in meiosis I."
+  },
+  {
+   "q": "Two parents heterozygous for albinism (Aa × Aa) have a child. The chance the child is albino is:",
+   "o": [
+    "50%",
+    "75%",
+    "0%",
+    "25%"
+   ],
+   "a": 3,
+   "e": "רק aa אלביני: ¼ = 25%.",
+   "eEn": "Only aa is albino: ¼ = 25%."
+  },
+  {
+   "q": "One parent is FF (free earlobes) and the other ff (attached). What fraction of their children will have attached earlobes?",
+   "o": [
+    "0",
+    "½",
+    "¼",
+    "All"
+   ],
+   "a": 0,
+   "e": "FF × ff ← כל הילדים Ff ← אוזניים חופשיות.",
+   "eEn": "FF × ff → all children Ff → free earlobes."
+  },
+  {
+   "q": "A yellow-seeded pea plant crossed with a green-seeded plant (yy) gives about half yellow and half green offspring. The yellow parent is:",
+   "o": [
+    "yy",
+    "Yy",
+    "YY",
+    "Impossible to know"
+   ],
+   "a": 1,
+   "e": "יש צאצאים yy, לכן ההורה הצהוב תרם y ← Yy.",
+   "eEn": "Some offspring are yy, so the yellow parent gave a y → Yy."
+  },
+  {
+   "q": "Two yellow-seeded plants produce about 25% green offspring. Their genotypes are:",
+   "o": [
+    "YY × YY",
+    "Yy × Yy",
+    "Yy × yy",
+    "YY × Yy"
+   ],
+   "a": 1,
+   "e": "הדרך היחידה לקבל yy משני הורים צהובים – שניהם הטרוזיגוטים.",
+   "eEn": "The only way to get yy from two yellow parents – both are heterozygous."
+  },
+  {
+   "q": "A testcross is performed by crossing an individual of unknown genotype with:",
+   "o": [
+    "A homozygous recessive individual",
+    "Itself",
+    "A homozygous dominant individual",
+    "A heterozygous individual"
+   ],
+   "a": 0,
+   "e": "ההומוזיגוט הרצסיבי נותן רק אלל רצסיבי, כך שהגמטה של הנבדק קובעת את הפנוטיפ.",
+   "eEn": "The homozygous recessive gives only a recessive allele, so the tested gamete determines the phenotype."
+  },
+  {
+   "q": "In a testcross, half the offspring show the recessive trait. The tested parent was:",
+   "o": [
+    "Homozygous recessive",
+    "A pure line",
+    "Heterozygous",
+    "Homozygous dominant"
+   ],
+   "a": 2,
+   "e": "Pp × pp ← 1:1.",
+   "eEn": "Pp × pp → 1:1."
+  },
+  {
+   "q": "The F2 phenotypic ratio in Mendel’s dihybrid cross (YyRr × YyRr) was:",
+   "o": [
+    "1:2:1",
+    "9:3:3:1",
+    "3:1",
+    "1:1:1:1"
+   ],
+   "a": 1,
+   "e": "Independent assortment ← 9:3:3:1.",
+   "eEn": "Independent assortment → 9:3:3:1."
+  },
+  {
+   "q": "Mendel’s law of independent assortment applies to:",
+   "o": [
+    "Linked genes",
+    "Only genes on the X chromosome",
+    "All genes in the genome",
+    "Genes on different chromosomes or very far apart on the same chromosome"
+   ],
+   "a": 3,
+   "e": "גנים צמודים עוברים יחד ולא נפרדים באופן בלתי תלוי.",
+   "eEn": "Linked genes travel together and do not assort independently."
+  },
+  {
+   "q": "Two individuals with genotype QqRr reproduce (complete dominance). How many different phenotypes are possible?",
+   "o": [
+    "16",
+    "9",
+    "4",
+    "5"
+   ],
+   "a": 2,
+   "e": "שתי תכונות, לכל אחת שתי אפשרויות ← 4 פנוטיפים.",
+   "eEn": "Two traits, each with two forms → 4 phenotypes."
+  },
+  {
+   "q": "How many types of gametes can an individual with genotype aaBbcc produce?",
+   "o": [
+    "Eight",
+    "Four",
+    "Two",
+    "One"
+   ],
+   "a": 2,
+   "e": "רק הגן B הטרוזיגוטי ← 2¹ = 2: aBc ו-abc.",
+   "eEn": "Only gene B is heterozygous → 2¹ = 2: aBc and abc."
+  },
+  {
+   "q": "Tomatoes RrLl × RrLl (independent genes). What fraction of offspring are large and red (R_L_)?",
+   "o": [
+    "4/16",
+    "3/16",
+    "1/16",
+    "9/16"
+   ],
+   "a": 3,
+   "e": "¾ × ¾ = 9/16.",
+   "eEn": "¾ × ¾ = 9/16."
+  },
+  {
+   "q": "In the same RrLl × RrLl cross, what fraction is heterozygous for both genes?",
+   "o": [
+    "6/16",
+    "4/16",
+    "1/16",
+    "9/16"
+   ],
+   "a": 1,
+   "e": "½ (Rr) × ½ (Ll) = ¼ = 4/16.",
+   "eEn": "½ (Rr) × ½ (Ll) = ¼ = 4/16."
+  },
+  {
+   "q": "A brown-eyed right-handed man and a blue-eyed right-handed woman have a blue-eyed left-handed child. The parents are:",
+   "o": [
+    "BbRR and bbRr",
+    "BbRr and bbrr",
+    "BbRr and bbRr",
+    "BBRr and bbRr"
+   ],
+   "a": 2,
+   "e": "הילד bbrr ← כל הורה נתן b ו-r. האם bb, האב Bb, ושניהם ימניים ← Rr.",
+   "eEn": "The child is bbrr → each parent gave b and r. The mother is bb, the father Bb, and both right-handed → Rr."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "גנוטיפ או פנוטיפ?",
+    "bins": {
+     "g": "Genotype",
+     "p": "Phenotype"
+    },
+    "items": [
+     [
+      "Pp",
+      "g"
+     ],
+     [
+      "YyRr",
+      "g"
+     ],
+     [
+      "aa",
+      "g"
+     ],
+     [
+      "Homozygous recessive",
+      "g"
+     ],
+     [
+      "Purple flowers",
+      "p"
+     ],
+     [
+      "Wrinkled seeds",
+      "p"
+     ],
+     [
+      "Attached earlobes",
+      "p"
+     ],
+     [
+      "Albino skin",
+      "p"
+     ]
+    ]
+   },
+   {
+    "t": "מה היחס בצאצאים?",
+    "bins": {
+     "all": "All dominant",
+     "r31": "3:1",
+     "r11": "1:1",
+     "r9": "9:3:3:1"
+    },
+    "items": [
+     [
+      "PP × pp",
+      "all"
+     ],
+     [
+      "FF × ff",
+      "all"
+     ],
+     [
+      "PP × Pp",
+      "all",
+      "לכל הצאצאים יש לפחות P אחד."
+     ],
+     [
+      "Pp × Pp",
+      "r31"
+     ],
+     [
+      "Yy × Yy",
+      "r31"
+     ],
+     [
+      "Pp × pp (testcross)",
+      "r11"
+     ],
+     [
+      "Yy × yy",
+      "r11"
+     ],
+     [
+      "YyRr × YyRr",
+      "r9"
+     ]
+    ]
+   },
+   {
+    "t": "איזה חוק של מנדל?",
+    "bins": {
+     "d": "Dominance",
+     "s": "Segregation",
+     "i": "Independent assortment"
+    },
+    "items": [
+     [
+      "One dominant allele masks the recessive one",
+      "d"
+     ],
+     [
+      "Heterozygous F1 look like the dominant parent",
+      "d"
+     ],
+     [
+      "The two alleles of a gene go to different gametes",
+      "s"
+     ],
+     [
+      "Homologs separate in meiosis I",
+      "s"
+     ],
+     [
+      "F1 YyRr gives four gamete types",
+      "i"
+     ],
+     [
+      "Explains the 9:3:3:1 ratio",
+      "i"
+     ],
+     [
+      "Does not apply to linked genes",
+      "i"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "id": "ph",
+ "subject": "chem",
+ "group": "acid",
+ "title": "חומציות וסקאלת pH",
+ "en": "7.2 Acidity and the pH Scale",
+ "summary": "\n<h3>Autoionization ו-K<sub>w</sub></h3>\n<div class=\"formula\">H₂O + H₂O ⇌ H₃O⁺ + OH⁻   ·   Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴ (25°C)</div>\n<ul>\n<li>במים טהורים: <span class=\"iso\" dir=\"ltr\">[H₃O⁺] = [OH⁻] = <b>10⁻⁷ M</b></span> ← ניטרלי.</li>\n<li><b>חומצי</b>: <span class=\"iso\" dir=\"ltr\">[H₃O⁺] &gt; 10⁻⁷ &gt; [OH⁻]</span>. <b>בסיסי</b>: <span class=\"iso\" dir=\"ltr\">[OH⁻] &gt; 10⁻⁷ &gt; [H₃O⁺]</span>.</li>\n<li>אם יודעים אחד: <span class=\"iso\" dir=\"ltr\"><b>[OH⁻] = 10⁻¹⁴ / [H₃O⁺]</b></span>.</li>\n</ul>\n\n<h3>pH ו-pOH</h3>\n<div class=\"formula\">pH = −log[H₃O⁺]   ·   pOH = −log[OH⁻]   ·   pH + pOH = 14</div>\n<div class=\"formula\">[H₃O⁺] = 10⁻ᵖᴴ   ·   [OH⁻] = 10⁻ᵖᴼᴴ</div>\n<ul>\n<li><span class=\"iso\" dir=\"ltr\">pH = 7</span> ניטרלי · <span class=\"iso\" dir=\"ltr\">pH &lt; 7</span> חומצי · <span class=\"iso\" dir=\"ltr\">pH &gt; 7</span> בסיסי.</li>\n<li>הסקאלה <b>לוגריתמית</b>: שינוי של 1 ב-pH = פי <b>10</b> בריכוז. pH 2 חומצי פי 10 מ-pH 3 ופי 100 מ-pH 4.</li>\n<li>הכי הרבה OH⁻ = ה-pH <b>הכי גבוה</b>. הכי הרבה H₃O⁺ = ה-pH <b>הכי נמוך</b>.</li>\n</ul>\n\n<h3>חומצות ובסיסים חזקים</h3>\n<ul>\n<li>מתפרקים לגמרי, לכן: <b>[H₃O⁺] = C(acid)</b> · <b>[OH⁻] = C(base)</b>.</li>\n<li>שימו לב למספר היונים: <b>Ca(OH)₂ → 2OH⁻</b> ← ‏[OH⁻] = 2C.</li>\n<li>לבסיס: קודם <b>pOH</b>, ואז <b>pH = 14 − pOH</b>.</li>\n<li><b>הנפח לא משנה</b> את ה-pH, רק הריכוז.</li>\n<li>מיהול: <b>C₁V₁ = C₂V₂</b>. מיהול פי 100 ← הריכוז קטן פי 100 ← בחומצה או בסיס חזקים ה-pH זז ב-2 יחידות לכיוון 7 (אבל אף פעם לא עובר את 7).</li>\n</ul>\n<div class=\"tip\">דוגמאות: 10⁻⁴ M HCl ← pH = 4 · 0.01 M NaOH ← pOH = 2 ← pH = 12 · 0.001 M Ca(OH)₂ ← [OH⁻] = 0.002 ← pOH = 2.7 ← pH = 11.3</div>\n\n<h3>חומצות ובסיסים חלשים</h3>\n<ul>\n<li>ה-pH תלוי ב<b>ריכוז</b> וגם ב<b>חוזק</b> (כמה מולקולות מתיוננות).</li>\n</ul>\n<div class=\"formula\">Ka = [H₃O⁺][A⁻] / [HA]   ·   Kb = [BH⁺][OH⁻] / [B]</div>\n<ul>\n<li>Ka קטן ← פחות יינון ← חומצה <b>חלשה יותר</b>. ‏Ka <b>גדול</b> ← חומצה <b>חזקה</b> יותר. אותו דבר ל-Kb.</li>\n</ul>\n<div class=\"formula\">[H₃O⁺] = √(Ka × C)   ·   [OH⁻] = √(Kb × C)</div>\n<div class=\"tip\">דוגמה: 0.1 M benzoic acid, Ka = 6.5×10⁻⁵ ← ‏[H₃O⁺] = √(6.5×10⁻⁶) = 2.55×10⁻³ ← pH = 2.59</div>\n\n<h3>סיכום</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>תמיד</th><th>ניטרלי</th><th>חומצי</th><th>בסיסי</th></tr>\n<tr><td><span class=\"iso\" dir=\"ltr\">[H₃O⁺][OH⁻] = 10⁻¹⁴</span><br><span class=\"iso\" dir=\"ltr\">pH + pOH = 14</span></td><td><span class=\"iso\" dir=\"ltr\">[H₃O⁺] = [OH⁻] = 10⁻⁷</span><br><span class=\"iso\" dir=\"ltr\">pH = 7</span></td><td><span class=\"iso\" dir=\"ltr\">[H₃O⁺] &gt; [OH⁻]</span><br><span class=\"iso\" dir=\"ltr\">pH &lt; 7</span><br>חלשה: <span class=\"iso\" dir=\"ltr\">√(Ka·C)</span></td><td><span class=\"iso\" dir=\"ltr\">[OH⁻] &gt; [H₃O⁺]</span><br><span class=\"iso\" dir=\"ltr\">pH &gt; 7</span><br>חלש: <span class=\"iso\" dir=\"ltr\">√(Kb·C)</span></td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>בבסיס – לא לשכוח את <b>14 − pOH</b>!</li>\n<li>Ca(OH)₂, Ba(OH)₂ – כפול 2 ב-OH⁻. ‏H₂SO₄ – כפול 2 ב-H⁺.</li>\n<li>חומצה חלשה בריכוז 10⁻³ M נותנת pH <b>גבוה</b> מ-3.</li>\n<li>mmol/L: לכפול ב-1000.</li>\n<li>Ka גבוה = חומצה חזקה; pKa גבוה = חומצה חלשה.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Autoionization and K<sub>w</sub></h3>\n<div class=\"formula\">H₂O + H₂O ⇌ H₃O⁺ + OH⁻   ·   Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴ (25°C)</div>\n<ul>\n<li>In pure water: [H₃O⁺] = [OH⁻] = <b>10⁻⁷ M</b> → neutral.</li>\n<li><b>Acidic</b>: [H₃O⁺] &gt; 10⁻⁷ &gt; [OH⁻]. <b>Basic</b>: [OH⁻] &gt; 10⁻⁷ &gt; [H₃O⁺].</li>\n<li>If you know one: <b>[OH⁻] = 10⁻¹⁴ / [H₃O⁺]</b>.</li>\n</ul>\n\n<h3>pH and pOH</h3>\n<div class=\"formula\">pH = −log[H₃O⁺]   ·   pOH = −log[OH⁻]   ·   pH + pOH = 14</div>\n<div class=\"formula\">[H₃O⁺] = 10⁻ᵖᴴ   ·   [OH⁻] = 10⁻ᵖᴼᴴ</div>\n<ul>\n<li>pH = 7 neutral · pH &lt; 7 acidic · pH &gt; 7 basic.</li>\n<li>The scale is <b>logarithmic</b>: a change of 1 in pH = <b>10×</b> in concentration. pH 2 is 10× more acidic than pH 3 and 100× more than pH 4.</li>\n<li>Most OH⁻ = the <b>highest</b> pH. Most H₃O⁺ = the <b>lowest</b> pH.</li>\n</ul>\n\n<h3>Strong acids and bases</h3>\n<ul>\n<li>They dissociate completely, so: <b>[H₃O⁺] = C(acid)</b> · <b>[OH⁻] = C(base)</b>.</li>\n<li>Watch the number of ions: <b>Ca(OH)₂ → 2OH⁻</b> → [OH⁻] = 2C.</li>\n<li>For a base: first <b>pOH</b>, then <b>pH = 14 − pOH</b>.</li>\n<li><b>Volume doesn’t change</b> pH, only concentration.</li>\n<li>Dilution: <b>C₁V₁ = C₂V₂</b>. Diluting 100× → concentration drops 100× → for a strong acid or base, pH moves 2 units toward 7 (but never past 7).</li>\n</ul>\n<div class=\"tip\">Examples: 10⁻⁴ M HCl → pH = 4 · 0.01 M NaOH → pOH = 2 → pH = 12 · 0.001 M Ca(OH)₂ → [OH⁻] = 0.002 → pOH = 2.7 → pH = 11.3</div>\n\n<h3>Weak acids and bases</h3>\n<ul>\n<li>pH depends on <b>concentration</b> and also <b>strength</b> (how many molecules ionize).</li>\n</ul>\n<div class=\"formula\">Ka = [H₃O⁺][A⁻] / [HA]   ·   Kb = [BH⁺][OH⁻] / [B]</div>\n<ul>\n<li>Small Ka → less ionization → <b>weaker</b> acid. <b>Large</b> Ka → <b>stronger</b> acid. Same for Kb.</li>\n</ul>\n<div class=\"formula\">[H₃O⁺] = √(Ka × C)   ·   [OH⁻] = √(Kb × C)</div>\n<div class=\"tip\">Example: 0.1 M benzoic acid, Ka = 6.5×10⁻⁵ → [H₃O⁺] = √(6.5×10⁻⁶) = 2.55×10⁻³ → pH = 2.59</div>\n\n<h3>Summary</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Always</th><th>Neutral</th><th>Acidic</th><th>Basic</th></tr>\n<tr><td>[H₃O⁺][OH⁻] = 10⁻¹⁴<br>pH + pOH = 14</td><td>[H₃O⁺] = [OH⁻] = 10⁻⁷<br>pH = 7</td><td>[H₃O⁺] &gt; [OH⁻]<br>pH &lt; 7<br>Weak: √(Ka·C)</td><td>[OH⁻] &gt; [H₃O⁺]<br>pH &gt; 7<br>Weak: √(Kb·C)</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>For a base – don’t forget <b>14 − pOH</b>!</li>\n<li>Ca(OH)₂, Ba(OH)₂ – times 2 for OH⁻. H₂SO₄ – times 2 for H⁺.</li>\n<li>A weak acid at 10⁻³ M gives a pH <b>higher</b> than 3.</li>\n<li>mmol/L: multiply by 1000.</li>\n<li>High Ka = strong acid; high pKa = weak acid.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Kw (25°C)",
+   "[H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴"
+  ],
+  [
+   "[H₃O⁺] and [OH⁻] in pure water",
+   "Both 1.0 × 10⁻⁷ M"
+  ],
+  [
+   "Acidic solution – concentrations",
+   "[H₃O⁺] > 1.0 × 10⁻⁷ M > [OH⁻]"
+  ],
+  [
+   "pH definition",
+   "pH = −log[H₃O⁺]"
+  ],
+  [
+   "pOH definition",
+   "pOH = −log[OH⁻]"
+  ],
+  [
+   "pH + pOH = ?",
+   "14 (at 25°C)"
+  ],
+  [
+   "[H₃O⁺] from pH",
+   "[H₃O⁺] = 10⁻ᵖᴴ"
+  ],
+  [
+   "pH of neutral / acidic / basic solution",
+   "7 / < 7 / > 7"
+  ],
+  [
+   "Change of 1 pH unit means…",
+   "10-fold change in [H₃O⁺]"
+  ],
+  [
+   "pH of 10⁻⁴ M HCl",
+   "4"
+  ],
+  [
+   "pH of 0.01 M NaOH",
+   "pOH = 2 → pH = 12"
+  ],
+  [
+   "[OH⁻] in 0.001 M Ca(OH)₂",
+   "0.002 M (2 OH⁻ per formula unit) → pH 11.3"
+  ],
+  [
+   "Does the volume of a strong acid sample affect its pH?",
+   "No – only the concentration"
+  ],
+  [
+   "Dilution formula",
+   "C₁V₁ = C₂V₂"
+  ],
+  [
+   "0.1 M NaOH diluted 100 times – pH?",
+   "[OH⁻] = 0.001 → pOH 3 → pH 11"
+  ],
+  [
+   "Ka",
+   "Acid ionization constant: [H₃O⁺][A⁻]/[HA]"
+  ],
+  [
+   "Kb",
+   "Base ionization constant: [BH⁺][OH⁻]/[B]"
+  ],
+  [
+   "Larger Ka means…",
+   "Stronger acid (more ionization)"
+  ],
+  [
+   "[H₃O⁺] of a weak acid",
+   "√(Ka × C)"
+  ],
+  [
+   "[OH⁻] of a weak base",
+   "√(Kb × C)"
+  ],
+  [
+   "pH of 10⁻³ M acetic acid vs 10⁻³ M HCl",
+   "Acetic acid (weak) – pH higher than 3; HCl – pH = 3"
+  ],
+  [
+   "Order of increasing pH (same concentration)",
+   "HCl < CH₃COOH < NaCl < NH₃ < KOH"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "If [H₃O⁺] = 7.6 × 10⁻⁹ M, the concentration of OH⁻ is:",
+   "o": [
+    "7.6 × 10⁻⁹ M",
+    "1.3 × 10⁸ M",
+    "7.6 × 10⁻²³ M",
+    "1.3 × 10⁻⁶ M"
+   ],
+   "a": 3,
+   "e": "[OH⁻] = 10⁻¹⁴ / 7.6×10⁻⁹ = 1.3×10⁻⁶ M.",
+   "eEn": "[OH⁻] = 10⁻¹⁴ / 7.6×10⁻⁹ = 1.3×10⁻⁶ M."
+  },
+  {
+   "q": "Which of the following solutions is acidic?",
+   "o": [
+    "[OH⁻] = 1.0 × 10⁻¹⁰ M",
+    "[H₃O⁺] = 1.0 × 10⁻¹⁰ M",
+    "[OH⁻] = 1.0 × 10⁻⁷ M",
+    "[OH⁻] > 1.0 × 10⁻⁷ M"
+   ],
+   "a": 0,
+   "e": "בתמיסה חומצית [OH⁻] קטן מ-10⁻⁷. ‏10⁻¹⁰ קטן מ-10⁻⁷.",
+   "eEn": "In an acidic solution [OH⁻] is less than 10⁻⁷. 10⁻¹⁰ is less than 10⁻⁷."
+  },
+  {
+   "q": "Which solution has the highest concentration of hydroxide ions?",
+   "o": [
+    "pH = 11",
+    "pH = 12.5",
+    "pH = 3.0",
+    "pH = 8.3"
+   ],
+   "a": 1,
+   "e": "הכי הרבה OH⁻ = הכי בסיסי = ה-pH הכי גבוה.",
+   "eEn": "Most OH⁻ = most basic = highest pH."
+  },
+  {
+   "q": "Which solution has the highest concentration of hydronium ions?",
+   "o": [
+    "pH = 3.0",
+    "pH = 11.2",
+    "pH = 6.4",
+    "pH = 7.0"
+   ],
+   "a": 0,
+   "e": "הכי הרבה H₃O⁺ = ה-pH הכי נמוך.",
+   "eEn": "Most H₃O⁺ = lowest pH."
+  },
+  {
+   "q": "What is the pH of a solution containing 2.50 × 10⁻⁴ M hydronium ions?",
+   "o": [
+    "4.00",
+    "10.4",
+    "3.60",
+    "2.50"
+   ],
+   "a": 2,
+   "e": "pH = −log(2.5×10⁻⁴) = 3.6.",
+   "eEn": "pH = −log(2.5×10⁻⁴) = 3.6."
+  },
+  {
+   "q": "An ammonia solution has a pH of 8.30. What is [H₃O⁺]?",
+   "o": [
+    "2.0 × 10⁸ M",
+    "5.0 × 10⁻²³ M",
+    "2.0 × 10⁻⁶ M",
+    "5.0 × 10⁻⁹ M"
+   ],
+   "a": 3,
+   "e": "[H₃O⁺] = 10⁻⁸·³ = 5×10⁻⁹ M.",
+   "eEn": "[H₃O⁺] = 10⁻⁸·³ = 5×10⁻⁹ M."
+  },
+  {
+   "q": "An ammonia solution has a pH of 8.30. What is [OH⁻]?",
+   "o": [
+    "5.0 × 10⁻²³ M",
+    "2.0 × 10⁸ M",
+    "5.0 × 10⁻⁹ M",
+    "2.0 × 10⁻⁶ M"
+   ],
+   "a": 3,
+   "e": "pOH = 14 − 8.3 = 5.7; ‏[OH⁻] = 10⁻⁵·⁷ = 2×10⁻⁶ M.",
+   "eEn": "pOH = 14 − 8.3 = 5.7; [OH⁻] = 10⁻⁵·⁷ = 2×10⁻⁶ M."
+  },
+  {
+   "q": "A solution has a pH of 5.4. What is its pOH?",
+   "o": [
+    "8.6",
+    "−5.4",
+    "5.4",
+    "−8.6"
+   ],
+   "a": 0,
+   "e": "pOH = 14 − 5.4 = 8.6.",
+   "eEn": "pOH = 14 − 5.4 = 8.6."
+  },
+  {
+   "q": "What is the pH of 10.0 mL of 0.0020 M HCl?",
+   "o": [
+    "5.70",
+    "2.70",
+    "3.70",
+    "0.70"
+   ],
+   "a": 1,
+   "e": "HCl חזקה: ‏pH = −log(0.002) = 2.7. הנפח לא רלוונטי.",
+   "eEn": "HCl is strong: pH = −log(0.002) = 2.7. The volume is irrelevant."
+  },
+  {
+   "q": "Gastric juice has a pH of 1.5. What is the HCl concentration in mmol/L?",
+   "o": [
+    "0.32",
+    "1.76",
+    "0.176",
+    "31.6"
+   ],
+   "a": 3,
+   "e": "[H₃O⁺] = 10⁻¹·⁵ = 0.0316 mol/L = 31.6 mmol/L.",
+   "eEn": "[H₃O⁺] = 10⁻¹·⁵ = 0.0316 mol/L = 31.6 mmol/L."
+  },
+  {
+   "q": "Calculate the pH of a 6.7 × 10⁻² M NaOH solution.",
+   "o": [
+    "1.17",
+    "12.83",
+    "2.17",
+    "11.82"
+   ],
+   "a": 1,
+   "e": "pOH = −log(0.067) = 1.17; ‏pH = 14 − 1.17 = 12.83.",
+   "eEn": "pOH = −log(0.067) = 1.17; pH = 14 − 1.17 = 12.83."
+  },
+  {
+   "q": "What is the pH of a 0.001 M Ca(OH)₂ solution?",
+   "o": [
+    "3.0",
+    "11.0",
+    "11.3",
+    "2.7"
+   ],
+   "a": 2,
+   "e": "[OH⁻] = 2 × 0.001 = 0.002; ‏pOH = 2.7; ‏pH = 11.3.",
+   "eEn": "[OH⁻] = 2 × 0.001 = 0.002; pOH = 2.7; pH = 11.3."
+  },
+  {
+   "q": "A 0.1 M NaOH solution is diluted 100 times with water. What is the new pH?",
+   "o": [
+    "11",
+    "Cannot be answered without the original volume",
+    "4",
+    "13"
+   ],
+   "a": 0,
+   "e": "[OH⁻] = 0.001 M ← pOH = 3 ← pH = 11.",
+   "eEn": "[OH⁻] = 0.001 M → pOH = 3 → pH = 11."
+  },
+  {
+   "q": "A solution with pH 2.0 is how many times more acidic than a solution with pH 4.0?",
+   "o": [
+    "100",
+    "2",
+    "20",
+    "1000"
+   ],
+   "a": 0,
+   "e": "כל יחידת pH = פי 10, ולכן 2 יחידות = פי 100.",
+   "eEn": "Each pH unit = 10×, so 2 units = 100×."
+  },
+  {
+   "q": "The stronger the acid, the larger the value of its:",
+   "o": [
+    "Kw",
+    "pH",
+    "Ka",
+    "pKa"
+   ],
+   "a": 2,
+   "e": "Ka גדול = יותר H₃O⁺ = חומצה חזקה.",
+   "eEn": "Larger Ka = more H₃O⁺ = stronger acid."
+  },
+  {
+   "q": "Which is the most basic solution?",
+   "o": [
+    "pOH = 2",
+    "pH = 11",
+    "pOH = 12",
+    "[OH⁻] = 10⁻⁴ mol/L"
+   ],
+   "a": 0,
+   "e": "pOH = 2 ← pH = 12 – הכי גבוה.",
+   "eEn": "pOH = 2 → pH = 12 – the highest."
+  },
+  {
+   "q": "Calculate the pH of 0.1 M benzoic acid (Ka = 6.5 × 10⁻⁵).",
+   "o": [
+    "5.19",
+    "4.19",
+    "1.00",
+    "2.59"
+   ],
+   "a": 3,
+   "e": "[H₃O⁺] = √(6.5×10⁻⁵ × 0.1) = 2.55×10⁻³ ← pH = 2.59.",
+   "eEn": "[H₃O⁺] = √(6.5×10⁻⁵ × 0.1) = 2.55×10⁻³ → pH = 2.59."
+  },
+  {
+   "q": "Calculate the pH of a 10⁻⁵ M ammonia solution (Kb = 1.77 × 10⁻⁵).",
+   "o": [
+    "7.00",
+    "10.25",
+    "9.12",
+    "4.88"
+   ],
+   "a": 2,
+   "e": "[OH⁻] = √(1.77×10⁻¹⁰) = 1.33×10⁻⁵ ← pOH = 4.88 ← pH = 9.12.",
+   "eEn": "[OH⁻] = √(1.77×10⁻¹⁰) = 1.33×10⁻⁵ → pOH = 4.88 → pH = 9.12."
+  },
+  {
+   "q": "Arrange equimolar solutions in order of increasing pH:",
+   "o": [
+    "KOH < NH₃ < NaCl < CH₃COOH < HCl",
+    "HCl < CH₃COOH < NH₃ < KOH < NaCl",
+    "HCl < CH₃COOH < NaCl < NH₃ < KOH",
+    "CH₃COOH < HCl < NaCl < NH₃ < KOH"
+   ],
+   "a": 2,
+   "e": "חומצה חזקה, חומצה חלשה, מלח ניטרלי, בסיס חלש, בסיס חזק.",
+   "eEn": "Strong acid, weak acid, neutral salt, weak base, strong base."
+  },
+  {
+   "q": "The pH of an acid solution is 3. It may be any of the following EXCEPT:",
+   "o": [
+    "10⁻³ M CH₃COOH",
+    "10⁻³ M HCl",
+    "10⁻³ M HBr",
+    "10⁻³ M HNO₃"
+   ],
+   "a": 0,
+   "e": "חומצה אצטית חלשה, ולכן ה-pH שלה יהיה גבוה מ-3.",
+   "eEn": "Acetic acid is weak, so its pH will be higher than 3."
+  },
+  {
+   "q": "What volume of 0.1 M HCl is needed to prepare 750 mL of a solution with pH = 4.5?",
+   "o": [
+    "0.32 mL",
+    "2.4 mL",
+    "7.5 mL",
+    "0.24 mL"
+   ],
+   "a": 3,
+   "e": "C₂ = 10⁻⁴·⁵ = 3.16×10⁻⁵ M; ‏V₁ = 3.16×10⁻⁵ × 750 / 0.1 = 0.24 mL.",
+   "eEn": "C₂ = 10⁻⁴·⁵ = 3.16×10⁻⁵ M; V₁ = 3.16×10⁻⁵ × 750 / 0.1 = 0.24 mL."
+  },
+  {
+   "q": "10 mL of 0.08 M KOH is mixed with 30 mL of water. What is the pH?",
+   "o": [
+    "1.7",
+    "13.3",
+    "6.0",
+    "12.3"
+   ],
+   "a": 3,
+   "e": "C₂ = 0.08×10/40 = 0.02 M ← pOH = 1.7 ← pH = 12.3.",
+   "eEn": "C₂ = 0.08×10/40 = 0.02 M → pOH = 1.7 → pH = 12.3."
+  },
+  {
+   "q": "Calculate the pH of a solution of 10 mg Ca(OH)₂ (MW = 74) in 200 mL of water.",
+   "o": [
+    "10.95",
+    "2.75",
+    "13.95",
+    "11.13"
+   ],
+   "a": 3,
+   "e": "n = 0.01/74 = 1.35×10⁻⁴; ‏[OH⁻] = 2×1.35×10⁻⁴/0.2 = 1.35×10⁻³ ← pOH = 2.87 ← pH = 11.13.",
+   "eEn": "n = 0.01/74 = 1.35×10⁻⁴; [OH⁻] = 2×1.35×10⁻⁴/0.2 = 1.35×10⁻³ → pOH = 2.87 → pH = 11.13."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "חומצי, ניטרלי או בסיסי?",
+    "bins": {
+     "a": "חומצי",
+     "n": "ניטרלי",
+     "b": "בסיסי"
+    },
+    "items": [
+     [
+      "pH = 3",
+      "a"
+     ],
+     [
+      "pOH = 4",
+      "b"
+     ],
+     [
+      "[H₃O⁺] = 10⁻⁷ M",
+      "n"
+     ],
+     [
+      "[OH⁻] = 10⁻¹⁰ M",
+      "a"
+     ],
+     [
+      "[H₃O⁺] = 10⁻¹⁰ M",
+      "b"
+     ],
+     [
+      "pOH = 12",
+      "a"
+     ],
+     [
+      "pH = pOH",
+      "n"
+     ],
+     [
+      "[OH⁻] = 10⁻³ M",
+      "b"
+     ]
+    ]
+   }
+  ]
+ }
+}

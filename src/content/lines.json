@@ -1,0 +1,76 @@
+{
+ "he": [
+  "הדופק שלי עולה כל פעם שאת פותחת את האפליקציה",
+  "את בטח מיטוכונדריה, כי את תחנת הכוח שלי",
+  "יש לך סינפסה פנויה? נראה לי שנוצר פה חיבור",
+  "את כמו אדרנלין: כשאת מופיעה, הלב שלי עובר ל-fight or flight",
+  "את האנזים שלי: מורידה לי את אנרגיית השפעול",
+  "איתך כל ההתנגשויות אפקטיביות",
+  "אני ה-Ca²⁺ ואת ה-troponin: ברגע שאני מגיע, משהו זז",
+  "ΔG בינינו שלילי. זה ספונטני לגמרי",
+  "ה-hippocampus שלי שולח אותך ישר לזיכרון ארוך טווח",
+  "את עושה לי EPSP כזה, שאני עובר את הסף בלי לשים לב",
+  "את בטח Pacinian corpuscle, כי את מזיזה לי משהו עמוק בפנים",
+  "ליד ה-Golgi tendon organ שלך אני פשוט נרגע",
+  "את קופצת לי למחשבות כמו saltatory conduction, פי 50 יותר מהר",
+  "אפילו ה-cerebellum שלי מאבד קואורדינציה כשאת עוברת לידי",
+  "Q < K: עדיין לא קיבלתי מספיק ממך",
+  "אם היית תא, היית עוברת את כל ה-checkpoints בלי עצירה",
+  "הריח שלך הולך לי ישר למערכת הלימבית",
+  "דוקטור, כל פעם שאת מחייכת צריך למדוד לי לחץ דם",
+  "יש לי referred pain בלב כשאת לא פה",
+  "את ה-dopamine שלי, רק בלי תופעות לוואי",
+  "בלעדייך אני בשלב G0. איתך אני מוכן להתחלק לשניים... רגע, זה נשמע לא טוב",
+  "את עוברת אצלי את ה-blood–brain barrier בלי שום מאמץ"
+ ],
+ "en": [
+  "My heart rate goes up every time you open the app",
+  "You must be a mitochondrion, because you’re my powerhouse",
+  "Got a free synapse? I think we just made a connection",
+  "You’re like adrenaline: when you show up, my heart goes into fight or flight",
+  "You’re my enzyme: you lower my activation energy",
+  "With you, every collision is effective",
+  "I’m the Ca²⁺ and you’re the troponin: the moment I arrive, something moves",
+  "Our ΔG is negative. Totally spontaneous",
+  "My hippocampus sends you straight to long-term memory",
+  "You give me such an EPSP that I pass threshold without noticing",
+  "You must be a Pacinian corpuscle, because you move something deep inside me",
+  "Next to your Golgi tendon organ I just relax",
+  "You jump into my thoughts like saltatory conduction, 50 times faster",
+  "Even my cerebellum loses coordination when you walk by",
+  "Q < K: I still haven’t had enough of you",
+  "If you were a cell, you’d pass every checkpoint without stopping",
+  "Your scent goes straight to my limbic system",
+  "Doctor, every time you smile someone should take my blood pressure",
+  "I get referred pain in my heart when you’re not here",
+  "You’re my dopamine, just without the side effects",
+  "Without you I’m in G0. With you I’m ready to split in two... wait, that came out wrong",
+  "You cross my blood–brain barrier with no effort at all"
+ ],
+ "buddy": [
+  {
+   "he": "רק באתי להגיד שלום",
+   "en": "Just came to say hi"
+  },
+  {
+   "he": "אני פה בצד, לא מפריע",
+   "en": "I’m here on the side, not bothering"
+  },
+  {
+   "he": "גאה בך שאת לומדת",
+   "en": "Proud of you for studying"
+  },
+  {
+   "he": "הפסקה קטנה? מים, מתיחה, וממשיכים",
+   "en": "Small break? Water, a stretch, and back to it"
+  },
+  {
+   "he": "אם אני מפריע, לחצי עליי",
+   "en": "If I’m in the way, tap me"
+  },
+  {
+   "he": "אני שומר עלייך מפה",
+   "en": "I’m watching over you from here"
+  }
+ ]
+}

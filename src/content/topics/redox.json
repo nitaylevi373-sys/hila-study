@@ -1,0 +1,417 @@
+{
+ "id": "redox",
+ "subject": "chem",
+ "group": "chem",
+ "title": "תגובות חמצון-חיזור",
+ "en": "6.1 Redox Reactions",
+ "summary": "\n<h3>חמצון וחיזור (Redox)</h3>\n<ul>\n<li><b>Redox reaction</b>: תגובה שבה אלקטרונים עוברים ממגיב אחד למגיב אחר.</li>\n<li><b>Oxidation</b> = <b>איבוד</b> אלקטרונים. <b>Reduction</b> = <b>קבלת</b> אלקטרונים.</li>\n<li>חמצון וחיזור תמיד קורים <b>יחד</b>: אם חומר אחד מתחמצן, חומר אחר חייב להתחזר.</li>\n</ul>\n<div class=\"formula\">Mg + Fe²⁺ → Mg²⁺ + Fe</div>\n<p>שני אלקטרונים עוברים מ-Mg ל-Fe²⁺. ‏Mg מתחמצן, ו-Fe²⁺ מתחזר.</p>\n<div class=\"tip\">דרך לזכור: <b>OIL RIG</b>, כלומר Oxidation Is Loss, Reduction Is Gain.</div>\n\n<h3>כללים לקביעת דרגת חמצון</h3>\n<p>הכללים <b>היררכיים</b>: אם שני כללים סותרים, הולכים לפי הכלל שגבוה יותר ברשימה.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>#</th><th>כלל</th><th>דוגמה</th></tr>\n<tr><td>1</td><td>יסוד חופשי: <b>0</b></td><td>Na, Cu, H₂, O₂, Cl₂</td></tr>\n<tr><td>2</td><td>יון חד-אטומי: <b>המטען שלו</b></td><td>Ca²⁺ = +2, ‏Cl⁻ = −1</td></tr>\n<tr><td>3</td><td>סכום הדרגות: <b>0</b> במולקולה ניטרלית, <b>מטען היון</b> ביון רב-אטומי</td><td>H₂O: 2(+1) + (−2) = 0</td></tr>\n<tr><td>4</td><td>מתכות בתרכובות: קבוצה 1A ‏<b>+1</b>, קבוצה 2A ‏<b>+2</b>, ‏Al ‏<b>+3</b></td><td>NaCl, CaF₂</td></tr>\n<tr><td>5</td><td>אל-מתכות, לפי עדיפות יורדת: F ‏−1, H ‏+1, O ‏−2, 7A ‏−1, 6A ‏−2, 5A ‏−3</td><td>NH₄⁺: N = −3</td></tr></table></div>\n<p>לקבוצות 4A ו-3A (חוץ מ-Al) ולמתכות המעבר אין כלל קבוע. הן מקבלות את מה שנשאר כדי שהסכום יתאים.</p>\n\n<h3>דוגמאות חשובות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חומר</th><th>דרגות חמצון</th><th>למה</th></tr>\n<tr><td>KH</td><td>K +1, ‏H <b>−1</b></td><td>כלל המתכות (4) קודם לכלל של H (5)</td></tr>\n<tr><td>H₂SO₄</td><td>H +1, ‏O −2, ‏S <b>+6</b></td><td>S משלים לסכום 0</td></tr>\n<tr><td>H₂S</td><td>H +1, ‏S <b>−2</b></td><td>S משלים לסכום 0</td></tr>\n<tr><td>H₂O₂</td><td>H +1, ‏O <b>−1</b></td><td>H קודם ל-O, אז O מקבל −1 (חריג)</td></tr>\n<tr><td>Na₂B₄O₇</td><td>Na +1, ‏O −2, ‏B <b>+3</b></td><td>2(+1) + 4B + 7(−2) = 0</td></tr>\n<tr><td>AsO₄³⁻</td><td>O −2, ‏As <b>+5</b></td><td>As + 4(−2) = −3</td></tr></table></div>\n\n<h3>תרכובות יוניות עם מתכת מעבר</h3>\n<p>כשהקטיון הוא מתכת מעבר והאניון הוא יון רב-אטומי, <b>מפרקים ליונים</b> ופותרים כל יון בנפרד.</p>\n<div class=\"formula\">FeSO₄ → Fe²⁺ + SO₄²⁻ (S = +6)      FePO₄ → Fe³⁺ + PO₄³⁻ (P = +5)</div>\n<div class=\"tip\">Co₂(SO₄)₃: שלושה יוני SO₄²⁻ נותנים יחד −6, אז שני אטומי Co נותנים יחד +6, ו<b>כל Co הוא +3</b>.<br>יונים רב-אטומיים שכדאי להכיר: SO₄²⁻ (sulfate), ‏NO₃⁻ (nitrate), ‏PO₄³⁻ (phosphate), ‏OH⁻ (hydroxide), ‏CH₃COO⁻ (acetate).</div>\n\n<h3>זיהוי חמצון וחיזור לפי דרגות חמצון</h3>\n<ul>\n<li>דרגת החמצון <b>עלתה</b> ← היסוד <b>התחמצן</b>.</li>\n<li>דרגת החמצון <b>ירדה</b> ← היסוד <b>התחזר</b>.</li>\n<li>אם אף אטום לא שינה דרגת חמצון, זו <b>לא</b> תגובת חמצון-חיזור. למשל נטרול (NaOH + HCl) או שיקוע (Pb²⁺ + 2Cl⁻ → PbCl₂).</li>\n</ul>\n<div class=\"formula\">C + 2S → CS₂     C: 0 → +4 (oxidized)     S: 0 → −2 (reduced)</div>\n\n<h3>מחמצן ומחזר</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>מחמצן (oxidizing agent / oxidant)</th><th>מחזר (reducing agent / reductant)</th></tr>\n<tr><td>מה קורה לו</td><td>הוא עצמו <b>מתחזר</b></td><td>הוא עצמו <b>מתחמצן</b></td></tr>\n<tr><td>אלקטרונים</td><td>מקבל</td><td>מוסר</td></tr>\n<tr><td>דרגת חמצון</td><td>יורדת ↓</td><td>עולה ↑</td></tr></table></div>\n<div class=\"tip\">מחפשים את המחמצן והמחזר רק בין <b>המגיבים</b>. אפשר לקרוא לכל המולקולה מחזר, למשל CH₄, גם אם רק C שינה את דרגת החמצון שלו.</div>\n\n<h3>איזון לפי אלקטרונים</h3>\n<p>בתגובת redox לא מספיק לאזן אטומים. מספר האלקטרונים שהמחזר מוסר חייב להיות שווה למספר שהמחמצן מקבל.</p>\n<div class=\"formula\">Cl₂ + Fe²⁺ → 2Cl⁻ + Fe³⁺     ✗ (2e⁻ gained, 1e⁻ lost)<br>Cl₂ + 2Fe²⁺ → 2Cl⁻ + 2Fe³⁺     ✓ (2e⁻ = 2e⁻)</div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>למתכות אין דרגת חמצון שלילית. רק 0 או חיובית.</li>\n<li>H הוא בדרך כלל +1, אבל בהידרידים של מתכות (KH, ‏NaH) הוא −1.</li>\n<li>O הוא בדרך כלל −2, אבל ב-H₂O₂ הוא −1.</li>\n<li>ב-Co₂(SO₄)₃ התשובה היא +3 לכל אטום Co, ולא +6 (זה הסכום של שניהם).</li>\n<li>\"המחמצן מוסר אלקטרונים\" שגוי. המחמצן מקבל אלקטרונים.</li>\n<li>תשובות כמו \"מחזר שעובר חיזור\" או \"מחמצן שעובר חמצון\" לא הגיוניות אף פעם, ואפשר לפסול אותן מיד.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Oxidation and reduction (redox)</h3>\n<ul>\n<li><b>Redox reaction</b>: a reaction in which electrons pass from one reactant to another.</li>\n<li><b>Oxidation</b> = <b>loss</b> of electrons. <b>Reduction</b> = <b>gain</b> of electrons.</li>\n<li>Oxidation and reduction always happen <b>together</b>: if one substance is oxidized, another must be reduced.</li>\n</ul>\n<div class=\"formula\">Mg + Fe²⁺ → Mg²⁺ + Fe</div>\n<p>Two electrons pass from Mg to Fe²⁺. Mg is oxidized, and Fe²⁺ is reduced.</p>\n<div class=\"tip\">Mnemonic: <b>OIL RIG</b> – Oxidation Is Loss, Reduction Is Gain.</div>\n\n<h3>Rules for oxidation numbers</h3>\n<p>The rules are <b>hierarchical</b>: if two rules conflict, follow the one higher on the list.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>#</th><th>Rule</th><th>Example</th></tr>\n<tr><td>1</td><td>Free element: <b>0</b></td><td>Na, Cu, H₂, O₂, Cl₂</td></tr>\n<tr><td>2</td><td>Monatomic ion: <b>its charge</b></td><td>Ca²⁺ = +2, Cl⁻ = −1</td></tr>\n<tr><td>3</td><td>Sum of oxidation numbers: <b>0</b> in a neutral molecule, <b>the ion’s charge</b> in a polyatomic ion</td><td>H₂O: 2(+1) + (−2) = 0</td></tr>\n<tr><td>4</td><td>Metals in compounds: group 1A <b>+1</b>, group 2A <b>+2</b>, Al <b>+3</b></td><td>NaCl, CaF₂</td></tr>\n<tr><td>5</td><td>Nonmetals, in decreasing priority: F −1, H +1, O −2, 7A −1, 6A −2, 5A −3</td><td>NH₄⁺: N = −3</td></tr></table></div>\n<p>Groups 4A and 3A (except Al) and transition metals have no fixed rule. They take whatever is left so the sum works out.</p>\n\n<h3>Important examples</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Substance</th><th>Oxidation numbers</th><th>Why</th></tr>\n<tr><td>KH</td><td>K +1, H <b>−1</b></td><td>The metal rule (4) comes before the H rule (5)</td></tr>\n<tr><td>H₂SO₄</td><td>H +1, O −2, S <b>+6</b></td><td>S completes the sum to 0</td></tr>\n<tr><td>H₂S</td><td>H +1, S <b>−2</b></td><td>S completes the sum to 0</td></tr>\n<tr><td>H₂O₂</td><td>H +1, O <b>−1</b></td><td>H comes before O, so O gets −1 (exception)</td></tr>\n<tr><td>Na₂B₄O₇</td><td>Na +1, O −2, B <b>+3</b></td><td>2(+1) + 4B + 7(−2) = 0</td></tr>\n<tr><td>AsO₄³⁻</td><td>O −2, As <b>+5</b></td><td>As + 4(−2) = −3</td></tr></table></div>\n\n<h3>Ionic compounds with a transition metal</h3>\n<p>When the cation is a transition metal and the anion is a polyatomic ion, <b>split into ions</b> and solve each ion separately.</p>\n<div class=\"formula\">FeSO₄ → Fe²⁺ + SO₄²⁻ (S = +6)      FePO₄ → Fe³⁺ + PO₄³⁻ (P = +5)</div>\n<div class=\"tip\">Co₂(SO₄)₃: three SO₄²⁻ ions give −6 together, so two Co atoms give +6 together, and <b>each Co is +3</b>.<br>Polyatomic ions to know: SO₄²⁻ (sulfate), NO₃⁻ (nitrate), PO₄³⁻ (phosphate), OH⁻ (hydroxide), CH₃COO⁻ (acetate).</div>\n\n<h3>Identifying oxidation and reduction by oxidation numbers</h3>\n<ul>\n<li>Oxidation number <b>increased</b> → the element was <b>oxidized</b>.</li>\n<li>Oxidation number <b>decreased</b> → the element was <b>reduced</b>.</li>\n<li>If no atom changed its oxidation number, it is <b>not</b> a redox reaction. E.g. neutralization (NaOH + HCl) or precipitation (Pb²⁺ + 2Cl⁻ → PbCl₂).</li>\n</ul>\n<div class=\"formula\">C + 2S → CS₂     C: 0 → +4 (oxidized)     S: 0 → −2 (reduced)</div>\n\n<h3>Oxidizing and reducing agents</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Oxidizing agent (oxidant)</th><th>Reducing agent (reductant)</th></tr>\n<tr><td>What happens to it</td><td>It is itself <b>reduced</b></td><td>It is itself <b>oxidized</b></td></tr>\n<tr><td>Electrons</td><td>Gains</td><td>Loses</td></tr>\n<tr><td>Oxidation number</td><td>Decreases ↓</td><td>Increases ↑</td></tr></table></div>\n<div class=\"tip\">Look for the oxidizing and reducing agents only among the <b>reactants</b>. The whole molecule can be called the reducing agent, e.g. CH₄, even if only C changed its oxidation number.</div>\n\n<h3>Balancing by electrons</h3>\n<p>In a redox reaction balancing atoms is not enough. The number of electrons the reducing agent loses must equal the number the oxidizing agent gains.</p>\n<div class=\"formula\">Cl₂ + Fe²⁺ → 2Cl⁻ + Fe³⁺     ✗ (2e⁻ gained, 1e⁻ lost)<br>Cl₂ + 2Fe²⁺ → 2Cl⁻ + 2Fe³⁺     ✓ (2e⁻ = 2e⁻)</div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Metals never have negative oxidation numbers – only 0 or positive.</li>\n<li>H is usually +1, but in metal hydrides (KH, NaH) it is −1.</li>\n<li>O is usually −2, but in H₂O₂ it is −1.</li>\n<li>In Co₂(SO₄)₃ the answer is +3 per Co atom, not +6 (that’s the sum of both).</li>\n<li>“The oxidizing agent loses electrons” is false. The oxidizing agent gains electrons.</li>\n<li>Answers like “a reducing agent that is reduced” or “an oxidizing agent that is oxidized” never make sense and can be ruled out immediately.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Redox reaction",
+   "Electrons transfer from one reactant to another"
+  ],
+  [
+   "Oxidation",
+   "LOSS of electrons → oxidation number increases"
+  ],
+  [
+   "Reduction",
+   "GAIN of electrons → oxidation number decreases"
+  ],
+  [
+   "OIL RIG",
+   "Oxidation Is Loss, Reduction Is Gain"
+  ],
+  [
+   "Oxidation and reduction together",
+   "Always occur together: if one substance is oxidized, another is reduced"
+  ],
+  [
+   "Oxidation number of a free element",
+   "0 (Na, Cu, H₂, O₂, Cl₂)"
+  ],
+  [
+   "Oxidation number of a monoatomic ion",
+   "Equal to its charge (Ca²⁺ = +2, Cl⁻ = −1)"
+  ],
+  [
+   "Sum of oxidation numbers",
+   "Neutral compound: 0\nPolyatomic ion: the charge of the ion"
+  ],
+  [
+   "Metals in compounds",
+   "Group 1A: +1\nGroup 2A: +2\nAl: +3"
+  ],
+  [
+   "Nonmetals – priority order",
+   "F −1 > H +1 > O −2 > 7A −1 > 6A −2 > 5A −3"
+  ],
+  [
+   "Hierarchy of the rules",
+   "If two rules conflict, follow the one higher on the list"
+  ],
+  [
+   "H in metal hydrides (KH, NaH)",
+   "−1 (the metal rule comes first)"
+  ],
+  [
+   "O in H₂O₂",
+   "−1 (H gets +1 first)"
+  ],
+  [
+   "Transition metal + polyatomic ion",
+   "Break into ions and solve each ion separately\nCo₂(SO₄)₃ → each Co = +3"
+  ],
+  [
+   "Common polyatomic ions",
+   "SO₄²⁻ sulfate, NO₃⁻ nitrate, PO₄³⁻ phosphate, OH⁻ hydroxide, CH₃COO⁻ acetate"
+  ],
+  [
+   "Metals – sign of oxidation number",
+   "Never negative (only 0 or positive)"
+  ],
+  [
+   "Oxidizing agent (oxidant)",
+   "The reactant that is REDUCED – gains electrons"
+  ],
+  [
+   "Reducing agent (reductant)",
+   "The reactant that is OXIDIZED – loses electrons"
+  ],
+  [
+   "Is it a redox reaction?",
+   "Only if at least one atom changes its oxidation number\n(acid–base and precipitation reactions are not redox)"
+  ],
+  [
+   "Balancing redox equations",
+   "Electrons lost by the reducing agent = electrons gained by the oxidizing agent"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "When sodium reacts with chlorine to form sodium chloride (2Na + Cl₂ → 2NaCl), electrons are lost by:",
+   "o": [
+    "sodium only",
+    "chlorine only",
+    "both sodium and chlorine",
+    "neither sodium nor chlorine"
+   ],
+   "a": 0,
+   "e": "Na הופך ל-Na⁺ ומאבד אלקטרון, ו-Cl הופך ל-Cl⁻ ומקבל אלקטרון. מתכת מאבדת אלקטרונים והופכת לקטיון, ואל-מתכת מקבלת אלקטרונים והופכת לאניון.",
+   "eEn": "Na becomes Na⁺ and loses an electron, and Cl becomes Cl⁻ and gains an electron. A metal loses electrons to become a cation, and a nonmetal gains electrons to become an anion."
+  },
+  {
+   "q": "What is the oxidation number of boron in Na₂B₄O₇?",
+   "o": [
+    "−3",
+    "+1",
+    "+5",
+    "+3",
+    "+6"
+   ],
+   "a": 3,
+   "e": "Na מקבל +1 ו-O מקבל −2. ‏2(+1) + 4B + 7(−2) = 0, אז 4B = 12 ו-B = +3.",
+   "eEn": "Na gets +1 and O gets −2. 2(+1) + 4B + 7(−2) = 0, so 4B = 12 and B = +3."
+  },
+  {
+   "q": "What is the oxidation number of oxygen in H₂O₂?",
+   "o": [
+    "0",
+    "−1",
+    "+1",
+    "+2",
+    "−2"
+   ],
+   "a": 1,
+   "e": "H מקבל +1 כי הוא גבוה יותר ברשימת העדיפויות. ‏2(+1) + 2O = 0, אז O = −1. זה חריג לחמצן.",
+   "eEn": "H gets +1 because it is higher in the priority list. 2(+1) + 2O = 0, so O = −1. This is an exception for oxygen."
+  },
+  {
+   "q": "What is the oxidation number of cobalt in Co₂(SO₄)₃?",
+   "o": [
+    "+3",
+    "+6",
+    "+9",
+    "+15",
+    "+30"
+   ],
+   "a": 0,
+   "e": "מפרקים ליונים: שלושה SO₄²⁻ נותנים −6, אז שני אטומי Co נותנים יחד +6, וכל אחד הוא +3.",
+   "eEn": "Split into ions: three SO₄²⁻ give −6, so the two Co atoms together give +6, and each is +3."
+  },
+  {
+   "q": "What is the oxidation number of the arsenic atom in the AsO₄³⁻ ion?",
+   "o": [
+    "+1",
+    "+3",
+    "+4",
+    "+5"
+   ],
+   "a": 3,
+   "e": "O מקבל −2. הסכום צריך להיות מטען היון: As + 4(−2) = −3, ולכן As = +5.",
+   "eEn": "O gets −2. The sum must equal the ion’s charge: As + 4(−2) = −3, so As = +5."
+  },
+  {
+   "q": "Of the compounds below, in which one does iron have the lowest oxidation state?",
+   "o": [
+    "Fe",
+    "FeCl₃",
+    "FeSO₄",
+    "Fe(CH₃COO)₂"
+   ],
+   "a": 0,
+   "e": "Fe חופשי הוא 0. ב-FeCl₃ הוא +3, וב-FeSO₄ וב-Fe(CH₃COO)₂ הוא +2. כלל אצבע: למתכת אין דרגת חמצון שלילית, אז 0 הוא הכי נמוך.",
+   "eEn": "Free Fe is 0. In FeCl₃ it is +3, and in FeSO₄ and Fe(CH₃COO)₂ it is +2. Rule of thumb: metals have no negative oxidation numbers, so 0 is the lowest."
+  },
+  {
+   "q": "Which one of the following reactions is a redox reaction?",
+   "o": [
+    "NaOH + HCl → NaCl + H₂O",
+    "Pb²⁺ + 2Cl⁻ → PbCl₂",
+    "AgNO₃ + HCl → HNO₃ + AgCl",
+    "None of the above is a redox reaction"
+   ],
+   "a": 3,
+   "e": "בכל התגובות אף אטום לא משנה את דרגת החמצון שלו. זו נטרול, שיקוע והחלפה, ולא חמצון-חיזור.",
+   "eEn": "In all the other reactions no atom changes its oxidation number. They are neutralization, precipitation and exchange, not redox."
+  },
+  {
+   "q": "Which element is oxidized in the following redox reaction?\n2H₂S + O₂ → 2H₂O + 2S",
+   "o": [
+    "sulfur in H₂S",
+    "hydrogen in H₂S",
+    "oxygen in O₂",
+    "oxygen in H₂O"
+   ],
+   "a": 0,
+   "e": "S עולה מ-−2 ב-H₂S ל-0 ב-S, כלומר מאבד אלקטרונים ומתחמצן. ‏O יורד מ-0 ל-−2 ומתחזר.",
+   "eEn": "S rises from −2 in H₂S to 0 in S, so it loses electrons and is oxidized. O falls from 0 to −2 and is reduced."
+  },
+  {
+   "q": "Magnesium displaces lead ions from a solution of lead(II) sulfate. Which statement about this reaction is true?",
+   "o": [
+    "lead(II) ions are oxidized",
+    "magnesium atoms are oxidized",
+    "lead(II) ions lose electrons",
+    "magnesium atoms gain electrons"
+   ],
+   "a": 1,
+   "e": "Mg + PbSO₄ → Pb + MgSO₄. ‏Mg עולה מ-0 ל-+2 ומאבד אלקטרונים (מתחמצן). ‏Pb יורד מ-+2 ל-0 ומקבל אלקטרונים (מתחזר).",
+   "eEn": "Mg + PbSO₄ → Pb + MgSO₄. Mg rises from 0 to +2 and loses electrons (oxidized). Pb falls from +2 to 0 and gains electrons (reduced)."
+  },
+  {
+   "q": "Which of the following statements concerning redox reactions is INCORRECT?",
+   "o": [
+    "The oxidizing agent is the substance reduced",
+    "The reducing agent is the substance oxidized",
+    "The oxidizing agent loses electrons",
+    "The substance oxidized loses electrons"
+   ],
+   "a": 2,
+   "e": "המחמצן הוא החומר שמתחזר, ולכן הוא מקבל אלקטרונים ולא מאבד.",
+   "eEn": "The oxidizing agent is the substance that is reduced, so it gains electrons rather than losing them."
+  },
+  {
+   "q": "In the reaction 2ZnS + 3O₂ → 2ZnO + 2SO₂, the sulfur atom is:",
+   "o": [
+    "a reducing agent and undergoes reduction",
+    "a reducing agent and undergoes oxidation",
+    "an oxidizing agent and undergoes reduction",
+    "an oxidizing agent and undergoes oxidation"
+   ],
+   "a": 1,
+   "e": "S עולה מ-−2 ב-ZnS ל-+4 ב-SO₂, אז הוא מתחמצן ומשמש כמחזר. תשובות a ו-d לא הגיוניות בשום תגובה.",
+   "eEn": "S rises from −2 in ZnS to +4 in SO₂, so it is oxidized and acts as the reducing agent. Answers a and d make no sense in any reaction."
+  },
+  {
+   "q": "Which substance functions as a reducing agent in the following redox reaction?\nCH₄ + 2O₂ → CO₂ + 2H₂O",
+   "o": [
+    "CH₄",
+    "O₂",
+    "CO₂",
+    "H₂O"
+   ],
+   "a": 0,
+   "e": "C עולה מ-−4 ב-CH₄ ל-+4 ב-CO₂, כלומר מתחמצן, ולכן CH₄ הוא המחזר. המחזר תמיד אחד המגיבים, וחמצן הוא מחמצן חזק.",
+   "eEn": "C rises from −4 in CH₄ to +4 in CO₂, so it is oxidized, making CH₄ the reducing agent. The reducing agent is always a reactant, and oxygen is a strong oxidizer."
+  },
+  {
+   "q": "What is the oxidation number of hydrogen in KH?",
+   "o": [
+    "+1",
+    "−1",
+    "0",
+    "−2"
+   ],
+   "a": 1,
+   "e": "K הוא מתכת מקבוצה 1A ומקבל +1 (כלל 4 קודם לכלל של H). כדי שהסכום יהיה 0, ‏H מקבל −1.",
+   "eEn": "K is a group 1A metal and gets +1 (rule 4 comes before the H rule). For the sum to be 0, H gets −1."
+  },
+  {
+   "q": "What is the oxidation number of nitrogen in NH₄⁺?",
+   "o": [
+    "−3",
+    "+3",
+    "+5",
+    "−1"
+   ],
+   "a": 0,
+   "e": "H מקבל +1. ‏N + 4(+1) = +1, ולכן N = −3.",
+   "eEn": "H gets +1. N + 4(+1) = +1, so N = −3."
+  },
+  {
+   "q": "What is the oxidation number of sulfur in H₂SO₄?",
+   "o": [
+    "+4",
+    "+6",
+    "−2",
+    "+2"
+   ],
+   "a": 1,
+   "e": "2(+1) + S + 4(−2) = 0, ולכן S = +6.",
+   "eEn": "2(+1) + S + 4(−2) = 0, so S = +6."
+  },
+  {
+   "q": "What is the oxidation number of phosphorus in FePO₄?",
+   "o": [
+    "+3",
+    "+5",
+    "+2",
+    "−3"
+   ],
+   "a": 1,
+   "e": "מפרקים ל-Fe³⁺ ו-PO₄³⁻. ביון הפוספט: P + 4(−2) = −3, ולכן P = +5.",
+   "eEn": "Split into Fe³⁺ and PO₄³⁻. In the phosphate ion: P + 4(−2) = −3, so P = +5."
+  },
+  {
+   "q": "In the reaction C + 2S → CS₂, which element is reduced?",
+   "o": [
+    "C",
+    "S",
+    "Both C and S",
+    "Neither"
+   ],
+   "a": 1,
+   "e": "S יורד מ-0 ל-−2 ולכן מתחזר. ‏C עולה מ-0 ל-+4 ומתחמצן.",
+   "eEn": "S falls from 0 to −2, so it is reduced. C rises from 0 to +4 and is oxidized."
+  },
+  {
+   "q": "To balance the electrons in Cl₂ + _Fe²⁺ → 2Cl⁻ + _Fe³⁺, the coefficient of Fe²⁺ must be:",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Cl₂ מקבל 2 אלקטרונים (1 לכל אטום Cl). כל Fe²⁺ מוסר אלקטרון אחד, ולכן צריך 2 יוני Fe²⁺.",
+   "eEn": "Cl₂ gains 2 electrons (1 per Cl atom). Each Fe²⁺ gives up one electron, so 2 Fe²⁺ ions are needed."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "מתחמצן או מתחזר?",
+    "bins": {
+     "o": "Oxidized",
+     "r": "Reduced"
+    },
+    "items": [
+     [
+      "Loses electrons",
+      "o"
+     ],
+     [
+      "Gains electrons",
+      "r"
+     ],
+     [
+      "Oxidation number increases",
+      "o"
+     ],
+     [
+      "Oxidation number decreases",
+      "r"
+     ],
+     [
+      "The reducing agent",
+      "o"
+     ],
+     [
+      "The oxidizing agent",
+      "r"
+     ],
+     [
+      "Mg in Mg + Fe²⁺ → Mg²⁺ + Fe",
+      "o"
+     ],
+     [
+      "Fe²⁺ in Mg + Fe²⁺ → Mg²⁺ + Fe",
+      "r"
+     ],
+     [
+      "C in CH₄ + 2O₂ → CO₂ + 2H₂O",
+      "o",
+      "C עולה מ-−4 ל-+4."
+     ],
+     [
+      "O in CH₄ + 2O₂ → CO₂ + 2H₂O",
+      "r"
+     ]
+    ]
+   },
+   {
+    "t": "מה דרגת החמצון?",
+    "bins": {
+     "m1": "−1",
+     "z": "0",
+     "p1": "+1",
+     "p3": "+3"
+    },
+    "items": [
+     [
+      "O in H₂O₂",
+      "m1"
+     ],
+     [
+      "H in KH",
+      "m1"
+     ],
+     [
+      "F in any compound",
+      "m1"
+     ],
+     [
+      "Cl in Cl₂",
+      "z"
+     ],
+     [
+      "Fe as a free element",
+      "z"
+     ],
+     [
+      "Na in NaCl",
+      "p1"
+     ],
+     [
+      "H in H₂O",
+      "p1"
+     ],
+     [
+      "B in Na₂B₄O₇",
+      "p3"
+     ],
+     [
+      "Co in Co₂(SO₄)₃",
+      "p3"
+     ],
+     [
+      "Al in its compounds",
+      "p3"
+     ]
+    ]
+   }
+  ]
+ }
+}

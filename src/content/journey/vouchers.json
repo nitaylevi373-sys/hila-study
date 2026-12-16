@@ -1,0 +1,74 @@
+[
+ {
+  "id": "v1",
+  "e": "🥞",
+  "t": "ארוחת בוקר מפנקת במיטה",
+  "te": "A fancy breakfast in bed",
+  "when": "day1"
+ },
+ {
+  "id": "v2",
+  "e": "🍿",
+  "t": "ערב סרט עם פופקורן, את בוחרת את הסרט",
+  "te": "Movie night with popcorn, you pick the movie",
+  "when": "e1"
+ },
+ {
+  "id": "v3",
+  "e": "💆‍♀️",
+  "t": "מסאז׳ גב של 20 דקות",
+  "te": "A 20-minute back massage",
+  "when": "s7"
+ },
+ {
+  "id": "v4",
+  "e": "🍰",
+  "t": "קינוח שוקולדי מושחת",
+  "te": "An indulgent chocolate dessert",
+  "when": "r1half"
+ },
+ {
+  "id": "v5",
+  "e": "☕",
+  "t": "קפה ומאפה שקדים",
+  "te": "Coffee and an almond pastry",
+  "when": "quiz10"
+ },
+ {
+  "id": "v6",
+  "e": "🍝",
+  "t": "ארוחת ערב שאני מבשל",
+  "te": "A dinner I cook for you",
+  "when": "r1"
+ },
+ {
+  "id": "v7",
+  "e": "💐",
+  "t": "זר פרחים",
+  "te": "A bouquet of flowers",
+  "note": "גם בלי השובר הזה הייתי מביא לך פרחים 💗",
+  "notee": "I’d bring you flowers even without this voucher 💗",
+  "when": "e2"
+ },
+ {
+  "id": "v8",
+  "e": "🍫",
+  "t": "פונדו שוקולד",
+  "te": "Chocolate fondue",
+  "when": "s14"
+ },
+ {
+  "id": "v9",
+  "e": "🦶",
+  "t": "מסאז׳ כפות רגליים",
+  "te": "A foot massage",
+  "when": "r2"
+ },
+ {
+  "id": "v10",
+  "e": "🎀",
+  "t": "יום כיף שלם שאני מתכנן לך",
+  "te": "A whole fun day that I plan for you",
+  "when": "e3"
+ }
+]

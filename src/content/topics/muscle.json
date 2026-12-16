@@ -1,0 +1,568 @@
+{
+ "id": "muscle",
+ "subject": "bio",
+ "group": "bio",
+ "title": "רקמת שריר",
+ "en": "3.4 Muscle Tissue",
+ "summary": "\n<h3>מהשריר לסיב</h3>\n<p>שריר ← <b>fascicles</b> (צרורות) ← <b>muscle fibers</b> (תאים) ← <b>myofibrils</b> ← <b>sarcomeres</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>שכבה</th><th>עוטפת את</th></tr>\n<tr><td><b>Epi</b>mysium</td><td>כל השריר (מפריד מרקמות סמוכות)</td></tr>\n<tr><td><b>Peri</b>mysium</td><td>fascicle</td></tr>\n<tr><td><b>Endo</b>mysium</td><td>כל סיב בודד (כולל כלי דם ועצבים)</td></tr></table></div>\n<ul>\n<li>סיבי שריר שלד: <b>ענקיים</b>, <b>רב-גרעיניים</b> (איחוי של myoblasts), <b>לא מתחלקים</b>.</li>\n<li><b>Myosatellite cells</b> – myoblasts שלא התאחו; עוזרים לתיקון אחרי פציעה.</li>\n<li><b>Sarcolemma</b> = ממברנה, <b>sarcoplasm</b> = ציטופלזמה.</li>\n<li><b>T tubules</b> – מנהרות מלאות נוזל חוץ-תאי שמעבירות את האות פנימה.</li>\n<li>בין ה-myofibrils: מיטוכונדריה וגרנולות <b>glycogen</b>.</li>\n</ul>\n\n<h3>Sarcoplasmic Reticulum (SR)</h3>\n<ul>\n<li>רשת סביב כל myofibril (דומה ל-smooth ER), <b>מאגר Ca²⁺</b>.</li>\n<li>Ca²⁺ חופשי ב-SR: עד <b>פי 1000</b> מהציטוזול. עם <b>calsequestrin</b> (קושר Ca²⁺): עד <b>פי 40,000</b>.</li>\n</ul>\n\n<h3>הסרקומר</h3>\n<p>יחידה חוזרת בין שני <b>Z lines</b>, בערך 10,000 ב-myofibril. <b>Actin</b> = thin filament, <b>Myosin</b> = thick filament.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>אזור</th><th>מה יש בו</th></tr>\n<tr><td><b>A band</b> (כהה)</td><td>במרכז; חוטים עבים לכל אורכם + חפיפה עם דקים</td></tr>\n<tr><td>↳ <b>M line</b></td><td>מרכז ה-A band; מחבר בין חוטים עבים</td></tr>\n<tr><td>↳ <b>H band</b></td><td>סביב ה-M line; <b>רק עבים</b></td></tr>\n<tr><td>↳ <b>Zone of overlap</b></td><td>עבים + דקים (הכהה ביותר)</td></tr>\n<tr><td><b>I band</b> (בהיר)</td><td><b>רק דקים</b>; במרכזו Z disc</td></tr>\n<tr><td><b>Titin</b></td><td>חלבון אלסטי מ-Z לקצות העבים; יישור וחזרה לאורך מנוחה</td></tr></table></div>\n<div class=\"tip\">טריק: <b>A</b> = d<b>A</b>rk, <b>I</b> = l<b>I</b>ght. <b>H</b> = רק עבים (<b>H</b>eavy).</div>\n\n<h3>רצף ההתכווצות</h3>\n<ol>\n<li>אות עצבי מגיע לקצה הנוירון המוטורי (<b>neuromuscular junction</b>).</li>\n<li>שחרור <b>ACh</b> לסדק הסינפטי ← קישור לקולטנים ב-sarcolemma.</li>\n<li>אות חשמלי מתפשט על ה-sarcolemma ולתוך ה-<b>T tubules</b>.</li>\n<li>ה-<b>SR</b> משחרר <b>Ca²⁺</b>.</li>\n<li>Ca²⁺ נקשר ל-<b>troponin</b> ← troponin מזיז את ה-<b>tropomyosin</b> מאתרי הקישור על האקטין.</li>\n<li>המיוזין נקשר לאקטין ו\"הולך\" עליו בעזרת ATP ← הסרקומר מתקצר ← הסיב מתכווץ.</li>\n</ol>\n<p><b>Cross-bridge cycle:</b></p>\n<ol>\n<li>מיוזין עם <b>ADP + Pi</b> נקשר לאקטין (cross-bridge).</li>\n<li>שחרור ADP + Pi ← <b>power stroke</b> (מושך את האקטין למרכז).</li>\n<li><b>ATP</b> חדש נקשר ← <b>ניתוק</b> מהאקטין.</li>\n<li>פירוק ATP ← ADP + Pi ← הראש \"נטען\" מחדש.</li>\n</ol>\n\n<h3>אנרגיה להתכווצות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מסלול</th><th>חמצן</th><th>מהירות</th><th>הערות</th></tr>\n<tr><td><b>Creatine phosphate</b></td><td>אנאירובי</td><td>הכי מהיר</td><td>פחות מ-5 שניות, מאמץ עצים</td></tr>\n<tr><td><b>Fermentation</b></td><td>אנאירובי</td><td>מהיר</td><td>2 ATP לגלוקוז ← לקטט (כאבים ועייפות)</td></tr>\n<tr><td><b>Cellular respiration</b></td><td>אירובי</td><td>הכי איטי</td><td><b>הכי יעיל</b>, עשרות ATP</td></tr></table></div>\n\n<h3>Fast-twitch מול Slow-twitch</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Fast-twitch</th><th>Slow-twitch</th></tr>\n<tr><td>אנרגיה</td><td>CP + תסיסה (אנאירובי)</td><td>נשימה תאית (אירובי)</td></tr>\n<tr><td>כוח</td><td>מקסימלי גבוה, מתפתח מהר</td><td>נמוך, מתפתח לאט</td></tr>\n<tr><td>עייפות</td><td>מהירה (לקטט)</td><td>עמידים מאוד – סיבולת</td></tr>\n<tr><td>צבע</td><td>בהיר: מעט מיטוכונדריה, מעט/אין myoglobin, מעט כלי דם</td><td>כהה: הרבה מיטוכונדריה, myoglobin, נימים צפופים</td></tr></table></div>\n\n<h3>שריר הלב ושריר חלק</h3>\n<ul>\n<li><b>Cardiac</b>: רק בלב; מפוספס; תאים קטנים, <b>מסועפים</b>, גרעין מרכזי אחד; כמעט רק <b>אירובי</b>. <b>Intercalated discs</b>: <b>gap junctions</b> (חיבור חשמלי ישיר, מעבר יונים) + <b>desmosomes</b> (יציבות מבנית).</li>\n<li><b>Smooth</b>: ארוך ודק, בצורת ציר, גרעין מרכזי אחד; <b>אין myofibrils וסרקומרים</b> ← לא מפוספס; יותר ראשי מיוזין לכל חוט עבה. בכלי דם, ספינקטרים, דרכי נשימה, שופכנים ושלפוחית.</li>\n</ul>\n\n<h3>מחלות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מנגנון</th><th>סיבה</th><th>תסמינים / טיפול</th></tr>\n<tr><td><b>Duchenne</b></td><td>אין <b>dystrophin</b> ← Ca²⁺ דולף פנימה ← אנזים מפרק סיבים</td><td>גנטי, כרומוזום X</td><td>הסיבים מוחלפים בשומן ורקמת חיבור</td></tr>\n<tr><td><b>Myasthenia gravis</b></td><td>נוגדנים הורסים <b>קולטני ACh</b></td><td>אוטואימונית</td><td>חולשה בעפעפיים, פנים, צוואר; תרופות שמעכבות את פירוק ה-ACh</td></tr>\n<tr><td><b>Tetanus</b></td><td>טוקסין חוסם שחרור <b>GABA וגליצין</b> מנוירונים מעכבים</td><td>Clostridium tetani (אדמה, חלודה, זבל)</td><td>שרירים לא נרפים, \"lockjaw\"; יש חיסון</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Ca²⁺ נקשר ל-<b>troponin</b>, לא ל-tropomyosin.</li>\n<li>ATP נדרש ל<b>ניתוק</b> המיוזין (ה-power stroke קורה בשחרור ADP + Pi).</li>\n<li>Calsequestrin נמצא בתוך ה-SR; troponin נמצא על האקטין.</li>\n<li>Fast-twitch בהירים וחזקים; Slow-twitch כהים ועמידים.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>From muscle to fiber</h3>\n<p>Muscle → <b>fascicles</b> (bundles) → <b>muscle fibers</b> (cells) → <b>myofibrils</b> → <b>sarcomeres</b>.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Layer</th><th>Wraps</th></tr>\n<tr><td><b>Epi</b>mysium</td><td>The whole muscle (separates it from nearby tissues)</td></tr>\n<tr><td><b>Peri</b>mysium</td><td>A fascicle</td></tr>\n<tr><td><b>Endo</b>mysium</td><td>Each individual fiber (including blood vessels and nerves)</td></tr></table></div>\n<ul>\n<li>Skeletal muscle fibers: <b>huge</b>, <b>multinucleate</b> (fusion of myoblasts), <b>do not divide</b>.</li>\n<li><b>Myosatellite cells</b> – myoblasts that did not fuse; help repair after injury.</li>\n<li><b>Sarcolemma</b> = membrane, <b>sarcoplasm</b> = cytoplasm.</li>\n<li><b>T tubules</b> – tunnels filled with extracellular fluid that carry the signal inward.</li>\n<li>Between the myofibrils: mitochondria and <b>glycogen</b> granules.</li>\n</ul>\n\n<h3>Sarcoplasmic reticulum (SR)</h3>\n<ul>\n<li>A network around each myofibril (similar to smooth ER), a <b>Ca²⁺ store</b>.</li>\n<li>Free Ca²⁺ in the SR: up to <b>1000×</b> the cytosol. With <b>calsequestrin</b> (binds Ca²⁺): up to <b>40,000×</b>.</li>\n</ul>\n\n<h3>The sarcomere</h3>\n<p>A repeating unit between two <b>Z lines</b>, about 10,000 per myofibril. <b>Actin</b> = thin filament, <b>Myosin</b> = thick filament.</p>\n<div class=\"tw\"><table class=\"t\"><tr><th>Region</th><th>What it contains</th></tr>\n<tr><td><b>A band</b> (dark)</td><td>In the middle; full length of thick filaments + overlap with thin</td></tr>\n<tr><td>↳ <b>M line</b></td><td>Center of the A band; links thick filaments</td></tr>\n<tr><td>↳ <b>H band</b></td><td>Around the M line; <b>thick only</b></td></tr>\n<tr><td>↳ <b>Zone of overlap</b></td><td>Thick + thin (the darkest)</td></tr>\n<tr><td><b>I band</b> (light)</td><td><b>Thin only</b>; a Z disc in its middle</td></tr>\n<tr><td><b>Titin</b></td><td>Elastic protein from Z to the ends of the thick filaments; alignment and return to resting length</td></tr></table></div>\n<div class=\"tip\">Mnemonic: <b>A</b> = d<b>A</b>rk, <b>I</b> = l<b>I</b>ght. <b>H</b> = thick only (<b>H</b>eavy).</div>\n\n<h3>Contraction sequence</h3>\n<ol>\n<li>A nerve signal reaches the end of the motor neuron (<b>neuromuscular junction</b>).</li>\n<li><b>ACh</b> is released into the synaptic cleft → binds receptors on the sarcolemma.</li>\n<li>An electrical signal spreads over the sarcolemma and into the <b>T tubules</b>.</li>\n<li>The <b>SR</b> releases <b>Ca²⁺</b>.</li>\n<li>Ca²⁺ binds <b>troponin</b> → troponin moves <b>tropomyosin</b> off the binding sites on actin.</li>\n<li>Myosin binds actin and “walks” along it using ATP → the sarcomere shortens → the fiber contracts.</li>\n</ol>\n<p><b>Cross-bridge cycle:</b></p>\n<ol>\n<li>Myosin with <b>ADP + Pi</b> binds actin (cross-bridge).</li>\n<li>ADP + Pi released → <b>power stroke</b> (pulls actin toward the center).</li>\n<li>A new <b>ATP</b> binds → <b>detachment</b> from actin.</li>\n<li>ATP hydrolysis → ADP + Pi → the head is “re-cocked”.</li>\n</ol>\n\n<h3>Energy for contraction</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Pathway</th><th>Oxygen</th><th>Speed</th><th>Notes</th></tr>\n<tr><td><b>Creatine phosphate</b></td><td>Anaerobic</td><td>Fastest</td><td>Less than 5 seconds, intense effort</td></tr>\n<tr><td><b>Fermentation</b></td><td>Anaerobic</td><td>Fast</td><td>2 ATP per glucose → lactate (pain and fatigue)</td></tr>\n<tr><td><b>Cellular respiration</b></td><td>Aerobic</td><td>Slowest</td><td><b>Most efficient</b>, dozens of ATP</td></tr></table></div>\n\n<h3>Fast-twitch vs slow-twitch</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Fast-twitch</th><th>Slow-twitch</th></tr>\n<tr><td>Energy</td><td>CP + fermentation (anaerobic)</td><td>Cellular respiration (aerobic)</td></tr>\n<tr><td>Force</td><td>High maximum, develops fast</td><td>Low, develops slowly</td></tr>\n<tr><td>Fatigue</td><td>Fast (lactate)</td><td>Very resistant – endurance</td></tr>\n<tr><td>Color</td><td>Pale: few mitochondria, little/no myoglobin, few blood vessels</td><td>Dark: many mitochondria, myoglobin, dense capillaries</td></tr></table></div>\n\n<h3>Cardiac and smooth muscle</h3>\n<ul>\n<li><b>Cardiac</b>: only in the heart; striated; small, <b>branched</b> cells with one central nucleus; almost entirely <b>aerobic</b>. <b>Intercalated discs</b>: <b>gap junctions</b> (direct electrical connection, ion passage) + <b>desmosomes</b> (structural stability).</li>\n<li><b>Smooth</b>: long and thin, spindle-shaped, one central nucleus; <b>no myofibrils or sarcomeres</b> → not striated; more myosin heads per thick filament. In blood vessels, sphincters, airways, ureters and bladder.</li>\n</ul>\n\n<h3>Diseases</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>Mechanism</th><th>Cause</th><th>Symptoms / treatment</th></tr>\n<tr><td><b>Duchenne</b></td><td>No <b>dystrophin</b> → Ca²⁺ leaks in → an enzyme breaks down fibers</td><td>Genetic, X chromosome</td><td>Fibers replaced by fat and connective tissue</td></tr>\n<tr><td><b>Myasthenia gravis</b></td><td>Antibodies destroy <b>ACh receptors</b></td><td>Autoimmune</td><td>Weakness in eyelids, face, neck; drugs that inhibit ACh breakdown</td></tr>\n<tr><td><b>Tetanus</b></td><td>A toxin blocks release of <b>GABA and glycine</b> from inhibitory neurons</td><td>Clostridium tetani (soil, rust, manure)</td><td>Muscles can’t relax, “lockjaw”; a vaccine exists</td></tr></table></div>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Ca²⁺ binds <b>troponin</b>, not tropomyosin.</li>\n<li>ATP is needed for myosin <b>detachment</b> (the power stroke happens when ADP + Pi are released).</li>\n<li>Calsequestrin is inside the SR; troponin is on actin.</li>\n<li>Fast-twitch fibers are pale and strong; slow-twitch are dark and enduring.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Epimysium / Perimysium / Endomysium",
+   "Around the whole muscle / around a fascicle / around each muscle fiber"
+  ],
+  [
+   "Skeletal muscle fiber – 3 special features",
+   "Enormous, multinucleate (myoblast fusion), cannot divide"
+  ],
+  [
+   "Myosatellite cells",
+   "Unfused myoblasts that help repair damaged fibers"
+  ],
+  [
+   "Sarcolemma / Sarcoplasm",
+   "Plasma membrane / cytoplasm of a muscle fiber"
+  ],
+  [
+   "T tubules",
+   "Tubes of extracellular fluid that carry the electrical signal into the fiber"
+  ],
+  [
+   "Sarcoplasmic reticulum (SR)",
+   "Network around each myofibril (like smooth ER); stores Ca²⁺"
+  ],
+  [
+   "Calsequestrin",
+   "Protein in the SR that reversibly binds Ca²⁺ (total SR Ca²⁺ up to 40,000× cytosol)"
+  ],
+  [
+   "Sarcomere",
+   "Repeating unit between two Z lines (~10,000 per myofibril)"
+  ],
+  [
+   "A band",
+   "Dark; the length of the thick filaments; contains M line, H band, zone of overlap"
+  ],
+  [
+   "H band",
+   "Thick filaments ONLY – on either side of the M line"
+  ],
+  [
+   "I band",
+   "Light; thin filaments ONLY; contains the Z disc"
+  ],
+  [
+   "Titin",
+   "Elastic protein, Z line → thick filaments; keeps alignment & restores resting length"
+  ],
+  [
+   "Neuromuscular junction",
+   "Axon terminal + synaptic cleft + sarcolemma; NT = ACh"
+  ],
+  [
+   "Tropomyosin",
+   "Covers the myosin-binding (active) sites on actin at rest"
+  ],
+  [
+   "Troponin",
+   "Binds Ca²⁺ → pushes tropomyosin off the active sites"
+  ],
+  [
+   "Cross-bridge cycle (4 steps)",
+   "1) Myosin (ADP+Pi) binds actin\n2) ADP+Pi released → power stroke\n3) ATP binds → detach\n4) ATP → ADP+Pi → re-cocked"
+  ],
+  [
+   "Creatine phosphate pathway",
+   "Anaerobic, fastest; for < 5 s high-intensity effort"
+  ],
+  [
+   "Fermentation",
+   "Anaerobic; 2 ATP per glucose → lactate (aches & fatigue)"
+  ],
+  [
+   "Cellular respiration",
+   "Aerobic; slowest but most efficient (dozens of ATP)"
+  ],
+  [
+   "Fast-twitch fibers",
+   "CP + fermentation; strong & fast; fatigue quickly; light (few mitochondria, little myoglobin)"
+  ],
+  [
+   "Slow-twitch fibers",
+   "Aerobic; endurance; many mitochondria, myoglobin (dark), dense capillaries"
+  ],
+  [
+   "Cardiac muscle cells",
+   "Small, branched, 1 central nucleus, striated, almost totally aerobic"
+  ],
+  [
+   "Intercalated discs",
+   "Gap junctions (direct electrical connection) + desmosomes (structural stability)"
+  ],
+  [
+   "Smooth muscle",
+   "Spindle-shaped, 1 central nucleus, no myofibrils/sarcomeres → non-striated; more myosin heads per thick filament"
+  ],
+  [
+   "Duchenne muscular dystrophy",
+   "No dystrophin → Ca²⁺ leaks in → fibers dissolve; X-linked"
+  ],
+  [
+   "Myasthenia gravis",
+   "Autoimmune: antibodies destroy ACh receptors; treated with drugs that inhibit ACh breakdown"
+  ],
+  [
+   "Tetanus",
+   "Clostridium tetani toxin blocks GABA & glycine release from inhibitory neurons → \"lockjaw\""
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A fascicle (bundle of muscle fibers) is surrounded by the:",
+   "o": [
+    "Epimysium",
+    "Perimysium",
+    "Endomysium",
+    "Sarcolemma"
+   ],
+   "a": 1,
+   "e": "Epimysium עוטף את כל השריר, Perimysium עוטף fascicle, ו-Endomysium עוטף כל סיב בודד.",
+   "eEn": "Epimysium wraps the whole muscle, perimysium wraps a fascicle, and endomysium wraps each individual fiber."
+  },
+  {
+   "q": "Skeletal muscle fibers are multinucleate because:",
+   "o": [
+    "They divide without cytokinesis",
+    "They form by fusion of myoblasts",
+    "They absorb nuclei from satellite cells daily",
+    "Each nucleus comes from a neuron"
+   ],
+   "a": 1,
+   "e": "כל גרעין מייצג myoblast אחד שהתאחה.",
+   "eEn": "Each nucleus represents one myoblast that fused."
+  },
+  {
+   "q": "Which cells help repair damaged skeletal muscle?",
+   "o": [
+    "Myosatellite cells",
+    "Fibrocytes",
+    "Osteoblasts",
+    "Microglia"
+   ],
+   "a": 0,
+   "e": "אלה myoblasts שלא התאחו. אחרי פציעה הם מתחלקים ומתאחים עם הסיבים הפגועים.",
+   "eEn": "These are myoblasts that did not fuse. After injury they divide and fuse with the damaged fibers."
+  },
+  {
+   "q": "The function of T tubules is to:",
+   "o": [
+    "Store Ca²⁺",
+    "Carry the electrical signal deep into the muscle fiber",
+    "Produce ATP",
+    "Bind myosin"
+   ],
+   "a": 1,
+   "e": "האות שעובר בהם גורם ל-SR לשחרר Ca²⁺.",
+   "eEn": "The signal traveling through them makes the SR release Ca²⁺."
+  },
+  {
+   "q": "Ca²⁺ is stored in the muscle fiber mainly in the:",
+   "o": [
+    "Mitochondria",
+    "T tubules",
+    "Sarcoplasmic reticulum",
+    "Nucleus"
+   ],
+   "a": 2,
+   "e": "ריכוז ה-Ca²⁺ החופשי ב-SR גבוה עד פי 1000 מאשר בציטוזול, ועם calsequestrin – עד פי 40,000.",
+   "eEn": "Free Ca²⁺ in the SR is up to 1000× higher than in the cytosol, and with calsequestrin up to 40,000×."
+  },
+  {
+   "q": "Which protein inside the SR reversibly binds Ca²⁺?",
+   "o": [
+    "Titin",
+    "Troponin",
+    "Calsequestrin",
+    "Dystrophin"
+   ],
+   "a": 2,
+   "e": "Calsequestrin. מלכודת: troponin קושר Ca²⁺ על חוט האקטין, לא בתוך ה-SR.",
+   "eEn": "Calsequestrin. Trap: troponin binds Ca²⁺ on the actin filament, not inside the SR."
+  },
+  {
+   "q": "The H band contains:",
+   "o": [
+    "Thin filaments only",
+    "Thick filaments only",
+    "Both thick and thin filaments",
+    "Z discs"
+   ],
+   "a": 1,
+   "e": "ה-H band מכיל רק חוטים עבים, ה-I band רק דקים.",
+   "eEn": "The H band contains only thick filaments; the I band only thin ones."
+  },
+  {
+   "q": "The I band contains:",
+   "o": [
+    "Thick filaments only",
+    "Thin filaments only, and the Z disc",
+    "The M line",
+    "The zone of overlap"
+   ],
+   "a": 1,
+   "e": "ה-I band הוא האזור הבהיר.",
+   "eEn": "The I band is the light region."
+  },
+  {
+   "q": "A sarcomere extends between:",
+   "o": [
+    "Two M lines",
+    "Two H bands",
+    "Two Z lines",
+    "Two A bands"
+   ],
+   "a": 2,
+   "e": "סרקומר נמתח מ-Z line אחד ל-Z line הבא אחריו.",
+   "eEn": "A sarcomere spans from one Z line to the next."
+  },
+  {
+   "q": "Which protein keeps filaments aligned and restores the sarcomere to resting length?",
+   "o": [
+    "Titin",
+    "Tropomyosin",
+    "Actin",
+    "Calsequestrin"
+   ],
+   "a": 0,
+   "e": "Titin הוא חלבון אלסטי.",
+   "eEn": "Titin is an elastic protein."
+  },
+  {
+   "q": "At rest, myosin cannot bind actin because:",
+   "o": [
+    "Troponin is bound to Ca²⁺",
+    "Tropomyosin covers the active sites on actin",
+    "ATP is absent",
+    "Titin blocks the myosin heads"
+   ],
+   "a": 1,
+   "e": "כש-Ca²⁺ נקשר ל-troponin, הוא מזיז את ה-tropomyosin.",
+   "eEn": "When Ca²⁺ binds troponin, it moves the tropomyosin."
+  },
+  {
+   "q": "The power stroke occurs when:",
+   "o": [
+    "ATP binds to the myosin head",
+    "ADP and Pi are released from the myosin head",
+    "Ca²⁺ is pumped back into the SR",
+    "ATP is split into ADP and Pi"
+   ],
+   "a": 1,
+   "e": "ראש המיוזין מתכופף ומושך את האקטין למרכז הסרקומר.",
+   "eEn": "The myosin head bends and pulls the actin toward the center of the sarcomere."
+  },
+  {
+   "q": "Detachment of the myosin head from actin requires:",
+   "o": [
+    "Release of ADP",
+    "Binding of a new ATP molecule",
+    "Binding of Ca²⁺ to troponin",
+    "ACh"
+   ],
+   "a": 1,
+   "e": "אחרי הניתוק, פירוק ה-ATP \"טוען\" את הראש מחדש.",
+   "eEn": "After detachment, ATP hydrolysis “re-cocks” the head."
+  },
+  {
+   "q": "The neurotransmitter released at the neuromuscular junction is:",
+   "o": [
+    "Dopamine",
+    "GABA",
+    "Acetylcholine",
+    "Norepinephrine"
+   ],
+   "a": 2,
+   "e": "ACh נקשר לקולטנים ב-sarcolemma.",
+   "eEn": "ACh binds receptors on the sarcolemma."
+  },
+  {
+   "q": "Which ATP source is used for high-intensity exercise lasting less than 5 seconds?",
+   "o": [
+    "Cellular respiration",
+    "Fermentation",
+    "Creatine phosphate pathway",
+    "Fat oxidation"
+   ],
+   "a": 2,
+   "e": "מסלול Creatine phosphate הוא אנאירובי, והמהיר מכולם.",
+   "eEn": "The creatine phosphate pathway is anaerobic and the fastest of all."
+  },
+  {
+   "q": "Which ATP-producing pathway is the slowest but the most efficient?",
+   "o": [
+    "Creatine phosphate",
+    "Fermentation",
+    "Cellular respiration",
+    "Glycolysis alone"
+   ],
+   "a": 2,
+   "e": "נשימה תאית מייצרת עשרות ATP. תסיסה מייצרת רק 2.",
+   "eEn": "Cellular respiration makes dozens of ATP. Fermentation makes only 2."
+  },
+  {
+   "q": "Slow-twitch muscle fibers are characterized by:",
+   "o": [
+    "Few mitochondria and light color",
+    "Rapid fatigue",
+    "Many mitochondria, myoglobin and dense capillaries",
+    "Reliance on fermentation"
+   ],
+   "a": 2,
+   "e": "סיבים אלה עמידים לעייפות ומתאימים לסיבולת.",
+   "eEn": "These fibers resist fatigue and suit endurance."
+  },
+  {
+   "q": "Gap junctions in the intercalated discs of cardiac muscle:",
+   "o": [
+    "Stabilize the 3D structure of the tissue",
+    "Create a direct electrical connection between cells",
+    "Store Ca²⁺",
+    "Secrete ACh"
+   ],
+   "a": 1,
+   "e": "הייצוב המבני הוא תפקיד ה-desmosomes.",
+   "eEn": "Structural stability is the job of the desmosomes."
+  },
+  {
+   "q": "Smooth muscle is non-striated because it:",
+   "o": [
+    "Has no myosin",
+    "Lacks myofibrils and sarcomeres",
+    "Has multiple nuclei",
+    "Has no actin"
+   ],
+   "a": 1,
+   "e": "בלי סרקומרים מסודרים אין פסים.",
+   "eEn": "Without organized sarcomeres there are no striations."
+  },
+  {
+   "q": "Myasthenia gravis is caused by:",
+   "o": [
+    "Lack of dystrophin",
+    "Antibodies that destroy ACh receptors",
+    "A bacterial toxin",
+    "Loss of dopamine neurons"
+   ],
+   "a": 1,
+   "e": "זו מחלה אוטואימונית. מטפלים בה בתרופות שמעכבות את פירוק ה-ACh.",
+   "eEn": "It is an autoimmune disease, treated with drugs that inhibit ACh breakdown."
+  },
+  {
+   "q": "In tetanus, the bacterial toxin:",
+   "o": [
+    "Blocks the release of ACh",
+    "Blocks the release of GABA and glycine from inhibitory neurons",
+    "Destroys myelin",
+    "Causes Ca²⁺ to leak into muscle cells"
+   ],
+   "a": 1,
+   "e": "בלי עיכוב, השרירים לא נרפים (\"lockjaw\").",
+   "eEn": "Without inhibition, the muscles cannot relax (“lockjaw”)."
+  },
+  {
+   "q": "Duchenne muscular dystrophy results from:",
+   "o": [
+    "An autoimmune reaction",
+    "Lack of the protein dystrophin (gene on the X chromosome)",
+    "A toxin from soil bacteria",
+    "Excess calcitonin"
+   ],
+   "a": 1,
+   "e": "Ca²⁺ דולף לתא, אנזים מפרק את הסיבים, והם מוחלפים בשומן.",
+   "eEn": "Ca²⁺ leaks into the cell, an enzyme breaks down the fibers, and they are replaced by fat."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "sarc",
+    "t": "הסרקומר"
+   }
+  ],
+  "sort": [
+   {
+    "t": "שלד, לב או חלק?",
+    "bins": {
+     "sk": "Skeletal",
+     "ca": "Cardiac",
+     "sm": "Smooth"
+    },
+    "items": [
+     [
+      "Huge, multinucleated fibers",
+      "sk"
+     ],
+     [
+      "Formed by fusion of myoblasts",
+      "sk"
+     ],
+     [
+      "Cannot divide; repaired by myosatellite cells",
+      "sk"
+     ],
+     [
+      "Has fast-twitch and slow-twitch fibers",
+      "sk"
+     ],
+     [
+      "Found only in the heart",
+      "ca"
+     ],
+     [
+      "Small branched cells with one central nucleus",
+      "ca"
+     ],
+     [
+      "Intercalated discs (gap junctions + desmosomes)",
+      "ca"
+     ],
+     [
+      "Almost entirely aerobic",
+      "ca"
+     ],
+     [
+      "Spindle-shaped cells",
+      "sm"
+     ],
+     [
+      "No sarcomeres, not striated",
+      "sm"
+     ],
+     [
+      "Walls of blood vessels and airways",
+      "sm"
+     ]
+    ]
+   },
+   {
+    "t": "Fast-twitch או Slow-twitch?",
+    "bins": {
+     "f": "Fast-twitch",
+     "s": "Slow-twitch"
+    },
+    "items": [
+     [
+      "Creatine phosphate + fermentation",
+      "f"
+     ],
+     [
+      "Cellular respiration (aerobic)",
+      "s"
+     ],
+     [
+      "Fatigues quickly (lactate)",
+      "f"
+     ],
+     [
+      "Very resistant to fatigue",
+      "s"
+     ],
+     [
+      "Many mitochondria and myoglobin",
+      "s"
+     ],
+     [
+      "Pale color",
+      "f"
+     ],
+     [
+      "Dark red color",
+      "s"
+     ],
+     [
+      "High force that develops quickly",
+      "f"
+     ],
+     [
+      "Dense capillary network",
+      "s"
+     ]
+    ]
+   },
+   {
+    "t": "מאיפה ה-ATP להתכווצות?",
+    "bins": {
+     "cp": "Creatine phosphate",
+     "fe": "Fermentation",
+     "re": "Cellular respiration"
+    },
+    "items": [
+     [
+      "Fastest; lasts less than 5 seconds",
+      "cp"
+     ],
+     [
+      "Intense, very short effort",
+      "cp"
+     ],
+     [
+      "Anaerobic, 2 ATP per glucose",
+      "fe"
+     ],
+     [
+      "Produces lactate – pain and fatigue",
+      "fe"
+     ],
+     [
+      "Requires oxygen",
+      "re"
+     ],
+     [
+      "Slowest but most efficient",
+      "re"
+     ],
+     [
+      "Dozens of ATP per glucose",
+      "re"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מהשריר ועד הסרקומר",
+    "steps": [
+     "Muscle",
+     "Fascicle",
+     "Muscle fiber",
+     "Myofibril",
+     "Sarcomere"
+    ],
+    "note": "Epimysium עוטף את השריר, perimysium את ה-fascicle, ו-endomysium כל סיב."
+   },
+   {
+    "t": "רצף ההתכווצות",
+    "steps": [
+     "A nerve signal reaches the neuromuscular junction",
+     "ACh is released and binds receptors on the sarcolemma",
+     "The signal spreads on the sarcolemma and into the T tubules",
+     "The SR releases Ca²⁺",
+     "Ca²⁺ binds troponin; tropomyosin moves off actin",
+     "Myosin binds actin and pulls (using ATP)",
+     "The sarcomere shortens and the fiber contracts"
+    ],
+    "note": "Ca²⁺ נקשר ל-troponin, לא ל-tropomyosin."
+   },
+   {
+    "t": "Cross-bridge cycle",
+    "steps": [
+     "Myosin with ADP + Pi binds actin (cross-bridge)",
+     "ADP + Pi are released → power stroke",
+     "A new ATP binds → myosin detaches from actin",
+     "ATP is hydrolyzed → the myosin head is re-cocked"
+    ],
+    "note": "ATP נדרש לניתוק המיוזין מהאקטין. ה-power stroke קורה בשחרור ADP + Pi."
+   }
+  ]
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "id": "homeostasis",
+ "subject": "bio",
+ "group": "anat",
+ "title": "הומאוסטזיס ומשוב",
+ "en": "1.3 Homeostasis",
+ "summary": "\n<h3>הומאוסטזיס</h3>\n<ul>\n<li><b>Homeostasis</b> – שמירה על תנאים <b>יציבים (יחסית)</b> בסביבה הפנימית של הגוף.</li>\n<li>הפרעות <b>חיצוניות</b> (חום קיצוני, מחסור בחמצן) ו<b>פנימיות</b> (גלוקוז בדם יורד מדי).</li>\n<li><b>מערכת העצבים</b> שולחת דחפים עצביים ← שינויים <b>מהירים</b>. <b>מערכת ההורמונים</b> מפרישה הורמונים לדם ← שינויים <b>איטיים</b> יותר.</li>\n</ul>\n\n<h3>מערכות משוב</h3>\n<ul>\n<li><b>Controlled condition</b> – משתנה שמנוטר: טמפרטורה, לחץ דם, גלוקוז בדם.</li>\n<li><b>Feedback loop</b> – מעגל: ניטור ← הערכה ← שינוי ← ניטור מחדש...</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>רכיב</th><th>תפקיד</th><th>מסלול</th></tr>\n<tr><td><b>Receptor</b></td><td>מנטר שינויים ושולח <b>קלט</b> למרכז הבקרה (דחפים עצביים או אותות כימיים)</td><td><b>Afferent</b> (אל המרכז)</td></tr>\n<tr><td><b>Control center</b></td><td>מעריך את הקלט ושולח <b>פלט</b> (דחפים עצביים או הורמונים)</td><td><b>Efferent</b> (מהמרכז)</td></tr>\n<tr><td><b>Effector</b></td><td>מקבל את הפלט ומייצר <b>תגובה</b> שמשנה את המשתנה</td><td></td></tr></table></div>\n<div class=\"formula\">stimulus → receptor → (afferent) → control center → (efferent) → effector → response</div>\n<div class=\"tip\"><b>A</b>fferent = <b>A</b>rrives (מגיע למרכז) · <b>E</b>fferent = <b>E</b>xits (יוצא מהמרכז).</div>\n\n<h3>משוב שלילי – Negative feedback</h3>\n<ul>\n<li><b>הופך</b> את השינוי – זה המנגנון של ההומאוסטזיס.</li>\n<li>דוגמה – <b>לחץ דם עולה</b>:</li>\n</ul>\n<ol>\n<li><b>Baroreceptors</b> (תאי עצב רגישים ללחץ בדפנות כלי דם) מזהים את הלחץ הגבוה.</li>\n<li>שולחים דחפים ל<b>מוח</b> (מרכז הבקרה), שמשדר ל<b>לב ולכלי הדם</b> (האפקטורים).</li>\n<li><b>קצב הלב יורד</b> וכלי הדם <b>מתרחבים</b> ← לחץ הדם יורד.</li>\n<li>הלחץ חוזר לנורמה.</li>\n</ol>\n\n<h3>משוב חיובי – Positive feedback</h3>\n<ul>\n<li><b>מחזק</b> את השינוי; <b>לא</b> משמש להומאוסטזיס. ממשיך עד שמשהו <b>עוצר</b> אותו.</li>\n<li><b>קרישת דם</b>: ככל שיש יותר קרישה, מגיעים יותר גורמי קרישה – עד שהדימום נעצר.</li>\n<li><b>לידה</b>:</li>\n</ul>\n<ol>\n<li>צירים דוחפים את העובר לצוואר הרחם (<b>cervix</b>).</li>\n<li>תאי עצב רגישים <b>למתיחה</b> (receptors) מנטרים את מתיחת הצוואר.</li>\n<li>הם שולחים דחפים למוח ← <b>בלוטת יותרת המוח</b> משחררת <b>oxytocin</b>.</li>\n<li>האוקסיטוצין גורם לשרירי <b>הרחם</b> (effector) להתכווץ חזק יותר ← עוד מתיחה ← עוד אוקסיטוצין.</li>\n<li>המעגל נעצר רק ב<b>לידת התינוק</b>.</li>\n</ol>\n\n<h3>תפקידי המערכות בהומאוסטזיס</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>משתנה</th><th>מערכות ותפקידן</th></tr>\n<tr><td><b>טמפרטורה</b></td><td>עור – איבוד חום · שרירים – ייצור חום · דם – פיזור חום · עצבים – תיאום</td></tr>\n<tr><td><b>הרכב נוזלי הגוף</b></td><td>עיכול – ספיגה ואגירה · דם – פיזור · שתן – הגבלת איבוד מזון · שלד – אגירה ושחרור מינרלים · נשימה – O₂ פנימה, CO₂ החוצה · לימפה – הסרת רעלים ופתוגנים</td></tr>\n<tr><td><b>נפח נוזלים</b></td><td>שתן – סילוק או שימור מים · עיכול – ספיגת מים, איבוד בצואה · עור – הזעה · דם ולימפה – פיזור מים</td></tr>\n<tr><td><b>לחץ דם</b></td><td>לב וכלי דם – הלחץ שהלב יוצר · עצבים והורמונים – שינוי קצב הלב וקוטר כלי הדם</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>Afferent = מהרצפטור <b>אל</b> מרכז הבקרה; efferent = <b>ממרכז הבקרה</b> לאפקטור.</li>\n<li>משוב שלילי = הומאוסטזיס; משוב חיובי = <b>לא</b> הומאוסטזיס (לידה, קרישה).</li>\n<li>בלחץ דם גבוה: הלב <b>מאט</b> וכלי הדם <b>מתרחבים</b>.</li>\n<li>בלידה: הרצפטורים רגישים ל<b>מתיחה</b>, ההורמון <b>oxytocin</b>, האפקטור <b>שריר הרחם</b>.</li>\n<li>עצבים – מהיר; הורמונים – איטי.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Homeostasis</h3>\n<ul>\n<li><b>Homeostasis</b> – keeping <b>(relatively) stable</b> conditions in the body’s internal environment.</li>\n<li><b>External</b> disruptions (intense heat, lack of oxygen) and <b>internal</b> ones (blood glucose falling too low).</li>\n<li>The <b>nervous system</b> sends nerve impulses → <b>rapid</b> changes. The <b>endocrine system</b> secretes hormones into the blood → <b>slower</b> changes.</li>\n</ul>\n\n<h3>Feedback systems</h3>\n<ul>\n<li><b>Controlled condition</b> – a monitored variable: temperature, blood pressure, blood glucose.</li>\n<li><b>Feedback loop</b> – a cycle: monitor → evaluate → change → re-monitor...</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Component</th><th>Role</th><th>Pathway</th></tr>\n<tr><td><b>Receptor</b></td><td>Monitors changes and sends <b>input</b> to the control center (nerve impulses or chemical signals)</td><td><b>Afferent</b> (to the center)</td></tr>\n<tr><td><b>Control center</b></td><td>Evaluates the input and sends <b>output</b> (nerve impulses or hormones)</td><td><b>Efferent</b> (from the center)</td></tr>\n<tr><td><b>Effector</b></td><td>Receives the output and produces a <b>response</b> that changes the condition</td><td></td></tr></table></div>\n<div class=\"formula\">stimulus → receptor → (afferent) → control center → (efferent) → effector → response</div>\n<div class=\"tip\"><b>A</b>fferent = <b>A</b>rrives (at the center) · <b>E</b>fferent = <b>E</b>xits (from the center).</div>\n\n<h3>Negative feedback</h3>\n<ul>\n<li><b>Reverses</b> the change – this is the mechanism of homeostasis.</li>\n<li>Example – <b>blood pressure rises</b>:</li>\n</ul>\n<ol>\n<li><b>Baroreceptors</b> (pressure-sensitive nerve cells in vessel walls) detect the higher pressure.</li>\n<li>They send impulses to the <b>brain</b> (control center), which signals the <b>heart and blood vessels</b> (effectors).</li>\n<li><b>Heart rate drops</b> and vessels <b>dilate</b> → blood pressure falls.</li>\n<li>Pressure returns to normal.</li>\n</ol>\n\n<h3>Positive feedback</h3>\n<ul>\n<li><b>Reinforces</b> the change; <b>not</b> used for homeostasis. It continues until something <b>interrupts</b> it.</li>\n<li><b>Blood clotting</b>: the more clotting, the more clotting factors arrive – until bleeding stops.</li>\n<li><b>Childbirth</b>:</li>\n</ul>\n<ol>\n<li>Contractions push the fetus into the <b>cervix</b>.</li>\n<li><b>Stretch</b>-sensitive nerve cells (receptors) monitor cervical stretching.</li>\n<li>They send impulses to the brain → the <b>pituitary gland</b> releases <b>oxytocin</b>.</li>\n<li>Oxytocin makes the <b>uterine</b> muscles (effector) contract harder → more stretching → more oxytocin.</li>\n<li>The cycle stops only with the <b>birth of the baby</b>.</li>\n</ol>\n\n<h3>Roles of the systems in homeostasis</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Condition</th><th>Systems and their roles</th></tr>\n<tr><td><b>Temperature</b></td><td>Skin – heat loss · muscles – heat production · blood – heat distribution · nerves – coordination</td></tr>\n<tr><td><b>Body fluid composition</b></td><td>Digestive – absorption and storage · blood – distribution · urinary – limiting nutrient loss · skeletal – mineral storage and release · respiratory – O₂ in, CO₂ out · lymphatic – removing toxins and pathogens</td></tr>\n<tr><td><b>Fluid volume</b></td><td>Urinary – eliminating or conserving water · digestive – water absorption, loss in feces · skin – sweating · blood and lymph – water distribution</td></tr>\n<tr><td><b>Blood pressure</b></td><td>Heart and vessels – pressure generated by the heart · nerves and hormones – changing heart rate and vessel diameter</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Afferent = from the receptor <b>to</b> the control center; efferent = <b>from the control center</b> to the effector.</li>\n<li>Negative feedback = homeostasis; positive feedback = <b>not</b> homeostasis (childbirth, clotting).</li>\n<li>With high blood pressure: the heart <b>slows</b> and vessels <b>dilate</b>.</li>\n<li>In childbirth: receptors sense <b>stretch</b>, the hormone is <b>oxytocin</b>, the effector is the <b>uterine muscle</b>.</li>\n<li>Nerves – fast; hormones – slow.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Homeostasis",
+   "Keeping relatively stable conditions in the internal environment"
+  ],
+  [
+   "Nervous vs. endocrine regulation",
+   "Nervous: impulses, rapid\nEndocrine: hormones in blood, slower"
+  ],
+  [
+   "Controlled condition",
+   "A monitored variable, e.g. body temperature, blood pressure, blood glucose"
+  ],
+  [
+   "Feedback loop",
+   "Cycle in which a condition is monitored, evaluated, changed and re-monitored"
+  ],
+  [
+   "Receptor",
+   "Monitors changes and sends input to the control center"
+  ],
+  [
+   "Control center",
+   "Evaluates input and sends output commands"
+  ],
+  [
+   "Effector",
+   "Receives output and produces a response"
+  ],
+  [
+   "Afferent vs. efferent pathway",
+   "Afferent: receptor → control center\nEfferent: control center → effector"
+  ],
+  [
+   "Negative feedback",
+   "Reverses a change; the basis of homeostasis"
+  ],
+  [
+   "Positive feedback",
+   "Reinforces a change until interrupted; not used for homeostasis"
+  ],
+  [
+   "Baroreceptors",
+   "Pressure-sensitive nerve cells in blood vessel walls"
+  ],
+  [
+   "Response to high blood pressure",
+   "Heart rate decreases and blood vessels dilate"
+  ],
+  [
+   "Positive feedback examples",
+   "Blood clotting and childbirth"
+  ],
+  [
+   "Oxytocin in childbirth",
+   "Released by the pituitary; makes the uterus contract more strongly"
+  ],
+  [
+   "What ends the childbirth feedback loop?",
+   "The birth of the baby"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Homeostasis is:",
+   "o": [
+    "Only temperature regulation",
+    "Constant change of body conditions",
+    "Keeping relatively stable conditions in the internal environment",
+    "The study of body structure"
+   ],
+   "a": 2,
+   "e": "שמירה על סביבה פנימית יציבה יחסית.",
+   "eEn": "Keeping a relatively stable internal environment."
+  },
+  {
+   "q": "Compared with nerve impulses, hormones usually cause:",
+   "o": [
+    "Slower changes",
+    "Faster changes",
+    "No changes",
+    "Only local changes"
+   ],
+   "a": 0,
+   "e": "עצבים – מהיר; הורמונים – איטי.",
+   "eEn": "Nerves – fast; hormones – slow."
+  },
+  {
+   "q": "Which component of a feedback system monitors changes in a controlled condition?",
+   "o": [
+    "Control center",
+    "Effector",
+    "Response",
+    "Receptor"
+   ],
+   "a": 3,
+   "e": "הרצפטור מנטר ושולח קלט.",
+   "eEn": "The receptor monitors and sends input."
+  },
+  {
+   "q": "The pathway from the receptor to the control center is the:",
+   "o": [
+    "Output pathway",
+    "Efferent pathway",
+    "Effector pathway",
+    "Afferent pathway"
+   ],
+   "a": 3,
+   "e": "Afferent – מגיע למרכז.",
+   "eEn": "Afferent – arrives at the center."
+  },
+  {
+   "q": "The structure that receives output and produces a response is the:",
+   "o": [
+    "Effector",
+    "Control center",
+    "Receptor",
+    "Stimulus"
+   ],
+   "a": 0,
+   "e": "האפקטור מבצע את התגובה.",
+   "eEn": "The effector carries out the response."
+  },
+  {
+   "q": "A negative feedback system:",
+   "o": [
+    "Reinforces the original change",
+    "Only works in childbirth",
+    "Reverses a change in a controlled condition",
+    "Is never used in the body"
+   ],
+   "a": 2,
+   "e": "משוב שלילי הופך את השינוי.",
+   "eEn": "Negative feedback reverses the change."
+  },
+  {
+   "q": "When blood pressure rises, the receptors that detect it are:",
+   "o": [
+    "Baroreceptors",
+    "Stretch receptors in the cervix",
+    "Photoreceptors",
+    "Chemoreceptors in the tongue"
+   ],
+   "a": 0,
+   "e": "Baroreceptors בדפנות כלי הדם.",
+   "eEn": "Baroreceptors in the vessel walls."
+  },
+  {
+   "q": "In response to high blood pressure:",
+   "o": [
+    "Oxytocin is released",
+    "The uterus contracts",
+    "Heart rate increases and vessels constrict",
+    "Heart rate decreases and vessels dilate"
+   ],
+   "a": 3,
+   "e": "הלב מאט וכלי הדם מתרחבים ← הלחץ יורד.",
+   "eEn": "The heart slows and vessels dilate → pressure falls."
+  },
+  {
+   "q": "Which is an example of positive feedback?",
+   "o": [
+    "Childbirth",
+    "Regulation of body temperature",
+    "Regulation of blood glucose",
+    "Regulation of blood pressure"
+   ],
+   "a": 0,
+   "e": "לידה וקרישת דם – משוב חיובי.",
+   "eEn": "Childbirth and blood clotting – positive feedback."
+  },
+  {
+   "q": "Positive feedback systems:",
+   "o": [
+    "Have no effector",
+    "Are the main mechanism of homeostasis",
+    "Always reverse a change",
+    "Continue until interrupted by some mechanism"
+   ],
+   "a": 3,
+   "e": "מחזקים את השינוי עד שמשהו עוצר.",
+   "eEn": "They reinforce the change until something stops it."
+  },
+  {
+   "q": "During childbirth, the hormone released that strengthens uterine contractions is:",
+   "o": [
+    "Cortisol",
+    "Oxytocin",
+    "Insulin",
+    "Adrenaline"
+   ],
+   "a": 1,
+   "e": "האוקסיטוצין משתחרר מבלוטת יותרת המוח.",
+   "eEn": "Oxytocin is released from the pituitary gland."
+  },
+  {
+   "q": "In the childbirth feedback loop, the receptors detect:",
+   "o": [
+    "Stretching of the cervix",
+    "Blood pressure",
+    "Temperature",
+    "Blood glucose"
+   ],
+   "a": 0,
+   "e": "תאי עצב רגישים למתיחה בצוואר הרחם.",
+   "eEn": "Stretch-sensitive nerve cells in the cervix."
+  },
+  {
+   "q": "Blood clotting is an example of positive feedback because:",
+   "o": [
+    "It reverses bleeding immediately",
+    "It lowers blood pressure",
+    "The more clotting occurs, the more clotting factors arrive, until bleeding stops",
+    "It is controlled by hormones only"
+   ],
+   "a": 2,
+   "e": "הקרישה מחזקת את עצמה עד שהדימום נעצר.",
+   "eEn": "Clotting reinforces itself until bleeding stops."
+  },
+  {
+   "q": "Which organ system produces heat to help regulate body temperature?",
+   "o": [
+    "Lymphatic",
+    "Urinary",
+    "Skeletal",
+    "Muscular"
+   ],
+   "a": 3,
+   "e": "השרירים מייצרים חום; העור מאבד חום.",
+   "eEn": "Muscles produce heat; the skin loses heat."
+  },
+  {
+   "q": "Which organ system stores and releases minerals to regulate body fluid composition?",
+   "o": [
+    "Skeletal",
+    "Respiratory",
+    "Integumentary",
+    "Nervous"
+   ],
+   "a": 0,
+   "e": "מערכת השלד אוגרת ומשחררת מינרלים.",
+   "eEn": "The skeletal system stores and releases minerals."
+  }
+ ],
+ "lab": {
+  "order": [
+   {
+    "t": "משוב שלילי: לחץ דם עולה",
+    "steps": [
+     "Blood pressure rises (stimulus)",
+     "Baroreceptors detect the higher pressure",
+     "Afferent nerve impulses to the brain",
+     "Brain sends efferent impulses",
+     "Heart rate decreases and vessels dilate",
+     "Blood pressure returns to normal"
+    ]
+   },
+   {
+    "t": "משוב חיובי: לידה",
+    "steps": [
+     "Contractions push the fetus into the cervix",
+     "Stretch receptors detect cervical stretching",
+     "Nerve impulses travel to the brain",
+     "The pituitary releases oxytocin",
+     "The uterus contracts more forcefully",
+     "The cervix stretches even more",
+     "The baby is born and the cycle stops"
+    ]
+   }
+  ],
+  "sort": [
+   {
+    "t": "איזה רכיב במעגל המשוב?",
+    "bins": {
+     "rec": "Receptor",
+     "cc": "Control center",
+     "eff": "Effector"
+    },
+    "items": [
+     [
+      "Baroreceptors in vessel walls",
+      "rec"
+     ],
+     [
+      "Stretch-sensitive nerve cells in the cervix",
+      "rec"
+     ],
+     [
+      "The brain evaluating blood pressure",
+      "cc"
+     ],
+     [
+      "Sends output as nerve impulses or hormones",
+      "cc"
+     ],
+     [
+      "The heart slowing down",
+      "eff"
+     ],
+     [
+      "The uterine muscle",
+      "eff"
+     ],
+     [
+      "Produces the response",
+      "eff"
+     ]
+    ]
+   },
+   {
+    "t": "משוב חיובי או שלילי?",
+    "bins": {
+     "neg": "Negative feedback",
+     "pos": "Positive feedback"
+    },
+    "items": [
+     [
+      "Blood pressure regulation",
+      "neg"
+     ],
+     [
+      "Body temperature regulation",
+      "neg"
+     ],
+     [
+      "Blood glucose regulation",
+      "neg"
+     ],
+     [
+      "Childbirth contractions",
+      "pos"
+     ],
+     [
+      "Blood clotting",
+      "pos"
+     ],
+     [
+      "Reinforces the change until interrupted",
+      "pos"
+     ],
+     [
+      "Maintains homeostasis",
+      "neg"
+     ]
+    ]
+   }
+  ]
+ }
+}

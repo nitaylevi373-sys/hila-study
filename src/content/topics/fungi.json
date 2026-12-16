@@ -1,0 +1,306 @@
+{
+ "id": "fungi",
+ "subject": "bio",
+ "group": "micro",
+ "title": "פטריות",
+ "en": "3.4 Fungi",
+ "summary": "\n<h3>מאפיינים כלליים</h3>\n<ul>\n<li>כל הפטריות הן <b>אאוקריוטים</b>: יש גרעין ואברונים עם ממברנה.</li>\n<li>לתאים יש <b>דופן מ-chitin</b>.</li>\n<li>רובן <b>decomposers</b> – מפרקות חומר אורגני של אורגניזמים מתים, עלים, אשפה ופסולת, ו\"ממחזרות\" אותו לחומרים פשוטים.</li>\n</ul>\n\n<h3>תזונה – ספיגה</h3>\n<ul>\n<li>פטריות הן <b>heterotrophs</b> – תלויות באורגניזמים אחרים לאנרגיה ומזון.</li>\n<li>הן <b>לא מעכלות בתוך הגוף</b>: חודרות למקור המזון ו<b>מפרישות אנזימי עיכול עליו</b>.</li>\n<li>העיכול קורה <b>מחוץ לגוף הפטרייה</b>, ואז היא <b>סופגת</b> את המולקולות הקטנות.</li>\n</ul>\n\n<h3>דופן התא</h3>\n<ul>\n<li>קיימת לפחות בשלב מסוים במחזור החיים.</li>\n<li>ברוב הפטריות: <b>chitin</b> – פולימר של <b>סוכרים שמכילים חנקן</b>.</li>\n<li>כיטין נמצא גם ב<b>שלד החיצוני של חרקים</b> ופרוקי רגליים.</li>\n</ul>\n\n<h3>פטריות חד-תאיות – שמרים (Yeast)</h3>\n<ul>\n<li>הפטריות הפשוטות ביותר: <b>חד-תאיות</b>, צורה עגולה או אובלית.</li>\n<li>נמצאות באדמה, על עלים ופירות, בבשר מעובד ובגוף שלנו.</li>\n<li>שימושים: רפואה, מחקר, <b>תסיסה</b> – אפייה ומשקאות אלכוהוליים.</li>\n<li>רבייה <b>א-מינית ב-budding</b>: אורגניזם חדש מתפתח מבליטה (bud). הוא <b>שיבוט</b> – זהה גנטית להורה.</li>\n</ul>\n\n<h3>פטריות רב-תאיות</h3>\n<ul>\n<li>הגוף בנוי מחוטים מסועפים = <b>hyphae</b> (יחיד: hypha).</li>\n<li><b>Septate hyphae</b> – שרשרת תאים שמופרדים במחיצות (<b>septa</b>); המחיצות כמעט אף פעם לא אוטמות לגמרי.</li>\n<li><b>Coenocytic hyphae</b> – צינור רציף מלא ציטופלזמה עם <b>הרבה גרעינים</b> (בלי מחיצות).</li>\n<li>רשת סבוכה של hyphae = <b>mycelium</b>. פטריות שיוצרות mycelium = <b>molds</b> (עובש).</li>\n</ul>\n\n<h3>רבייה</h3>\n<ul>\n<li>בעזרת <b>spores</b> – תאי רבייה מיקרוסקופיים, לרוב <b>לא תנועתיים</b>; מתפזרים ברוח, מים או בעלי חיים.</li>\n<li>Spore נובט ← hypha ← mycelium מלא.</li>\n<li>חלק מהפטריות מייצרות spores ב-<b>fruiting bodies</b> (החלק המוכר של הפטרייה).</li>\n<li><b>א-מינית</b>: מהירה, מעט שונות. <b>מינית</b>: כוללת <b>מיוזה</b>, יוצרת גנוטיפים חדשים.</li>\n</ul>\n\n<h3>פטריות ומחלות</h3>\n<ul>\n<li>בסיכון: מדוכאי חיסון, ומי שמקבל <b>סטרואידים</b> למחלות דלקתיות.</li>\n<li><b>Ringworm (tinea)</b> – פריחה פטרייתית (אין שום תולעת!). קרובות: athlete’s foot (tinea pedis), jock itch (tinea cruris), tinea capitis (קרקפת).</li>\n<li>שמרים מה-phylum <b>ascomycetes</b> גורמים ל-<b>thrush</b> (זיהום בפה).</li>\n<li><b>Candida</b> – זיהומים נפוצים בפה או בנרתיק.</li>\n</ul>\n\n<h3>Penicillin</h3>\n<ul>\n<li>התגלה ב-<b>1928</b> על ידי <b>Alexander Fleming</b>, במקרה: תרבית חיידקים זוהמה בעובש <b>Penicillium</b> (עובש הלחם הכחול).</li>\n<li>מעכב את האנזים החיידקי <b>transpeptidase</b>, שקושר שרשראות peptidoglycan ← הדופן של <b>gram-positive</b> נחלשת והם לא מתרבים.</li>\n<li>1939: <b>Florey</b> ו-<b>Chain</b> פיתחו שיטות להפקה וייצור. שימוש ראשון: חיילים פצועים במלחמת העולם השנייה.</li>\n<li>פלמינג, פלורי וצ’יין – <b>נובל 1945</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>דופן פטריות = chitin; דופן חיידקים = peptidoglycan.</li>\n<li>עיכול חיצוני, ואז ספיגה.</li>\n<li>Septate = עם מחיצות; Coenocytic = בלי מחיצות, רב-גרעיני.</li>\n<li>Budding של שמרים = א-מיני ← שיבוט.</li>\n<li>Ringworm היא פטרייה, לא תולעת.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>General features</h3>\n<ul>\n<li>All fungi are <b>eukaryotes</b>: they have a nucleus and membrane-bound organelles.</li>\n<li>Their cells have a <b>cell wall of chitin</b>.</li>\n<li>Most are <b>decomposers</b> – they break down organic matter of dead organisms, leaves, garbage and waste, and “recycle” it into simple substances.</li>\n</ul>\n\n<h3>Nutrition – absorption</h3>\n<ul>\n<li>Fungi are <b>heterotrophs</b> – they depend on other organisms for energy and food.</li>\n<li>They <b>don’t digest inside the body</b>: they penetrate the food source and <b>secrete digestive enzymes onto it</b>.</li>\n<li>Digestion happens <b>outside the fungus</b>, and then it <b>absorbs</b> the small molecules.</li>\n</ul>\n\n<h3>The cell wall</h3>\n<ul>\n<li>Present at least at some stage of the life cycle.</li>\n<li>In most fungi: <b>chitin</b> – a polymer of <b>nitrogen-containing sugars</b>.</li>\n<li>Chitin is also found in the <b>exoskeleton of insects</b> and other arthropods.</li>\n</ul>\n\n<h3>Unicellular fungi – yeast</h3>\n<ul>\n<li>The simplest fungi: <b>unicellular</b>, round or oval.</li>\n<li>Found in soil, on leaves and fruit, in cured meats and in our bodies.</li>\n<li>Uses: medicine, research, <b>fermentation</b> – baking and alcoholic drinks.</li>\n<li><b>Asexual</b> reproduction by <b>budding</b>: a new organism grows from an outgrowth (bud). It is a <b>clone</b> – genetically identical to the parent.</li>\n</ul>\n\n<h3>Multicellular fungi</h3>\n<ul>\n<li>The body is made of branched threads = <b>hyphae</b> (singular: hypha).</li>\n<li><b>Septate hyphae</b> – a chain of cells separated by cross-walls (<b>septa</b>); the septa rarely seal completely.</li>\n<li><b>Coenocytic hyphae</b> – a continuous tube full of cytoplasm with <b>many nuclei</b> (no septa).</li>\n<li>A tangled network of hyphae = <b>mycelium</b>. Fungi that form mycelia = <b>molds</b>.</li>\n</ul>\n\n<h3>Reproduction</h3>\n<ul>\n<li>By <b>spores</b> – microscopic reproductive cells, usually <b>nonmotile</b>; dispersed by wind, water or animals.</li>\n<li>A spore germinates → hypha → a full mycelium.</li>\n<li>Some fungi produce spores in <b>fruiting bodies</b> (the familiar part of a mushroom).</li>\n<li><b>Asexual</b>: fast, little variation. <b>Sexual</b>: involves <b>meiosis</b>, creates new genotypes.</li>\n</ul>\n\n<h3>Fungi and disease</h3>\n<ul>\n<li>At risk: immunosuppressed people, and those on <b>steroids</b> for inflammatory diseases.</li>\n<li><b>Ringworm (tinea)</b> – a fungal rash (no worm at all!). Related: athlete’s foot (tinea pedis), jock itch (tinea cruris), tinea capitis (scalp).</li>\n<li>Yeasts of the phylum <b>ascomycetes</b> cause <b>thrush</b> (mouth infection).</li>\n<li><b>Candida</b> – common oral or vaginal infections.</li>\n</ul>\n\n<h3>Penicillin</h3>\n<ul>\n<li>Discovered in <b>1928</b> by <b>Alexander Fleming</b>, by chance: a bacterial culture was contaminated by the mold <b>Penicillium</b> (blue bread mold).</li>\n<li>It inhibits the bacterial enzyme <b>transpeptidase</b>, which links peptidoglycan chains → the <b>gram-positive</b> wall weakens and they can’t multiply.</li>\n<li>1939: <b>Florey</b> and <b>Chain</b> developed extraction and production methods. First used: wounded soldiers in World War II.</li>\n<li>Fleming, Florey and Chain – <b>Nobel Prize 1945</b>.</li>\n</ul>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Fungal wall = chitin; bacterial wall = peptidoglycan.</li>\n<li>External digestion, then absorption.</li>\n<li>Septate = with septa; coenocytic = no septa, multinucleate.</li>\n<li>Yeast budding = asexual → a clone.</li>\n<li>Ringworm is a fungus, not a worm.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Fungi – cell type",
+   "Eukaryotes (nucleus + membranous organelles)"
+  ],
+  [
+   "Fungal cell wall",
+   "Chitin"
+  ],
+  [
+   "Chitin",
+   "Polymer of nitrogen-containing sugars; also in the exoskeleton of insects/arthropods"
+  ],
+  [
+   "Decomposers",
+   "Most fungi – break down organic compounds of dead organisms and wastes into simpler nutrients"
+  ],
+  [
+   "Heterotroph",
+   "Depends on other organisms for nutrition and energy"
+  ],
+  [
+   "How do fungi digest food?",
+   "Secrete digestive enzymes onto the food OUTSIDE the body, then absorb the products"
+  ],
+  [
+   "Yeasts",
+   "Simplest fungi – unicellular, round or oval"
+  ],
+  [
+   "Yeast uses",
+   "Medicine, research, fermentation (baking, alcoholic beverages)"
+  ],
+  [
+   "Budding",
+   "Asexual reproduction of yeast – a new cell grows from an outgrowth; it is a genetic clone"
+  ],
+  [
+   "Hyphae",
+   "Long branched threadlike filaments that make up most fungi"
+  ],
+  [
+   "Septate hyphae",
+   "Chains of cells divided by cross-walls (septa), which rarely form a complete barrier"
+  ],
+  [
+   "Coenocytic hyphae",
+   "Continuous tubes of cytoplasm with many nuclei (no septa)"
+  ],
+  [
+   "Mycelium",
+   "Tangled network of hyphae"
+  ],
+  [
+   "Molds",
+   "Fungi that form mycelia"
+  ],
+  [
+   "Spores",
+   "Microscopic, usually nonmotile reproductive cells; dispersed by wind, water or animals"
+  ],
+  [
+   "Fruiting body",
+   "Large spore-producing structure (the familiar part of a mushroom)"
+  ],
+  [
+   "Asexual vs sexual spore production",
+   "Asexual: fast, little variation. Sexual: involves meiosis, new genotypes"
+  ],
+  [
+   "Who is at risk of fungal disease?",
+   "Immunosuppressed people and those on steroid treatment for inflammatory disorders"
+  ],
+  [
+   "Ringworm (tinea)",
+   "Fungal skin rash (no worm involved); related: athlete’s foot, jock itch, tinea capitis"
+  ],
+  [
+   "Thrush",
+   "Mouth infection caused by yeast of the phylum ascomycetes"
+  ],
+  [
+   "Candida",
+   "Yeast that causes common oral or vaginal infections"
+  ],
+  [
+   "Discovery of penicillin",
+   "1928, Alexander Fleming – by chance, from the mold Penicillium"
+  ],
+  [
+   "Penicillin – mechanism",
+   "Inhibits transpeptidase, which links peptidoglycan chains → weak wall in gram-positive bacteria"
+  ],
+  [
+   "Florey and Chain",
+   "1939 – developed procedures to extract and produce penicillin"
+  ],
+  [
+   "Nobel Prize for penicillin",
+   "1945 – Fleming, Florey and Chain"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The cell wall of most fungi is composed of:",
+   "o": [
+    "Peptidoglycan",
+    "Cellulose",
+    "Chitin",
+    "Lipopolysaccharide"
+   ],
+   "a": 2,
+   "e": "כיטין = פולימר של סוכרים עם חנקן. Peptidoglycan זה בחיידקים.",
+   "eEn": "Chitin = a polymer of nitrogen-containing sugars. Peptidoglycan is in bacteria."
+  },
+  {
+   "q": "How do fungi obtain their food?",
+   "o": [
+    "They ingest food and digest it internally",
+    "They secrete enzymes onto the food and absorb the digested products",
+    "They photosynthesize",
+    "They use phagocytosis"
+   ],
+   "a": 1,
+   "e": "העיכול מחוץ לגוף, ואז ספיגה.",
+   "eEn": "Digestion outside the body, then absorption."
+  },
+  {
+   "q": "Chitin is also found in:",
+   "o": [
+    "The exoskeleton of insects",
+    "Viral capsids",
+    "Bacterial cell walls",
+    "Plant cell walls"
+   ],
+   "a": 0,
+   "e": "כיטין נמצא גם בשלד החיצוני של חרקים ופרוקי רגליים.",
+   "eEn": "Chitin is also found in the exoskeleton of insects and arthropods."
+  },
+  {
+   "q": "Yeasts reproduce asexually by:",
+   "o": [
+    "Meiosis",
+    "Budding",
+    "Conjugation",
+    "Binary fission"
+   ],
+   "a": 1,
+   "e": "Budding: תא חדש גדל מבליטה ומהווה שיבוט של ההורה.",
+   "eEn": "Budding: a new cell grows from an outgrowth and is a clone of the parent."
+  },
+  {
+   "q": "Hyphae that form continuous tubes of cytoplasm with many nuclei are called:",
+   "o": [
+    "Fruiting bodies",
+    "Coenocytic hyphae",
+    "Mycelia",
+    "Septate hyphae"
+   ],
+   "a": 1,
+   "e": "Coenocytic = בלי מחיצות, רב-גרעיני.",
+   "eEn": "Coenocytic = no septa, multinucleate."
+  },
+  {
+   "q": "A tangled network of hyphae is called a:",
+   "o": [
+    "Mycelium",
+    "Bud",
+    "Spore",
+    "Septum"
+   ],
+   "a": 0,
+   "e": "Mycelium; פטריות שיוצרות אותו נקראות molds.",
+   "eEn": "Mycelium; fungi that form it are called molds."
+  },
+  {
+   "q": "Which statement about fungal spores is correct?",
+   "o": [
+    "Spores give rise directly to fruiting bodies",
+    "Spores are produced only sexually",
+    "Most spores are motile with flagella",
+    "Most spores are nonmotile and dispersed by wind, water or animals"
+   ],
+   "a": 3,
+   "e": "רוב הנבגים לא תנועתיים. הם נובטים ל-hypha שמתפתחת ל-mycelium.",
+   "eEn": "Most spores are nonmotile. They germinate into a hypha that develops into a mycelium."
+  },
+  {
+   "q": "Sexual reproduction in fungi:",
+   "o": [
+    "Does not involve spores",
+    "Is faster than asexual reproduction",
+    "Produces clones",
+    "Involves meiosis and creates new genotypes"
+   ],
+   "a": 3,
+   "e": "א-מינית = מהירה, מעט שונות גנטית. מינית = מיוזה וגנוטיפים חדשים.",
+   "eEn": "Asexual = fast, with little genetic variation. Sexual = meiosis and new genotypes."
+  },
+  {
+   "q": "Ringworm (tinea) is caused by:",
+   "o": [
+    "A bacterium",
+    "A fungus",
+    "A virus",
+    "A parasitic worm"
+   ],
+   "a": 1,
+   "e": "זו פריחה פטרייתית; השם בא מהמראה בלבד.",
+   "eEn": "It is a fungal rash; the name comes only from its appearance."
+  },
+  {
+   "q": "The yeast that commonly causes oral or vaginal infections is:",
+   "o": [
+    "Trichomonas",
+    "Plasmodium",
+    "Penicillium",
+    "Candida"
+   ],
+   "a": 3,
+   "e": "Candida. Trichomonas ו-Plasmodium הם פרוטיסטים.",
+   "eEn": "Candida. Trichomonas and Plasmodium are protists."
+  },
+  {
+   "q": "Penicillin inhibits the bacterial enzyme:",
+   "o": [
+    "Transpeptidase",
+    "Reverse transcriptase",
+    "DNA polymerase",
+    "Adenylyl cyclase"
+   ],
+   "a": 0,
+   "e": "Transpeptidase מחבר שרשראות peptidoglycan. בלעדיו דופן ה-gram-positive נחלשת.",
+   "eEn": "Transpeptidase links peptidoglycan chains. Without it the gram-positive wall weakens."
+  },
+  {
+   "q": "Penicillin was discovered in 1928 by:",
+   "o": [
+    "Robert Koch",
+    "Howard Florey",
+    "Louis Pasteur",
+    "Alexander Fleming"
+   ],
+   "a": 3,
+   "e": "Fleming גילה במקרה. Florey ו-Chain פיתחו את הייצור ב-1939.",
+   "eEn": "Fleming discovered it by chance. Florey and Chain developed its production in 1939."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "פטריות או חיידקים?",
+    "bins": {
+     "f": "Fungi",
+     "b": "Bacteria"
+    },
+    "items": [
+     [
+      "Cell wall of chitin",
+      "f"
+     ],
+     [
+      "Cell wall of peptidoglycan",
+      "b"
+     ],
+     [
+      "Eukaryotes",
+      "f"
+     ],
+     [
+      "Prokaryotes",
+      "b"
+     ],
+     [
+      "Reproduce by budding (yeast)",
+      "f"
+     ],
+     [
+      "Reproduce by binary fission",
+      "b"
+     ],
+     [
+      "Form hyphae and mycelium",
+      "f"
+     ],
+     [
+      "May contain plasmids",
+      "b"
+     ],
+     [
+      "Reproduce by spores",
+      "f"
+     ]
+    ]
+   }
+  ]
+ }
+}

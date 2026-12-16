@@ -1,0 +1,485 @@
+{
+ "id": "photosynth",
+ "subject": "bio",
+ "group": "cell",
+ "title": "פוטוסינתזה",
+ "en": "2.16 Photosynthesis",
+ "summary": "\n<h3>מה זה פוטוסינתזה?</h3>\n<ul>\n<li>הפיכת <b>אנרגיית אור</b> לאנרגיה <b>כימית</b> של פחמימה.</li>\n<li>אורגניזמים פוטוסינתטיים: <b>צמחים, אצות וציאנובקטריה</b>.</li>\n<li>המגיבים, CO₂ ומים, מכילים הרבה פחות אנרגיה מהתוצר (פחמימה). אור השמש מספק את ההפרש.</li>\n</ul>\n<div class=\"formula\">6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂</div>\n\n<h3>מבנה העלה</h3>\n<ul>\n<li>החלקים הירוקים של הצמח, ובעיקר העלים, מבצעים את רוב הפוטוסינתזה.</li>\n<li><b>CO₂</b> נכנס מהאוויר דרך פתחים קטנים שנקראים <b>stomata</b> (ביחיד: stoma).</li>\n<li><b>מים</b> נקלטים בשורשים, עולים בגבעול ונכנסים לעורקי העלה.</li>\n<li>הפוטוסינתזה מתבצעת בתאי <b>mesophyll</b>, בתוך ה<b>כלורופלסטים</b>.</li>\n</ul>\n\n<h3>שני שלבים</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Light-dependent phase</th><th>Light-independent phase (Calvin cycle)</th></tr>\n<tr><td>איפה</td><td>ממברנת ה-<b>thylakoid</b></td><td>ה-<b>stroma</b></td></tr>\n<tr><td>מה נכנס</td><td>אור, ‏H₂O, ‏NADP⁺, ‏ADP</td><td>CO₂, ‏ATP, ‏NADPH</td></tr>\n<tr><td>מה יוצא</td><td><b>ATP, ‏NADPH, ‏O₂</b></td><td><b>G3P</b>, ‏ADP, ‏NADP⁺</td></tr></table></div>\n\n<h3>השלב התלוי באור</h3>\n<ul>\n<li>שתי מערכות אור: <b>photosystem II</b> ו-<b>photosystem I</b>. בכל אחת יש <b>קומפלקס פיגמנטים</b> (כלורופיל וקרוטנואידים) שמשמש כ\"אנטנה\" לאיסוף אור.</li>\n<li>האנרגיה עוברת מפיגמנט לפיגמנט עד ל<b>מרכז התגובה</b> (reaction center), זוג מולקולות כלורופיל.</li>\n<li>אלקטרונים במרכז התגובה של <b>PS II</b> נמרצים, עוזבים ועוברים ל<b>מקבל אלקטרונים</b> (electron acceptor).</li>\n<li>האלקטרונים עוברים בשרשרת הובלת אלקטרונים ל-<b>PS I</b>, נמרצים שוב, ובסוף מחזרים <b>NADP⁺ ל-NADPH</b> (יחד עם יון H⁺).</li>\n<li>ב-PS II <b>מים מתפרקים</b> ומספקים אלקטרונים חלופיים. משתחררים <b>חמצן</b> ושני יוני H⁺.</li>\n<li>שרשרת הובלת האלקטרונים שואבת פרוטונים <b>מהסטרומה אל חלל התילקואיד</b>. המפל מפעיל את <b>ATP synthase</b>, שמייצר ATP.</li>\n</ul>\n<div class=\"tip\">סדר מסלול האלקטרונים: מים ← <b>PS II</b> ← שרשרת ← <b>PS I</b> ← NADPH. המספור לא לפי הסדר, אז לא להתבלבל: PS II בא קודם.<br>החמצן שהצמח משחרר מגיע מה<b>מים</b>, לא מה-CO₂.</div>\n\n<h3>מעגל קלווין (Calvin cycle)</h3>\n<ul>\n<li>מתרחש ב<b>סטרומה</b>, ומונע על ידי ה-ATP וה-NADPH מהשלב התלוי באור.</li>\n<li>משתמש ב-CO₂ מהאוויר ומייצר <b>G3P</b> (glyceraldehyde 3-phosphate), שממנו הצמח מייצר גלוקוז ופחמימות אחרות.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>שלב</th><th>מה קורה</th></tr>\n<tr><td>1. <b>CO₂ fixation</b></td><td>CO₂ מתחבר ל-<b>RuBP</b> (ribulose 1,5-bisphosphate) בעזרת האנזים <b>RuBisCO</b></td></tr>\n<tr><td>2. <b>CO₂ reduction</b></td><td>מחזרים ל-G3P בעזרת <b>NADPH ו-ATP</b></td></tr>\n<tr><td>3. <b>Regeneration of RuBP</b></td><td>מחדשים את RuBP כדי שהמעגל ימשיך (משתמש ב-ATP)</td></tr></table></div>\n<div class=\"tip\">לכל 3 מולקולות CO₂: ‏<b>9 ATP</b> (6 בשלב החיזור ו-3 בחידוש RuBP) ו-<b>6 NADPH</b>.</div>\n\n<h3>אחרי מעגל קלווין</h3>\n<ul>\n<li>כשהפוטוסינתזה <b>איטית</b>: רוב ה-G3P הופך ל-<b>sucrose</b> (דו-סוכר של גלוקוז ופרוקטוז). ה-sucrose מועבר בקלות לחלקים אחרים בצמח ומשמש לנשימה תאית ולגדילה.</li>\n<li>כשהפוטוסינתזה <b>מהירה</b> ויש הרבה sucrose: ‏G3P הופך ל<b>גלוקוז</b> (gluconeogenesis), שעובר פילמור ל-<b>עמילן</b> ונאגר בתאי העלים והשורשים.</li>\n</ul>\n\n<h3>הקשר לנשימה התאית</h3>\n<p>פוטוסינתזה (בכלורופלסט) משתמשת ב-CO₂, מים ואור, ומייצרת גלוקוז וחמצן. נשימה תאית (במיטוכונדריה) משתמשת בגלוקוז ובחמצן, ומחזירה CO₂, מים ו-ATP. צמחים עושים את שני התהליכים.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>\"Light-independent\" לא אומר שמעגל קלווין קורה בחושך. הוא תלוי ב-ATP וב-NADPH שנוצרים באור.</li>\n<li>תילקואיד = שלב האור. סטרומה = מעגל קלווין.</li>\n<li>בפוטוסינתזה הפרוטונים נשאבים <b>לחלל התילקואיד</b>, ובמיטוכונדריה <b>למרווח הבין-ממברנלי</b>.</li>\n<li>‏NADPH בפוטוסינתזה, ‏NADH בנשימה. לא להחליף.</li>\n<li>התוצר הישיר של מעגל קלווין הוא <b>G3P</b>, לא גלוקוז.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is photosynthesis?</h3>\n<ul>\n<li>Converting <b>light energy</b> into the <b>chemical</b> energy of carbohydrate.</li>\n<li>Photosynthetic organisms: <b>plants, algae and cyanobacteria</b>.</li>\n<li>The reactants, CO₂ and water, hold much less energy than the product (carbohydrate). Sunlight supplies the difference.</li>\n</ul>\n<div class=\"formula\">6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂</div>\n\n<h3>Leaf structure</h3>\n<ul>\n<li>The green parts of the plant, mainly the leaves, do most of the photosynthesis.</li>\n<li><b>CO₂</b> enters from the air through small openings called <b>stomata</b> (singular: stoma).</li>\n<li><b>Water</b> is absorbed by the roots, rises through the stem and enters the leaf veins.</li>\n<li>Photosynthesis takes place in <b>mesophyll</b> cells, inside the <b>chloroplasts</b>.</li>\n</ul>\n\n<h3>Two stages</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>Light-dependent phase</th><th>Light-independent phase (Calvin cycle)</th></tr>\n<tr><td>Where</td><td><b>Thylakoid</b> membrane</td><td>The <b>stroma</b></td></tr>\n<tr><td>In</td><td>Light, H₂O, NADP⁺, ADP</td><td>CO₂, ATP, NADPH</td></tr>\n<tr><td>Out</td><td><b>ATP, NADPH, O₂</b></td><td><b>G3P</b>, ADP, NADP⁺</td></tr></table></div>\n\n<h3>The light-dependent stage</h3>\n<ul>\n<li>Two photosystems: <b>photosystem II</b> and <b>photosystem I</b>. Each has a <b>pigment complex</b> (chlorophyll and carotenoids) acting as an “antenna” to collect light.</li>\n<li>Energy passes from pigment to pigment to the <b>reaction center</b>, a pair of chlorophyll molecules.</li>\n<li>Electrons in the reaction center of <b>PS II</b> are energized, leave and pass to an <b>electron acceptor</b>.</li>\n<li>The electrons travel down an electron transport chain to <b>PS I</b>, are energized again, and finally reduce <b>NADP⁺ to NADPH</b> (together with an H⁺ ion).</li>\n<li>In PS II <b>water is split</b> to supply replacement electrons. <b>Oxygen</b> and two H⁺ ions are released.</li>\n<li>The electron transport chain pumps protons <b>from the stroma into the thylakoid space</b>. The gradient drives <b>ATP synthase</b>, which makes ATP.</li>\n</ul>\n<div class=\"tip\">Electron path: water → <b>PS II</b> → chain → <b>PS I</b> → NADPH. The numbering is not in order, so don’t get confused: PS II comes first.<br>The oxygen the plant releases comes from <b>water</b>, not from CO₂.</div>\n\n<h3>The Calvin cycle</h3>\n<ul>\n<li>Takes place in the <b>stroma</b>, powered by the ATP and NADPH from the light-dependent stage.</li>\n<li>Uses CO₂ from the air and produces <b>G3P</b> (glyceraldehyde 3-phosphate), from which the plant makes glucose and other carbohydrates.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th>Step</th><th>What happens</th></tr>\n<tr><td>1. <b>CO₂ fixation</b></td><td>CO₂ joins <b>RuBP</b> (ribulose 1,5-bisphosphate) with the enzyme <b>RuBisCO</b></td></tr>\n<tr><td>2. <b>CO₂ reduction</b></td><td>Reduced to G3P using <b>NADPH and ATP</b></td></tr>\n<tr><td>3. <b>Regeneration of RuBP</b></td><td>RuBP is regenerated so the cycle can continue (uses ATP)</td></tr></table></div>\n<div class=\"tip\">Per 3 molecules of CO₂: <b>9 ATP</b> (6 in reduction and 3 in RuBP regeneration) and <b>6 NADPH</b>.</div>\n\n<h3>After the Calvin cycle</h3>\n<ul>\n<li>When photosynthesis is <b>slow</b>: most G3P becomes <b>sucrose</b> (a disaccharide of glucose and fructose). Sucrose is easily transported to other parts of the plant for respiration and growth.</li>\n<li>When photosynthesis is <b>fast</b> and sucrose is plentiful: G3P becomes <b>glucose</b> (gluconeogenesis), which is polymerized into <b>starch</b> and stored in leaf and root cells.</li>\n</ul>\n\n<h3>Link to cellular respiration</h3>\n<p>Photosynthesis (in the chloroplast) uses CO₂, water and light, and produces glucose and oxygen. Cellular respiration (in the mitochondrion) uses glucose and oxygen, and returns CO₂, water and ATP. Plants do both.</p>\n\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>“Light-independent” does not mean the Calvin cycle happens in the dark. It depends on ATP and NADPH made in the light.</li>\n<li>Thylakoid = light stage. Stroma = Calvin cycle.</li>\n<li>In photosynthesis protons are pumped <b>into the thylakoid space</b>; in mitochondria <b>into the intermembrane space</b>.</li>\n<li>NADPH in photosynthesis, NADH in respiration. Don’t swap them.</li>\n<li>The direct product of the Calvin cycle is <b>G3P</b>, not glucose.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Photosynthesis",
+   "Converts solar energy into the chemical energy of a carbohydrate"
+  ],
+  [
+   "Photosynthetic organisms",
+   "Plants, algae, cyanobacteria"
+  ],
+  [
+   "Overall equation",
+   "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂"
+  ],
+  [
+   "Stomata",
+   "Small openings in the leaf through which CO₂ enters (singular: stoma)"
+  ],
+  [
+   "How does water reach the leaf?",
+   "Absorbed by roots → up the stem → leaf veins"
+  ],
+  [
+   "Mesophyll cells",
+   "Leaf cells that perform photosynthesis in chloroplasts"
+  ],
+  [
+   "Two phases of photosynthesis",
+   "Light-dependent (thylakoid membrane)\nLight-independent / Calvin cycle (stroma)"
+  ],
+  [
+   "Products of the light-dependent phase",
+   "ATP, NADPH, O₂"
+  ],
+  [
+   "Photosystems",
+   "PS II and PS I – each has a pigment complex (chlorophyll + carotenoids)"
+  ],
+  [
+   "Pigment complex",
+   "\"Antenna\" that gathers light energy and passes it to the reaction center"
+  ],
+  [
+   "Reaction center",
+   "A pair of chlorophyll molecules that receives the light energy"
+  ],
+  [
+   "Electron path in the light reactions",
+   "H₂O → PS II → electron transport chain → PS I → NADP⁺ → NADPH"
+  ],
+  [
+   "Source of O₂ in photosynthesis",
+   "Splitting of water in PS II (not CO₂)"
+  ],
+  [
+   "Proton pumping in the chloroplast",
+   "From the stroma into the thylakoid space → powers ATP synthase"
+  ],
+  [
+   "Calvin cycle – location and energy",
+   "Stroma; powered by ATP and NADPH from the light reactions"
+  ],
+  [
+   "G3P",
+   "Glyceraldehyde 3-phosphate – product of the Calvin cycle"
+  ],
+  [
+   "Calvin cycle – 3 steps",
+   "1. CO₂ fixation (to RuBP)\n2. Reduction to G3P (NADPH + ATP)\n3. Regeneration of RuBP"
+  ],
+  [
+   "RuBP",
+   "Ribulose 1,5-bisphosphate – the CO₂ acceptor"
+  ],
+  [
+   "RuBisCO",
+   "The enzyme that attaches CO₂ to RuBP"
+  ],
+  [
+   "Calvin cycle cost per 3 CO₂",
+   "9 ATP + 6 NADPH"
+  ],
+  [
+   "Slow photosynthesis – fate of G3P",
+   "Mostly sucrose (glucose + fructose), transported around the plant"
+  ],
+  [
+   "Rapid photosynthesis – fate of G3P",
+   "Glucose (gluconeogenesis) → starch, stored in leaves and roots"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Photosynthesis transforms:",
+   "o": [
+    "ATP into glucose without light",
+    "Heat into chemical energy",
+    "Chemical energy into light energy",
+    "Solar energy into the chemical energy of carbohydrates"
+   ],
+   "a": 3,
+   "e": "פוטוסינתזה הופכת אנרגיית אור לאנרגיה כימית שאגורה בפחמימה.",
+   "eEn": "Photosynthesis converts light energy into chemical energy stored in carbohydrate."
+  },
+  {
+   "q": "Which of the following organisms does NOT perform photosynthesis?",
+   "o": [
+    "Cyanobacteria",
+    "Algae",
+    "Yeast",
+    "Plants"
+   ],
+   "a": 2,
+   "e": "שמרים הם פטריות ולא מבצעים פוטוסינתזה. הם מפיקים אנרגיה מנשימה ומתסיסה.",
+   "eEn": "Yeasts are fungi and do not photosynthesize. They get energy from respiration and fermentation."
+  },
+  {
+   "q": "Carbon dioxide enters the leaf through:",
+   "o": [
+    "The stomata",
+    "The roots",
+    "The cuticle",
+    "The xylem"
+   ],
+   "a": 0,
+   "e": "CO₂ נכנס מהאוויר דרך ה-stomata. המים מגיעים מהשורשים.",
+   "eEn": "CO₂ enters from the air through the stomata. Water comes from the roots."
+  },
+  {
+   "q": "In which leaf cells does most photosynthesis occur?",
+   "o": [
+    "Epidermal cells",
+    "Guard cells",
+    "Mesophyll cells",
+    "Root hair cells"
+   ],
+   "a": 2,
+   "e": "תאי ה-mesophyll עשירים בכלורופלסטים ומבצעים את הפוטוסינתזה.",
+   "eEn": "Mesophyll cells are rich in chloroplasts and carry out photosynthesis."
+  },
+  {
+   "q": "Where does the light-dependent phase of photosynthesis take place?",
+   "o": [
+    "Stroma",
+    "Mitochondrial matrix",
+    "Cytoplasm",
+    "Thylakoid membrane"
+   ],
+   "a": 3,
+   "e": "השלב התלוי באור מתרחש בממברנת התילקואיד, ומעגל קלווין בסטרומה.",
+   "eEn": "The light-dependent stage occurs in the thylakoid membrane, and the Calvin cycle in the stroma."
+  },
+  {
+   "q": "The products of the light-dependent phase that are used in the Calvin cycle are:",
+   "o": [
+    "ATP and NADPH",
+    "G3P and RuBP",
+    "O₂ and glucose",
+    "CO₂ and H₂O"
+   ],
+   "a": 0,
+   "e": "ATP ו-NADPH מספקים את האנרגיה ואת כוח החיזור למעגל קלווין. החמצן משתחרר החוצה.",
+   "eEn": "ATP and NADPH provide the energy and reducing power for the Calvin cycle. Oxygen is released."
+  },
+  {
+   "q": "The oxygen released during photosynthesis comes from:",
+   "o": [
+    "Water",
+    "CO₂",
+    "Glucose",
+    "RuBP"
+   ],
+   "a": 0,
+   "e": "ב-PS II מולקולת מים מתפרקת, מספקת אלקטרונים ומשחררת חמצן ושני יוני H⁺.",
+   "eEn": "In PS II a water molecule is split, providing electrons and releasing oxygen and two H⁺ ions."
+  },
+  {
+   "q": "What is the role of the pigment complex in a photosystem?",
+   "o": [
+    "It splits CO₂",
+    "It synthesizes ATP directly",
+    "It stores glucose",
+    "It acts as an antenna, gathering light energy and passing it to the reaction center"
+   ],
+   "a": 3,
+   "e": "הפיגמנטים (כלורופיל וקרוטנואידים) אוספים אור ומעבירים את האנרגיה עד למרכז התגובה.",
+   "eEn": "The pigments (chlorophyll and carotenoids) collect light and pass the energy to the reaction center."
+  },
+  {
+   "q": "What is the correct order of electron flow in the light reactions?",
+   "o": [
+    "NADPH → PS I → PS II → H₂O",
+    "PS I → PS II → NADPH",
+    "H₂O → PS II → ETC → PS I → NADPH",
+    "CO₂ → PS II → PS I → G3P"
+   ],
+   "a": 2,
+   "e": "האלקטרונים מגיעים מהמים ל-PS II, עוברים בשרשרת ל-PS I, ובסוף מחזרים NADP⁺ ל-NADPH.",
+   "eEn": "Electrons come from water to PS II, pass along the chain to PS I, and finally reduce NADP⁺ to NADPH."
+  },
+  {
+   "q": "In the chloroplast, the electron transport chain pumps protons:",
+   "o": [
+    "From the thylakoid space into the stroma",
+    "From the stroma into the thylakoid space",
+    "Out of the chloroplast",
+    "Into the intermembrane space of the mitochondrion"
+   ],
+   "a": 1,
+   "e": "הפרוטונים נשאבים לחלל התילקואיד, וחוזרים לסטרומה דרך ATP synthase, שמייצר ATP.",
+   "eEn": "Protons are pumped into the thylakoid space and return to the stroma through ATP synthase, which makes ATP."
+  },
+  {
+   "q": "The Calvin cycle takes place in the:",
+   "o": [
+    "Stroma",
+    "Cytoplasm",
+    "Thylakoid membrane",
+    "Thylakoid space"
+   ],
+   "a": 0,
+   "e": "מעגל קלווין מתרחש בסטרומה של הכלורופלסט.",
+   "eEn": "The Calvin cycle takes place in the stroma of the chloroplast."
+  },
+  {
+   "q": "The direct carbohydrate product of the Calvin cycle is:",
+   "o": [
+    "Starch",
+    "Sucrose",
+    "Glucose",
+    "G3P (glyceraldehyde 3-phosphate)"
+   ],
+   "a": 3,
+   "e": "המעגל מייצר G3P, ומזה הצמח בונה גלוקוז, סוכרוז ועמילן.",
+   "eEn": "The cycle makes G3P, from which the plant builds glucose, sucrose and starch."
+  },
+  {
+   "q": "In the first step of the Calvin cycle (carbon fixation), CO₂ is attached to:",
+   "o": [
+    "NADPH",
+    "RuBP",
+    "ATP",
+    "G3P"
+   ],
+   "a": 1,
+   "e": "CO₂ מתחבר ל-RuBP (ribulose 1,5-bisphosphate) בעזרת האנזים RuBisCO.",
+   "eEn": "CO₂ joins RuBP (ribulose 1,5-bisphosphate) with the help of the enzyme RuBisCO."
+  },
+  {
+   "q": "Which step of the Calvin cycle uses NADPH?",
+   "o": [
+    "Regeneration of RuBP",
+    "None of the steps",
+    "Reduction of CO₂ to G3P",
+    "CO₂ fixation"
+   ],
+   "a": 2,
+   "e": "בשלב החיזור משתמשים ב-NADPH וב-ATP. בחידוש RuBP משתמשים רק ב-ATP.",
+   "eEn": "The reduction step uses NADPH and ATP. RuBP regeneration uses only ATP."
+  },
+  {
+   "q": "Why must RuBP be regenerated in the Calvin cycle?",
+   "o": [
+    "To produce NADPH",
+    "To make chlorophyll",
+    "To release O₂",
+    "So that the cycle can continue fixing CO₂"
+   ],
+   "a": 3,
+   "e": "RuBP הוא המולקולה שקולטת את ה-CO₂. בלי לחדש אותו המעגל ייעצר.",
+   "eEn": "RuBP is the molecule that captures CO₂. Without regenerating it the cycle would stop."
+  },
+  {
+   "q": "When photosynthesis is slow, most of the G3P is used to make:",
+   "o": [
+    "Lipids",
+    "Sucrose",
+    "Cellulose",
+    "Starch"
+   ],
+   "a": 1,
+   "e": "בפוטוסינתזה איטית רוב ה-G3P הופך לסוכרוז, שמועבר לשאר חלקי הצמח.",
+   "eEn": "When photosynthesis is slow, most G3P becomes sucrose, which is transported to the rest of the plant."
+  },
+  {
+   "q": "When photosynthesis is rapid and sucrose is abundant, excess glucose is stored as:",
+   "o": [
+    "Glycogen",
+    "Sucrose",
+    "Starch",
+    "Fat"
+   ],
+   "a": 2,
+   "e": "הגלוקוז עובר פילמור לעמילן, שנאגר בתאי העלים והשורשים. גליקוגן הוא מאגר של בעלי חיים.",
+   "eEn": "Glucose is polymerized into starch, which is stored in leaf and root cells. Glycogen is an animal store."
+  },
+  {
+   "q": "Sucrose is a disaccharide made of:",
+   "o": [
+    "Glucose and galactose",
+    "Two glucose molecules",
+    "G3P and RuBP",
+    "Glucose and fructose"
+   ],
+   "a": 3,
+   "e": "סוכרוז בנוי מגלוקוז ופרוקטוז.",
+   "eEn": "Sucrose is made of glucose and fructose."
+  }
+ ],
+ "lab": {
+  "atlas": [
+   {
+    "svg": "chloro",
+    "t": "איפה קורה כל שלב?",
+    "ask": [
+     "outer",
+     "inner",
+     "stroma",
+     "thyl",
+     "granum",
+     "lamella"
+    ],
+    "h": {
+     "stroma": "כאן מעגל קלווין: קיבוע CO₂, חיזור ל-G3P וחידוש RuBP.",
+     "thyl": "בממברנה שלו השלב התלוי באור: PS II, PS I, ה-ETC וה-ATP synthase. לחלל שבתוכו נשאבים הפרוטונים.",
+     "granum": "ערימה של thylakoids – כאן מתרכזות תגובות האור."
+    }
+   }
+  ],
+  "sort": [
+   {
+    "t": "שלב האור או מעגל קלווין?",
+    "bins": {
+     "l": "Light-dependent",
+     "c": "Calvin cycle"
+    },
+    "items": [
+     [
+      "Thylakoid membrane",
+      "l"
+     ],
+     [
+      "Stroma",
+      "c"
+     ],
+     [
+      "Water is split",
+      "l"
+     ],
+     [
+      "O₂ is released",
+      "l"
+     ],
+     [
+      "NADPH is produced",
+      "l"
+     ],
+     [
+      "NADPH is used",
+      "c"
+     ],
+     [
+      "Photosystems I and II",
+      "l"
+     ],
+     [
+      "CO₂ is fixed by RuBisCO",
+      "c"
+     ],
+     [
+      "G3P is produced",
+      "c"
+     ],
+     [
+      "RuBP is regenerated",
+      "c"
+     ],
+     [
+      "Protons pumped into the thylakoid space",
+      "l"
+     ]
+    ]
+   },
+   {
+    "t": "פוטוסינתזה או נשימה תאית?",
+    "bins": {
+     "p": "Photosynthesis",
+     "r": "Cellular respiration"
+    },
+    "items": [
+     [
+      "Chloroplast",
+      "p"
+     ],
+     [
+      "Mitochondrion",
+      "r"
+     ],
+     [
+      "Uses CO₂ and releases O₂",
+      "p"
+     ],
+     [
+      "Uses O₂ and releases CO₂",
+      "r"
+     ],
+     [
+      "Electron carrier NADPH",
+      "p"
+     ],
+     [
+      "Electron carriers NADH and FADH₂",
+      "r"
+     ],
+     [
+      "Glucose is the product",
+      "p"
+     ],
+     [
+      "Glucose is the fuel",
+      "r"
+     ]
+    ]
+   },
+   {
+    "t": "מה קורה ל-G3P?",
+    "bins": {
+     "su": "Sucrose",
+     "st": "Glucose → starch"
+    },
+    "items": [
+     [
+      "Photosynthesis is slow",
+      "su"
+     ],
+     [
+      "Photosynthesis is rapid and sucrose is abundant",
+      "st"
+     ],
+     [
+      "Transported to other parts of the plant",
+      "su"
+     ],
+     [
+      "Stored in cells of leaves and roots",
+      "st"
+     ],
+     [
+      "Made through gluconeogenesis",
+      "st"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול האלקטרונים בשלב האור",
+    "steps": [
+     "Water (H₂O)",
+     "Photosystem II",
+     "Electron transport chain",
+     "Photosystem I",
+     "NADP⁺ → NADPH"
+    ],
+    "note": "PS II בא לפני PS I, למרות המספור."
+   },
+   {
+    "t": "מעגל קלווין",
+    "steps": [
+     "CO₂ fixation to RuBP",
+     "Reduction to G3P (ATP + NADPH)",
+     "Regeneration of RuBP"
+    ],
+    "note": "לכל 3 CO₂: ‏9 ATP ו-6 NADPH."
+   }
+  ]
+ }
+}

@@ -1,0 +1,587 @@
+{
+ "id": "resp",
+ "subject": "bio",
+ "group": "sys",
+ "title": "מערכת הנשימה",
+ "en": "2.3 The Respiratory System",
+ "summary": "\n<h3>ארגון המערכת</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>חלוקה</th><th>חלקים</th></tr>\n<tr><td><b>Upper</b> (אנטומית)</td><td>nose, nasal cavity, pharynx</td></tr>\n<tr><td><b>Lower</b></td><td>larynx, trachea, bronchi, bronchioles, alveoli</td></tr>\n<tr><td><b>Conducting</b> (תפקודית)</td><td>מכניסת האף עד ה-bronchioles הגדולים</td></tr>\n<tr><td><b>Respiratory portion</b></td><td>ה-bronchioles הקטנים והדקים + <b>alveoli</b> – שם מתרחש כל חילוף הגזים</td></tr></table></div>\n<h3>אף, Pharynx ו-Larynx</h3>\n<ul>\n<li>האוויר מסונן בשערות, מחומם, מולח ונבדק לריחות ב-nasal cavity ← <b>pharynx</b> (צומת של אוויר ומזון).</li>\n<li>בבליעה ה-larynx עולה ו-<b>epiglottis</b> נסגר על ה-<b>glottis</b> (פתח ה-larynx/trachea) ← המזון ל-esophagus. בשאר הזמן ה-glottis פתוח.</li>\n<li><b>Vocal cords</b> – רצועות שריר אלסטיות ב-larynx; קול נוצר כשהן נמתחות ורוטטות.</li>\n</ul>\n<h3>Trachea, Bronchi ו-Bronchioles</h3>\n<ul>\n<li>ב-<b>trachea</b> 15–20 סחוסים בצורת <b>C</b>. החלק הסגור מגן על הצד הקדמי והצדדי; <b>החלק הפתוח פונה אחורה אל ה-esophagus</b>, כך שהדופן יכולה להתכופף כשמזון עובר.</li>\n<li>Trachea ← 2 <b>bronchi</b> (primary ← secondary ← …) ← <b>bronchioles</b>: קוטר &lt; 1 מ\"מ, <b>בלי סחוס</b>.</li>\n</ul>\n<h3>Mucociliary clearance</h3>\n<ul>\n<li><b>Goblet cells</b> מפרישים <b>mucus</b> (מים, יונים ומולקולות אנטי-מיקרוביאליות) שלוכד חלקיקים ומיקרואורגניזמים.</li>\n<li>ה-<b>cilia</b> בחלק ה-conducting מניעים את הריר החוצה, בתנועה דמויית שחייה בסגנון חופשי.</li>\n</ul>\n<h3>Alveoli</h3>\n<ul>\n<li>בקצות ה-bronchioles הקטנים; מיליונים, <b>שטח פנים ~100 מ\"ר</b> (פי 50 מהעור).</li>\n<li>O₂ מתמוסס בשכבת הנוזל הלחה ומתפזר דרך האפיתל אל רשת הנימים; CO₂ בכיוון ההפוך.</li>\n<li>אין cilia ← רגישים לזיהום. מתוך מתח פנים גבוה היו אמורים להתמוטט, אבל תאים מפרישים <b>surfactant</b> (phospholipids + proteins) שמפחית מתח פנים.</li>\n<li><b>Infantile respiratory distress syndrome (IRDS)</b> – פגים עם חוסר surfactant ובשלות מבנית; סיבת המוות המובילה בפגים.</li>\n</ul>\n<h3>חילוף גזים</h3>\n<ul>\n<li>דיפוזיה פסיבית לאורך שיפוע <b>לחץ חלקי</b> (partial pressure).</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>O₂</th><th>CO₂</th></tr>\n<tr><td><b>External</b> (alveoli ↔ נימים)</td><td>100 mmHg באוויר האלבאולרי מול 40 בדם דל חמצן ← שיפוע ~<b>60</b>, לדם</td><td>45 בדם מול 40 באלבאולי ← שיפוע <b>5</b>, לאלבאולי</td></tr>\n<tr><td><b>Internal</b> (נימים ↔ רקמות)</td><td>95 בדם מול 40 ברקמה ← <b>55</b>, לרקמה</td><td>45 ברקמה מול 40 בנימים ← <b>5</b>, לנימים</td></tr></table></div>\n<h3>הובלת O₂</h3>\n<ul>\n<li><b>98.5%</b> קשור ל-<b>hemoglobin</b> ב-RBC; השאר מומס בפלזמה.</li>\n<li>Hemoglobin = <b>tetramer</b> (4 שרשראות); לכל שרשרת קבוצת <b>heme</b> עם יון ברזל <b>Fe²⁺</b> ← עד <b>4 מולקולות O₂</b>.</li>\n<li><b>Cooperative binding</b>: קשירת O₂ אחד משנה קונפורמציה וקל יותר לקשור את הבאים; שחרור אחד מקל על שחרור הבאים.</li>\n</ul>\n<h3>הובלת CO₂</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>דרך</th><th>%</th></tr>\n<tr><td>מומס בפלזמה</td><td>5–7%</td></tr>\n<tr><td>קשור ל-hemoglobin (הפיך)</td><td>~10%</td></tr>\n<tr><td><b>Bicarbonate</b> בפלזמה</td><td>~<b>85%</b></td></tr></table></div>\n<div class=\"formula\">CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺ (האנזים <b>carbonic anhydrase</b> ב-RBC)</div>\n<ul>\n<li>ה-HCO₃⁻ יוצא מה-RBC לפלזמה בתמורה ל-Cl⁻ = <b>chloride shift</b>. בריאות – הפוך: חוזר ל-RBC, ← H₂CO₃ ← CO₂.</li>\n</ul>\n<h3>הרעלת CO</h3>\n<ul>\n<li>ל-CO אפיניות ל-hemoglobin <b>גבוהה מ-O₂</b>; נקשר ונשאר ← O₂ לא נקשר. גז חסר צבע וריח (רכבים וכלים מונעי דלק).</li>\n<li>תסמינים: כאב ראש, בלבול, בחילה; חשיפה ארוכה ← נזק מוחי או מוות. טיפול: <b>100% O₂</b>.</li>\n</ul>\n<h3>Pleura והריאות</h3>\n<ul>\n<li>ה-<b>pleura</b> – שתי שכבות: <b>parietal</b> (חיצונית, צמודה לדופן החזה) ו-<b>visceral</b> (פנימית, מכסה את הריאה). ביניהן <b>pleural cavity</b> – \"חלל פוטנציאלי\" עם <b>pleural fluid</b> שמשמן ומפחית חיכוך.</li>\n<li>כל ריאה = חרוט קהה; <b>apex</b> כלפי מעלה, ה-<b>base</b> נח על ה-<b>diaphragm</b>.</li>\n<li><b>ריאה ימין – 3 אונות</b> (superior, middle, inferior; fissures אופקי ואלכסוני). <b>ריאה שמאל – 2 אונות</b> (superior, inferior; fissure אלכסוני).</li>\n</ul>\n<h3>מכניקת הנשימה</h3>\n<ul>\n<li><b>Inhalation</b>: <b>external intercostals</b> מתכווצים ומושכים צלעות ו-sternum למעלה והחוצה; ה-<b>diaphragm</b> מתכווץ ויורד/משתטח ← נפח החזה גדל ← לחץ באלבאולי יורד ← אוויר נכנס.</li>\n<li><b>Exhalation</b> בדרך כלל <b>פסיבית</b>: שרירים נרפים, הנפח קטן, הלחץ עולה ודוחף אוויר החוצה. פעילה: <b>internal intercostals</b> מורידים את הצלעות.</li>\n<li><b>Tidal volume</b> ≈ <b>500 mL</b> בכל נשימה במנוחה. <b>Residual volume</b> ≈ <b>1 L</b> – האוויר שנשאר אחרי נשיפה מאומצת.</li>\n</ul>\n<h3>ויסות הנשימה</h3>\n<ul>\n<li>מרכז הנשימה ב-<b>medulla oblongata</b>.</li>\n<li><b>Central chemoreceptors</b> (ב-medulla) מגיבים ל-pH של ה-cerebrospinal fluid: CO₂ גבוה ← חומציות ← pH נמוך.</li>\n<li><b>Peripheral</b>: <b>aortic body</b> – O₂ ו-CO₂ (לא pH); <b>carotid body</b> – שלושתם. השפעתם קטנה יותר.</li>\n<li>pH נמוך או CO₂ גבוה ← המוח מגביר עומק וקצב נשימה, עד שה-CO₂ מופרש וה-pH חוזר.</li>\n<li>O₂ משפיע מעט, אלא אם יורד מאוד (גובה רב): חיישנים ב-aorta וב-carotid מאיצים נשימה.</li>\n</ul>\n<h3>מחלות</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>מחלה</th><th>מה זה / סיבה</th><th>תסמינים וטיפול</th></tr>\n<tr><td><b>Pneumonia</b></td><td>זיהום בריאה אחת או שתיים (וירוסים, חיידקים, פטריות)</td><td>שיעול יבש, כאב בחזה, קוצר נשימה; אנטיביוטיקה לחיידקית</td></tr>\n<tr><td><b>COPD</b></td><td>דלקת כרונית, חסימת זרימת אוויר; חשיפה לגזים/חלקיקים, בעיקר עישון</td><td>קשיי נשימה, שיעול, ריר, צפצופים; סיכון ללב ולסרטן ריאה</td></tr>\n<tr><td><b>Asthma</b></td><td>דרכי אוויר מצטמצמות ונפוחות, עודף ריר; אלרגנים או גירויים</td><td>שיעול, wheezing, קוצר נשימה</td></tr>\n<tr><td><b>Cystic fibrosis</b></td><td>גנטית (גן <b>CFTR</b>), ריר סמיך שסותם דרכי אוויר</td><td>קושי בנשימה, זיהומי ריאה חוזרים, גדילה לקויה בילדים</td></tr>\n<tr><td><b>Lung cancer</b></td><td>הורג יותר אנשים מכל סרטן אחר; עישון, אסבסט, ארסן, קרינה</td><td>פחות מ-1 מתוך 5 חיים מעל 5 שנים; כימותרפיה, קרינה, טיפול ממוקד</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">מלכודות במבחן</b><ul>\n<li>ריאה ימין 3 אונות, שמאל 2.</li>\n<li>Bronchioles אין סחוס; ה-C של ה-trachea פתוח אחורה.</li>\n<li>85% מה-CO₂ מועבר כ-bicarbonate, לא קשור ל-hemoglobin.</li>\n<li>Exhalation רגילה פסיבית; ה-chemoreceptor המרכזי חשוב מהפריפריאלי; ה-CO₂ (לא ה-O₂) הוא הגורם העיקרי לוויסות.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>Organization</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Division</th><th>Parts</th></tr>\n<tr><td><b>Upper</b> (anatomical)</td><td>nose, nasal cavity, pharynx</td></tr>\n<tr><td><b>Lower</b></td><td>larynx, trachea, bronchi, bronchioles, alveoli</td></tr>\n<tr><td><b>Conducting</b> (functional)</td><td>from the nasal entrance down to the larger bronchioles</td></tr>\n<tr><td><b>Respiratory portion</b></td><td>the smallest, thinnest bronchioles + <b>alveoli</b> – where all gas exchange happens</td></tr></table></div>\n<h3>Nose, pharynx and larynx</h3>\n<ul>\n<li>Air is filtered by hairs, warmed, humidified and tested for odors in the nasal cavity → <b>pharynx</b> (crossing of air and food paths).</li>\n<li>When swallowing, the larynx rises and the <b>epiglottis</b> tips over the <b>glottis</b> (opening of larynx/trachea) → food goes to the esophagus. Otherwise the glottis is open.</li>\n<li><b>Vocal cords</b> – elastic muscle bands in the larynx; sound is made when they are stretched and vibrate.</li>\n</ul>\n<h3>Trachea, bronchi and bronchioles</h3>\n<ul>\n<li>The <b>trachea</b> has 15–20 <b>C-shaped</b> cartilages. The closed part protects the front and sides; <b>the open part faces back toward the esophagus</b>, so the wall can flex when food passes.</li>\n<li>Trachea → 2 <b>bronchi</b> (primary → secondary → …) → <b>bronchioles</b>: diameter &lt; 1 mm, <b>no cartilage</b>.</li>\n</ul>\n<h3>Mucociliary clearance</h3>\n<ul>\n<li><b>Goblet cells</b> secrete <b>mucus</b> (water, ions, antimicrobial molecules) that traps particles and microbes.</li>\n<li><b>Cilia</b> of the conducting portion push the mucus out, moving like freestyle swimming arms.</li>\n</ul>\n<h3>Alveoli</h3>\n<ul>\n<li>At the tips of the tiniest bronchioles; millions, total <b>surface ~100 m²</b> (50× the skin).</li>\n<li>O₂ dissolves in the moist film and diffuses across the epithelium into the capillary web; CO₂ moves the opposite way.</li>\n<li>No cilia → vulnerable to contamination. High surface tension should collapse them, but cells secrete <b>surfactant</b> (phospholipids + proteins) that reduces surface tension.</li>\n<li><b>Infantile respiratory distress syndrome (IRDS)</b> – premature infants with too little surfactant and structural immaturity; leading cause of death in premature babies.</li>\n</ul>\n<h3>Gas exchange</h3>\n<ul>\n<li>Passive diffusion down <b>partial-pressure</b> gradients.</li>\n</ul>\n<div class=\"tw\"><table class=\"t\"><tr><th></th><th>O₂</th><th>CO₂</th></tr>\n<tr><td><b>External</b> (alveoli ↔ capillaries)</td><td>100 mmHg in alveolar air vs. 40 in deoxygenated blood → gradient ~<b>60</b>, into blood</td><td>45 in blood vs. 40 in alveoli → gradient <b>5</b>, into alveoli</td></tr>\n<tr><td><b>Internal</b> (capillaries ↔ tissues)</td><td>95 in blood vs. 40 in tissue → <b>55</b>, into tissue</td><td>45 in tissue vs. 40 in capillaries → <b>5</b>, into capillaries</td></tr></table></div>\n<h3>Oxygen transport</h3>\n<ul>\n<li><b>98.5%</b> bound to <b>hemoglobin</b> in RBCs; the rest dissolved in plasma.</li>\n<li>Hemoglobin = <b>tetramer</b> (4 chains); each chain has a <b>heme</b> group with an <b>Fe²⁺</b> ion → up to <b>4 O₂</b> per molecule.</li>\n<li><b>Cooperative binding</b>: binding one O₂ changes the shape so the others bind more easily; losing one makes losing the rest easier.</li>\n</ul>\n<h3>CO₂ transport</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Way</th><th>%</th></tr>\n<tr><td>Dissolved in plasma</td><td>5–7%</td></tr>\n<tr><td>Bound to hemoglobin (reversible)</td><td>~10%</td></tr>\n<tr><td><b>Bicarbonate</b> in plasma</td><td>~<b>85%</b></td></tr></table></div>\n<div class=\"formula\">CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺ (enzyme <b>carbonic anhydrase</b> in RBCs)</div>\n<ul>\n<li>HCO₃⁻ leaves the RBC into plasma in exchange for Cl⁻ = <b>chloride shift</b>. In the lungs it is reversed: back into the RBC → H₂CO₃ → CO₂.</li>\n</ul>\n<h3>Carbon monoxide poisoning</h3>\n<ul>\n<li>CO has <b>higher affinity</b> for hemoglobin than O₂; once bound it stays, so O₂ cannot bind. Colorless, odorless (gas-powered vehicles and tools).</li>\n<li>Headache, confusion, nausea; long exposure → brain damage or death. Treatment: <b>100% oxygen</b>.</li>\n</ul>\n<h3>Pleura and lungs</h3>\n<ul>\n<li>The <b>pleura</b> has two layers: <b>parietal</b> (outer, on the thoracic wall) and <b>visceral</b> (inner, covers the lung). Between them is the <b>pleural cavity</b> – a “potential space” with <b>pleural fluid</b> that lubricates and reduces friction.</li>\n<li>Each lung is a blunt cone; <b>apex</b> up, <b>base</b> resting on the <b>diaphragm</b>.</li>\n<li><b>Right lung – 3 lobes</b> (superior, middle, inferior; horizontal and oblique fissures). <b>Left lung – 2 lobes</b> (superior, inferior; oblique fissure).</li>\n</ul>\n<h3>Mechanics of breathing</h3>\n<ul>\n<li><b>Inhalation</b>: <b>external intercostals</b> contract, pulling ribs and sternum up and out; the <b>diaphragm</b> contracts and flattens downward → thoracic volume rises → alveolar pressure falls → air flows in.</li>\n<li><b>Exhalation</b> is usually <b>passive</b>: muscles relax, volume shrinks, pressure rises and pushes air out. Active: <b>internal intercostals</b> pull the ribs down.</li>\n<li><b>Tidal volume</b> ≈ <b>500 mL</b> per resting breath. <b>Residual volume</b> ≈ <b>1 L</b> – air left after a forced exhalation.</li>\n</ul>\n<h3>Regulation of breathing</h3>\n<ul>\n<li>Controlled by the <b>medulla oblongata</b>.</li>\n<li><b>Central chemoreceptors</b> (in the medulla) sense the pH of the cerebrospinal fluid: more CO₂ → more acidity → lower pH.</li>\n<li><b>Peripheral</b>: <b>aortic body</b> – O₂ and CO₂ (not pH); <b>carotid body</b> – all three. Less impact.</li>\n<li>Low pH or high CO₂ → the medulla increases breathing depth and rate until the excess CO₂ is exhaled and pH normalizes.</li>\n<li>O₂ has little effect unless it drops very low (high altitude): sensors in the aorta and carotids then speed up breathing.</li>\n</ul>\n<h3>Diseases</h3>\n<div class=\"tw\"><table class=\"t\"><tr><th>Disease</th><th>What / cause</th><th>Symptoms and treatment</th></tr>\n<tr><td><b>Pneumonia</b></td><td>Infection of one or both lungs (viruses, bacteria, fungi)</td><td>Dry cough, chest pain, breathlessness; antibiotics for bacterial</td></tr>\n<tr><td><b>COPD</b></td><td>Chronic inflammation, obstructed airflow; irritating gases/particles, mostly smoking</td><td>Breathing difficulty, cough, mucus, wheezing; risk of heart disease and lung cancer</td></tr>\n<tr><td><b>Asthma</b></td><td>Airways narrow and swell, extra mucus; allergens or irritants</td><td>Cough, wheezing, breathlessness</td></tr>\n<tr><td><b>Cystic fibrosis</b></td><td>Genetic (<b>CFTR</b> gene); thick sticky mucus clogs airways</td><td>Breathing difficulty, frequent lung infections, poor growth in children</td></tr>\n<tr><td><b>Lung cancer</b></td><td>Kills more people than any other cancer; smoking, asbestos, arsenic, radiation</td><td>Fewer than 1 in 5 live &gt; 5 years; chemo, radiation, targeted therapy</td></tr></table></div>\n<div class=\"trap\"><b class=\"h\">Exam traps</b><ul>\n<li>Right lung 3 lobes, left 2.</li>\n<li>Bronchioles have no cartilage; the tracheal C is open posteriorly.</li>\n<li>85% of CO₂ travels as bicarbonate, not on hemoglobin.</li>\n<li>Resting exhalation is passive; CO₂ (not O₂) is the main driver of breathing regulation.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Upper vs. lower respiratory system",
+   "Upper: nose, nasal cavity, pharynx\nLower: larynx, trachea, bronchi, bronchioles, alveoli"
+  ],
+  [
+   "Conducting vs. respiratory portion",
+   "Conducting: nasal entrance down to larger bronchioles\nRespiratory: smallest bronchioles + alveoli (all gas exchange)"
+  ],
+  [
+   "Epiglottis – role",
+   "Tips over the glottis when swallowing so food goes down the esophagus"
+  ],
+  [
+   "Glottis",
+   "Opening of the larynx and trachea"
+  ],
+  [
+   "How are vocal cords producing sound?",
+   "Muscles tense and stretch the cords so they vibrate as air passes"
+  ],
+  [
+   "Tracheal cartilages",
+   "15–20 C-shaped rings; open part faces the esophagus so the wall can flex when swallowing"
+  ],
+  [
+   "Bronchioles",
+   "< 1 mm in diameter, no cartilage in the walls"
+  ],
+  [
+   "Goblet cells",
+   "Secrete mucus (water, ions, antimicrobial molecules) that traps particles"
+  ],
+  [
+   "Role of cilia in the airway",
+   "Push mucus out of the respiratory tract (mucociliary clearance)"
+  ],
+  [
+   "Where does gas exchange occur?",
+   "In the alveoli"
+  ],
+  [
+   "Total alveolar surface area",
+   "~100 m² (50× the skin)"
+  ],
+  [
+   "Surfactant",
+   "Phospholipids + proteins that reduce surface tension so alveoli do not collapse"
+  ],
+  [
+   "IRDS",
+   "Infantile respiratory distress syndrome – premature infants lacking surfactant; leading cause of death in premature babies"
+  ],
+  [
+   "External respiration",
+   "Gas exchange in the alveoli (alveolar air ↔ blood)"
+  ],
+  [
+   "Internal respiration",
+   "Gas exchange between capillaries and body tissues"
+  ],
+  [
+   "O₂ gradient in the alveoli",
+   "100 mmHg in alveolar air vs. 40 mmHg in deoxygenated blood (~60 gradient)"
+  ],
+  [
+   "CO₂ gradient in the alveoli",
+   "45 mmHg in blood vs. 40 mmHg in alveolar air (5 gradient)"
+  ],
+  [
+   "% of O₂ transported on hemoglobin",
+   "98.5%; the rest is dissolved in plasma"
+  ],
+  [
+   "Hemoglobin structure",
+   "Tetramer – 4 polypeptide chains, each with a heme group containing Fe²⁺; binds up to 4 O₂"
+  ],
+  [
+   "Cooperative binding",
+   "Binding of one O₂ makes the remaining subunits more likely to bind O₂ (and loss of one makes loss of others easier)"
+  ],
+  [
+   "3 ways CO₂ is carried",
+   "Dissolved in plasma 5–7%\nBound to hemoglobin ~10%\nBicarbonate in plasma ~85%"
+  ],
+  [
+   "Enzyme converting CO₂ to carbonic acid in RBCs",
+   "Carbonic anhydrase"
+  ],
+  [
+   "Chloride shift",
+   "HCO₃⁻ leaves the RBC in exchange for Cl⁻"
+  ],
+  [
+   "Why is carbon monoxide poisonous?",
+   "Binds hemoglobin more strongly than O₂ and stays bound → O₂ cannot be carried"
+  ],
+  [
+   "Treatment of CO poisoning",
+   "100% oxygen"
+  ],
+  [
+   "Parietal vs. visceral pleura",
+   "Parietal: outer, on thoracic wall\nVisceral: inner, covering the lung"
+  ],
+  [
+   "Pleural fluid",
+   "Lubricates the pleural cavity and reduces friction"
+  ],
+  [
+   "Lobes of the lungs",
+   "Right lung: 3 (superior, middle, inferior)\nLeft lung: 2 (superior, inferior)"
+  ],
+  [
+   "Inhalation – mechanism",
+   "External intercostals lift the ribs; diaphragm contracts and flattens → thoracic volume ↑, pressure ↓ → air enters"
+  ],
+  [
+   "Exhalation",
+   "Usually passive (muscles relax); active exhalation uses internal intercostals"
+  ],
+  [
+   "Tidal volume",
+   "~500 mL of air per resting breath"
+  ],
+  [
+   "Residual volume",
+   "~1 L – air remaining after forced exhalation"
+  ],
+  [
+   "Brain region controlling breathing",
+   "Medulla oblongata"
+  ],
+  [
+   "Central chemoreceptors detect…",
+   "Changes in pH of cerebrospinal fluid (CO₂ ↑ → pH ↓)"
+  ],
+  [
+   "Peripheral chemoreceptors",
+   "Aortic body (O₂, CO₂) and carotid body (O₂, CO₂, pH); weaker impact"
+  ],
+  [
+   "Pneumonia",
+   "Infection of one or both lungs (viruses, bacteria, fungi)"
+  ],
+  [
+   "COPD",
+   "Chronic inflammatory lung disease with obstructed airflow, mainly from smoking"
+  ],
+  [
+   "Asthma",
+   "Airways narrow and swell with extra mucus; triggered by allergens/irritants"
+  ],
+  [
+   "Cystic fibrosis",
+   "Genetic (CFTR gene); thick sticky mucus clogs the airways"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Gas exchange takes place in the:",
+   "o": [
+    "Primary bronchi",
+    "Alveoli",
+    "Larynx",
+    "Trachea"
+   ],
+   "a": 1,
+   "e": "רק ה-alveoli (והברונכיולות הקטנות) הם החלק הנושם.",
+   "eEn": "Only the alveoli (and the smallest bronchioles) form the respiratory portion."
+  },
+  {
+   "q": "What prevents food from entering the trachea during swallowing?",
+   "o": [
+    "The tracheal cartilage",
+    "The epiglottis covering the glottis",
+    "The vocal cords opening wide",
+    "The nasal hairs"
+   ],
+   "a": 1,
+   "e": "בבליעה ה-larynx עולה וה-epiglottis נסגר על ה-glottis.",
+   "eEn": "During swallowing the larynx rises and the epiglottis covers the glottis."
+  },
+  {
+   "q": "The open part of the C-shaped tracheal cartilage faces the:",
+   "o": [
+    "Anterior chest wall",
+    "Esophagus (posteriorly)",
+    "Left lung",
+    "Thyroid gland"
+   ],
+   "a": 1,
+   "e": "כך הדופן יכולה להתכופף כשמזון עובר ב-esophagus.",
+   "eEn": "This lets the wall flex when food passes through the esophagus."
+  },
+  {
+   "q": "Bronchioles differ from bronchi in that they:",
+   "o": [
+    "Contain C-shaped rings",
+    "Do not branch",
+    "Are wider than 1 cm",
+    "Have no cartilage in their walls"
+   ],
+   "a": 3,
+   "e": "Bronchioles קטנים מ-1 מ\"מ ובלי סחוס.",
+   "eEn": "Bronchioles are under 1 mm and lack cartilage."
+  },
+  {
+   "q": "Mucus in the respiratory tract is secreted by:",
+   "o": [
+    "Type I pneumocytes",
+    "Alveolar macrophages",
+    "Goblet cells",
+    "Smooth muscle cells"
+   ],
+   "a": 2,
+   "e": "Goblet cells מפרישים mucus, וה-cilia מניעים אותו החוצה.",
+   "eEn": "Goblet cells secrete mucus and cilia move it out."
+  },
+  {
+   "q": "Surfactant does what?",
+   "o": [
+    "Increases mucus viscosity",
+    "Binds oxygen",
+    "Digests bacteria",
+    "Reduces surface tension in the alveoli"
+   ],
+   "a": 3,
+   "e": "בלי surfactant האלבאולי מתמוטטים, כמו בפגים עם IRDS.",
+   "eEn": "Without surfactant alveoli collapse, as in premature infants with IRDS."
+  },
+  {
+   "q": "In the alveoli, oxygen diffuses into the blood mainly because:",
+   "o": [
+    "The blood is warmer",
+    "Its partial pressure is higher in alveolar air than in the blood",
+    "Active transport pumps it",
+    "Hemoglobin pulls it through a pump"
+   ],
+   "a": 1,
+   "e": "דיפוזיה פסיבית לאורך שיפוע לחץ חלקי (100 לעומת 40 mmHg).",
+   "eEn": "Passive diffusion down a partial-pressure gradient (100 vs. 40 mmHg)."
+  },
+  {
+   "q": "What percentage of oxygen in blood is bound to hemoglobin?",
+   "o": [
+    "50%",
+    "98.5%",
+    "75%",
+    "10%"
+   ],
+   "a": 1,
+   "e": "השאר (כ-1.5%) מומס בפלזמה.",
+   "eEn": "The remaining ~1.5% is dissolved in plasma."
+  },
+  {
+   "q": "How many O₂ molecules can one hemoglobin molecule carry?",
+   "o": [
+    "8",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": 3,
+   "e": "4 שרשראות, ולכל אחת heme עם Fe²⁺.",
+   "eEn": "4 chains, each heme with one Fe²⁺."
+  },
+  {
+   "q": "Cooperative binding of oxygen means that:",
+   "o": [
+    "O₂ binds only when CO₂ is absent",
+    "Binding one O₂ makes it easier for hemoglobin to bind the next",
+    "Each subunit works independently",
+    "Hemoglobin binds only one O₂"
+   ],
+   "a": 1,
+   "e": "שינוי קונפורמציה מקל על קשירת האחרים.",
+   "eEn": "A conformational change makes later binding easier."
+  },
+  {
+   "q": "Most CO₂ is carried in the blood as:",
+   "o": [
+    "Bicarbonate ions in plasma",
+    "Dissolved CO₂",
+    "Carbaminohemoglobin",
+    "Carbon monoxide"
+   ],
+   "a": 0,
+   "e": "~85% bicarbonate; ~10% on hemoglobin; 5–7% מומס.",
+   "eEn": "~85% bicarbonate; ~10% on hemoglobin; 5–7% dissolved."
+  },
+  {
+   "q": "Which enzyme in RBCs converts CO₂ to carbonic acid?",
+   "o": [
+    "Carbonic anhydrase",
+    "Catalase",
+    "Lysozyme",
+    "Amylase"
+   ],
+   "a": 0,
+   "e": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺.",
+   "eEn": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺."
+  },
+  {
+   "q": "The chloride shift refers to:",
+   "o": [
+    "Bicarbonate leaving the RBC in exchange for chloride",
+    "CO₂ leaving the RBC with Na⁺",
+    "Cl⁻ binding hemoglobin",
+    "Chloride entering the alveoli"
+   ],
+   "a": 0,
+   "e": "HCO₃⁻ יוצא, Cl⁻ נכנס; בריאות הפוך.",
+   "eEn": "HCO₃⁻ exits, Cl⁻ enters; reversed in the lungs."
+  },
+  {
+   "q": "Carbon monoxide is dangerous because it:",
+   "o": [
+    "Destroys alveoli directly",
+    "Binds hemoglobin with greater affinity than oxygen",
+    "Dissolves in plasma and is acidic",
+    "Blocks the trachea"
+   ],
+   "a": 1,
+   "e": "CO נשאר קשור ← אין מקום ל-O₂. טיפול: 100% O₂.",
+   "eEn": "CO stays bound so O₂ cannot attach. Treatment: 100% O₂."
+  },
+  {
+   "q": "The pleural cavity is located between the:",
+   "o": [
+    "Trachea and esophagus",
+    "Parietal and visceral pleura",
+    "Two bronchi",
+    "Lung and heart"
+   ],
+   "a": 1,
+   "e": "ה-pleural fluid מקטין חיכוך.",
+   "eEn": "Pleural fluid reduces friction."
+  },
+  {
+   "q": "The left lung has ___ lobes.",
+   "o": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "a": 3,
+   "e": "ימין 3, שמאל 2 (יש מקום ללב).",
+   "eEn": "Right 3, left 2."
+  },
+  {
+   "q": "During quiet inhalation:",
+   "o": [
+    "Thoracic volume decreases",
+    "The diaphragm relaxes upward",
+    "Internal intercostals contract",
+    "The diaphragm contracts and flattens"
+   ],
+   "a": 3,
+   "e": "התכווצות diaphragm ← נפח עולה ← לחץ יורד.",
+   "eEn": "Diaphragm contraction → volume up → pressure down."
+  },
+  {
+   "q": "Normal quiet exhalation is:",
+   "o": [
+    "An active process using internal intercostals",
+    "Caused by surfactant",
+    "Driven by the medulla contracting the lungs",
+    "Passive"
+   ],
+   "a": 3,
+   "e": "בנשיפה פסיבית השרירים נרפים.",
+   "eEn": "In passive exhalation the muscles simply relax."
+  },
+  {
+   "q": "The volume of air moved with each resting breath (~500 mL) is the:",
+   "o": [
+    "Residual volume",
+    "Vital capacity",
+    "Dead space only",
+    "Tidal volume"
+   ],
+   "a": 3,
+   "e": "Residual ≈ 1 L נשאר אחרי נשיפה מאומצת.",
+   "eEn": "Residual ≈ 1 L remains after forced exhalation."
+  },
+  {
+   "q": "The main stimulus that increases breathing rate is:",
+   "o": [
+    "Low body temperature",
+    "Increased blood glucose",
+    "Slightly lowered O₂",
+    "Rising CO₂ (falling pH)"
+   ],
+   "a": 3,
+   "e": "Chemoreceptors מרכזיים מגיבים ל-pH; O₂ משפיע רק כשהוא נמוך מאוד.",
+   "eEn": "Central chemoreceptors respond to pH; O₂ matters only if very low."
+  },
+  {
+   "q": "A hereditary disease with thick sticky mucus caused by a faulty CFTR gene is:",
+   "o": [
+    "Cystic fibrosis",
+    "Asthma",
+    "COPD",
+    "Pneumonia"
+   ],
+   "a": 0,
+   "e": "CF – מחלה גנטית.",
+   "eEn": "CF is a genetic disorder."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "דרכי אוויר עליונות או תחתונות?",
+    "bins": {
+     "up": "Upper tract",
+     "lo": "Lower tract"
+    },
+    "items": [
+     [
+      "Nose",
+      "up"
+     ],
+     [
+      "Nasal cavity",
+      "up"
+     ],
+     [
+      "Pharynx",
+      "up"
+     ],
+     [
+      "Sinuses",
+      "up"
+     ],
+     [
+      "Larynx",
+      "lo"
+     ],
+     [
+      "Trachea",
+      "lo"
+     ],
+     [
+      "Bronchi",
+      "lo"
+     ],
+     [
+      "Bronchioles",
+      "lo"
+     ],
+     [
+      "Alveoli",
+      "lo"
+     ],
+     [
+      "Lungs",
+      "lo"
+     ]
+    ]
+   },
+   {
+    "t": "שאיפה או נשיפה?",
+    "bins": {
+     "in": "Inhalation",
+     "ex": "Exhalation (quiet)"
+    },
+    "items": [
+     [
+      "The diaphragm contracts and flattens",
+      "in"
+     ],
+     [
+      "The external intercostals contract",
+      "in"
+     ],
+     [
+      "Thoracic volume increases",
+      "in"
+     ],
+     [
+      "Lung pressure falls below atmospheric",
+      "in"
+     ],
+     [
+      "Air flows into the lungs",
+      "in"
+     ],
+     [
+      "The diaphragm relaxes and rises",
+      "ex"
+     ],
+     [
+      "Passive elastic recoil of the lungs",
+      "ex"
+     ],
+     [
+      "Thoracic volume decreases",
+      "ex"
+     ],
+     [
+      "Lung pressure rises above atmospheric",
+      "ex"
+     ],
+     [
+      "Air flows out of the lungs",
+      "ex"
+     ]
+    ]
+   },
+   {
+    "t": "איזה מבנה בנשימה?",
+    "bins": {
+     "cond": "Conducting zone",
+     "resp": "Respiratory (gas exchange) zone"
+    },
+    "items": [
+     [
+      "Trachea",
+      "cond"
+     ],
+     [
+      "Bronchi",
+      "cond"
+     ],
+     [
+      "Terminal bronchioles",
+      "cond"
+     ],
+     [
+      "Larynx",
+      "cond"
+     ],
+     [
+      "Warms and filters the air",
+      "cond"
+     ],
+     [
+      "Alveoli",
+      "resp"
+     ],
+     [
+      "Alveolar ducts",
+      "resp"
+     ],
+     [
+      "Respiratory bronchioles",
+      "resp"
+     ],
+     [
+      "Thin wall next to a capillary",
+      "resp"
+     ],
+     [
+      "Where O₂ and CO₂ diffuse",
+      "resp"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "מסלול האוויר",
+    "steps": [
+     "Nasal cavity",
+     "Pharynx",
+     "Larynx",
+     "Trachea",
+     "Primary bronchi",
+     "Bronchioles",
+     "Alveoli"
+    ],
+    "note": "חילוף הגזים מתרחש רק באלוואולי."
+   }
+  ]
+ }
+}

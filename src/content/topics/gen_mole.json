@@ -1,0 +1,233 @@
+{
+ "id": "gen_mole",
+ "subject": "chem",
+ "group": "stoich",
+ "title": "המול",
+ "en": "C4.4 The Mole",
+ "summary": "\n<h3>מהו מול?</h3>\n<ul>\n<li>מול = <b>6.022 × 10²³</b> חלקיקים (מספר אבוגדרו, N_A). כמו \"תריסר\" = 12.</li>\n<li>נוח לכימאים: 100 mL מים = 3.345 × 10²⁴ מולקולות = 5.55 mol.</li>\n</ul>\n<div class=\"formula\">n = N / N_A &nbsp;&nbsp;|&nbsp;&nbsp; N = n × N_A</div>\n<p>n = מספר מולים, N = מספר חלקיקים.</p>\n\n<h3>דוגמאות</h3>\n<ul>\n<li>1.80 mol SO₂ → 1.80 × 6.022×10²³ = <b>1.08 × 10²⁴</b> מולקולות.</li>\n<li>מיליון אטומי Ar = 10⁶ / 6.022×10²³ = <b>1.7 × 10⁻¹⁸</b> mol.</li>\n<li>30 מולקולות של C₂₀H₄₂S₃O₂ מכילות 30 × 2 = <b>60</b> אטומי חמצן.</li>\n<li>5.20 mol Al₂(SO₄)₃: יש 12 אטומי O ביחידה, ולכן 62.4 mol O = <b>3.76 × 10²⁵</b> אטומים.</li>\n</ul>\n\n<h3>נוסחה כימית ומולים</h3>\n<p>נוסחה כמו H₂O אומרת: 1 mol מולקולות מכיל 2 mol אטומי H ו-1 mol אטומי O. כדי לספור אטומים של יסוד: מולים של החומר × מספר האטומים של היסוד בנוסחה × N_A.</p>\n\n<div class=\"trap\"><b class=\"h\">מלכודות</b><ul>\n<li>\"מספר מולקולות\" ≠ \"מספר אטומים\": שואלים מה לספור.</li>\n<li>ב-1 mol של מולקולות S₈ יש 8 mol אטומי S.</li>\n</ul></div>",
+ "summaryEn": "\n<h3>What is a mole?</h3>\n<ul>\n<li>One mole = <b>6.022 × 10²³</b> particles (Avogadro's number, N_A). Like a \"dozen\" = 12.</li>\n<li>Convenient for chemists: 100 mL of water = 3.345 × 10²⁴ molecules = 5.55 mol.</li>\n</ul>\n<div class=\"formula\">n = N / N_A &nbsp;&nbsp;|&nbsp;&nbsp; N = n × N_A</div>\n<p>n = number of moles, N = number of particles.</p>\n\n<h3>Examples</h3>\n<ul>\n<li>1.80 mol SO₂ → 1.80 × 6.022×10²³ = <b>1.08 × 10²⁴</b> molecules.</li>\n<li>One million Ar atoms = 10⁶ / 6.022×10²³ = <b>1.7 × 10⁻¹⁸</b> mol.</li>\n<li>30 molecules of C₂₀H₄₂S₃O₂ contain 30 × 2 = <b>60</b> oxygen atoms.</li>\n<li>5.20 mol Al₂(SO₄)₃: there are 12 O atoms per unit, so 62.4 mol O = <b>3.76 × 10²⁵</b> atoms.</li>\n</ul>\n\n<h3>Chemical formula and moles</h3>\n<p>A formula like H₂O says: 1 mol of molecules contains 2 mol of H atoms and 1 mol of O atoms. To count atoms of one element: moles of substance × atoms of that element per formula × N_A.</p>\n\n<div class=\"trap\"><b class=\"h\">Traps</b><ul>\n<li>“Number of molecules” ≠ “number of atoms”: check what is being counted.</li>\n<li>1 mol of S₈ molecules contains 8 mol of S atoms.</li>\n</ul></div>",
+ "cards": [
+  [
+   "Avogadro’s number",
+   "6.022 × 10²³ particles per mole"
+  ],
+  [
+   "Moles from particles",
+   "n = N / N_A"
+  ],
+  [
+   "Particles from moles",
+   "N = n × N_A"
+  ],
+  [
+   "Atoms of O in 1 mol of H₂SO₄",
+   "4 mol of O atoms = 4 × 6.022×10²³"
+  ],
+  [
+   "Molecules in 1.80 mol of SO₂",
+   "1.08 × 10²⁴"
+  ],
+  [
+   "Atoms of S in 1 mol of S₈",
+   "8 mol of S atoms"
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "One million argon atoms is ____ mol of argon atoms.",
+   "o": [
+    "1.0 × 10⁻⁶",
+    "6.0 × 10²³",
+    "1.7 × 10⁻¹⁸",
+    "1.0 × 10⁶"
+   ],
+   "a": 2,
+   "e": "‏10⁶ / 6.022×10²³ = 1.7×10⁻¹⁸ mol.",
+   "eEn": "10⁶ / 6.022×10²³ = 1.7×10⁻¹⁸ mol."
+  },
+  {
+   "q": "How many SO₂ molecules are there in 1.80 mol of SO₂?",
+   "o": [
+    "1.80 × 10²⁴",
+    "1.08 × 10²⁴",
+    "6.02 × 10²⁴",
+    "1.08 × 10²³"
+   ],
+   "a": 1,
+   "e": "‏1.80 × 6.022×10²³ = 1.08×10²⁴.",
+   "eEn": "1.80 × 6.022×10²³ = 1.08×10²⁴."
+  },
+  {
+   "q": "How many oxygen atoms are in 30 molecules of C₂₀H₄₂S₃O₂?",
+   "o": [
+    "6.0 × 10²³",
+    "1.8 × 10²⁵",
+    "60",
+    "1.2 × 10²⁴"
+   ],
+   "a": 2,
+   "e": "בכל מולקולה 2 אטומי O, לכן 30 × 2 = 60.",
+   "eEn": "Each molecule has 2 O atoms, so 30 × 2 = 60."
+  },
+  {
+   "q": "How many oxygen atoms are present in 5.20 mol of Al₂(SO₄)₃?",
+   "o": [
+    "3.76 × 10²⁵",
+    "62.4",
+    "3.13 × 10²⁴",
+    "9.39 × 10²⁴"
+   ],
+   "a": 0,
+   "e": "‏12 × 5.20 = 62.4 mol, כפול 6.022×10²³ = 3.76×10²⁵.",
+   "eEn": "12 × 5.20 = 62.4 mol, times 6.022×10²³ = 3.76×10²⁵."
+  },
+  {
+   "q": "Which contains the most atoms in one mole of molecules?",
+   "o": [
+    "S₈",
+    "Cl₂",
+    "O₃",
+    "C₄H₁₀"
+   ],
+   "a": 3,
+   "e": "‏C₄H₁₀ מכיל 14 אטומים במולקולה, הכי הרבה מהאפשרויות.",
+   "eEn": "C₄H₁₀ has 14 atoms per molecule, the most of the options."
+  },
+  {
+   "q": "Which is the number of molecules in 0.5 mol of H₂O?",
+   "o": [
+    "6.022 × 10²³",
+    "1.2 × 10²⁴",
+    "0.5",
+    "3.01 × 10²³"
+   ],
+   "a": 3,
+   "e": "‏0.5 × 6.022×10²³ = 3.01×10²³.",
+   "eEn": "0.5 × 6.022×10²³ = 3.01×10²³."
+  }
+ ],
+ "lab": {
+  "sort": [
+   {
+    "t": "כמה מול אטומי חמצן יש בקרוב ב-1 מול מהחומר?",
+    "bins": {
+     "1": "1",
+     "2": "2",
+     "3": "3",
+     "4": "4"
+    },
+    "items": [
+     [
+      "CO",
+      "1"
+     ],
+     [
+      "H₂O",
+      "1"
+     ],
+     [
+      "O₂",
+      "2"
+     ],
+     [
+      "CO₂",
+      "2"
+     ],
+     [
+      "NO₂",
+      "2"
+     ],
+     [
+      "Ca(OH)₂",
+      "2"
+     ],
+     [
+      "SO₃",
+      "3"
+     ],
+     [
+      "O₃",
+      "3"
+     ],
+     [
+      "CaCO₃",
+      "3"
+     ],
+     [
+      "HNO₃",
+      "3"
+     ],
+     [
+      "H₂SO₄",
+      "4"
+     ],
+     [
+      "Na₂SO₄",
+      "4"
+     ],
+     [
+      "K₃PO₄",
+      "4"
+     ],
+     [
+      "N₂O₄",
+      "4"
+     ]
+    ]
+   },
+   {
+    "t": "באיזו נוסחה משתמשים?",
+    "bins": {
+     "n": "n = N / N_A (find moles)",
+     "N": "N = n × N_A (find particles)"
+    },
+    "items": [
+     [
+      "Given 3.01 × 10²³ molecules, find the moles",
+      "n"
+     ],
+     [
+      "Given 1.2 × 10²⁴ atoms, find the moles",
+      "n"
+     ],
+     [
+      "Given 6.02 × 10²⁴ ions, find the moles",
+      "n"
+     ],
+     [
+      "How many mol are 9 × 10²² particles?",
+      "n"
+     ],
+     [
+      "Given 2 mol, find the number of molecules",
+      "N"
+     ],
+     [
+      "Given 0.5 mol, find the number of atoms",
+      "N"
+     ],
+     [
+      "How many ions are in 3 mol?",
+      "N"
+     ],
+     [
+      "Given 1.8 mol, find the number of molecules",
+      "N"
+     ]
+    ]
+   }
+  ],
+  "order": [
+   {
+    "t": "ממסה למספר חלקיקים",
+    "steps": [
+     "Take the mass of the sample",
+     "Divide by the molar mass to get moles",
+     "Multiply the moles by Avogadro’s number",
+     "Read the number of particles"
+    ],
+    "note": "g ← mol ← חלקיקים: מחלקים במסה מולרית ואז כופלים ב-N_A."
+   }
+  ]
+ }
+}
