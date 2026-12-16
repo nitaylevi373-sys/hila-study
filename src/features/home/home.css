@@ -468,7 +468,7 @@
 .home .continue {
   margin-top: 4px;
 }
-.home-tabs .tab .tab-bg {
+.home-tabs .tab-bg {
   background: var(--rose-soft);
   box-shadow: inset 0 0 0 2px var(--rose);
 }

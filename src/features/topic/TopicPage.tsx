@@ -1,3 +1,4 @@
+import { motion } from 'motion/react';
 import { useEffect, useMemo, useRef } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
 import { topicSummary, topicTitle, useContent, type Topic } from '../../content';
@@ -31,6 +32,13 @@ export function TopicPage() {
   useEffect(() => {
     if (topic) ui.update(u => void (u.last = { id: topic.id, tab }));
   }, [topic, tab]);
+
+  // the tab content slides in from the side of the tab that was chosen
+  const shown = useRef({ tab, x: 0 });
+  if (shown.current.tab !== tab) {
+    const forward = TABS.indexOf(tab) > TABS.indexOf(shown.current.tab);
+    shown.current = { tab, x: (forward ? 1 : -1) * (lang === 'en' ? 1 : -1) * 36 };
+  }
 
   if (!topic) return <NotFound />;
   const hasLab = !!topic.lab && (!!topic.lab.sort?.length || !!topic.lab.order?.length || !!topic.lab.atlas?.length);
@@ -66,10 +74,12 @@ export function TopicPage() {
         ]}
       />
 
-      {tab === 'sum' && <Summary topic={topic} />}
-      {tab === 'fc' && <Flashcards key={topic.id} topic={topic} />}
-      {tab === 'quiz' && <QuizTab topic={topic} />}
-      {tab === 'lab' && hasLab && <LabMenu topic={topic} />}
+      <motion.div key={tab} initial={{ opacity: 0, x: shown.current.x }} animate={{ opacity: 1, x: 0 }} transition={{ type: 'spring', stiffness: 420, damping: 40, mass: 0.7 }}>
+        {tab === 'sum' && <Summary topic={topic} />}
+        {tab === 'fc' && <Flashcards key={topic.id} topic={topic} />}
+        {tab === 'quiz' && <QuizTab topic={topic} />}
+        {tab === 'lab' && hasLab && <LabMenu topic={topic} />}
+      </motion.div>
 
       <nav className="tp-nextprev" aria-label={t('נושאים סמוכים', 'Nearby topics')}>
         {prev ? (

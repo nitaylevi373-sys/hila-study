@@ -315,6 +315,7 @@
 
 /* tabs (segmented) */
 .tabs {
+  position: relative;
   display: flex;
   gap: 4px;
   padding: 4px;
@@ -342,13 +343,19 @@
 .tab.on {
   color: var(--ink);
 }
-.tab .tab-bg {
-  position: absolute;
-  inset: 0;
-  border-radius: 999px;
+.tabs .tab-bg {
   background: var(--surface);
   box-shadow: var(--lift);
-  z-index: 0;
+}
+.tab {
+  transition: color 0.2s;
+}
+.tab:active span {
+  transform: scale(0.95);
+}
+.tab span {
+  display: inline-block;
+  transition: transform 0.15s;
 }
 .tab span {
   position: relative;
@@ -418,4 +425,14 @@
     transform: translateY(110vh) rotate(540deg);
     opacity: 0.7;
   }
+}
+
+/* the moving bubble behind the selected button (src/ui/Bubble.tsx) */
+.bubble {
+  position: absolute;
+  z-index: 0;
+  border-radius: 999px;
+  pointer-events: none;
+  transform-origin: center;
+  will-change: left, width, transform;
 }

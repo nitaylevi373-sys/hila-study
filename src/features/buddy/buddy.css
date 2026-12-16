@@ -1,6 +1,6 @@
 .buddy {
   position: fixed;
-  z-index: 60;
+  z-index: 44; /* above the page, below the bottom bar's sheet and pop-ups */
   width: 110px;
   height: 52px;
 }

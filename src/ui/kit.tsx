@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router';
 import { create } from 'zustand';
 import { useT } from '../lib/i18n';
 import { Icon } from './Art';
+import { Bubble } from './Bubble';
 
 /** back link + title + small subtitle */
 export function PageHead({ title, sub, subEn, back, backLabel, children }: { title: ReactNode; sub?: ReactNode; subEn?: boolean; back?: string | (() => void); backLabel?: string; children?: ReactNode }) {
@@ -49,10 +50,10 @@ export function Ring({ value, size = 40, tone = 'rose', label }: { value: number
 /** segmented tabs with a sliding background */
 export function Tabs<K extends string>({ value, items, onChange, id }: { value: K; items: { key: K; label: ReactNode }[]; onChange: (k: K) => void; id: string }) {
   return (
-    <div className="tabs" role="tablist">
+    <div className="tabs" role="tablist" data-tabs={id}>
+      <Bubble selector=".tab" active={items.findIndex(it => it.key === value)} className="tab-bg" />
       {items.map(it => (
         <button key={it.key} role="tab" aria-selected={value === it.key} className={'tab' + (value === it.key ? ' on' : '')} onClick={() => onChange(it.key)}>
-          {value === it.key && <motion.i className="tab-bg" layoutId={'tab-' + id} transition={{ type: 'spring', stiffness: 500, damping: 40 }} />}
           <span>{it.label}</span>
         </button>
       ))}

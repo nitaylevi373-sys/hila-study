@@ -30,7 +30,9 @@ interface Props {
 /** the question engine (old startQuiz / renderQ / answer / finishQuiz) */
 export function Quiz(props: Props) {
   const [session, setSession] = useState({ list: props.list, topicId: props.topicId ?? null, n: 0 });
-  useEffect(() => setSession({ list: props.list, topicId: props.topicId ?? null, n: 0 }), [props.list, props.topicId]);
+  useEffect(() => {
+    setSession({ list: props.list, topicId: props.topicId ?? null, n: 0 });
+  }, [props.list, props.topicId]);
   return (
     <QuizRun
       key={session.n}
