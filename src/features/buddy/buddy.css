@@ -1,0 +1,69 @@
+.buddy {
+  position: fixed;
+  z-index: 60;
+  width: 110px;
+  height: 52px;
+}
+.buddy-dog {
+  width: 110px;
+  height: 52px;
+  cursor: grab;
+  touch-action: none;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.18));
+}
+.buddy.dragging .buddy-dog {
+  cursor: grabbing;
+}
+.buddy-dog svg {
+  width: 100%;
+  height: 100%;
+}
+.buddy.flip .buddy-dog svg {
+  transform: scaleX(-1);
+}
+.buddy-say {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  inset-inline-start: 0;
+  width: max-content;
+  max-width: 240px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  padding: 10px 14px;
+  font-size: var(--fs-s);
+  box-shadow: var(--lift-2);
+  display: grid;
+  gap: 6px;
+  transform-origin: bottom center;
+}
+[dir='rtl'] .buddy-say {
+  inset-inline-start: auto;
+  right: 0;
+}
+.buddy.flip .buddy-say {
+  left: auto;
+  right: 0;
+}
+.buddy:not(.flip) .buddy-say {
+  left: 0;
+  right: auto;
+}
+.buddy.below .buddy-say {
+  bottom: auto;
+  top: calc(100% + 10px);
+}
+.buddy-say button {
+  border: 1px solid var(--rule-2);
+  background: var(--surface-2);
+  border-radius: 99px;
+  padding: 7px 12px;
+  text-align: start;
+}
+.buddy-say button:hover {
+  border-color: var(--rose-2);
+}
+.buddy-say small {
+  color: var(--ink-3);
+  font-size: var(--fs-xs);
+}

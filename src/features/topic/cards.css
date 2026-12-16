@@ -1,0 +1,130 @@
+/* ===== flashcards ===== */
+.fc-wrap {
+  max-width: 640px;
+  margin: 0 auto;
+}
+.fc-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  color: var(--ink-2);
+  font-size: var(--fs-s);
+  margin-bottom: 14px;
+}
+.fc-top b {
+  color: var(--ink);
+}
+.fc-known {
+  flex: 1;
+  display: grid;
+  gap: 4px;
+  min-width: 120px;
+}
+.fc-stage {
+  perspective: 1400px;
+}
+.fc-drag {
+  touch-action: pan-y;
+}
+.fc {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 270px;
+  border: 0;
+  padding: 0;
+  background: none;
+  border-radius: var(--r-xl);
+  text-align: center;
+}
+.fc-in {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 270px;
+  transform-style: preserve-3d;
+  transition: transform 0.55s var(--ease);
+}
+.fc.on .fc-in {
+  transform: rotateY(180deg);
+}
+.fc-face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 34px 26px;
+  border-radius: var(--r-xl);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.fc-front {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  box-shadow: var(--lift-2);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.35rem;
+}
+.fc-back {
+  transform: rotateY(180deg);
+  background: var(--rose-soft);
+  border: 1px solid color-mix(in srgb, var(--rose) 25%, transparent);
+  color: var(--ink);
+}
+.fc-dog {
+  position: absolute;
+  bottom: 12px;
+  inset-inline-end: 16px;
+  width: 54px;
+  height: 26px;
+  opacity: 0.7;
+}
+.fc-tag {
+  position: absolute;
+  top: 14px;
+  inset-inline-start: 16px;
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  color: var(--rose-ink);
+  background: var(--rose-soft);
+  border-radius: 99px;
+  padding: 2px 10px;
+  font-weight: 600;
+}
+.fc-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-xl);
+  pointer-events: none;
+}
+.fc-glow.ok {
+  box-shadow: inset 0 0 0 3px var(--sage);
+}
+.fc-glow.no {
+  box-shadow: inset 0 0 0 3px var(--berry);
+}
+.fc-hint {
+  text-align: center;
+  color: var(--ink-3);
+  font-size: var(--fs-s);
+  margin-top: 12px;
+}
+.fc-btns .btn {
+  min-width: 140px;
+}
+@media (max-width: 480px) {
+  .fc,
+  .fc-in {
+    min-height: 240px;
+  }
+  .fc-btns .btn {
+    flex: 1;
+    min-width: 0;
+  }
+}

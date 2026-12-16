@@ -8,6 +8,7 @@ import { effectiveTheme, progress, srs, usePrefs } from '../../state/stores';
 import { ArtDefs, Dog, Icon, Lily } from '../../ui/Art';
 import { Toaster } from '../../ui/kit';
 import { Buddy } from '../buddy/Buddy';
+import { JourneyPopups } from '../journey/JourneyPopups';
 import { SyncDot } from '../settings/SyncDot';
 
 function useBadges() {
@@ -137,6 +138,7 @@ export function Shell() {
         )}
       </AnimatePresence>
       <Buddy />
+      <JourneyPopups />
       <Toaster />
     </>
   );

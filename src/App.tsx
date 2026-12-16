@@ -1,4 +1,5 @@
 import { MotionConfig } from 'motion/react';
+import { lazy, Suspense } from 'react';
 import { Route, Routes } from 'react-router';
 import { useContentState } from './content';
 import { Shell } from './features/shell/Shell';
@@ -11,10 +12,13 @@ import { Review } from './features/review/Review';
 import { Mock } from './features/mock/Mock';
 import { Cheat } from './features/cheat/Cheat';
 import { SearchPage, SearchCard, SearchQuestion } from './features/search/SearchPages';
-import { ExamsRoutes } from './features/exams/ExamsRoutes';
 import { JourneyPage } from './features/journey/JourneyPage';
 import { Settings } from './features/settings/Settings';
 import { NotFound } from './features/shell/NotFound';
+
+// the entrance exams are opened rarely, so their 325 questions load only when needed
+const ExamsRoutes = lazy(() => import('./features/exams/ExamsRoutes').then(m => ({ default: m.ExamsRoutes })));
+const pageWait = <div className="boot" style={{ minHeight: '40vh' }}><div className="boot-dot" /></div>;
 
 export function App() {
   const { c, error } = useContentState();
@@ -50,7 +54,7 @@ export function App() {
           <Route path="search" element={<SearchPage />} />
           <Route path="search/card/:topic/:idx" element={<SearchCard />} />
           <Route path="search/q/:qid" element={<SearchQuestion />} />
-          <Route path="exams/*" element={<ExamsRoutes />} />
+          <Route path="exams/*" element={<Suspense fallback={pageWait}><ExamsRoutes /></Suspense>} />
           <Route path="journey" element={<JourneyPage />} />
           <Route path="settings" element={<Settings />} />
           <Route path="*" element={<NotFound />} />

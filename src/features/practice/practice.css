@@ -1,0 +1,36 @@
+.mx .label {
+  margin-top: 6px;
+}
+.mx-pick {
+  margin: 8px 0 14px;
+  max-height: 52vh;
+  overflow-y: auto;
+  padding-inline-end: 4px;
+}
+.mx-grp + .mx-grp {
+  border-top: 1px solid var(--rule);
+  padding-top: 10px;
+}
+.mx-gh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.mx-gh b {
+  font-size: var(--fs-s);
+  color: var(--plum);
+}
+.mx-grp .chips {
+  margin: 6px 0 12px;
+}
+.mx-free {
+  display: grid;
+  gap: 6px;
+  max-width: 220px;
+  margin-bottom: 8px;
+}
+.mx-info {
+  text-align: center;
+  margin-top: 10px;
+}
