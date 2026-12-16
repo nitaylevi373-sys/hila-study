@@ -7,6 +7,7 @@ import { createSync, formatCode, isValidCode, joinSync, stopSync, syncNow, useSy
 import { dog, effectiveTheme, progress, ui, usePrefs } from '../../state/stores';
 import { ConfirmButton, PageHead, toast } from '../../ui/kit';
 import './settings.css';
+import { APP_VERSION } from '../../version';
 
 export function Settings() {
   const t = useT();
@@ -81,7 +82,7 @@ function SyncPanel() {
                 : status === 'error'
                   ? t('הסנכרון האחרון לא הצליח. ננסה שוב אוטומטית.', 'The last sync failed. It will retry automatically.') + (error ? ` (${error})` : '')
                   : at
-                    ? t('סונכרן לאחרונה: ', 'Last synced: ') + new Date(at).toLocaleString()
+                    ? t('סונכרן לאחרונה: ', 'Last synced: ') + new Date(at).toLocaleString(document.documentElement.lang === 'en' ? 'en-GB' : 'he-IL', { dateStyle: 'short', timeStyle: 'short' })
                     : ''}
           </p>
           <p className="muted small">{t('הקוד הוא המפתח להתקדמות שלך: לא לשתף אותו עם אחרים.', 'The code is the key to your progress: don’t share it with others.')}</p>
@@ -161,7 +162,7 @@ function Backup() {
 
   /* the same file format as the old app (v20+), so old backups still restore */
   const exportFile = () => {
-    const o = { app: 'hila-premed', version: 31, date: new Date().toISOString(), data: {} as Record<string, string> };
+    const o = { app: 'hila-premed', version: APP_VERSION, date: new Date().toISOString(), data: {} as Record<string, string> };
     allAppKeys().forEach(k => {
       if (k === KEYS.sync) return; // the sync code stays on the device
       const v = readRaw(k);

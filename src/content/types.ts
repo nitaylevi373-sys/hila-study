@@ -1,4 +1,4 @@
-/* Shapes of the content files in src/content. See CONTENT.md for how to add a topic. */
+/* Shapes of the content files in src/content. See CLAUDE.md for how to add a topic. */
 
 export interface RawQuestion {
   q: string; //   question (usually English, like the course exams)

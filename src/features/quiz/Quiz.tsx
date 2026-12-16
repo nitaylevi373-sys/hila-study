@@ -94,7 +94,14 @@ function QuizRun({ list, topicId, showTag, limit, onFinish, restart }: Props & {
     recordAnswer(q, ok);
     if (ok) setScore(s => s + 1);
     else setWrong(w => [...w, q]);
-    setTimeout(() => nextRef.current?.focus({ preventScroll: true }), 30);
+    setTimeout(() => {
+      const b = nextRef.current;
+      if (!b) return;
+      b.focus({ preventScroll: true });
+      // on small screens bring the explanation and the Next button into view
+      const r = b.getBoundingClientRect();
+      if (r.bottom > innerHeight - 80) b.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    }, 260);
   };
   const next = () => {
     if (i + 1 >= list.length) finish(score, wrong);

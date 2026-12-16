@@ -10,6 +10,7 @@ import { Toaster } from '../../ui/kit';
 import { Buddy } from '../buddy/Buddy';
 import { JourneyPopups } from '../journey/JourneyPopups';
 import { SyncDot } from '../settings/SyncDot';
+import { APP_DATE, APP_VERSION } from '../../version';
 
 function useBadges() {
   const c = useContent();
@@ -98,7 +99,7 @@ export function Shell() {
       </main>
 
       <footer className="foot">
-        <span>{t('גרסה', 'Version')} 31 · 2026-12-16</span>
+        <span>{t('גרסה', 'Version')} {APP_VERSION} · {APP_DATE}</span>
       </footer>
 
       <nav className="bottomnav" aria-label={t('ניווט', 'Navigation')}>
