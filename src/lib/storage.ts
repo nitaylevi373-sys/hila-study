@@ -14,7 +14,7 @@ export const KEYS = {
   games: KEY + '-games', // {best:{'topicId:kind:idx':pct}}
   exams: KEY + '-exams', // entrance exams {history:[], cur}
   plan: KEY + '-plan', //  my journey {done, pre, act, red, seen, wear, v}
-  ui: KEY + '-ui', //      {closed:{sectionId:bool}, last:{id,tab}, hsub, bk}
+  ui: KEY + '-ui', //      {closed:{sectionId:bool}, last:{id,tab}, hsub, htab, bk}
   srs: KEY + '-srs', //    spaced review {'c:topic:i' | 'q:questionId': {s, d}}
   mock: KEY + '-mock', //  timed mock exams {h:[{d,p,n,s,t}]}
   sync: KEY + '-sync', //  NEW in v31: sync code and last synced copy (this device only)

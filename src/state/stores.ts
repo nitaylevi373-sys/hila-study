@@ -27,6 +27,7 @@ export interface UiState {
   closed: Record<string, boolean>;
   last?: { id: string; tab: string };
   hsub?: string;
+  htab?: 'study' | 'tools'; // home tab (old app v31)
   bk?: number;
   [k: string]: unknown;
 }

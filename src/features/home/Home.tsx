@@ -8,7 +8,7 @@ import { knownCount, mastery, masteryTone, srsDue, started, weakTopics, wrongIds
 import { useSync } from '../../lib/sync';
 import { progress, srs, ui, type MainProgress } from '../../state/stores';
 import { Dog, Icon } from '../../ui/Art';
-import { Bar, Ring } from '../../ui/kit';
+import { Bar, Ring, Tabs } from '../../ui/kit';
 import { Txt } from '../../ui/Rich';
 import { JourneyCard } from '../journey/JourneyCard';
 import { SearchBox } from '../search/SearchBox';
@@ -70,31 +70,17 @@ function Hero() {
   );
 }
 
-function Actions() {
+/** "continue where you stopped": its own row above the home tabs (v31 of the old app) */
+function Continue() {
   const c = useContent();
   const t = useT();
   const lang = useLang();
   const P = progress.use(v => v);
-  const S = srs.use(v => v);
   const last = ui.use(u => u.last);
   const lastT = last && c.byId.get(last.id);
-  const due = useMemo(() => {
-    const d = srsDue(c, S);
-    return d.cards.length + d.qs.length;
-  }, [c, S]);
-  const w = wrongIds(c, P).length;
   const tabName: Record<string, string> = { sum: t('סיכום', 'Summary'), fc: t('כרטיסיות', 'Flashcards'), quiz: t('תרגול', 'Practice'), lab: t('משחקים', 'Games') };
-  const acts = [
-    { to: '/practice', ic: <Icon.exam />, t: t('מבחן מעורב או לפי נושאים', 'Mixed or topic-based exam'), s: t('בוחרים נושאים למבחן שמתקרב, או שאלות מכל החומר', 'Pick topics for an upcoming exam, or questions from everything') },
-    { to: '/review', ic: <Icon.review />, t: t('חזרה מרווחת', 'Spaced review'), s: due ? t(`${due} פריטים מחכים לחזרה היום`, `${due} items due today`) : t('אין חזרות להיום', 'Nothing due today'), n: due },
-    { to: '/mistakes', ic: <Icon.mistake />, t: t('תרגול הטעויות שלי', 'Practice my mistakes'), s: w ? t(`${w} שאלות שטעיתי בהן`, `${w} questions I got wrong`) : t('אין עדיין טעויות לתרגל', 'No mistakes to practice yet'), n: w },
-    { to: '/mock', ic: <Icon.clock />, t: t('מבחן מדומה עם טיימר', 'Timed mock exam'), s: t('שאלות מהנושאים החלשים או מכל החומר, עם זמן וציון', 'Questions from weak topics or all material, with time and score') },
-    { to: '/exams', ic: <Icon.hospital />, t: t('מבחני קבלה לרפואה', 'Medical entrance exams'), s: t('סימולציה של קאונס, סמלווייס ומבחן כללי', 'Kaunas, Semmelweis and a general exam') },
-    { to: '/cheat', ic: <Icon.sigma />, t: t('דף נוסחאות ומספרים', 'Formulas & numbers sheet'), s: t('כל מה שצריך לזכור בעל פה, בדף אחד', 'Everything to know by heart, on one page') },
-  ];
+  if (!lastT) return null;
   return (
-    <>
-      {lastT && (
         <Link className="continue" to={`/topic/${lastT.id}${last!.tab && last!.tab !== 'sum' ? '/' + last!.tab : ''}`}>
           <span className="continue-play">
             <Icon.play />
@@ -108,7 +94,29 @@ function Actions() {
           </span>
           <Ring value={mastery(P, lastT)} size={46} tone={toneVar(mastery(P, lastT))} />
         </Link>
-      )}
+  );
+}
+
+function Actions() {
+  const c = useContent();
+  const t = useT();
+  const P = progress.use(v => v);
+  const S = srs.use(v => v);
+  const due = useMemo(() => {
+    const d = srsDue(c, S);
+    return d.cards.length + d.qs.length;
+  }, [c, S]);
+  const w = wrongIds(c, P).length;
+  const acts = [
+    { to: '/practice', ic: <Icon.exam />, t: t('מבחן מעורב או לפי נושאים', 'Mixed or topic-based exam'), s: t('בוחרים נושאים למבחן שמתקרב, או שאלות מכל החומר', 'Pick topics for an upcoming exam, or questions from everything') },
+    { to: '/review', ic: <Icon.review />, t: t('חזרה מרווחת', 'Spaced review'), s: due ? t(`${due} פריטים מחכים לחזרה היום`, `${due} items due today`) : t('אין חזרות להיום', 'Nothing due today'), n: due },
+    { to: '/mistakes', ic: <Icon.mistake />, t: t('תרגול הטעויות שלי', 'Practice my mistakes'), s: w ? t(`${w} שאלות שטעיתי בהן`, `${w} questions I got wrong`) : t('אין עדיין טעויות לתרגל', 'No mistakes to practice yet'), n: w },
+    { to: '/mock', ic: <Icon.clock />, t: t('מבחן מדומה עם טיימר', 'Timed mock exam'), s: t('שאלות מהנושאים החלשים או מכל החומר, עם זמן וציון', 'Questions from weak topics or all material, with time and score') },
+    { to: '/exams', ic: <Icon.hospital />, t: t('מבחני קבלה לרפואה', 'Medical entrance exams'), s: t('סימולציה של קאונס, סמלווייס ומבחן כללי', 'Kaunas, Semmelweis and a general exam') },
+    { to: '/cheat', ic: <Icon.sigma />, t: t('דף נוסחאות ומספרים', 'Formulas & numbers sheet'), s: t('כל מה שצריך לזכור בעל פה, בדף אחד', 'Everything to know by heart, on one page') },
+  ];
+  return (
+    <>
       <div className="actions">
         {acts.map(a => (
           <Link key={a.to} to={a.to} className="action">
@@ -287,24 +295,45 @@ function BackupHint() {
   );
 }
 
+type HomeTab = 'study' | 'tools';
+
 export function Home() {
+  const t = useT();
+  // which tab is open is saved like in the old app (ui.htab); study material is the default
+  const tab: HomeTab = ui.use(u => (u.htab === 'tools' ? 'tools' : 'study'));
+  const setTab = (k: HomeTab) => ui.update(u => void (u.htab = k));
   return (
     <div className="page home">
       <Hero />
       <div className="home-search">
         <SearchBox />
       </div>
-      <div className="home-grid">
-        <div className="home-main">
-          <Actions />
-          <Weak />
-        </div>
-        <div className="home-side">
-          <JourneyCard />
-        </div>
+      <Continue />
+      <div className="home-tabs">
+        <Tabs<HomeTab>
+          id="home"
+          value={tab}
+          onChange={setTab}
+          items={[
+            { key: 'study', label: <>📚 {t('חומרי לימוד', 'Study material')}</> },
+            { key: 'tools', label: <>🗺️ {t('המסע והכלים', 'Journey & tools')}</> },
+          ]}
+        />
       </div>
-      <Course />
-      <BackupHint />
+      {tab === 'study' ? (
+        <Course />
+      ) : (
+        <div className="home-grid">
+          <div className="home-main">
+            <Actions />
+            <Weak />
+            <BackupHint />
+          </div>
+          <div className="home-side">
+            <JourneyCard />
+          </div>
+        </div>
+      )}
     </div>
   );
 }

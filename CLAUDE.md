@@ -5,10 +5,10 @@
 האפליקציה מתארחת ב-https://hiladoctormeme.netlify.app.
 
 ## המבנה (מגרסה 31)
-מגרסה 31 האפליקציה היא פרויקט React (Vite + TypeScript) ולא קובץ HTML אחד. הקובץ הישן נשמר ב-`legacy/index-v30.html` (מקור האמת לתוכן שחולץ) וב-`legacy/index-v16.html`.
+מגרסה 31 האפליקציה היא פרויקט React (Vite + TypeScript) ולא קובץ HTML אחד. הקבצים הישנים נשמרים ב-`legacy/`: `index-v31.html` (הגרסה האחרונה של הקובץ הבודד, התוכן זהה ל-v30 שממנו חולץ התוכן), `index-v30.html`, `index-v16.html`.
 - Node.js מותקן ב-`~/.local/node`. לפני כל פקודה: `export PATH=~/.local/node/bin:$PATH`.
 - `npm run dev` – הרצה מקומית (http://localhost:5173). `npm test` – בדיקות. `npm run build` – בדיקת תוכן + בדיקת טיפוסים + בנייה ל-`dist/`.
-- הגרסה: `src/version.ts` (`APP_VERSION`, `APP_DATE` והיסטוריה). כרגע **v31** (2026-12-16).
+- הגרסה: `src/version.ts` (`APP_VERSION`, `APP_DATE` והיסטוריה). כרגע **v32** (2026-12-16).
 - שפה ועיצוב: עברית RTL, מצב אנגלית LTR, מצב כהה/בהיר. עיצוב "מחברת לימוד": לילך-נייר, דיו חציל, ורוד כצבע יחיד להדגשה. הטוקנים ב-`src/styles/tokens.css`. אותו עיצוב בכל שינוי.
 - מותר מבחוץ רק: Google Fonts, והקריאה של הסנכרון לשרת שלנו (`/api/sync`).
 
